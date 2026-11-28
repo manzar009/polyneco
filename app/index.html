@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#F07A1F"><meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>Polyneco app v9</title>
+<title>Polyneco app v10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+JP:wght@500;700;900&family=Noto+Sans+Arabic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -2547,6 +2547,607 @@ function chatReply(raw,id){const text=chNorm(raw);if(!text)return null;const cou
  if(/[?？؟]\s*$/.test(raw))return out(CH_FOLLOW.question,'');
  if(ctx.ask)return out(CH_FOLLOW.any,'');
  return null}
+/* ===== v10 friend chat, part A: clock, cities and small language helpers =====
+   Every friend has a hidden persona (chat10c.js). Replies are pre-built templates filled from the persona and
+   the friend's own local time, so "are you busy today?" gets the same kind of answer however it is asked. */
+const C10L=['en','ja','es','fr','de','ar'];
+const C10WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const c10now=()=>new Date(window.__chatNow||Date.now());
+/* local time in a time zone: {h,m,dow,mo,day,key} */
+function c10zone(tz,off){const d=new Date(c10now().getTime()+(off||0)*864e5);let o={};
+ try{new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',weekday:'short'}).formatToParts(d).forEach(p=>o[p.type]=p.value)}
+ catch(e){o={year:d.getFullYear(),month:d.getMonth()+1,day:d.getDate(),hour:d.getHours(),minute:d.getMinutes(),weekday:C10WD[d.getDay()]}}
+ return{h:(+o.hour)%24,m:+o.minute,dow:C10WD.indexOf(o.weekday),mo:+o.month,day:+o.day,key:`${o.year}-${o.month}-${o.day}`}}
+const c10hash=s=>{let h=2166136261;for(const c of String(s)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0)/4294967296};
+const c10pick=(arr,seed)=>arr[Math.floor(c10hash(seed)*arr.length)%arr.length];
+const c10cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
+/* six-language object */
+const L6=(en,ja,es,fr,de,ar)=>({en,ja,es,fr,de,ar});
+const c10nm=(x,lg)=>x==null?'':typeof x==='string'?x:(x[lg]||x.d);
+
+/* hours: h can be 0-23 */
+const C10H={en:h=>{h%=24;return `${h%12||12} ${h<12?'am':'pm'}`},ja:h=>`${h%24}時`,es:h=>`${h%24}`,fr:h=>`${h%24} h`,de:h=>`${h%24}`,ar:h=>`${h%24}`};
+const C10R={en:(s,e)=>`from ${C10H.en(s)} to ${C10H.en(e)}`,ja:(s,e)=>`${s}時から${e%24}時まで`,es:(s,e)=>`de ${s} a ${e%24} h`,fr:(s,e)=>`de ${s} h à ${e%24} h`,de:(s,e)=>`von ${s} bis ${e%24} Uhr`,ar:(s,e)=>`من الساعة ${s} إلى ${e%24}`};
+const C10U={en:e=>`until ${C10H.en(e)}`,ja:e=>`${e%24}時まで`,es:e=>`hasta las ${e%24}`,fr:e=>`jusqu’à ${e%24} h`,de:e=>`bis ${e%24} Uhr`,ar:e=>`حتى الساعة ${e%24}`};
+const C10A={en:e=>`at ${C10H.en(e)}`,ja:e=>`${e%24}時に`,es:e=>`a las ${e%24}`,fr:e=>`à ${e%24} h`,de:e=>`um ${e%24} Uhr`,ar:e=>`الساعة ${e%24}`};
+const c10mm=m=>String(m).padStart(2,'0');
+const C10CLK={en:z=>`${z.h%12||12}:${c10mm(z.m)} ${z.h<12?'am':'pm'}`,ja:z=>`${z.h}時${z.m}分`,es:z=>`${z.h===1?'la':'las'} ${z.h}:${c10mm(z.m)}`,fr:z=>`${z.h} h ${c10mm(z.m)}`,de:z=>`${z.h}:${c10mm(z.m)} Uhr`,ar:z=>`${z.h}:${c10mm(z.m)}`};
+
+const C10DAY={en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],ja:['日曜日','月曜日','火曜日','水曜日','木曜日','金曜日','土曜日'],
+ es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],fr:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],
+ de:['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'],ar:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت']};
+/* "today", "tomorrow", "on Saturday" */
+const C10WHEN={today:L6('today','今日','hoy','aujourd’hui','heute','اليوم'),tomorrow:L6('tomorrow','明日','mañana','demain','morgen','غدا')};
+const c10when=(w,lg)=>typeof w==='number'?{en:'on '+C10DAY.en[w],ja:C10DAY.ja[w],es:'el '+C10DAY.es[w],fr:C10DAY.fr[w],de:'am '+C10DAY.de[w],ar:'يوم '+C10DAY.ar[w]}[lg]:C10WHEN[w][lg];
+
+/* kinds of shift: work, classes, part-time job */
+const C10WK={
+ work:{has:{en:(w,r)=>`I work ${r} ${w}`,ja:(w,r)=>`${w}は${r}仕事だよ`,es:(w,r)=>`${c10cap(w)} trabajo ${r}`,fr:(w,r)=>`${c10cap(w)}, je travaille ${r}`,de:(w,r)=>`${c10cap(w)} arbeite ich ${r}`,ar:(w,r)=>`${w} أعمل ${r}`},
+  no:L6(w=>`I don’t have work ${w}`,w=>`${w}は仕事ない`,w=>`${w} no trabajo`,w=>`je ne travaille pas ${w}`,w=>`ich arbeite ${w} nicht`,w=>`ما عندي شغل ${w}`),
+  past:L6('I worked all day','一日中仕事だったよ','Trabajé todo el día','J’ai travaillé toute la journée','Ich habe den ganzen Tag gearbeitet','عملت طوال اليوم'),
+  for:L6('work','仕事','el trabajo','le travail','die Arbeit','للعمل'),after:L6('work','仕事','el trabajo','le travail','der Arbeit','العمل'),
+  to:L6('to work','仕事','al trabajo','au travail','zur Arbeit','إلى العمل')},
+ class:{has:{en:(w,r)=>`I have classes ${r} ${w}`,ja:(w,r)=>`${w}は${r}授業があるよ`,es:(w,r)=>`${c10cap(w)} tengo clases ${r}`,fr:(w,r)=>`${c10cap(w)}, j’ai cours ${r}`,de:(w,r)=>`${c10cap(w)} habe ich Uni ${r}`,ar:(w,r)=>`${w} عندي محاضرات ${r}`},
+  no:L6(w=>`I don’t have classes ${w}`,w=>`${w}は授業ない`,w=>`${w} no tengo clases`,w=>`je n’ai pas cours ${w}`,w=>`ich habe ${w} keine Uni`,w=>`ما عندي محاضرات ${w}`),
+  past:L6('I had classes all day','一日中授業だったよ','Tuve clases todo el día','J’ai eu cours toute la journée','Ich hatte den ganzen Tag Uni','كان عندي محاضرات طوال اليوم'),
+  for:L6('class','授業','clase','les cours','die Uni','للمحاضرات'),after:L6('class','授業','clase','les cours','der Uni','المحاضرات'),
+  to:L6('to class','学校','a clase','en cours','zur Uni','إلى الجامعة')},
+ part:{has:{en:(w,r)=>`I have my part-time job ${r} ${w}`,ja:(w,r)=>`${w}は${r}バイトだよ`,es:(w,r)=>`${c10cap(w)} tengo mi trabajo de medio tiempo ${r}`,fr:(w,r)=>`${c10cap(w)}, je bosse à mon petit boulot ${r}`,de:(w,r)=>`${c10cap(w)} habe ich meinen Nebenjob ${r}`,ar:(w,r)=>`${w} عندي شغلي الجزئي ${r}`},
+  past:L6('I worked at my part-time job all day','一日中バイトだったよ','Trabajé todo el día en mi trabajo de medio tiempo','J’ai bossé toute la journée','Ich war den ganzen Tag bei meinem Nebenjob','عملت طوال اليوم في شغلي الجزئي'),
+  for:L6('work','バイト','el trabajo','le boulot','die Arbeit','للعمل'),after:L6('work','バイト','el trabajo','le boulot','der Arbeit','العمل'),
+  to:L6('to work','バイト','al trabajo','au boulot','zur Arbeit','إلى العمل')}};
+
+/* cities: time zone, rough monthly temperatures (°C), chance of rain, names, country */
+const C10CTRY={jp:L6('Japan','日本','Japón','au Japon','Japan','اليابان'),uk:L6('England','イギリス','Inglaterra','en Angleterre','England','إنجلترا'),
+ sc:L6('Scotland','スコットランド','Escocia','en Écosse','Schottland','اسكتلندا'),us:L6('USA','アメリカ','Estados Unidos','aux États-Unis','USA','أمريكا'),
+ fr:L6('France','フランス','Francia','en France','Frankreich','فرنسا'),mx:L6('Mexico','メキシコ','México','au Mexique','Mexiko','المكسيك'),
+ de:L6('Germany','ドイツ','Alemania','en Allemagne','Deutschland','ألمانيا'),ca:L6('Canada','カナダ','Canadá','au Canada','Kanada','كندا'),
+ es:L6('Spain','スペイン','España','en Espagne','Spanien','إسبانيا'),au:L6('Australia','オーストラリア','Australia','en Australie','Australien','أستراليا'),
+ eg:L6('Egypt','エジプト','Egipto','en Égypte','Ägypten','مصر')};
+/* fr city names are written with their preposition: "à Paris", "au Caire" */
+const C10CITY={
+ tokyo:{tz:'Asia/Tokyo',c:'jp',r:.3,t:[5,6,9,14,19,22,26,27,24,18,13,8],n:L6('Tokyo','東京','Tokio','à Tokyo','Tokio','طوكيو')},
+ osaka:{tz:'Asia/Tokyo',c:'jp',r:.3,t:[6,6,9,15,20,23,27,29,25,19,14,9],n:L6('Osaka','大阪','Osaka','à Osaka','Osaka','أوساكا')},
+ sapporo:{tz:'Asia/Tokyo',c:'jp',r:.35,t:[-4,-3,1,7,12,16,21,22,18,11,5,-1],n:L6('Sapporo','札幌','Sapporo','à Sapporo','Sapporo','سابورو')},
+ london:{tz:'Europe/London',c:'uk',r:.45,t:[5,5,7,10,13,16,18,18,15,12,8,6],n:L6('London','ロンドン','Londres','à Londres','London','لندن')},
+ manchester:{tz:'Europe/London',c:'uk',r:.5,t:[4,5,6,9,12,15,17,16,14,11,7,5],n:L6('Manchester','マンチェスター','Mánchester','à Manchester','Manchester','مانشستر')},
+ edinburgh:{tz:'Europe/London',c:'sc',r:.45,t:[4,4,6,8,11,14,15,15,13,10,6,4],n:L6('Edinburgh','エディンバラ','Edimburgo','à Édimbourg','Edinburgh','إدنبرة')},
+ nyc:{tz:'America/New_York',c:'us',r:.3,t:[0,2,6,12,17,22,25,25,21,14,9,3],n:L6('New York','ニューヨーク','Nueva York','à New York','New York','نيويورك')},
+ sf:{tz:'America/Los_Angeles',c:'us',r:.15,t:[11,12,13,14,15,16,17,18,18,17,14,11],n:L6('San Francisco','サンフランシスコ','San Francisco','à San Francisco','San Francisco','سان فرانسيسكو')},
+ toronto:{tz:'America/Toronto',c:'ca',r:.3,t:[-6,-5,0,7,13,19,22,21,17,10,4,-2],n:L6('Toronto','トロント','Toronto','à Toronto','Toronto','تورونتو')},
+ paris:{tz:'Europe/Paris',c:'fr',r:.35,t:[5,6,9,12,16,19,21,21,17,13,8,5],n:L6('Paris','パリ','París','à Paris','Paris','باريس')},
+ lyon:{tz:'Europe/Paris',c:'fr',r:.3,t:[3,5,9,12,16,20,23,22,18,14,8,4],n:L6('Lyon','リヨン','Lyon','à Lyon','Lyon','ليون')},
+ bordeaux:{tz:'Europe/Paris',c:'fr',r:.35,t:[7,8,10,13,16,20,22,22,19,15,10,7],n:L6('Bordeaux','ボルドー','Burdeos','à Bordeaux','Bordeaux','بوردو')},
+ mexico:{tz:'America/Mexico_City',c:'mx',r:.25,t:[14,16,18,19,19,18,17,17,17,16,15,14],n:L6('Mexico City','メキシコシティ','Ciudad de México','à Mexico','Mexiko-Stadt','مكسيكو سيتي')},
+ madrid:{tz:'Europe/Madrid',c:'es',r:.15,t:[6,8,11,13,17,23,26,26,21,15,10,7],n:L6('Madrid','マドリード','Madrid','à Madrid','Madrid','مدريد')},
+ munich:{tz:'Europe/Berlin',c:'de',r:.35,t:[0,1,5,9,14,17,19,19,15,10,5,1],n:L6('Munich','ミュンヘン','Múnich','à Munich','München','ميونخ')},
+ berlin:{tz:'Europe/Berlin',c:'de',r:.35,t:[1,2,5,10,14,18,20,20,15,10,5,2],n:L6('Berlin','ベルリン','Berlín','à Berlin','Berlin','برلين')},
+ hamburg:{tz:'Europe/Berlin',c:'de',r:.45,t:[2,2,5,9,13,16,18,18,15,10,6,3],n:L6('Hamburg','ハンブルク','Hamburgo','à Hambourg','Hamburg','هامبورغ')},
+ sydney:{tz:'Australia/Sydney',c:'au',r:.25,t:[23,23,22,19,16,14,13,14,16,18,20,22],n:L6('Sydney','シドニー','Sídney','à Sydney','Sydney','سيدني')},
+ cairo:{tz:'Africa/Cairo',c:'eg',r:.03,t:[14,15,18,22,25,28,29,29,27,24,19,15],n:L6('Cairo','カイロ','El Cairo','au Caire','Kairo','القاهرة'),we:[5,6]}};
+
+/* gendered words: [masculine, feminine] */
+const C10G={busy:{es:['ocupado','ocupada'],fr:['occupé','occupée'],ar:['مشغول','مشغولة']},free:{ar:['فاضي','فاضية']},
+ tired:{es:['cansado','cansada'],fr:['fatigué','fatiguée'],ar:['تعبان','تعبانة']},sleepy:{ar:['نعسان','نعسانة']},
+ married:{es:['casado','casada'],fr:['marié','mariée'],ar:['متزوج','متزوجة']},single:{es:['soltero','soltera'],ar:['أعزب','عزباء']},
+ engaged:{es:['prometido','prometida'],fr:['fiancé','fiancée'],ar:['مخطوب','مخطوبة']},full:{es:['lleno','llena'],ar:['شبعان','شبعانة']},
+ asleep:{ar:['نائما','نائمة']},late:{fr:['couché','couchée'],ar:['متأخرا','متأخرة']},onlyc:{es:['hijo único','hija única'],fr:['fils unique','fille unique'],ar:['الابن الوحيد','الابنة الوحيدة']},
+ rested:{fr:['reposé','reposée']},going:{ar:['ذاهب','ذاهبة']},veg:{es:['vegetariano','vegetariana'],fr:['végétarien','végétarienne'],de:['Vegetarier','Vegetarierin'],ar:['نباتي','نباتية']}};
+const c10g=(P,k,lg)=>{const e=C10G[k][lg];return e?e[P.g==='f'?1:0]:''};
+/* ===== v10 friend chat, part B: hobbies, food, pets, languages =====
+   hobby forms per language: [noun, doing it now, plan to do it]
+   en "I love {noun}", "I'm {now}", "I'm going to {plan}"   ja "{noun}が好き", "{now}よ", "{plan}つもり"
+   es "Estoy {now}", "voy a {plan}"   fr/de/ar {now} is a whole clause, fr "je vais {plan}", de "ich will {plan}", ar "سوف {plan}" */
+const C10HOB={
+ games:{e:'🎮',en:['video games','playing video games','play video games'],ja:['ゲーム','ゲームしてる','ゲームする'],es:['los videojuegos','jugando videojuegos','jugar videojuegos'],fr:['les jeux vidéo','je joue aux jeux vidéo','jouer aux jeux vidéo'],de:['Videospiele','ich spiele Videospiele','Videospiele spielen'],ar:['ألعاب الفيديو','ألعب ألعاب الفيديو','ألعب ألعاب الفيديو']},
+ cycle:{e:'🚴',en:['cycling','out cycling','go cycling'],ja:['サイクリング','サイクリングしてる','サイクリングに行く'],es:['el ciclismo','montando en bici','salir en bici'],fr:['le vélo','je fais du vélo','faire du vélo'],de:['Radfahren','ich fahre Rad','Rad fahren'],ar:['ركوب الدراجة','أركب الدراجة','أركب الدراجة']},
+ anime:{e:'📺',en:['anime','watching anime','watch some anime'],ja:['アニメ','アニメ見てる','アニメを見る'],es:['el anime','viendo anime','ver anime'],fr:['les animés','je regarde des animés','regarder des animés'],de:['Anime','ich schaue Anime','Anime schauen'],ar:['الأنمي','أشاهد الأنمي','أشاهد الأنمي']},
+ draw:{e:'🎨',en:['drawing','drawing','draw for a bit'],ja:['絵を描くこと','絵を描いてる','絵を描く'],es:['dibujar','dibujando','dibujar un rato'],fr:['le dessin','je dessine','dessiner un peu'],de:['Zeichnen','ich zeichne','ein bisschen zeichnen'],ar:['الرسم','أرسم','أرسم قليلا']},
+ run:{e:'🏃',en:['running','out for a run','go for a run'],ja:['ランニング','走ってる','ランニングする'],es:['correr','corriendo','salir a correr'],fr:['la course à pied','je cours','aller courir'],de:['Laufen','ich bin joggen','joggen gehen'],ar:['الجري','أجري','أذهب للجري']},
+ cook:{e:'🍳',en:['cooking','cooking','cook something nice'],ja:['料理','料理してる','料理する'],es:['cocinar','cocinando','cocinar algo rico'],fr:['la cuisine','je cuisine','cuisiner un bon plat'],de:['Kochen','ich koche','etwas Leckeres kochen'],ar:['الطبخ','أطبخ','أطبخ شيئا لذيذا']},
+ bake:{e:'🧁',en:['baking','baking cookies','bake a cake'],ja:['お菓子作り','お菓子作ってる','ケーキを焼く'],es:['la repostería','haciendo galletas','hacer un pastel'],fr:['la pâtisserie','je fais des biscuits','faire un gâteau'],de:['Backen','ich backe Kekse','einen Kuchen backen'],ar:['الخَبز','أخبز الكعك','أخبز كعكة']},
+ movies:{e:'🎬',en:['movies','watching a movie','see a movie'],ja:['映画','映画見てる','映画を見る'],es:['el cine','viendo una peli','ver una peli'],fr:['le cinéma','je regarde un film','voir un film'],de:['Filme','ich schaue einen Film','einen Film schauen'],ar:['الأفلام','أشاهد فيلما','أشاهد فيلما']},
+ chess:{e:'♟️',en:['chess','playing chess','play chess at the club'],ja:['チェス','チェスしてる','チェスをする'],es:['el ajedrez','jugando al ajedrez','jugar al ajedrez'],fr:['les échecs','je joue aux échecs','jouer aux échecs au club'],de:['Schach','ich spiele Schach','Schach spielen'],ar:['الشطرنج','ألعب الشطرنج','ألعب الشطرنج']},
+ read:{e:'📚',en:['reading','reading a book','read in a café'],ja:['読書','本読んでる','カフェで本を読む'],es:['leer','leyendo un libro','leer en un café'],fr:['la lecture','je lis un livre','lire dans un café'],de:['Lesen','ich lese ein Buch','im Café lesen'],ar:['القراءة','أقرأ كتابا','أقرأ في مقهى']},
+ football:{e:'⚽',en:['football','playing football','play football with friends'],ja:['サッカー','サッカーしてる','友だちとサッカーする'],es:['el fútbol','jugando al fútbol','jugar al fútbol con amigos'],fr:['le foot','je joue au foot','jouer au foot avec des amis'],de:['Fußball','ich spiele Fußball','mit Freunden Fußball spielen'],ar:['كرة القدم','ألعب كرة القدم','ألعب كرة القدم مع أصدقائي']},
+ guitar:{e:'🎸',en:['playing guitar','playing my guitar','practise guitar'],ja:['ギター','ギター弾いてる','ギターを練習する'],es:['tocar la guitarra','tocando la guitarra','tocar la guitarra'],fr:['la guitare','je joue de la guitare','jouer de la guitare'],de:['Gitarre spielen','ich spiele Gitarre','Gitarre üben'],ar:['العزف على الجيتار','أعزف على الجيتار','أتدرب على الجيتار']},
+ dance:{e:'💃',en:['salsa dancing','at salsa class','go salsa dancing'],ja:['サルサダンス','サルサ踊ってる','サルサを踊りに行く'],es:['bailar salsa','bailando salsa','ir a bailar salsa'],fr:['la salsa','je danse la salsa','aller danser la salsa'],de:['Salsa tanzen','ich tanze Salsa','Salsa tanzen gehen'],ar:['رقص السالسا','أرقص السالسا','أذهب لرقص السالسا']},
+ yoga:{e:'🧘',en:['yoga','doing yoga','go to yoga'],ja:['ヨガ','ヨガしてる','ヨガに行く'],es:['el yoga','haciendo yoga','ir a yoga'],fr:['le yoga','je fais du yoga','aller au yoga'],de:['Yoga','ich mache Yoga','zum Yoga gehen'],ar:['اليوغا','أمارس اليوغا','أذهب إلى اليوغا']},
+ hike:{e:'🥾',en:['hiking','out hiking','go hiking'],ja:['ハイキング','山を歩いてる','ハイキングに行く'],es:['el senderismo','haciendo senderismo','ir de excursión'],fr:['la randonnée','je fais une randonnée','faire une randonnée'],de:['Wandern','ich bin wandern','wandern gehen'],ar:['المشي في الجبال','أمشي في الجبال','أذهب للمشي في الجبال'],mo:[4,5,6,7,8,9,10,11]},
+ golf:{e:'⛳',en:['golf','playing golf','play golf'],ja:['ゴルフ','ゴルフしてる','ゴルフに行く'],es:['el golf','jugando al golf','jugar al golf'],fr:['le golf','je joue au golf','jouer au golf'],de:['Golf','ich spiele Golf','Golf spielen'],ar:['الغولف','ألعب الغولف','ألعب الغولف']},
+ fish:{e:'🎣',en:['fishing','fishing at the lake','go fishing'],ja:['釣り','釣りしてる','釣りに行く'],es:['la pesca','pescando en el lago','ir a pescar'],fr:['la pêche','je pêche au lac','aller à la pêche'],de:['Angeln','ich angle am See','angeln gehen'],ar:['صيد السمك','أصطاد السمك','أذهب لصيد السمك']},
+ karaoke:{e:'🎤',en:['karaoke','at karaoke','go to karaoke'],ja:['カラオケ','カラオケにいる','カラオケに行く'],es:['el karaoke','en el karaoke','ir al karaoke'],fr:['le karaoké','je suis au karaoké','aller au karaoké'],de:['Karaoke','ich bin beim Karaoke','zum Karaoke gehen'],ar:['الكاريوكي','أغني في الكاريوكي','أذهب إلى الكاريوكي']},
+ surf:{e:'🏄',en:['surfing','surfing at the beach','go surfing'],ja:['サーフィン','サーフィンしてる','サーフィンする'],es:['el surf','surfeando en la playa','ir a surfear'],fr:['le surf','je surfe à la plage','aller surfer'],de:['Surfen','ich surfe am Strand','surfen gehen'],ar:['ركوب الأمواج','أركب الأمواج','أركب الأمواج']},
+ ski:{e:'⛷️',en:['skiing','skiing','go skiing'],ja:['スキー','スキーしてる','スキーに行く'],es:['el esquí','esquiando','ir a esquiar'],fr:['le ski','je fais du ski','aller skier'],de:['Skifahren','ich fahre Ski','Ski fahren gehen'],ar:['التزلج','أتزلج','أذهب للتزلج'],mo:[12,1,2,3]},
+ photo:{e:'📷',en:['photography','taking photos around town','take photos in the old town'],ja:['写真','写真撮ってる','写真を撮りに行く'],es:['la fotografía','haciendo fotos por la ciudad','hacer fotos por la ciudad'],fr:['la photo','je prends des photos en ville','prendre des photos en ville'],de:['Fotografie','ich mache Fotos in der Stadt','Fotos in der Stadt machen'],ar:['التصوير','ألتقط الصور في المدينة','ألتقط الصور في المدينة']}};
+
+/* food: es and fr have [as a favourite, as something you ate] */
+const C10FOOD={
+ ramen:{e:'🍜',en:'ramen',ja:'ラーメン',es:['el ramen','ramen'],fr:['les ramens','des ramens'],de:'Ramen',ar:'الرامن'},
+ pizza:{e:'🍕',en:'pizza',ja:'ピザ',es:['la pizza','pizza'],fr:['la pizza','une pizza'],de:'Pizza',ar:'البيتزا'},
+ bbq:{e:'🍖',en:'barbecue ribs',ja:'スペアリブ',es:['las costillas a la barbacoa','costillas'],fr:['les travers de porc','des travers de porc'],de:'Spareribs',ar:'الأضلاع المشوية'},
+ croissant:{e:'🥐',en:'croissants',ja:'クロワッサン',es:['los cruasanes','un cruasán'],fr:['les croissants','un croissant'],de:'Croissants',ar:'الكرواسون'},
+ raclette:{e:'🧀',en:'raclette',ja:'ラクレット',es:['la raclette','raclette'],fr:['la raclette','une raclette'],de:'Raclette',ar:'الراكليت'},
+ fishchips:{e:'🐟',en:'fish and chips',ja:'フィッシュアンドチップス',es:['el fish and chips','fish and chips'],fr:['le fish and chips','un fish and chips'],de:'Fish and Chips',ar:'السمك والبطاطا'},
+ tacos:{e:'🌮',en:'tacos',ja:'タコス',es:['los tacos','tacos'],fr:['les tacos','des tacos'],de:'Tacos',ar:'التاكو'},
+ schnitzel:{e:'🍖',en:'schnitzel',ja:'シュニッツェル',es:['el schnitzel','schnitzel'],fr:['le schnitzel','un schnitzel'],de:'Schnitzel',ar:'الشنيتزل'},
+ sushi:{e:'🍣',en:'sushi',ja:'お寿司',es:['el sushi','sushi'],fr:['les sushis','des sushis'],de:'Sushi',ar:'السوشي'},
+ curry:{e:'🍛',en:'curry',ja:'カレー',es:['el curry','curry'],fr:['le curry','un curry'],de:'Curry',ar:'الكاري'},
+ steak:{e:'🥩',en:'steak',ja:'ステーキ',es:['el filete','un filete'],fr:['le steak','un steak'],de:'Steak',ar:'الستيك'},
+ takoyaki:{e:'🐙',en:'takoyaki',ja:'たこ焼き',es:['el takoyaki','takoyaki'],fr:['les takoyakis','des takoyakis'],de:'Takoyaki',ar:'التاكوياكي'},
+ paella:{e:'🥘',en:'paella',ja:'パエリア',es:['la paella','paella'],fr:['la paella','une paella'],de:'Paella',ar:'الباييا'},
+ crepe:{e:'🥞',en:'crêpes',ja:'クレープ',es:['las crepes','crepes'],fr:['les crêpes','des crêpes'],de:'Crêpes',ar:'الكريب'},
+ doner:{e:'🥙',en:'döner kebab',ja:'ケバブ',es:['el kebab','un kebab'],fr:['le kebab','un kebab'],de:'Döner',ar:'الدونر'},
+ meatpie:{e:'🥧',en:'meat pies',ja:'ミートパイ',es:['las empanadas de carne','una empanada'],fr:['les tourtes à la viande','une tourte'],de:'Fleischpasteten',ar:'فطائر اللحم'},
+ soupcurry:{e:'🍛',en:'soup curry',ja:'スープカレー',es:['el curry en sopa','curry en sopa'],fr:['le curry en soupe','un curry en soupe'],de:'Suppencurry',ar:'كاري الحساء'},
+ koshari:{e:'🍲',en:'koshari',ja:'コシャリ',es:['el koshari','koshari'],fr:['le koshari','du koshari'],de:'Koschari',ar:'الكشري'},
+ vegcurry:{e:'🍛',en:'veggie curry',ja:'野菜カレー',es:['el curry de verduras','curry de verduras'],fr:['le curry de légumes','un curry de légumes'],de:'Gemüsecurry',ar:'كاري الخضار'},
+ sandwich:{e:'🥪',en:'a sandwich',ja:'サンドイッチ',es:['los bocadillos','un bocadillo'],fr:['les sandwichs','un sandwich'],de:'ein Sandwich',ar:'ساندويتش'},
+ salad:{e:'🥗',en:'a salad',ja:'サラダ',es:['las ensaladas','una ensalada'],fr:['les salades','une salade'],de:'einen Salat',ar:'سلطة'},
+ pasta:{e:'🍝',en:'pasta',ja:'パスタ',es:['la pasta','pasta'],fr:['les pâtes','des pâtes'],de:'Nudeln',ar:'المعكرونة'},
+ onigiri:{e:'🍙',en:'onigiri',ja:'おにぎり',es:['los onigiris','onigiris'],fr:['les onigiris','des onigiris'],de:'Onigiri',ar:'الأونيغيري'},
+ soup:{e:'🍲',en:'soup',ja:'スープ',es:['la sopa','sopa'],fr:['la soupe','une soupe'],de:'Suppe',ar:'الشوربة'}};
+const c10food=(k,lg,eat)=>{const v=C10FOOD[k][lg];return Array.isArray(v)?v[eat?1:0]:v};
+
+const C10PET={cat:{e:'🐱',en:'a cat',ja:'猫',es:'un gato',fr:'un chat',de:'eine Katze',ar:'قطة',arf:1},
+ dog:{e:'🐶',en:'a dog',ja:'犬',es:'un perro',fr:'un chien',de:'einen Hund',ar:'كلب'},
+ hamster:{e:'🐹',en:'a hamster',ja:'ハムスター',es:'un hámster',fr:'un hamster',de:'einen Hamster',ar:'هامستر'}};
+
+/* language names, as each language writes them */
+const C10LANG={en:L6('English','英語','inglés','l’anglais','Englisch','الإنجليزية'),ja:L6('Japanese','日本語','japonés','le japonais','Japanisch','اليابانية'),
+ es:L6('Spanish','スペイン語','español','l’espagnol','Spanisch','الإسبانية'),fr:L6('French','フランス語','francés','le français','Französisch','الفرنسية'),
+ de:L6('German','ドイツ語','alemán','l’allemand','Deutsch','الألمانية'),ar:L6('Arabic','アラビア語','árabe','l’arabe','Arabisch','العربية')};
+const C10WHY={
+ travel:L6('I want to travel more ✈️','旅行が好きだから✈️','quiero viajar más ✈️','je veux voyager plus ✈️','ich will mehr reisen ✈️','أريد أن أسافر أكثر ✈️'),
+ work:L6('I need it for work 💼','仕事で使うから💼','lo necesito para el trabajo 💼','j’en ai besoin pour le travail 💼','ich brauche es für die Arbeit 💼','أحتاجها في العمل 💼'),
+ anime:L6('I love anime and manga 📺','アニメと漫画が好きだから📺','me encantan el anime y el manga 📺','j’adore les animés et les mangas 📺','ich liebe Anime und Manga 📺','أحب الأنمي والمانغا 📺'),
+ study:L6('I want to study abroad 🎓','留学したいから🎓','quiero estudiar en el extranjero 🎓','je veux étudier à l’étranger 🎓','ich will im Ausland studieren 🎓','أريد أن أدرس في الخارج 🎓'),
+ culture:L6('I love the culture and the music 🎶','文化と音楽が好きだから🎶','me encantan la cultura y la música 🎶','j’adore la culture et la musique 🎶','ich liebe die Kultur und die Musik 🎶','أحب الثقافة والموسيقى 🎶')};
+/* ===== v10 friend chat, part C: hidden personas (never shown in profiles) =====
+   sh: shifts [days (0 = Sunday), start hour, end hour, kind, 1 = second workplace]; bed can be past midnight (25 = 1 am) */
+const C10UNI=L6('at uni','大学','en la universidad','à la fac','an der Uni','في الجامعة');
+const C10OFFICE=L6('at the office','会社','en la oficina','au bureau','im Büro','في المكتب');
+const PERS10={
+ mike:{me:{d:'Mike',ja:'マイク',ar:'مايك'},g:'m',age:31,city:'tokyo',je:'💻',
+  job:L6('a software engineer at a game company','ゲーム会社でエンジニアをしてる','ingeniero de software en una empresa de videojuegos','ingénieur logiciel dans une boîte de jeux vidéo','Softwareentwickler bei einer Spielefirma','مهندس برمجيات في شركة ألعاب'),
+  at:C10OFFICE,sh:[[[1,2,3,4,5],10,19,'work']],wake:8,bed:25,hob:['games','cycle'],fav:'ramen',meals:['ramen','onigiri','curry'],
+  pet:{t:'cat',n:{d:'Mochi',ja:'もち',ar:'موتشي'}},rel:'married',sp:{d:'Yuki',ja:'ゆき',ar:'يوكي'},sg:'f',kids:[],sib:1,why:'work',yrs:2},
+ innoxent:{me:{d:'Innoxent',ja:'イノセント',ar:'إينوسنت'},g:'m',age:26,city:'london',je:'🎨',
+  job:L6('a graphic designer at a small studio','小さいデザイン事務所でグラフィックデザイナーをしてる','diseñador gráfico en un estudio pequeño','graphiste dans un petit studio','Grafikdesigner in einem kleinen Studio','مصمم جرافيك في استوديو صغير'),
+  at:L6('at the studio','スタジオ','en el estudio','au studio','im Studio','في الاستوديو'),sh:[[[1,2,3,4],9,17,'work']],wake:8,bed:24,hob:['anime','draw'],fav:'pizza',meals:['pizza','sandwich','pasta'],
+  pet:{t:'dog',n:{d:'Biscuit',ja:'ビスケット',ar:'بسكويت'}},rel:'single',kids:[],sib:2,why:'anime',yrs:1},
+ john:{me:{d:'John',ja:'ジョン',ar:'جون'},g:'m',age:38,city:'nyc',je:'📚',
+  job:L6('a history teacher at a high school','高校で歴史の先生をしてる','profesor de historia en un instituto','prof d’histoire dans un lycée','Geschichtslehrer an einer Highschool','مدرس تاريخ في مدرسة ثانوية'),
+  at:L6('at school','学校','en el instituto','au lycée','in der Schule','في المدرسة'),sh:[[[1,2,3,4,5],8,15,'work']],wake:6,bed:23,hob:['run','cook'],fav:'bbq',meals:['sandwich','salad','pizza'],
+  pet:null,rel:'married',sp:{d:'Sarah',ja:'サラ',ar:'سارة'},sg:'f',kids:[['f',{d:'Emma',ja:'エマ',ar:'إيما'},7],['m',{d:'Leo',ja:'レオ',ar:'ليو'},4]],sib:1,why:'travel',yrs:1},
+ merry:{me:{d:'Merry',ja:'メリー',ar:'ميري'},g:'f',age:27,city:'paris',je:'🥐',
+  job:L6('a pastry chef at a bakery','パン屋さんでパティシエをしてる','pastelera en una panadería','pâtissière dans une boulangerie','Konditorin in einer Bäckerei','صانعة حلويات في مخبز'),
+  at:L6('at the bakery','パン屋','en la panadería','à la boulangerie','in der Bäckerei','في المخبز'),sh:[[[2,3,4,5,6],5,13,'work']],wake:4,bed:21,hob:['bake','movies'],fav:'croissant',meals:['croissant','salad','crepe'],
+  pet:{t:'cat',n:{d:'Praline',ja:'プラリネ',ar:'برالين'}},rel:'partner',sp:{d:'Hugo',ja:'ユーゴ',ar:'هوغو'},sg:'m',kids:[],sib:0,why:'travel',yrs:3},
+ nicolas:{me:{d:'Nicolas',ja:'ニコラ',ar:'نيكولا'},g:'m',age:45,city:'lyon',je:'💊',
+  job:L6('a pharmacist at a small pharmacy','小さい薬局で薬剤師をしてる','farmacéutico en una pequeña farmacia','pharmacien dans une petite pharmacie','Apotheker in einer kleinen Apotheke','صيدلي في صيدلية صغيرة'),
+  at:L6('at the pharmacy','薬局','en la farmacia','à la pharmacie','in der Apotheke','في الصيدلية'),sh:[[[1,2,4,5,6],9,19,'work']],wake:7,bed:23,hob:['chess','read'],fav:'raclette',meals:['sandwich','soup','salad'],
+  pet:{t:'dog',n:{d:'Gaston',ja:'ガストン',ar:'غاستون'}},rel:'married',sp:{d:'Claire',ja:'クレール',ar:'كلير'},sg:'f',kids:[['f',{d:'Camille',ja:'カミーユ',ar:'كاميل'},16]],sib:2,why:'culture',yrs:4},
+ harry:{me:{d:'Harry',ja:'ハリー',ar:'هاري'},g:'m',age:34,city:'manchester',je:'🚑',
+  job:L6('a paramedic','救急救命士をしてる','paramédico','ambulancier','Rettungssanitäter','مسعف'),
+  at:L6('on the ambulance','救急車','en la ambulancia','dans l’ambulance','im Rettungswagen','في سيارة الإسعاف'),sh:[[[3,4,5,6],7,19,'work']],wake:6,bed:23,hob:['football','guitar'],fav:'fishchips',meals:['sandwich','fishchips','pasta'],
+  pet:{t:'dog',n:{d:'Rocky',ja:'ロッキー',ar:'روكي'}},rel:'single',kids:[],sib:3,why:'travel',yrs:1},
+ monica:{me:{d:'Monica',ja:'モニカ',ar:'مونيكا'},g:'f',age:29,city:'mexico',je:'🦷',
+  job:L6('a dentist at a clinic','クリニックで歯医者をしてる','dentista en una clínica','dentiste dans un cabinet','Zahnärztin in einer Praxis','طبيبة أسنان في عيادة'),
+  at:L6('at the clinic','クリニック','en la clínica','au cabinet','in der Praxis','في العيادة'),sh:[[[1,2,3,4,5],9,18,'work'],[[6],9,13,'work']],wake:7,bed:23,hob:['dance','yoga'],fav:'tacos',meals:['tacos','salad','soup'],
+  pet:{t:'dog',n:{d:'Canela',ja:'カネラ',ar:'كانيلا'}},rel:'married',sp:{d:'Diego',ja:'ディエゴ',ar:'دييغو'},sg:'m',kids:[],sib:2,why:'work',yrs:2},
+ bryan:{me:{d:'Bryan',ja:'ブライアン',ar:'براين'},g:'m',age:41,city:'munich',je:'🚗',
+  job:L6('an engineer at a car company','車の会社でエンジニアをしてる','ingeniero en una empresa de coches','ingénieur chez un constructeur automobile','Ingenieur bei einem Autohersteller','مهندس في شركة سيارات'),
+  at:L6('at work','会社','en el trabajo','au travail','bei der Arbeit','في العمل'),sh:[[[1,2,3,4,5],7,16,'work']],wake:6,bed:22,hob:['hike','cycle'],fav:'schnitzel',meals:['schnitzel','sandwich','soup'],
+  pet:null,rel:'married',sp:{d:'Anna',ja:'アンナ',ar:'آنا'},sg:'f',kids:[['m',{d:'Felix',ja:'フェリックス',ar:'فيليكس'},10],['m',{d:'Max',ja:'マックス',ar:'ماكس'},8]],sib:1,why:'work',yrs:3},
+ meghan:{me:{d:'Meghan',ja:'メーガン',ar:'ميغان'},g:'f',age:23,city:'toronto',je:'🩺',
+  job:L6('a nursing student, and I work part-time at a café','看護の学生で、カフェでバイトもしてる','estudiante de enfermería y trabajo media jornada en un café','étudiante en soins infirmiers et je bosse dans un café','Pflegestudentin und jobbe in einem Café','طالبة تمريض وأعمل بدوام جزئي في مقهى'),
+  at:C10UNI,at2:L6('at the café','カフェ','en el café','au café','im Café','في المقهى'),sh:[[[1,2,3,4,5],9,15,'class'],[[6],10,16,'part',1]],wake:7,bed:24,hob:['yoga','bake'],fav:'sushi',meals:['sushi','salad','sandwich'],
+  pet:null,rel:'single',kids:[],sib:1,why:'study',yrs:2},
+ alex:{me:{d:'Alex',ja:'アレックス',ar:'أليكس'},g:'m',age:30,city:'edinburgh',je:'👨‍🍳',
+  job:L6('a chef at an Italian restaurant','イタリアンレストランでシェフをしてる','cocinero en un restaurante italiano','cuisinier dans un restaurant italien','Koch in einem italienischen Restaurant','طباخ في مطعم إيطالي'),
+  at:L6('at the restaurant','レストラン','en el restaurante','au restaurant','im Restaurant','في المطعم'),sh:[[[0,3,4,5,6],14,23,'work']],wake:10,bed:26,hob:['guitar','football'],fav:'curry',meals:['pasta','curry','sandwich'],
+  pet:null,rel:'single',kids:[],sib:1,why:'culture',yrs:1},
+ gary:{me:{d:'Gary',ja:'ゲイリー',ar:'غاري'},g:'m',age:52,city:'sf',je:'📊',
+  job:L6('an accountant at a big firm','大きい会社で会計士をしてる','contador en una empresa grande','comptable dans une grande entreprise','Buchhalter in einer großen Firma','محاسب في شركة كبيرة'),
+  at:C10OFFICE,sh:[[[1,2,3,4,5],9,17,'work']],wake:6,bed:22,hob:['golf','fish'],fav:'steak',meals:['sandwich','salad','steak'],
+  pet:{t:'dog',n:{d:'Buddy',ja:'バディ',ar:'بادي'}},rel:'married',sp:{d:'Linda',ja:'リンダ',ar:'ليندا'},sg:'f',kids:[['m',{d:'Kevin',ja:'ケビン',ar:'كيفن'},20]],sib:2,why:'work',yrs:1},
+ kumo:{me:{d:'Kumo',ja:'くも',ar:'كومو'},g:'f',age:21,city:'osaka',je:'🎓',
+  job:L6('a university student, and I work part-time at a konbini','大学生で、コンビニでバイトしてる','estudiante universitaria y trabajo media jornada en un konbini','étudiante et je bosse dans un konbini','Studentin und jobbe in einem Konbini','طالبة جامعية وأعمل بدوام جزئي في متجر صغير'),
+  at:C10UNI,at2:L6('at the konbini','コンビニ','en el konbini','au konbini','im Konbini','في المتجر'),sh:[[[1,2,3,4,5],10,16,'class'],[[2,4,6],18,22,'part',1]],wake:8,bed:25,hob:['karaoke','anime'],fav:'takoyaki',meals:['onigiri','takoyaki','ramen'],
+  pet:{t:'hamster',n:{d:'Purin',ja:'プリン',ar:'بورين'}},rel:'single',kids:[],sib:0,why:'study',yrs:3},
+ churro:{me:{d:'Churro',ja:'チュロ',ar:'تشورو'},g:'m',age:28,city:'madrid',je:'💻',
+  job:L6('a web developer, and I work from home','ウェブ開発者で、家で仕事してる','desarrollador web y trabajo desde casa','développeur web et je bosse de chez moi','Webentwickler und arbeite von zu Hause','مطور مواقع وأعمل من البيت'),
+  at:L6('at my desk at home','家のデスク','en mi escritorio en casa','à mon bureau, chez moi','am Schreibtisch zu Hause','على مكتبي في البيت'),sh:[[[1,2,3,4,5],9,18,'work']],wake:8,bed:25,hob:['anime','games'],fav:'paella',meals:['paella','pasta','salad'],
+  pet:{t:'cat',k:2,n:{d:'Tapa and Chispa',ja:'タパとチスパ',ar:'تابا وتشيسبا',es:'Tapa y Chispa',fr:'Tapa et Chispa',de:'Tapa und Chispa'}},rel:'single',kids:[],sib:1,why:'anime',yrs:2},
+ luna:{me:{d:'Luna',ja:'ルナ',ar:'لونا'},g:'f',age:25,city:'bordeaux',je:'📚',
+  job:L6('a librarian at the city library','市の図書館で司書をしてる','bibliotecaria en la biblioteca municipal','bibliothécaire à la médiathèque','Bibliothekarin in der Stadtbibliothek','أمينة مكتبة في مكتبة المدينة'),
+  at:L6('at the library','図書館','en la biblioteca','à la médiathèque','in der Bibliothek','في المكتبة'),sh:[[[2,3,4,5,6],10,18,'work']],wake:8,bed:24,hob:['read','yoga'],fav:'crepe',meals:['salad','crepe','soup'],
+  pet:{t:'cat',n:{d:'Biscotte',ja:'ビスコット',ar:'بيسكوت'}},rel:'single',kids:[],sib:2,why:'travel',yrs:2},
+ pixel:{me:{d:'Pixel',ja:'ピクセル',ar:'بيكسل'},g:'f',age:20,city:'berlin',je:'🎨',
+  job:L6('an art student','美大で絵の勉強をしてる','estudiante de arte','étudiante en art','Kunststudentin','طالبة فنون'),
+  at:L6('at art school','美大','en la escuela de arte','à l’école d’art','an der Kunsthochschule','في مدرسة الفنون'),sh:[[[1,2,3,4],10,17,'class']],wake:9,bed:26,hob:['draw','games'],fav:'doner',meals:['doner','pasta','sandwich'],
+  pet:null,rel:'single',kids:[],sib:1,why:'study',yrs:1},
+ mango:{me:{d:'Mango',ja:'マンゴー',ar:'مانغو'},g:'m',age:33,city:'sydney',je:'🏄',
+  job:L6('a surf instructor','サーフィンのインストラクターをしてる','instructor de surf','moniteur de surf','Surflehrer','مدرب ركوب أمواج'),
+  at:L6('at the beach','ビーチ','en la playa','à la plage','am Strand','على الشاطئ'),sh:[[[0,1,4,5,6],7,15,'work']],wake:5,bed:22,hob:['surf','cook'],fav:'meatpie',meals:['meatpie','sandwich','salad'],
+  pet:{t:'dog',n:{d:'Sandy',ja:'サンディ',ar:'ساندي'}},rel:'single',kids:[],sib:2,why:'travel',yrs:1},
+ nori:{me:{d:'Nori',ja:'のり',ar:'نوري'},g:'f',age:36,city:'sapporo',je:'🧸',
+  job:L6('a kindergarten teacher','幼稚園の先生をしてる','maestra de preescolar','maîtresse en maternelle','Erzieherin im Kindergarten','معلمة روضة أطفال'),
+  at:L6('at the kindergarten','幼稚園','en la guardería','à l’école maternelle','im Kindergarten','في الروضة'),sh:[[[1,2,3,4,5],8,17,'work']],wake:6,bed:22,hob:['bake','ski','hike'],fav:'soupcurry',meals:['onigiri','soupcurry','soup'],
+  pet:null,rel:'married',sp:{d:'Kenji',ja:'健二',ar:'كينجي'},sg:'m',kids:[['m',{d:'Haru',ja:'はる',ar:'هارو'},5]],sib:1,why:'travel',yrs:2},
+ zaza:{me:{d:'Zaza',ja:'ザザ',ar:'زازا'},g:'f',age:27,city:'cairo',je:'📐',
+  job:L6('an architect at a small firm','小さい事務所で建築家をしてる','arquitecta en un estudio pequeño','architecte dans un petit cabinet','Architektin in einem kleinen Büro','مهندسة معمارية في مكتب صغير'),
+  at:C10OFFICE,sh:[[[0,1,2,3,4],9,17,'work']],wake:7,bed:24,hob:['photo','draw'],fav:'koshari',meals:['koshari','salad','sandwich'],
+  pet:{t:'cat',n:{d:'Simsim',ja:'シムシム',ar:'سمسم'}},rel:'engaged',sp:{d:'Omar',ja:'オマル',ar:'عمر'},sg:'m',kids:[],sib:3,why:'work',yrs:3},
+ tofu:{me:{d:'Tofu',ja:'トーフ',ar:'توفو'},g:'m',age:24,city:'hamburg',je:'📖',veg:1,
+  job:L6('a student of Japanese studies, and I work at a bookshop on Saturdays','日本学の学生で、土曜日は本屋でバイトしてる','estudiante de estudios japoneses y los sábados trabajo en una librería','étudiant en études japonaises et le samedi je bosse dans une librairie','Student der Japanologie und jobbe samstags in einer Buchhandlung','طالب دراسات يابانية وأعمل في مكتبة يوم السبت'),
+  at:C10UNI,at2:L6('at the bookshop','本屋','en la librería','à la librairie','in der Buchhandlung','في المكتبة'),sh:[[[1,2,3,4,5],10,16,'class'],[[6],10,18,'part',1]],wake:8,bed:24,hob:['cook','anime'],fav:'vegcurry',meals:['vegcurry','salad','pasta'],
+  pet:null,rel:'single',kids:[],sib:0,why:'anime',yrs:3}};
+const PERS10_BY_FLAG={ja:'kumo',en:'innoxent',fr:'luna',es:'churro',de:'tofu',ar:'zaza'};
+function c10P(id){const p=person(id)||{},P=PERS10[id]||PERS10[PERS10_BY_FLAG[p.flag]||'kumo'];P.id=id;P.c=C10CITY[P.city];P.learn=p.learn||'en';return P}
+/* ===== v10 friend chat, part D: what the friend is doing right now, and the question patterns =====
+   Patterns: lower case, accents are ignored, | separates them. ^p = message starts with p, =p = the whole message.
+   Japanese patterns match anywhere, so 元気 covers 元気ですか, 元気か, お元気 and 元気？ alike. */
+function c10state(P){const z=c10zone(P.c.tz),h=z.h+z.m/60,on=d=>P.sh.filter(s=>s[0].includes(d));
+ const today=on(z.dow),cur=today.find(s=>h>=s[1]&&h<s[2]),next=today.find(s=>h<s[1]),done=today.filter(s=>h>=s[2]);
+ const hb=h<P.wake?h+24:h,asleep=!cur&&hb>=P.bed;let ph;
+ if(cur)ph='work';else if(asleep)ph='sleep';else if(hb>=P.bed-1.5)ph='late';
+ else if(h>=P.wake&&(h-P.wake<1||!today.length&&h<10))ph='wake';else if(next&&next[1]-h<=1)ph='commute';
+ else if(h>=12&&h<13.5)ph='lunch';else if(h>=18.5&&h<20)ph='dinner';else if(!today.length&&h<18.5)ph='free';else ph='evening';
+ const hobs=P.hob.filter(k=>!C10HOB[k].mo||C10HOB[k].mo.includes(z.mo));
+ return{z,h,ph,cur,next,done,today,on,hobs,plan:c10pick(hobs,P.id+z.key),plan2:c10pick(hobs,P.id+z.key+'b'),wk:P.sh[0][3],we:P.c.we||[6,0]}}
+const c10at=(P,s,lg)=>(s&&s[4]?P.at2:P.at)[lg];
+
+const C10RAW=[
+ ['whylang',{en:`why are you learning|why do you learn|why learn|why are you studying|how long have you been learning|how long have you been studying|how long have you studied`,
+  ja:`なんで日本語|なぜ日本語|どうして日本語|なんで英語|どうして英語|なぜ英語|なんで勉強|どうして勉強|なぜ勉強|どのくらい勉強|どれくらい勉強|何年勉強|勉強してどれくらい`,
+  es:`por que aprendes|por que estudias|cuanto tiempo llevas`,fr:`pourquoi tu apprends|pourquoi apprends-tu|pourquoi tu etudies|depuis combien de temps tu apprends|depuis quand tu apprends`,
+  de:`warum lernst du|seit wann lernst du|wie lange lernst du`,ar:`لماذا تتعلم|ليش تتعلم|ليه بتتعلم|من متى تتعلم|كم صار لك`}],
+ ['meetup',{en:`let's meet|lets meet|want to meet|meet up|hang out|grab a coffee|grab coffee|video call|can we call|voice call`,ja:`会おう|あおう|会いたい|あいたい|会える|あえる|電話しよう|でんわしよう|通話|つうわ|遊ぼう|あそぼう`,
+  es:`quedamos|quieres quedar|videollamada|nos vemos en persona`,fr:`on se voit|se rencontrer|appelle-moi|on s'appelle|visio`,de:`wollen wir uns treffen|treffen wir uns|lass uns treffen|telefonieren|videoanruf`,ar:`نتقابل|نلتقي|نشوف بعض|مكالمة|نتصل`}],
+ ['dayhow',{en:`how was your day|how was today|how's your day|hows your day|how is your day|how was work|how was school|how was class|how's your day going`,
+  ja:`今日はどうだった|きょうはどうだった|今日どうだった|きょうどうだった|一日どうだった|どんな一日`,es:`que tal tu dia|como fue tu dia|como te fue|como va tu dia|que tal el dia`,
+  fr:`ta journee|comment s'est passee ta journee|t'as passe une bonne journee`,de:`wie war dein tag|wie ist dein tag|wie lauft dein tag|wie war die arbeit`,ar:`كيف كان يومك|كيف يومك|شلون يومك|كيف كان نهارك`}],
+ ['workhow',{en:`how's work|hows work|how is work|how is your job|do you like your job|is your job hard|is work hard|do you like working`,
+  ja:`仕事はどう|しごとはどう|仕事どう|しごとどう|仕事たいへん|仕事大変|仕事は大変|仕事楽しい|しごとたのしい`,es:`que tal el trabajo|como va el trabajo|te gusta tu trabajo`,
+  fr:`ca va le travail|le travail ca va|comment va le travail|tu aimes ton travail|tu aimes ton boulot`,de:`wie ist die arbeit|wie lauft die arbeit|magst du deinen job|magst du deine arbeit`,ar:`كيف الشغل|كيف العمل|شلون الشغل|تحب شغلك|تحب عملك`}],
+ ['past',{en:`what did you do yesterday|what did you do today|what did you do last weekend|how was your weekend|did you do anything|what did you do on the weekend|yesterday`,
+  ja:`昨日|きのう|週末どうだった|週末は何した|何したの|なにしたの|何した|なにした`,es:`que hiciste|ayer|el fin de semana pasado|que tal el fin de semana`,
+  fr:`tu as fait quoi|qu'est-ce que tu as fait|t'as fait quoi|hier|ton week-end s'est bien passe|c'etait bien ton week-end`,de:`was hast du gemacht|gestern|wie war dein wochenende|was hast du am wochenende gemacht`,ar:`ماذا فعلت|شو عملت|ايش سويت|امبارح|أمس|امس`}],
+ ['busy',{en:`are you busy|r u busy|you busy|u busy|busy today|busy now|busy tomorrow|busy right now|are you free|r u free|you free|u free|free today|free tomorrow|free now|free tonight|do you have time|got time|=busy|=free`,
+  ja:`忙しい|いそがしい|いそがし|isogashi|暇|ひま|時間ある|じかんある|あいてる|空いてる`,es:`estas ocupado|estas ocupada|ocupado|ocupada|estas libre|tienes tiempo|libre hoy`,
+  fr:`tu es occupe|t'es occupe|tu es occupee|t'es occupee|occupe|occupee|tu es libre|t'es libre|t'es dispo|tu es dispo|disponible|tu as du temps|t'as le temps`,de:`beschaftigt|viel zu tun|hast du zeit|hast du heute zeit|hast du morgen zeit|heute zeit|bist du frei|bist du heute frei|gestresst`,ar:`مشغول|مشغولة|فاضي|فاضية|عندك وقت|متفرغ`}],
+ ['worktoday',{en:`working today|work today|work tomorrow|are you working|at work|do you have work|go to work today|school today|class today|classes today|uni today`,
+  ja:`今日仕事|きょう仕事|きょうしごと|今日しごと|今日は仕事|明日仕事|明日は仕事|あしたしごと|仕事ある|しごとある|仕事中|しごと中|学校ある|授業ある|バイトある|今日は休み|今日休み|きょうはやすみ|きょうやすみ|明日休み|明日は休み|あしたやすみ|休みの日`,
+  es:`trabajas hoy|trabajas manana|estas trabajando|en el trabajo|tienes trabajo|vas a trabajar|tienes clase`,fr:`tu travailles aujourd'hui|tu travailles demain|tu bosses aujourd'hui|tu bosses|au travail|au boulot|tu as cours|tu as du travail`,
+  de:`arbeitest du heute|arbeitest du morgen|bist du bei der arbeit|musst du arbeiten|musst du heute arbeiten|hast du heute uni|hast du uni`,ar:`تشتغل اليوم|تشتغلين اليوم|عندك شغل|في الشغل|في العمل|تعمل اليوم|عندك دوام|دوام`}],
+ ['plans',{en:`this weekend|on the weekend|weekend plans|any plans|plans for|plans today|plans tonight|doing tomorrow|doing tonight|doing later|doing today|doing this weekend|what will you do|what are you going to do|tomorrow|tonight|weekend`,
+  ja:`週末|しゅうまつ|土日|明日|あした|今夜|こんや|今晩|予定|よてい|今日は何する|きょうはなにする|今日何する|今日なにする`,es:`fin de semana|manana|esta noche|planes|que vas a hacer|que haras|que haces hoy`,
+  fr:`ce week-end|le week-end|week-end|weekend|demain|ce soir|des projets|tu vas faire quoi|programme`,de:`wochenende|morgen frei|was machst du morgen|was hast du morgen vor|und morgen|heute abend|plane|vorhaben|was hast du vor|was machst du heute`,
+  ar:`نهاية الأسبوع|نهاية الاسبوع|الويكند|بكرة|بكره|غدا|الليلة|خطط|خططك|ماذا ستفعل`}],
+ ['job',{en:`what do you do|what's your job|whats your job|what is your job|your job|what work do you do|where do you work|for a living|do you work|do you study|are you a student|what do you study`,
+  ja:`仕事は何|しごとはなに|なんの仕事|何の仕事|お仕事は|おしごとは|仕事は|しごとは|どこで働|どこではたら|学生|がくせい|職業|しょくぎょう|仕事してる|しごとしてる|専攻`,
+  es:`a que te dedicas|en que trabajas|de que trabajas|cual es tu trabajo|donde trabajas|tu trabajo|eres estudiante|que estudias`,fr:`dans la vie|ton metier|ton travail|tu travailles ou|ou tu travailles|tu travailles|tu es etudiant|tu es etudiante|tu etudies`,
+  de:`was arbeitest du|beruflich|dein beruf|dein job|wo arbeitest du|arbeitest du|bist du student|bist du studentin|was studierst du`,ar:`ماذا تعمل|شو بتشتغل|ايش تشتغل|وش تشتغل|شغلك|عملك|وظيفتك|بتشتغل ايه|هل انت طالب|تدرس`}],
+ ['married',{en:`are you married|married|single|boyfriend|girlfriend|husband|wife|in a relationship|dating anyone|do you have a partner`,
+  ja:`結婚|けっこん|独身|どくしん|彼氏|かれし|彼女いる|かのじょいる|恋人|こいびと|奥さん|旦那|パートナー`,es:`casado|casada|soltero|soltera|novio|novia|pareja|esposo|esposa|marido`,
+  fr:`marie|mariee|celibataire|copain|copine|petit ami|petite amie|ton mari|ta femme|en couple`,de:`verheiratet|single|ledig|verlobt|deine freundin|dein freund|hast du einen freund|hast du eine freundin|deine frau|dein mann|beziehung`,
+  ar:`متزوج|متزوجة|مرتبط|مرتبطة|عازب|عزباء|زوجك|زوجتك|خطيب|خطيبة`}],
+ ['kids',{en:`kids|children|child|son|daughter`,ja:`子供|こども|子ども|息子|むすこ|娘|むすめ`,es:`hijos|hijo|hija|ninos`,fr:`enfants|enfant|fils|fille`,de:`kinder|kind|sohn|tochter`,ar:`أطفال|اطفال|أولاد|اولاد|عيال|ابن|بنت`}],
+ ['sib',{en:`siblings|brother|sister|brothers|sisters|only child`,ja:`兄弟|きょうだい|姉妹|お兄|お姉|弟|妹|一人っ子`,es:`hermanos|hermano|hermana|hermanas`,fr:`freres|frere|soeur|soeurs`,de:`geschwister|bruder|schwester|einzelkind`,ar:`إخوة|اخوة|إخوان|اخوان|أخت|اخت|أخوات`}],
+ ['family',{en:`family|parents`,ja:`家族|かぞく|両親|りょうしん`,es:`familia|padres`,fr:`famille|parents`,de:`familie|eltern`,ar:`عائلة|عائلتك|أهلك|اهلك`}],
+ ['pet',{en:`pet|pets|do you have a cat|have a cat|have a dog|do you have a dog|your cat|your dog|any animals`,ja:`ペット|ぺっと|猫飼|ねこ飼|ねこかって|猫かって|犬飼|いぬかって|犬かって|猫いる|ねこいる|犬いる|いぬいる|何か飼|なにか飼|なにかかって`,
+  es:`mascota|mascotas|tienes gato|tienes un gato|tienes perro|tienes un perro|tu gato|tu perro`,fr:`animal|animaux|tu as un chat|t'as un chat|tu as un chien|t'as un chien|ton chat|ton chien`,
+  de:`haustier|haustiere|hast du eine katze|hast du einen hund|deine katze|dein hund`,ar:`حيوان أليف|حيوان اليف|حيوانات|عندك قطة|عندك قط|عندك كلب|قطتك|كلبك`}],
+ ['eaten',{en:`did you eat|have you eaten|had lunch|had dinner|had breakfast|did you have lunch|did you have dinner|did you have breakfast|what did you eat|eat yet|eaten yet|are you hungry|what's for dinner|whats for dinner|what are you eating|what will you eat|what are you having for`,
+  ja:`ご飯食べた|ごはんたべた|ご飯たべた|ごはん食べた|食べた|たべた|お昼食べ|昼ごはん|ひるごはん|晩ごはん|ばんごはん|朝ごはん|あさごはん|お腹すいてる|おなかすいてる|何食べる|なに食べる|なにたべる`,
+  es:`comiste|has comido|almorzaste|cenaste|desayunaste|tienes hambre|que vas a comer|que vas a cenar`,fr:`tu as mange|t'as mange|as-tu mange|deja mange|tu as faim|t'as faim|tu manges quoi|tu as dejeune|tu as dine`,
+  de:`hast du gegessen|schon gegessen|hast du hunger|gefruhstuckt|was isst du|was gibt es zum essen|was gibt's zum essen`,ar:`أكلت|اكلت|تغديت|تعشيت|فطرت|انت جوعان|ماذا ستأكل|شو بتاكل`}],
+ ['favfood',{en:`favorite food|favourite food|fav food|what do you like to eat|food do you like|what food|like to eat`,ja:`好きな食べ物|すきなたべもの|好きなたべもの|好きな料理|すきなりょうり`,
+  es:`comida favorita|que te gusta comer|plato favorito`,fr:`plat prefere|nourriture preferee|tu aimes manger quoi|qu'est-ce que tu aimes manger`,de:`lieblingsessen|was isst du gern|was isst du gerne|isst du gern`,ar:`أكلتك المفضلة|اكلتك المفضلة|الأكل المفضل|الاكل المفضل|تحب تاكل|شو بتحب تاكل`}],
+ ['hobby',{en:`hobby|hobbies|free time|for fun|what do you like|what do you like doing|what do you like to do|spare time|interests|what do you enjoy|days off`,
+  ja:`趣味|しゅみ|好きなこと|すきなこと|すきなもの|好きなもの|休みの日は何|ひまなとき|暇なとき|暇な時|何が好き|なにがすき`,es:`pasatiempo|pasatiempos|hobby|hobbies|tiempo libre|que te gusta hacer|que te gusta`,
+  fr:`loisir|loisirs|passe-temps|temps libre|qu'est-ce que tu aimes|tu aimes faire quoi`,de:`hobby|hobbys|freizeit|was magst du|was machst du gern|was machst du gerne`,ar:`هواية|هوايتك|هواياتك|وقت الفراغ|شو بتحب|ماذا تحب|ايش تحب`}],
+ ['cat',{v:'cat'}],
+ ['likex',{en:`^do you like|^you like|^do you love|^do you enjoy`,es:`^te gusta|^te gustan`,fr:`^tu aimes|^t'aimes`,de:`^magst du|^gefallt dir`,ar:`^تحب|^بتحب|^هل تحب`},1],
+ ['wherenow',{en:`where are you now|where are you right now|=where are you|where r u now|are you home|are you at home`,ja:`今どこ|いまどこ|どこにいる|家にいる|いえにいる|うちにいる`,
+  es:`donde estas|estas en casa`,fr:`tu es ou|t'es ou|ou es-tu|tu es chez toi|t'es chez toi`,de:`wo bist du|bist du zu hause|bist du daheim`,ar:`وينك|أين أنت الآن|اين انت الان|فين انت|انت في البيت`}],
+ ['going',{en:`where are you going|where you going|where are you off to|where r u going`,ja:`どこにいく|どこへいく|どこいく|どこに行く|どこへ行く|どこ行く|どちらへ`,es:`a donde vas|adonde vas`,
+  fr:`ou vas-tu|ou tu vas|tu vas ou`,de:`wohin gehst du|wo gehst du hin`,ar:`إلى أين تذهب|الى اين تذهب|وين رايح|لوين رايح|على فين`}],
+ ['live',{en:`where do you live|where you live|where are you from|where r u from|where do you come from|which city|what city|what country|which country|do you live in`,
+  ja:`どこに住|どこにす|どこ住|住んでる|すんでる|出身|しゅっしん|どこから|どこの人|どこのひと|国はどこ`,es:`donde vives|de donde eres|de donde vienes|que ciudad|que pais|vives en`,
+  fr:`tu habites ou|ou habites-tu|ou tu habites|tu vis ou|tu viens d'ou|d'ou viens-tu|d'ou es-tu|tu es d'ou|quelle ville|quel pays`,de:`wo wohnst du|wo lebst du|woher kommst du|wo kommst du her|welche stadt|welches land`,
+  ar:`وين ساكن|وين تسكن|أين تسكن|اين تسكن|من أين أنت|من اين انت|من وين|انت منين|ساكن فين`}],
+ ['weather',{en:`weather|raining|is it cold|is it hot|is it sunny|snowing|temperature|hot there|cold there|it's hot|it's cold|so hot|so cold`,ja:`天気|てんき|tenki|雨|晴れ|暑い|あつい|寒い|さむい|雪|気温|きおん`,
+  es:`tiempo hace|que tiempo|el clima|llueve|lloviendo|hace calor|hace frio|nieva|temperatura|soleado`,fr:`meteo|quel temps|il pleut|il fait chaud|il fait froid|il neige|il fait beau|temperature`,
+  de:`wetter|regnet|regen|sonnig|heiss|kalt|schnee|schneit|temperatur`,ar:`الطقس|الجو|مطر|حر|برد|ثلج|حرارة`}],
+ ['time',{en:`what time is it|what's the time|whats the time|time is it|time there|=time`,ja:`何時|なんじ|いま何時`,es:`que hora es|que hora|hora es alli|hora es ahi`,fr:`quelle heure|il est quelle heure`,de:`wie spat|wie viel uhr|wieviel uhr|uhrzeit`,ar:`كم الساعة|الساعة كم|قديش الساعة|كم الساعه`}],
+ ['slept',{en:`did you sleep|sleep well|slept well|how did you sleep`,ja:`よく寝|よくね|眠れた|ねむれた|寝れた|ねれた`,es:`dormiste bien|has dormido|como dormiste`,fr:`bien dormi|tu as dormi|t'as dormi`,de:`gut geschlafen|hast du geschlafen`,ar:`نمت|نمتي|كيف نومك`}],
+ ['tired',{en:`are you tired|you tired|are you sleepy|you sleepy|are u tired`,ja:`眠い|ねむい|疲れてる|つかれてる|疲れた|つかれた`,es:`estas cansado|estas cansada|tienes sueno`,fr:`tu es fatigue|t'es fatigue|tu es fatiguee|t'es fatiguee`,de:`bist du mude|bist du müde`,ar:`انت تعبان|انتي تعبانة|هل أنت متعب|نعسان`},1],
+ ['doing',{en:`what are you doing|what r u doing|wyd|what are you up to|what you up to|what you doing|whatcha doing|what're you doing|what are u doing|what u doing`,
+  ja:`何してる|なにしてる|何をしてる|なにをしてる|何をしている|何やってる|なにやってる|nanishiteru`,es:`que haces|que estas haciendo|que andas haciendo`,fr:`tu fais quoi|qu'est-ce que tu fais|que fais-tu`,de:`was machst du|was tust du`,ar:`ماذا تفعل|شو بتعمل|ايش تسوي|وش تسوي|بتعمل ايه|شو عم تعمل`}],
+ ['age',null],['name',null],
+ ['how',{en:`how are ya|how you doing|how u doing|hru|how are you doing|how r you|what's new|whats new|anything new`,ja:`genki|ogenki|お元気`,es:`como vas|que hay de nuevo`,fr:`ca roule|comment tu vas`,de:`wie geht es|alles gut bei dir`,ar:`اخبارك|أخبارك|ايش اخبارك`}],
+ ['morning',null],['evening',null],['night',null],
+ ['hungry',{v:'food'}],
+ ['compliment',{en:`you're cute|you are cute|you're nice|you are nice|you're funny|you are funny|i like you|love you|you're kind|you are kind|you're cool|you are cool|you're smart|you're sweet`,
+  ja:`かわいいね|可愛いね|やさしいね|優しいね|かっこいいね|面白いね|おもしろいね|あなたが好き|あなたのこと好き|きみが好き`,es:`eres lindo|eres linda|eres simpatico|eres simpatica|me caes bien|te quiero|que amable|eres genial|eres muy amable`,
+  fr:`t'es mignon|tu es mignon|tu es mignonne|t'es sympa|tu es sympa|tu es gentil|tu es gentille|je t'aime|tu es drole|t'es genial`,de:`du bist nett|du bist suss|du bist lustig|du bist cool|ich mag dich|hab dich lieb`,ar:`أنت لطيف|انت لطيف|لطيفة|أحبك|احبك|انت حلو|انت حلوة|كيوت`}]];
+/* intents that reuse the v5 patterns (and add the ones above) */
+const C10V5={age:'age',name:'name',how:'how',morning:'morning',evening:'evening',night:'night',hungry:'food',cat:'cat',doing:'doing',going:'going',live:'from',weather:'weather'};
+const C10Q1=['job','married','kids','sib','family','pet','age','live','hobby','favfood'];
+const C10I=C10RAW.map(([id,p,q])=>{const o={id,p:{},q:!!q||C10Q1.includes(id)};if(id==='likex')o.rx={ja:/(好き|すき)(です)?(か|なの|なん|かな)?[?？]*$/};const v=C10V5[id]&&CH_INTENTS.find(x=>x.id===C10V5[id]);
+ for(const lg of C10L){const own=p&&p[lg]?p[lg].split('|'):[];o.p[lg]=own.concat(v&&v.p[lg]||[])}return o});
+/* ===== v10 friend chat, part E: replies about work, plans and the day =====
+   Each generator returns {r: text in all six languages, q: optional question back, ask: what the friend just asked} */
+const c10E=f=>{const o={};for(const lg of C10L)o[lg]=f(lg);return o};
+const c10lc=s=>s?s.charAt(0).toLowerCase()+s.slice(1):s;
+const c10has=(P,s,when,lg)=>C10WK[s[3]].has[lg](c10when(when,lg),C10R[lg](s[1],s[2]));
+const c10no=(S,when,lg)=>C10WK[S.wk].no[lg](c10when(when,lg));
+const c10H=(k,lg,i)=>C10HOB[k][lg][i];
+const C10AY=L6('And you?','あなたは？','¿Y tú?','Et toi ?','Und du?','وأنت؟');
+const C10AYD=L6('And you?','あなたは？','¿Y tú?','Et toi ?','Und dir?','وأنت؟');
+const C10Q={job:L6('What do you do?','あなたは何してるの？','¿Y tú, a qué te dedicas?','Et toi, tu fais quoi ?','Und was machst du?','وأنت، ماذا تعمل؟'),
+ yours:L6('How about yours?','あなたは？','¿Y el tuyo?','Et le tien ?','Und deiner?','وأنت؟'),
+ day:L6('How was yours?','あなたはどうだった？','¿Y el tuyo?','Et la tienne ?','Und deiner?','وأنت؟')};
+function c10late(S){return c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Not really, it’s ${c} here 😴 I’m about to go to bed.`,ja:`ううん、こっちはもう${c}だよ😴 そろそろ寝るところ。`,es:`No mucho, aquí son ${c} 😴 Ya me voy a dormir.`,fr:`Pas vraiment, il est ${c} ici 😴 Je vais bientôt me coucher.`,de:`Nicht wirklich, hier ist es ${c} 😴 Ich gehe gleich schlafen.`,ar:`ليس كثيرا، الساعة هنا ${c} 😴 سأنام قريبا.`}[lg]})}
+function c10tomorrow(P,S,X){const sh=S.on((S.z.dow+1)%7),k=S.plan2,e=C10HOB[k].e,fq=X&&X.free;
+ return c10E(lg=>{const d=c10H(k,lg,2);
+  if(sh.length){const h=sh.map(s=>c10has(P,s,'tomorrow',lg)).join(lg==='ja'?'。':'. ');
+   return{en:`${c10cap(h)} 😅 But I’m free after that!`,ja:`${h}😅 そのあとはひまだよ！`,es:`${h} 😅 ¡Pero después estoy libre!`,fr:`${h} 😅 Mais après, je suis libre !`,de:`${h} 😅 Aber danach habe ich Zeit!`,ar:`${h} 😅 لكني ${c10g(P,'free','ar')} بعد ذلك!`}[lg]}
+  const y=fq?{en:'Yes!',ja:'うん！',es:'¡Sí!',fr:'Oui !',de:'Ja!',ar:'نعم!'}[lg]:{en:'No!',ja:'ううん！',es:'¡No!',fr:'Non !',de:'Nein!',ar:'لا!'}[lg];
+  return{en:`${y} Tomorrow is my day off 🎉 I want to ${d} ${e}`,ja:`${y}明日は休みだよ🎉 ${d}つもり${e}`,es:`${y} Mañana es mi día libre 🎉 Quiero ${d} ${e}`,fr:`${y} Demain, c’est mon jour de repos 🎉 Je veux ${d} ${e}`,de:`${y} Morgen habe ich frei 🎉 Ich will ${d} ${e}`,ar:`${y} غدا يوم إجازتي 🎉 سوف ${d} ${e}`}[lg]})}
+function c10weekend(P,S){const[a,b]=S.we,wa=S.on(a),wb=S.on(b),k=S.plan2,e=C10HOB[k].e;
+ return c10E(lg=>{const d=c10H(k,lg,2),fr=c10g(P,'free','ar');
+  if(!wa.length&&!wb.length)return{en:`I’m free all weekend 🎉 I’m going to ${d} ${e}`,ja:`週末はずっとひまだよ🎉 ${d}つもり${e}`,es:`¡Tengo todo el fin de semana libre! 🎉 Voy a ${d} ${e}`,fr:`Je suis libre tout le week-end 🎉 Je vais ${d} ${e}`,de:`Ich habe das ganze Wochenende frei 🎉 Ich will ${d} ${e}`,ar:`أنا ${fr} طوال نهاية الأسبوع 🎉 سوف ${d} ${e}`}[lg];
+  if(wa.length&&wb.length)return{en:`I work on both days this weekend 😅 But I’ll relax in the evenings.`,ja:`週末は両方とも仕事なんだ😅 でも夜はのんびりするよ。`,es:`Este fin de semana trabajo los dos días 😅 Pero por las noches descanso.`,fr:`Je travaille tout le week-end 😅 Mais je me repose le soir.`,de:`Ich arbeite das ganze Wochenende 😅 Aber abends entspanne ich.`,ar:`أعمل يومي نهاية الأسبوع 😅 لكني أرتاح في المساء.`}[lg];
+  const bs=wa.length?wa[0]:wb[0],fd=wa.length?b:a,h=c10has(P,bs,wa.length?a:b,lg),w=c10when(fd,lg);
+  return{en:`${c10cap(h)} 😅 But ${w.replace('on ','on ')} I’m free, so I’m going to ${d} ${e}`,ja:`${h}😅 でも${w}はひまだから、${d}つもり${e}`,es:`${h} 😅 Pero ${w} estoy libre, así que voy a ${d} ${e}`,fr:`${h} 😅 Mais ${w}, je suis libre, alors je vais ${d} ${e}`,de:`${h} 😅 Aber ${w} habe ich frei, also will ich ${d} ${e}`,ar:`${h} 😅 لكن ${w} أنا ${fr}، لذلك سوف ${d} ${e}`}[lg]})}
+const C10G1={
+ busy(P,S,X){const fq=X.free;if(X.tf==='tomorrow')return{r:c10tomorrow(P,S,X),q:C10AY,ask:'busy'};if(X.tf==='weekend')return{r:c10weekend(P,S),q:C10AY,ask:'plans'};
+  if(S.ph==='sleep'||S.ph==='late')return{r:c10late(S),ask:''};
+  return{ask:'busy',q:C10AY,r:c10E(lg=>{const b=c10g(P,'busy',lg);
+   if(S.cur){const at=c10at(P,S.cur,lg),u=C10U[lg](S.cur[2]);const y=fq?{en:'Not really, I’m a bit busy 😅',ja:'ううん、ちょっと忙しい😅',es:`No mucho, estoy un poco ${b} 😅`,fr:`Pas trop, je suis un peu ${b} 😅`,de:'Nicht wirklich, ich habe gerade viel zu tun 😅',ar:`ليس كثيرا، أنا ${b} قليلا 😅`}[lg]:{en:'Yes, a little 😅',ja:'うん、ちょっと忙しい😅',es:'Sí, un poco 😅',fr:'Oui, un peu 😅',de:'Ja, ein bisschen 😅',ar:'نعم، قليلا 😅'}[lg];
+    return{en:`${y} I’m ${at} ${u}. But I can chat a bit!`,ja:`${y} 今${at}にいて、${u}。でも少しなら話せるよ！`,es:`${y} Estoy ${at} ${u}. ¡Pero puedo hablar un poco!`,fr:`${y} Je suis ${at} ${u}. Mais je peux discuter un peu !`,de:`${y} Ich bin ${at} ${u}. Aber ich kann kurz schreiben!`,ar:`${y} أنا ${at} ${u}. لكن أستطيع الدردشة قليلا!`}[lg]}
+   if(S.next){const h=c10has(P,S.next,'today',lg);const y=fq?{en:'Right now, yes!',ja:'今はひまだよ！',es:'¡Ahora sí!',fr:'Pour l’instant, oui !',de:'Gerade schon!',ar:'الآن نعم!'}[lg]:{en:'Not right now!',ja:'今は大丈夫！',es:'¡Ahora no!',fr:'Pas maintenant !',de:'Gerade nicht!',ar:'ليس الآن!'}[lg];
+    return{en:`${y} But ${h} 😅`,ja:`${y}でも${h}😅`,es:`${y} Pero ${c10lc(h)} 😅`,fr:`${y} Mais ${c10lc(h)} 😅`,de:`${y} Aber ${c10lc(h)} 😅`,ar:`${y} لكن ${h} 😅`}[lg]}
+   if(S.done.length){const a=C10A[lg](S.done[S.done.length-1][2]);if(fq)return{en:`Yes! I finished ${a}, so I’m free now 😌`,ja:`うん！${a}終わったから、今はひまだよ😌`,es:`¡Sí! Terminé ${a}, ahora estoy libre 😌`,fr:`Oui ! J’ai fini ${a}, je suis libre 😌`,de:`Ja! Ich bin ${a} fertig geworden, jetzt habe ich Zeit 😌`,ar:`نعم! انتهيت ${a}، أنا ${c10g(P,'free','ar')} الآن 😌`}[lg];return{en:`Not anymore 😌 I finished ${a}, so I’m free now!`,ja:`もう大丈夫😌 ${a}終わったから、今はひまだよ！`,es:`Ya no 😌 Terminé ${a}, ¡ahora estoy libre!`,fr:`Plus maintenant 😌 J’ai fini ${a}, je suis libre !`,de:`Jetzt nicht mehr 😌 Ich bin ${a} fertig geworden, jetzt habe ich Zeit!`,ar:`لم أعد ${b} 😌 انتهيت ${a}، أنا ${c10g(P,'free','ar')} الآن!`}[lg]}
+   const k=S.plan,d=c10H(k,lg,2),e=C10HOB[k].e,nw=c10no(S,'today',lg);
+   if(fq)return{en:`Yes, I’m free 😄 ${c10cap(nw)}, so I’m going to ${d} ${e}`,ja:`うん、ひまだよ😄 ${nw}から、${d}つもり${e}`,es:`Sí, estoy libre 😄 ${c10cap(nw)}, así que voy a ${d} ${e}`,fr:`Oui, je suis libre 😄 ${c10cap(nw)}, alors je vais ${d} ${e}`,de:`Ja, ich habe Zeit 😄 ${c10cap(nw)}, also will ich ${d} ${e}`,ar:`نعم، أنا ${c10g(P,'free','ar')} 😄 ${nw}، لذلك سوف ${d} ${e}`}[lg];
+   return{en:`No, I’m not busy 😄 ${c10cap(nw)}, so I’m going to ${d} ${e}`,ja:`ううん、ひまだよ😄 ${nw}から、${d}つもり${e}`,es:`No, no estoy ${b} 😄 ${c10cap(nw)}, así que voy a ${d} ${e}`,fr:`Non, je ne suis pas ${b} 😄 ${c10cap(nw)}, alors je vais ${d} ${e}`,de:`Nein, gar nicht 😄 ${c10cap(nw)}, also will ich ${d} ${e}`,ar:`لا، لست ${b} 😄 ${nw}، لذلك سوف ${d} ${e}`}[lg]})}},
+ worktoday(P,S,X){if(X.tf==='tomorrow')return{r:c10tomorrow(P,S,{}),q:C10AY,ask:'busy'};if(X.tf==='weekend')return{r:c10weekend(P,S),q:C10AY,ask:'plans'};
+  return{ask:'busy',q:C10AY,r:c10E(lg=>{
+   if(S.cur){const at=c10at(P,S.cur,lg),u=C10U[lg](S.cur[2]);return{en:`Yes, I’m ${at} right now ${P.je} ${c10cap(u)}.`,ja:`うん、今${at}にいるよ${P.je} ${u}。`,es:`Sí, estoy ${at} ahora mismo ${P.je} ${c10cap(u)}.`,fr:`Oui, je suis ${at} en ce moment ${P.je} ${c10cap(u)}.`,de:`Ja, ich bin gerade ${at} ${P.je} ${c10cap(u)}.`,ar:`نعم، أنا ${at} الآن ${P.je} ${u}.`}[lg]}
+   if(S.next){const h=c10has(P,S.next,'today',lg);return{en:`Yes! ${c10cap(h)} ${P.je}`,ja:`うん！${h}${P.je}`,es:`¡Sí! ${h} ${P.je}`,fr:`Oui ! ${h} ${P.je}`,de:`Ja! ${h} ${P.je}`,ar:`نعم! ${h} ${P.je}`}[lg]}
+   if(S.done.length){const a=C10A[lg](S.done[S.done.length-1][2]);return{en:`I did! I finished ${a} 😌 Now I’m relaxing.`,ja:`うん、でももう終わったよ😌 ${a}終わって、今はのんびりしてる。`,es:`¡Sí! Terminé ${a} 😌 Ahora estoy descansando.`,fr:`Oui ! J’ai fini ${a} 😌 Maintenant je me repose.`,de:`Ja! Ich war ${a} fertig 😌 Jetzt entspanne ich.`,ar:`نعم! انتهيت ${a} 😌 الآن أرتاح.`}[lg]}
+   const k=S.plan,d=c10H(k,lg,2),e=C10HOB[k].e;
+   return{en:`No, today is my day off 😄 I’m going to ${d} ${e}`,ja:`ううん、今日は休みだよ😄 ${d}つもり${e}`,es:`No, hoy es mi día libre 😄 Voy a ${d} ${e}`,fr:`Non, aujourd’hui c’est mon jour de repos 😄 Je vais ${d} ${e}`,de:`Nein, heute habe ich frei 😄 Ich will ${d} ${e}`,ar:`لا، اليوم يوم إجازتي 😄 سوف ${d} ${e}`}[lg]})}},
+ plans(P,S,X){if(X.tf==='tomorrow')return{r:c10tomorrow(P,S,X),q:C10AY,ask:'plans'};if(X.tf==='weekend')return{r:c10weekend(P,S),q:C10AY,ask:'plans'};
+  if(S.ph==='sleep'||S.ph==='late')return{ask:'',r:c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Just sleep, haha 😴 It’s ${c} here.`,ja:`もう寝るだけだよ笑😴 こっちは${c}。`,es:`Solo dormir, jaja 😴 Aquí son ${c}.`,fr:`Juste dormir, haha 😴 Il est ${c} ici.`,de:`Nur noch schlafen, haha 😴 Hier ist es ${c}.`,ar:`فقط النوم ههه 😴 الساعة هنا ${c}.`}[lg]})};
+  const k=S.plan,e=C10HOB[k].e,s=S.cur||S.next;
+  return{ask:'plans',q:C10AY,r:c10E(lg=>{const d=c10H(k,lg,2);
+   if(s){const h=c10has(P,s,'today',lg);return{en:`${c10cap(h)} ${P.je} After that, I want to ${d} ${e}`,ja:`${h}${P.je} そのあと${d}つもり${e}`,es:`${h} ${P.je} Después quiero ${d} ${e}`,fr:`${h} ${P.je} Après, je veux ${d} ${e}`,de:`${h} ${P.je} Danach will ich ${d} ${e}`,ar:`${h} ${P.je} بعد ذلك سوف ${d} ${e}`}[lg]}
+   if(S.today.length||S.h>=18)return{en:`Tonight I just want to relax and ${d} ${e}`,ja:`今夜はのんびり${d}つもり${e}`,es:`Esta noche solo quiero descansar y ${d} ${e}`,fr:`Ce soir, je veux juste me détendre et ${d} ${e}`,de:`Heute Abend will ich einfach entspannen und ${d} ${e}`,ar:`الليلة أريد أن أرتاح و${d} ${e}`}[lg];
+   return{en:`It’s my day off, so I’m going to ${d} ${e}`,ja:`今日は休みだから、${d}つもり${e}`,es:`Hoy es mi día libre, así que voy a ${d} ${e}`,fr:`C’est mon jour de repos, alors je vais ${d} ${e}`,de:`Heute habe ich frei, also will ich ${d} ${e}`,ar:`اليوم يوم إجازتي، لذلك سوف ${d} ${e}`}[lg]})}},
+ job(P,S){return{ask:'job',q:C10Q.job,r:c10E(lg=>{const j=P.job[lg];return{en:`I’m ${j} ${P.je}`,ja:`${j}よ${P.je}`,es:`Soy ${j} ${P.je}`,fr:`Je suis ${j} ${P.je}`,de:`Ich bin ${j} ${P.je}`,ar:`أنا ${j} ${P.je}`}[lg]})}},
+ workhow(P,S){return{ask:'job',q:C10Q.yours,r:S.cur?L6(`Busy today 😅 but I like it! ${P.je}`,`今日は忙しい😅 でも楽しいよ！${P.je}`,`Hoy hay mucho trabajo 😅 ¡pero me gusta! ${P.je}`,`Beaucoup de boulot aujourd’hui 😅 mais j’aime bien ! ${P.je}`,`Heute ist viel los 😅 aber es macht Spaß! ${P.je}`,`مزدحم اليوم 😅 لكني أحبه! ${P.je}`)
+  :L6(`I like it! ${P.je} Sometimes it’s tiring, but it’s fun.`,`楽しいよ！${P.je} たまに疲れるけどね😅`,`¡Me gusta! ${P.je} A veces cansa, pero es divertido.`,`J’aime bien ! ${P.je} Parfois c’est fatigant, mais c’est sympa.`,`Es macht Spaß! ${P.je} Manchmal anstrengend, aber schön.`,`أحبه! ${P.je} أحيانا متعب لكنه ممتع.`)}},
+ dayhow(P,S){let r;
+  if(S.cur&&S.h>=13)r=c10E(lg=>{const at=c10at(P,S.cur,lg),u=C10U[lg](S.cur[2]);return{en:`Busy! I’m still ${at} 😅 ${c10cap(u)}.`,ja:`忙しいよ！まだ${at}にいる😅 ${u}。`,es:`¡Mucho trabajo! Todavía estoy ${at} 😅 ${c10cap(u)}.`,fr:`Beaucoup de boulot ! Je suis encore ${at} 😅 ${c10cap(u)}.`,de:`Viel los! Ich bin noch ${at} 😅 ${c10cap(u)}.`,ar:`يوم مزدحم! ما زلت ${at} 😅 ${u}.`}[lg]});
+  else if(S.h<12&&!S.done.length)r=L6('It just started 😄 So far so good!','まだ始まったばかりだよ😄 今のところいい感じ！','¡Acaba de empezar! 😄 De momento, bien.','Elle vient de commencer 😄 Pour l’instant, ça va !','Er hat gerade erst angefangen 😄 Bis jetzt gut!','بدأ للتو 😄 حتى الآن جيد!');
+  else if(S.today.length)r=L6('Good, but a bit tiring 😮‍💨 Now I’m relaxing at home.','よかったけど、ちょっと疲れた😮‍💨 今は家でのんびりしてる。','Bien, aunque un poco agotador 😮‍💨 Ahora estoy descansando en casa.','Bien, mais un peu fatigante 😮‍💨 Là, je me repose à la maison.','Gut, aber ein bisschen anstrengend 😮‍💨 Jetzt entspanne ich zu Hause.','جيد، لكنه متعب قليلا 😮‍💨 الآن أرتاح في البيت.');
+  else r=L6('Really nice! It’s my day off, so I’m taking it easy 😊','すごくいい日！休みだからのんびりしてる😊','¡Muy bien! Es mi día libre, así que voy con calma 😊','Super ! C’est mon jour de repos, je prends mon temps 😊','Richtig schön! Ich habe frei und mache es mir gemütlich 😊','جميل جدا! إنه يوم إجازتي، فأنا أرتاح 😊');
+  return{r,q:C10Q.day,ask:'day'}},
+ past(P,S,X){const k=c10pick(S.hobs,P.id+S.z.key+'y'),n=lg=>c10H(k,lg,0),e=C10HOB[k].e;
+  if(X.tf==='weekend')return{ask:'day',q:C10AY,r:c10E(lg=>({en:`I enjoyed some ${n('en')} and saw friends ${e} It was fun!`,ja:`${n('ja')}を楽しんで、友だちにも会ったよ${e} 楽しかった！`,es:`Disfruté de ${n('es')} y vi a mis amigos ${e} ¡Fue divertido!`,fr:`Au programme : ${n('fr')} et des amis ${e} C’était sympa !`,de:`Viel ${n('de')} und Zeit mit Freunden ${e} Es war toll!`,ar:`استمتعت بـ${n('ar')} ورأيت أصدقائي ${e} كان ممتعا!`})[lg])};
+  const ys=S.on((S.z.dow+6)%7);
+  if(ys.length){const w=C10WK[ys[0][3]].past;return{ask:'day',q:C10AY,r:c10E(lg=>({en:`${w.en} 😮‍💨 Then I relaxed at home.`,ja:`${w.ja}😮‍💨 そのあと家でゆっくりしたよ。`,es:`${w.es} 😮‍💨 Luego descansé en casa.`,fr:`${w.fr} 😮‍💨 Après, je me suis ${c10g(P,'rested','fr')} à la maison.`,de:`${w.de} 😮‍💨 Danach habe ich mich zu Hause ausgeruht.`,ar:`${w.ar} 😮‍💨 ثم ارتحت في البيت.`})[lg])}}
+  return{ask:'day',q:C10AY,r:c10E(lg=>({en:`It was my day off, so I enjoyed some ${n('en')} ${e} It was great!`,ja:`休みだったから、${n('ja')}を楽しんだよ${e} 最高だった！`,es:`Era mi día libre, así que disfruté de ${n('es')} ${e} ¡Genial!`,fr:`C’était mon jour de repos : ${n('fr')} toute la journée ${e} Trop bien !`,de:`Ich hatte frei, also: ${n('de')} ${e} Es war super!`,ar:`كان يوم إجازتي، فاستمتعت بـ${n('ar')} ${e} كان رائعا!`})[lg])}},
+ how(P,S){const ph=S.ph,off=!S.today.length,w=C10WK[S.wk];let r;
+  if(ph==='sleep'||ph==='late')r=c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`I’m good, just a bit sleepy 😴 It’s ${c} here!`,ja:`元気だけど、ちょっと眠い😴 こっちはもう${c}だよ！`,es:`Bien, pero con un poco de sueño 😴 ¡Aquí son ${c}!`,fr:`Ça va, un peu ${c10g(P,'tired','fr')} 😴 Il est ${c} ici !`,de:`Gut, nur ein bisschen müde 😴 Hier ist es ${c}!`,ar:`بخير، لكني ${c10g(P,'sleepy','ar')} قليلا 😴 الساعة هنا ${c}!`}[lg]});
+  else if(S.cur)r=c10E(lg=>{const at=c10at(P,S.cur,lg);return{en:`I’m good! I’m ${at} right now ${P.je}`,ja:`元気だよ！今${at}にいる${P.je}`,es:`¡Bien! Ahora estoy ${at} ${P.je}`,fr:`Ça va ! Je suis ${at} en ce moment ${P.je}`,de:`Gut! Ich bin gerade ${at} ${P.je}`,ar:`بخير! أنا ${at} الآن ${P.je}`}[lg]});
+  else if(ph==='wake')r=L6('Good! I just woke up ☕','元気だよ！今起きたところ☕','¡Bien! Me acabo de despertar ☕','Bien ! Je viens de me réveiller ☕','Gut! Ich bin gerade aufgewacht ☕','بخير! استيقظت للتو ☕');
+  else if(ph==='commute')r=c10E(lg=>({en:`Good! Getting ready for ${w.for.en} ☕`,ja:`元気だよ！これから${w.for.ja}☕`,es:`¡Bien! Preparándome para ${w.for.es} ☕`,fr:`Ça va ! Je me prépare pour ${w.for.fr} ☕`,de:`Gut! Ich mache mich fertig für ${w.for.de} ☕`,ar:`بخير! أستعد ${w.for.ar} ☕`})[lg]);
+  else if(off)r=L6('I’m great! It’s my day off today 😄','元気だよ！今日は休みなんだ😄','¡Genial! Hoy es mi día libre 😄','Super bien ! C’est mon jour de repos 😄','Super! Heute habe ich frei 😄','ممتاز! اليوم يوم إجازتي 😄');
+  else if(ph==='lunch')r=L6('Good! I’m having lunch 😋','元気だよ！今お昼ごはん中😋','¡Bien! Estoy comiendo 😋','Ça va ! Je déjeune 😋','Gut! Ich esse gerade zu Mittag 😋','بخير! أتناول الغداء 😋');
+  else r=c10E(lg=>({en:`I’m good! Just relaxing at home after ${w.after.en} 😌`,ja:`元気だよ！${w.after.ja}が終わって、家でのんびりしてる😌`,es:`¡Bien! Descansando en casa después de${w.after.es.startsWith('el ')?'l '+w.after.es.slice(3):' '+w.after.es} 😌`,fr:`Ça va ! Je me repose à la maison après ${w.after.fr} 😌`,de:`Gut! Ich entspanne mich nach ${w.after.de} zu Hause 😌`,ar:`بخير! أرتاح في البيت بعد ${w.after.ar} 😌`})[lg]);
+  return{r,q:C10AYD,ask:'how'}},
+ doing(P,S){const ph=S.ph,w=C10WK[S.wk];let r;
+  if(ph==='sleep')r=c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`I was sleeping 😴 It’s ${c} here! Haha`,ja:`寝てたよ😴 こっちは${c}だよ！笑`,es:`Estaba durmiendo 😴 ¡Aquí son ${c}! Jaja`,fr:`Je dormais 😴 Il est ${c} ici ! Haha`,de:`Ich habe geschlafen 😴 Hier ist es ${c}! Haha`,ar:`كنت ${c10g(P,'asleep','ar')} 😴 الساعة هنا ${c}! ههه`}[lg]});
+  else if(ph==='late')r=c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Getting ready for bed 😴 It’s ${c} here.`,ja:`そろそろ寝るところ😴 こっちは${c}だよ。`,es:`Preparándome para dormir 😴 Aquí son ${c}.`,fr:`Je vais bientôt dormir 😴 Il est ${c} ici.`,de:`Ich gehe gleich schlafen 😴 Hier ist es ${c}.`,ar:`أستعد للنوم 😴 الساعة هنا ${c}.`}[lg]});
+  else if(S.cur)r=c10E(lg=>{const at=c10at(P,S.cur,lg),u=C10U[lg](S.cur[2]);return{en:`I’m ${at} right now ${P.je} ${c10cap(u)}.`,ja:`今${at}にいるよ${P.je} ${u}。`,es:`Estoy ${at} ${P.je} ${c10cap(u)}.`,fr:`Je suis ${at} ${P.je} ${c10cap(u)}.`,de:`Ich bin ${at} ${P.je} ${c10cap(u)}.`,ar:`أنا ${at} ${P.je} ${u}.`}[lg]});
+  else if(ph==='wake')r=L6('I just woke up ☕ Having coffee now.','今起きて、コーヒー飲んでる☕','Me acabo de despertar ☕ Tomando un café.','Je viens de me réveiller ☕ Je bois un café.','Ich bin gerade aufgewacht ☕ und trinke Kaffee.','استيقظت للتو ☕ أشرب القهوة.');
+  else if(ph==='commute')r=c10E(lg=>({en:`On my way ${w.to.en} 🚃`,ja:`今から${w.to.ja}に行くところ🚃`,es:`De camino ${w.to.es} 🚃`,fr:`Je pars ${w.to.fr} 🚃`,de:`Ich bin auf dem Weg ${w.to.de} 🚃`,ar:`في طريقي ${w.to.ar} 🚃`})[lg]);
+  else if(ph==='lunch'){const m=c10pick(P.meals,P.id+S.z.key+'L');r=c10E(lg=>({en:`I’m having lunch 😋 ${c10cap(C10FOOD[m].en)} today!`,ja:`お昼ごはん食べてるよ😋 今日は${C10FOOD[m].ja}！`,es:`Estoy comiendo 😋 ¡Hoy toca ${c10food(m,'es',1)}!`,fr:`Je déjeune 😋 Aujourd’hui, c’est ${c10food(m,'fr',1)} !`,de:`Ich esse gerade zu Mittag 😋 Heute gibt’s ${C10FOOD[m].de}!`,ar:`أتناول الغداء 😋 اليوم ${C10FOOD[m].ar}!`})[lg])}
+  else if(ph==='dinner'){const m=c10pick(P.meals,P.id+S.z.key+'D');r=c10E(lg=>({en:`I’m making dinner 🍳 Probably ${C10FOOD[m].en}.`,ja:`晩ごはん作ってる🍳 たぶん${C10FOOD[m].ja}。`,es:`Estoy haciendo la cena 🍳 Seguramente ${c10food(m,'es',1)}.`,fr:`Je prépare le dîner 🍳 Sûrement ${c10food(m,'fr',1)}.`,de:`Ich koche Abendessen 🍳 Wahrscheinlich ${C10FOOD[m].de}.`,ar:`أحضّر العشاء 🍳 غالبا ${C10FOOD[m].ar}.`})[lg])}
+  else if(ph==='free')r=c10E(lg=>{const k=S.plan,i=c10H(k,lg,1),e=C10HOB[k].e;return{en:`I’m ${i} ${e} It’s my day off!`,ja:`${i}よ${e} 今日は休みなんだ！`,es:`Estoy ${i} ${e} ¡Hoy es mi día libre!`,fr:`${c10cap(i)} ${e} C’est mon jour de repos !`,de:`${c10cap(i)} ${e} Heute habe ich frei!`,ar:`${i} ${e} اليوم يوم إجازتي!`}[lg]});
+  else if(c10hash(P.id+S.z.key+S.z.h)<.5){const k=S.hobs[0];r=c10E(lg=>{const i=c10H(k,lg,1),e=C10HOB[k].e;return{en:`I’m ${i} ${e} 😊`,ja:`${i}よ${e}`,es:`Estoy ${i} ${e} 😊`,fr:`${c10cap(i)} ${e} 😊`,de:`${c10cap(i)} ${e} 😊`,ar:`${i} ${e} 😊`}[lg]})}
+  else r=L6('Just relaxing at home 📺 watching a series.','家でのんびりドラマ見てる📺','Descansando en casa 📺 viendo una serie.','Je me détends à la maison 📺 je regarde une série.','Ich entspanne zu Hause 📺 und schaue eine Serie.','أرتاح في البيت 📺 وأشاهد مسلسلا.');
+  return{r,q:C10AY,ask:'doing'}},
+ wherenow(P,S){let r;
+  if(S.cur)r=c10E(lg=>{const at=c10at(P,S.cur,lg);return{en:`I’m ${at} ${P.je}`,ja:`${at}にいるよ${P.je}`,es:`Estoy ${at} ${P.je}`,fr:`Je suis ${at} ${P.je}`,de:`Ich bin ${at} ${P.je}`,ar:`أنا ${at} ${P.je}`}[lg]});
+  else if(S.ph==='free')r=c10E(lg=>{const k=S.plan,i=c10H(k,lg,1),e=C10HOB[k].e;return{en:`I’m out! ${c10cap(i)} ${e}`,ja:`出かけてるよ！${i}${e}`,es:`¡Estoy fuera! ${c10cap(i)} ${e}`,fr:`Je suis dehors ! ${c10cap(i)} ${e}`,de:`Ich bin unterwegs! ${c10cap(i)} ${e}`,ar:`أنا في الخارج! ${i} ${e}`}[lg]});
+  else r=L6('I’m at home 🏠','家にいるよ🏠','Estoy en casa 🏠','Je suis à la maison 🏠','Ich bin zu Hause 🏠','أنا في البيت 🏠');
+  return{r,q:C10AY,ask:'doing'}},
+ going(P,S){const w=C10WK[S.next?S.next[3]:S.wk];let r;
+  if(S.ph==='sleep'||S.ph==='late')r=c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Nowhere, haha! It’s ${c} here 😴`,ja:`どこにも行かないよ笑 こっちは${c}だよ😴`,es:`¡A ningún sitio, jaja! Aquí son ${c} 😴`,fr:`Nulle part, haha ! Il est ${c} ici 😴`,de:`Nirgendwo, haha! Hier ist es ${c} 😴`,ar:`لا مكان ههه! الساعة هنا ${c} 😴`}[lg]});
+  else if(S.cur)r=c10E(lg=>{const at=c10at(P,S.cur,lg);return{en:`Nowhere yet, I’m ${at} right now 😅`,ja:`まだどこにも行かないよ、今${at}にいるから😅`,es:`A ningún sitio todavía, estoy ${at} 😅`,fr:`Nulle part pour l’instant, je suis ${at} 😅`,de:`Noch nirgendwo, ich bin gerade ${at} 😅`,ar:`لا مكان بعد، أنا ${at} الآن 😅`}[lg]});
+  else if(S.next&&S.next[1]-S.h<=2)r=c10E(lg=>({en:`I’m going ${w.to.en} ${P.je}`,ja:`${w.to.ja}に行くよ${P.je}`,es:`Voy ${w.to.es} ${P.je}`,fr:`Je vais ${w.to.fr} ${P.je}`,de:`Ich gehe ${w.to.de} ${P.je}`,ar:`أنا ${c10g(P,'going','ar')} ${w.to.ar} ${P.je}`})[lg]);
+  else if(S.ph==='free')r=c10E(lg=>{const k=S.plan,d=c10H(k,lg,2),e=C10HOB[k].e;return{en:`I’m going to ${d} ${e}`,ja:`これから${d}よ${e}`,es:`Voy a ${d} ${e}`,fr:`Je vais ${d} ${e}`,de:`Ich will ${d} ${e}`,ar:`سوف ${d} ${e}`}[lg]});
+  else r=L6('Just to the supermarket 🛒 I need something for dinner.','スーパーに行くよ🛒 晩ごはんの買い物！','Al súper 🛒 a comprar algo para la cena.','Au supermarché 🛒 acheter de quoi dîner.','Zum Supermarkt 🛒 etwas fürs Abendessen kaufen.','إلى السوبرماركت 🛒 لأشتري شيئا للعشاء.');
+  return{r,q:C10AY,ask:'going'}}};
+/* ===== v10 friend chat, part F: replies about home, weather, food, family and greetings ===== */
+function c10wx(P,S){const z=S.z,r=c10hash(P.city+z.key),r2=c10hash(z.key+P.city+'t');
+ const t=Math.round(P.c.t[z.mo-1]+(r2-.5)*5+(z.h>=11&&z.h<=16?2:z.h<7||z.h>=21?-3:0));
+ return{k:r<P.c.r?(t<=1?'snow':'rain'):r<P.c.r+.3?'cloud':'sun',t,night:z.h<6||z.h>=19}}
+const c10me=(P,lg)=>lg==='ja'?(P.g==='m'?'ぼく':'わたし'):'';
+const C10G2={
+ live(P){return{ask:'from',q:L6('Where do you live?','あなたはどこに住んでるの？','¿Y tú, dónde vives?','Et toi, tu habites où ?','Und wo wohnst du?','وأنت، أين تسكن؟'),
+  r:c10E(lg=>{const c=P.c.n[lg],k=C10CTRY[P.c.c][lg];return{en:`I live in ${c}, ${k} 😊`,ja:`${k}の${c}に住んでるよ😊`,es:`Vivo en ${c}, ${k} 😊`,fr:`J’habite ${c}, ${k} 😊`,de:`Ich wohne in ${c}, ${k} 😊`,ar:`أعيش في ${c}، ${k} 😊`}[lg]})}},
+ weather(P,S){const w=c10wx(P,S),t=w.t,f=t>=28?0:t<=3?1:t<=11?3:w.k==='rain'?4:2;
+  const T={en:{sun:w.night?`It’s a clear night here, about ${t}°C 🌙`:`It’s sunny here, about ${t}°C ☀️`,cloud:`It’s cloudy today, about ${t}°C ☁️`,rain:`It’s raining here 🌧️ About ${t}°C.`,snow:`It’s snowing here! ❄️ About ${t}°C.`,c:['So hot 🥵','Brr, so cold 🥶','Really nice 😊','A bit chilly 🧣','I need my umbrella today ☔']},
+   ja:{sun:w.night?`こっちは晴れてて、星がきれい🌙 ${t}度くらい。`:`こっちは晴れてるよ☀️ ${t}度くらい。`,cloud:`今日はくもりだよ☁️ ${t}度くらい。`,rain:`こっちは雨だよ🌧️ ${t}度くらい。`,snow:`雪が降ってる！❄️ ${t}度くらい。`,c:['暑すぎる〜🥵','さむい〜🥶','ちょうどいいよ😊','ちょっと肌寒い🧣','今日は傘が必要☔']},
+   es:{sun:w.night?`Aquí está despejado esta noche 🌙 unos ${t} °C.`:`Aquí hace sol ☀️ unos ${t} °C.`,cloud:`Hoy está nublado ☁️ unos ${t} °C.`,rain:`Aquí está lloviendo 🌧️ unos ${t} °C.`,snow:`¡Está nevando! ❄️ unos ${t} °C.`,c:['¡Qué calor! 🥵','¡Hace mucho frío! 🥶','Se está muy bien 😊','Hace fresquito 🧣','Hoy necesito paraguas ☔']},
+   fr:{sun:w.night?`Ici le ciel est dégagé ce soir 🌙 environ ${t} °C.`:`Ici il fait beau ☀️ environ ${t} °C.`,cloud:`C’est nuageux aujourd’hui ☁️ environ ${t} °C.`,rain:`Ici il pleut 🌧️ environ ${t} °C.`,snow:`Il neige ! ❄️ environ ${t} °C.`,c:['Il fait trop chaud 🥵','Il fait super froid 🥶','C’est agréable 😊','Il fait un peu frais 🧣','Il me faut mon parapluie ☔']},
+   de:{sun:w.night?`Hier ist eine klare Nacht 🌙 etwa ${t} °C.`:`Hier ist es sonnig ☀️ etwa ${t} °C.`,cloud:`Heute ist es bewölkt ☁️ etwa ${t} °C.`,rain:`Hier regnet es 🌧️ etwa ${t} °C.`,snow:`Es schneit! ❄️ etwa ${t} °C.`,c:['So heiß! 🥵','Total kalt 🥶','Sehr angenehm 😊','Ein bisschen frisch 🧣','Heute brauche ich einen Schirm ☔']},
+   ar:{sun:w.night?`السماء صافية الليلة 🌙 حوالي ${t} درجة.`:`الجو هنا مشمس ☀️ حوالي ${t} درجة.`,cloud:`الجو غائم اليوم ☁️ حوالي ${t} درجة.`,rain:`إنها تمطر هنا 🌧️ حوالي ${t} درجة.`,snow:`إنها تثلج! ❄️ حوالي ${t} درجة.`,c:['الجو حار جدا 🥵','الجو بارد جدا 🥶','الجو لطيف 😊','الجو بارد قليلا 🧣','أحتاج مظلتي اليوم ☔']}};
+  return{ask:'weather',q:L6('How is it where you are?','そっちはどう？','¿Y allí?','Et chez toi ?','Und bei dir?','وعندك؟'),r:c10E(lg=>T[lg][w.k]+' '+T[lg].c[f])}},
+ time(P,S){const late=S.ph==='sleep'||S.ph==='late';return{ask:'',r:c10E(lg=>{const c=C10CLK[lg](S.z),n=P.c.n[lg];
+  return{en:`It’s ${c} here in ${n} 🕒`,ja:`こっちは今${c}だよ🕒`,es:`Aquí en ${n} son ${c} 🕒`,fr:`Il est ${c} ici, ${n} 🕒`,de:`Hier in ${n} ist es ${c} 🕒`,ar:`الساعة الآن ${c} هنا في ${n} 🕒`}[lg]+(late?' '+{en:'Almost bedtime 😴',ja:'もうすぐ寝る時間😴',es:'Casi hora de dormir 😴',fr:'Bientôt l’heure de dormir 😴',de:'Fast Schlafenszeit 😴',ar:'اقترب وقت النوم 😴'}[lg]:'')})}},
+ eaten(P,S){const h=S.h,L=c10pick(P.meals,P.id+S.z.key+'L'),D=c10pick(P.meals,P.id+S.z.key+'D'),F=C10FOOD;let r;
+  const fe=(m,lg)=>lg==='es'||lg==='fr'?c10food(m,lg,1):F[m][lg];
+  if(h>=P.wake&&h<Math.max(P.wake+1,7))r=L6('Not yet! Just coffee for now ☕','まだ！今はコーヒーだけ☕','¡Todavía no! Solo un café por ahora ☕','Pas encore ! Juste un café pour l’instant ☕','Noch nicht! Bis jetzt nur Kaffee ☕','ليس بعد! فقط قهوة الآن ☕');
+  else if(h>=P.wake&&h<12)r=L6('I had breakfast 🍞 Now I’m waiting for lunch, haha.','朝ごはんは食べたよ🍞 もうお昼が楽しみ笑','Ya desayuné 🍞 ¡Ahora espero la comida, jaja!','J’ai pris mon petit-déj 🍞 J’attends le déjeuner, haha.','Ich habe gefrühstückt 🍞 Jetzt warte ich aufs Mittagessen, haha.','فطرت 🍞 الآن أنتظر الغداء ههه.');
+  else if(h>=12&&h<13.5)r=c10E(lg=>({en:`I’m eating right now 😋 ${c10cap(F[L].en)}!`,ja:`今食べてるよ😋 ${F[L].ja}！`,es:`¡Estoy comiendo ahora 😋 ${c10cap(fe(L,lg))}!`,fr:`Je mange en ce moment 😋 ${c10cap(fe(L,lg))} !`,de:`Ich esse gerade 😋 ${c10cap(F[L].de)}!`,ar:`آكل الآن 😋 ${F[L].ar}!`})[lg]);
+  else if(h>=13.5&&h<18.5)r=c10E(lg=>({en:`I had ${F[L].en} for lunch ${F[L].e}`,ja:`お昼は${F[L].ja}を食べたよ${F[L].e}`,es:`Comí ${fe(L,lg)} ${F[L].e}`,fr:`J’ai mangé ${fe(L,lg)} à midi ${F[L].e}`,de:`Ich hatte ${F[L].de} zum Mittagessen ${F[L].e}`,ar:`تغديت ${F[L].ar} ${F[L].e}`})[lg]);
+  else if(h>=18.5&&h<20)r=c10E(lg=>({en:`Not yet, I’m cooking dinner now 🍳 ${c10cap(F[D].en)} tonight!`,ja:`まだ！今晩ごはん作ってる🍳 今夜は${F[D].ja}！`,es:`Todavía no, estoy haciendo la cena 🍳 ¡Esta noche, ${fe(D,lg)}!`,fr:`Pas encore, je prépare le dîner 🍳 Ce soir, ${fe(D,lg)} !`,de:`Noch nicht, ich koche gerade 🍳 Heute Abend gibt’s ${F[D].de}!`,ar:`ليس بعد، أطبخ العشاء الآن 🍳 الليلة ${F[D].ar}!`})[lg]);
+  else r=c10E(lg=>({en:`I had ${F[D].en} for dinner ${F[D].e} So full!`,ja:`晩ごはんは${F[D].ja}だったよ${F[D].e} おなかいっぱい！`,es:`Cené ${fe(D,lg)} ${F[D].e} ¡Estoy ${c10g(P,'full','es')}!`,fr:`J’ai mangé ${fe(D,lg)} ce soir ${F[D].e} Je n’ai plus faim !`,de:`Ich hatte ${F[D].de} zum Abendessen ${F[D].e} Ich bin so satt!`,ar:`تعشيت ${F[D].ar} ${F[D].e} أنا ${c10g(P,'full','ar')}!`})[lg]);
+  return{r,ask:'eat',q:L6('Did you eat?','あなたは食べた？','¿Y tú, ya comiste?','Et toi, tu as mangé ?','Und du, hast du schon gegessen?','وأنت، هل أكلت؟')}},
+ favfood(P){const f=C10FOOD[P.fav],v=P.veg?c10E(lg=>' '+{en:'I’m vegetarian 🌱',ja:'ベジタリアンなんだ🌱',es:`Soy ${c10g(P,'veg','es')} 🌱`,fr:`Je suis ${c10g(P,'veg','fr')} 🌱`,de:`Ich bin ${c10g(P,'veg','de')} 🌱`,ar:`أنا ${c10g(P,'veg','ar')} 🌱`}[lg]):L6('','','','','','');
+  return{ask:'food',q:L6('What’s your favourite food?','あなたの好きな食べ物は？','¿Cuál es tu comida favorita?','Et toi, ton plat préféré ?','Was isst du am liebsten?','ما أكلتك المفضلة؟'),
+   r:c10E(lg=>{const es=c10food(P.fav,'es'),pl=/^(los|las) /.test(es);return{en:`I love ${f.en} ${f.e}`,ja:`${f.ja}が大好き${f.e}`,es:`¡Me ${pl?'encantan':'encanta'} ${es}! ${f.e}`,fr:`J’adore ${c10food(P.fav,'fr')} ${f.e}`,de:`Ich liebe ${f.de} ${f.e}`,ar:`أحب ${f.ar} ${f.e}`}[lg]+v[lg]})}},
+ hungry(P){const f=C10FOOD[P.fav];return{ask:'food',r:c10E(lg=>({en:`Haha, me too! 😋 I really want some ${f.en} now.`,ja:`${c10me(P,'ja')}も！😋 今${f.ja}食べたいな〜`,es:`¡Jaja, yo también! 😋 Ahora mismo me comería ${c10food(P.fav,'es',1)}.`,fr:`Haha, moi aussi ! 😋 Là, je mangerais bien ${c10food(P.fav,'fr',1)}.`,de:`Haha, ich auch! 😋 Jetzt hätte ich gern ${f.de}.`,ar:`ههه، وأنا أيضا! 😋 أريد ${f.ar} الآن.`})[lg])}},
+ hobby(P,S){const ks=(S.hobs.length>1?S.hobs:P.hob).slice(0,2),e=ks.map(k=>C10HOB[k].e).join('');
+  return{ask:'like',q:L6('What do you like to do?','あなたの趣味は？','¿Y a ti, qué te gusta hacer?','Et toi, tu aimes faire quoi ?','Und was machst du gern?','وأنت، ماذا تحب أن تفعل؟'),
+   r:c10E(lg=>{const[a,b]=ks.map(k=>c10H(k,lg,0));return{en:`I love ${a} and ${b} ${e}`,ja:`${a}と${b}が好き${e}`,es:`Me encantan ${a} y ${b} ${e}`,fr:`J’adore ${a} et ${b} ${e}`,de:`Ich mag ${a} und ${b} ${e}`,ar:`أحب ${a} و${b} ${e}`}[lg]})}},
+ likex(P,S,X){const t=X.text,mine=[P.fav,...P.meals].some(k=>C10L.some(lg=>{const v=c10food(k,lg).replace(/^(el|la|los|las|le|les|un|une|a|ein|einen) /,'');return v.length>2&&t.includes(chNorm(v))}))
+   ||P.hob.some(k=>C10L.some(lg=>{const v=c10H(k,lg,0).replace(/^(el|la|los|las|le|les) /,'');return v.length>2&&t.includes(chNorm(v))}));
+  const yes=mine||c10hash(P.id+t)<.7,k=S.hobs[0]||P.hob[0];
+  return{ask:'like',q:C10AY,r:mine?L6('Yes! It’s one of my favourites 😍','うん！大好きなんだ😍','¡Sí! Es de mis favoritos 😍','Oui ! C’est un de mes préférés 😍','Ja! Das gehört zu meinen Favoriten 😍','نعم! إنه من المفضلات عندي 😍')
+   :yes?L6('Yes, I love it! 😍','うん、大好き！😍','¡Sí, me encanta! 😍','Oui, j’adore ! 😍','Ja, total gern! 😍','نعم، أحبه كثيرا! 😍')
+   :c10E(lg=>{const n=c10H(k,lg,0);return{en:`Hmm, not really 😅 I prefer ${n}.`,ja:`うーん、あんまり😅 ${n}のほうが好きかな。`,es:`Mmm, no mucho 😅 Prefiero ${n}.`,fr:`Bof, pas trop 😅 Je préfère ${n}.`,de:`Hmm, nicht so 😅 Ich mag lieber ${n}.`,ar:`همم، ليس كثيرا 😅 أفضّل ${n}.`}[lg]})}},
+ married(P,S){const sp=lg=>c10nm(P.sp,lg),f=P.sg==='f',n=P.kids.length,k=S.hobs[0]||P.hob[0];let r;
+  if(P.rel==='married')r=c10E(lg=>({en:`Yes, I’m married 💍 My ${f?'wife':'husband'} is called ${sp(lg)}.${n?` We have ${n===1?'one child':n+' kids'} 👶`:''}`,
+   ja:`うん、結婚してるよ💍 ${f?'妻':'夫'}の名前は${sp(lg)}。${n?`子どもが${n}人いるよ👶`:''}`,es:`¡Sí, estoy ${c10g(P,'married','es')}! 💍 Mi ${f?'esposa':'esposo'} se llama ${sp(lg)}.${n?` Tenemos ${n===1?'un hijo':n+' hijos'} 👶`:''}`,
+   fr:`Oui, je suis ${c10g(P,'married','fr')} 💍 ${f?'Ma femme':'Mon mari'} s’appelle ${sp(lg)}.${n?` On a ${n===1?'un enfant':n+' enfants'} 👶`:''}`,de:`Ja, ich bin verheiratet 💍 ${f?'Meine Frau':'Mein Mann'} heißt ${sp(lg)}.${n?` Wir haben ${n===1?'ein Kind':n+' Kinder'} 👶`:''}`,
+   ar:`نعم، أنا ${c10g(P,'married','ar')} 💍 ${f?'زوجتي اسمها':'زوجي اسمه'} ${sp(lg)}.${n?` عندنا ${n===1?'طفل واحد':n+' أطفال'} 👶`:''}`})[lg]);
+  else if(P.rel==='partner')r=c10E(lg=>({en:`Not married, but I have a boyfriend, ${sp(lg)} 🥰`,ja:`結婚はしてないけど、彼氏がいるよ🥰 ${sp(lg)}っていうの。`,es:`No estoy ${c10g(P,'married','es')}, pero tengo novio, ${sp(lg)} 🥰`,fr:`Pas ${c10g(P,'married','fr')}, mais j’ai un copain, ${sp(lg)} 🥰`,de:`Nicht verheiratet, aber ich habe einen Freund, ${sp(lg)} 🥰`,ar:`لست ${c10g(P,'married','ar')}، لكن عندي حبيب اسمه ${sp(lg)} 🥰`})[lg]);
+  else if(P.rel==='engaged')r=c10E(lg=>({en:`I’m engaged! 💍 ${sp(lg)} and I are getting married next spring 🥰`,ja:`婚約してるよ💍 来年の春に${sp(lg)}と結婚するの🥰`,es:`¡Estoy ${c10g(P,'engaged','es')}! 💍 ${sp(lg)} y yo nos casamos la próxima primavera 🥰`,fr:`Je suis ${c10g(P,'engaged','fr')} ! 💍 ${sp(lg)} et moi, on se marie au printemps prochain 🥰`,de:`Ich bin verlobt! 💍 ${sp(lg)} und ich heiraten nächsten Frühling 🥰`,ar:`أنا ${c10g(P,'engaged','ar')}! 💍 سأتزوج ${sp(lg)} في الربيع القادم 🥰`})[lg]);
+  else r=c10E(lg=>{const h=c10H(k,lg,0);return{en:`No, I’m single 😅 Too busy with ${h}, haha!`,ja:`ううん、独身だよ😅 ${h}に夢中だから笑`,es:`No, estoy ${c10g(P,'single','es')} 😅 ¡Demasiado ${c10g(P,'busy','es')} con ${h}, jaja!`,fr:`Non, je suis célibataire 😅 Trop ${c10g(P,'busy','fr')} avec ${h}, haha !`,de:`Nein, ich bin Single 😅 Zu beschäftigt mit ${h}, haha!`,ar:`لا، أنا ${c10g(P,'single','ar')} 😅 ${c10g(P,'busy','ar')} بـ${h} ههه!`}[lg]});
+  return{r,q:C10AY,ask:'married'}},
+ kids(P){const ks=P.kids;let r;
+  if(ks.length){const one={en:([g,n,a])=>`a ${g==='f'?'daughter':'son'}, ${n} (${a})`,ja:([g,n,a])=>`${a}歳の${g==='f'?'娘':'息子'}の${n}`,es:([g,n,a])=>`${g==='f'?'una hija':'un hijo'}, ${n} (${a})`,fr:([g,n,a])=>`${g==='f'?'une fille':'un fils'}, ${n} (${a} ans)`,de:([g,n,a])=>`${g==='f'?'eine Tochter':'einen Sohn'}, ${n} (${a})`,ar:([g,n,a])=>`${g==='f'?'ابنة اسمها':'ابن اسمه'} ${n} (${a})`};
+   const J=L6(' and ','と',' y ',' et ',' und ',' و');
+   r=c10E(lg=>{const l=ks.map(([g,n,a])=>one[lg]([g,c10nm(n,lg),a])).join(J[lg]);return{en:`Yes! I have ${l} 😊`,ja:`うん！${l}がいるよ😊`,es:`¡Sí! Tengo ${l} 😊`,fr:`Oui ! J’ai ${l} 😊`,de:`Ja! Ich habe ${l} 😊`,ar:`نعم! عندي ${l} 😊`}[lg]})}
+  else if(P.rel==='married')r=L6('No kids yet 😊','子どもはまだいないよ😊','Todavía no tenemos hijos 😊','Pas encore d’enfants 😊','Noch keine Kinder 😊','ليس عندنا أطفال بعد 😊');
+  else r=L6('No, no kids! 😆','ううん、子どもはいないよ😆','¡No, no tengo hijos! 😆','Non, pas d’enfants ! 😆','Nein, keine Kinder! 😆','لا، ليس عندي أطفال! 😆');
+  return{r,q:C10AY,ask:'married'}},
+ sib(P){const n=P.sib;return{ask:'married',q:C10AY,r:n?L6(`I have ${n} ${n===1?'sibling':'siblings'} 😊`,`兄弟が${n}人いるよ😊`,`Tengo ${n} ${n===1?'hermano':'hermanos'} 😊`,`J’ai ${n} ${n===1?'frère ou sœur':'frères et sœurs'} 😊`,`Ich habe ${n} Geschwister 😊`,`عندي ${n} ${n===1?'أخ':'إخوة'} 😊`)
+  :c10E(lg=>({en:'I’m an only child 😊',ja:'一人っ子だよ😊',es:`Soy ${c10g(P,'onlyc','es')} 😊`,fr:`Je suis ${c10g(P,'onlyc','fr')} 😊`,de:'Ich bin Einzelkind 😊',ar:`أنا ${c10g(P,'onlyc','ar')} 😊`})[lg])}},
+ family(P,S){const a=C10G2.married(P,S).r,b=P.kids.length?C10G2.kids(P).r:null,c=C10G2.sib(P).r;return{ask:'married',q:C10AY,r:c10E(lg=>[a[lg],b&&b[lg],c[lg]].filter(Boolean).join(' '))}},
+ pet(P){const p=P.pet;let r;
+  if(!p)r=L6('No pets 😢 But I’d love a cat one day 🐱','ペットはいないよ😢 いつか猫を飼いたいな🐱','No tengo mascotas 😢 ¡Pero algún día quiero un gato! 🐱','Pas d’animaux 😢 Mais un jour, j’aimerais un chat 🐱','Keine Haustiere 😢 Aber eines Tages hätte ich gern eine Katze 🐱','ليس عندي حيوانات 😢 لكن أتمنى أن يكون عندي قطة يوما ما 🐱');
+  else{const T=C10PET[p.t],e=p.k===2?T.e+T.e:T.e;r=c10E(lg=>{const n=c10nm(p.n,lg);return p.k===2?{en:`Yes! I have two cats, ${n} ${e}`,ja:`うん！猫を2匹飼ってるよ${e} ${n}。`,es:`¡Sí! Tengo dos gatos: ${n} ${e}`,fr:`Oui ! J’ai deux chats : ${n} ${e}`,de:`Ja! Ich habe zwei Katzen: ${n} ${e}`,ar:`نعم! عندي قطتان: ${n} ${e}`}[lg]
+   :{en:`Yes! I have ${T.en} called ${n} ${e}`,ja:`うん！${T.ja}を飼ってるよ${e} 名前は${n}。`,es:`¡Sí! Tengo ${T.es} que se llama ${n} ${e}`,fr:`Oui ! J’ai ${T.fr} qui s’appelle ${n} ${e}`,de:`Ja! Ich habe ${T.de} namens ${n} ${e}`,ar:`نعم! عندي ${T.ar} ${T.arf?'اسمها':'اسمه'} ${n} ${e}`}[lg]})}
+  return{r,ask:'pet',q:L6('Do you have a pet?','あなたは何か飼ってる？','¿Tú tienes mascota?','Et toi, tu as un animal ?','Hast du ein Haustier?','هل عندك حيوان أليف؟')}},
+ cat(P){const p=P.pet,c=p&&p.t==='cat';return{ask:'pet',q:L6('Do you have a cat?','あなたは猫飼ってる？','¿Tienes gato?','Tu as un chat ?','Hast du eine Katze?','هل عندك قطة؟'),
+  r:c10E(lg=>{const n=p?c10nm(p.n,lg):'',T=p&&C10PET[p.t];
+   return(c?{en:`I love cats! 😻 ${p.k===2?'I have two':'Mine is called'} ${n}.`,ja:`猫大好き！😻 うちには${n}がいるよ。`,es:`¡Me encantan los gatos! 😻 ${p.k===2?'Tengo dos':'El mío se llama'} ${n}.`,fr:`J’adore les chats ! 😻 ${p.k===2?'J’en ai deux':'Le mien s’appelle'} ${n}.`,de:`Ich liebe Katzen! 😻 ${p.k===2?'Ich habe zwei':'Meine heißt'} ${n}.`,ar:`أحب القطط! 😻 ${p.k===2?'عندي قطتان':'قطتي اسمها'} ${n}.`}
+    :p?{en:`I love cats too! 😻 But I have ${T.en}, ${n} ${T.e}`,ja:`猫大好き！😻 でもうちは${T.ja}の${n}がいるよ${T.e}`,es:`¡A mí también me encantan los gatos! 😻 Pero tengo ${T.es}, ${n} ${T.e}`,fr:`Moi aussi, j’adore les chats ! 😻 Mais j’ai ${T.fr}, ${n} ${T.e}`,de:`Ich liebe Katzen auch! 😻 Aber ich habe ${T.de}, ${n} ${T.e}`,ar:`وأنا أيضا أحب القطط! 😻 لكن عندي ${T.ar} ${n} ${T.e}`}
+    :{en:'I love cats too! 😻 I want one someday.',ja:'猫大好き！😻 いつか飼いたいな。',es:'¡Me encantan los gatos! 😻 Algún día quiero uno.',fr:'J’adore les chats ! 😻 J’en voudrais un un jour.',de:'Ich liebe Katzen! 😻 Irgendwann will ich eine.',ar:'أحب القطط! 😻 أريد واحدة يوما ما.'})[lg]})}},
+ slept(P,S){const ok=c10hash(P.id+S.z.key+'s')<.7;return{ask:'slept',q:C10AY,r:ok?L6('Yes! I slept like a cat 😸','うん！猫みたいにぐっすり寝たよ😸','¡Sí! Dormí como un gato 😸','Oui ! J’ai dormi comme un chat 😸','Ja! Ich habe geschlafen wie eine Katze 😸','نعم! نمت مثل القطة 😸')
+  :c10E(lg=>({en:'Not really, I stayed up late 😅',ja:'あんまり…夜ふかししちゃった😅',es:'No mucho, me acosté tarde 😅',fr:`Pas trop, je me suis ${c10g(P,'late','fr')} tard 😅`,de:'Nicht so, ich war lange wach 😅',ar:`ليس كثيرا، سهرت ${c10g(P,'late','ar')} 😅`})[lg])}},
+ tired(P,S){let r;
+  if(S.ph==='sleep'||S.ph==='late')r=c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Yes, so sleepy 😴 It’s ${c} here!`,ja:`うん、すごく眠い😴 こっちは${c}だよ！`,es:`¡Sí, mucho sueño! 😴 Aquí son ${c}.`,fr:`Oui, je suis ${c10g(P,'tired','fr')} 😴 Il est ${c} ici !`,de:`Ja, total müde 😴 Hier ist es ${c}!`,ar:`نعم، ${c10g(P,'sleepy','ar')} جدا 😴 الساعة هنا ${c}!`}[lg]});
+  else if(S.cur)r=c10E(lg=>({en:`A little 😮‍💨 I’m still ${c10at(P,S.cur,'en')}.`,ja:`ちょっとね😮‍💨 まだ${c10at(P,S.cur,'ja')}にいるから。`,es:`Un poco 😮‍💨 Todavía estoy ${c10at(P,S.cur,'es')}.`,fr:`Un peu 😮‍💨 Je suis encore ${c10at(P,S.cur,'fr')}.`,de:`Ein bisschen 😮‍💨 Ich bin noch ${c10at(P,S.cur,'de')}.`,ar:`قليلا 😮‍💨 ما زلت ${c10at(P,S.cur,'ar')}.`})[lg]);
+  else if(S.done.length)r=L6('A bit, it was a long day 😮‍💨','ちょっとね、長い一日だった😮‍💨','Un poco, fue un día largo 😮‍💨','Un peu, la journée a été longue 😮‍💨','Ein bisschen, es war ein langer Tag 😮‍💨','قليلا، كان يوما طويلا 😮‍💨');
+  else r=L6('No, I’m full of energy! 💪','ううん、元気いっぱいだよ！💪','¡No, tengo mucha energía! 💪','Non, je suis en pleine forme ! 💪','Nein, ich bin voller Energie! 💪','لا، أنا مليء بالطاقة! 💪');
+  return{r,q:C10AY,ask:'how'}},
+ age(P){const a=P.age;return{ask:'age',q:C10AY,r:L6(`I’m ${a} 😊`,`${a}歳だよ😊`,`Tengo ${a} años 😊`,`J’ai ${a} ans 😊`,`Ich bin ${a} 😊`,`عمري ${a} سنة 😊`)}},
+ name(P){return{ask:'name',q:L6('What’s your name?','あなたの名前は？','¿Cómo te llamas?','Et toi, tu t’appelles comment ?','Und wie heißt du?','وما اسمك؟'),r:c10E(lg=>{const m=c10nm(P.me,lg);return{en:`I’m ${m}! 😊`,ja:`${m}だよ😊`,es:`¡Soy ${m}! 😊`,fr:`Moi, c’est ${m} ! 😊`,de:`Ich bin ${m}! 😊`,ar:`أنا ${m}! 😊`}[lg]})}},
+ whylang(P){const y=P.yrs,w=C10WHY[P.why];return{ask:'',r:c10E(lg=>{const n=C10LANG[P.learn][lg];return{en:`Because ${w.en}! I’ve been learning ${n} for ${y} ${y===1?'year':'years'} 😊`,ja:`${w.ja}！${n}は${y}年くらい勉強してるよ😊`,es:`¡Porque ${w.es}! Llevo ${y} ${y===1?'año':'años'} aprendiendo ${n} 😊`,fr:`Parce que ${w.fr} ! J’apprends ${n} depuis ${y} an${y>1?'s':''} 😊`,de:`Na ja, ${w.de}! Ich lerne seit ${y} ${y===1?'Jahr':'Jahren'} ${n} 😊`,ar:`لأنني ${w.ar}! أتعلم ${n} منذ ${y} ${y===1?'سنة':'سنوات'} 😊`}[lg]})}},
+ meetup(){return{ask:'',r:L6('Haha, I’d love to! 😆 But we live far apart… let’s keep chatting here for now!','会いたいね😆 でも遠いから、今はここでたくさん話そう！','¡Jaja, me encantaría! 😆 Pero vivimos lejos… ¡sigamos hablando aquí por ahora!','Haha, avec plaisir ! 😆 Mais on habite loin… continuons à discuter ici pour l’instant !','Haha, gern! 😆 Aber wir wohnen weit weg… lass uns erstmal hier schreiben!','ههه، أحب ذلك! 😆 لكننا نعيش بعيدا… لنواصل الدردشة هنا الآن!')}},
+ compliment(){return{ask:'',r:L6('Aww, thank you! 🥰 You’re sweet too!','えへへ、ありがとう🥰 うれしい！','¡Ay, gracias! 🥰 ¡Tú también!','Oh, merci ! 🥰 Toi aussi !','Oh, danke! 🥰 Du auch!','شكرا! 🥰 وأنت أيضا!')}},
+ morning(P,S){const h=S.z.h;if(h>=4&&h<11)return{ask:'slept',q:L6('Did you sleep well?','よく寝れた？','¿Dormiste bien?','Tu as bien dormi ?','Hast du gut geschlafen?','هل نمت جيدا؟'),r:L6('Good morning! ☀️','おはよう☀️','¡Buenos días! ☀️','Bonjour ! ☀️','Guten Morgen! ☀️','صباح النور! ☀️')};
+  if(h>=17||h<4)return{ask:'how',q:L6('How are you?','元気？','¿Cómo estás?','Ça va ?','Wie geht’s?','كيف حالك؟'),r:c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Good morning! 😄 Here it’s already night, ${c} 🌙`,ja:`おはよう！😄 こっちはもう夜の${c}だよ🌙`,es:`¡Buenos días! 😄 Aquí ya es de noche, son ${c} 🌙`,fr:`Bonjour ! 😄 Ici, c’est déjà la nuit, il est ${c} 🌙`,de:`Guten Morgen! 😄 Hier ist schon Nacht, es ist ${c} 🌙`,ar:`صباح الخير! 😄 هنا الليل، الساعة ${c} 🌙`}[lg]})};
+  return{ask:'how',q:L6('How are you?','元気？','¿Cómo estás?','Ça va ?','Wie geht’s?','كيف حالك؟'),r:c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Good morning! 😄 It’s already ${c} here, haha.`,ja:`おはよう！😄 こっちはもう${c}だよ笑`,es:`¡Buenos días! 😄 Aquí ya son ${c}, jaja.`,fr:`Bonjour ! 😄 Ici, il est déjà ${c}, haha.`,de:`Guten Morgen! 😄 Hier ist es schon ${c}, haha.`,ar:`صباح الخير! 😄 الساعة هنا ${c} ههه.`}[lg]})}},
+ evening(P,S){const h=S.z.h;if(h>=16||h<2)return{ask:'day',q:L6('How was your day?','今日はどうだった？','¿Qué tal tu día?','Ta journée s’est bien passée ?','Wie war dein Tag?','كيف كان يومك؟'),r:L6('Good evening! 🌆','こんばんは🌆','¡Buenas tardes! 🌆','Bonsoir ! 🌆','Guten Abend! 🌆','مساء النور! 🌆')};
+  return{ask:'how',q:L6('How are you?','元気？','¿Cómo estás?','Ça va ?','Wie geht’s?','كيف حالك؟'),r:c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Hi! 😄 Here it’s only ${c} ☀️`,ja:`こんにちは！😄 こっちはまだ${c}だよ☀️`,es:`¡Hola! 😄 Aquí son ${c} ☀️`,fr:`Salut ! 😄 Ici, il n’est que ${c} ☀️`,de:`Hallo! 😄 Hier ist es erst ${c} ☀️`,ar:`مرحبا! 😄 الساعة هنا ${c} فقط ☀️`}[lg]})}},
+ night(P,S){const h=S.z.h;if(h>=20||h<4)return{ask:'',r:L6('Good night! 🌙 Sleep well!','おやすみ🌙 ゆっくり寝てね！','¡Buenas noches! 🌙 ¡Que duermas bien!','Bonne nuit ! 🌙 Dors bien !','Gute Nacht! 🌙 Schlaf gut!','تصبح على خير! 🌙 نم جيدا!')};
+  return{ask:'',r:c10E(lg=>{const c=C10CLK[lg](S.z);return{en:`Good night! 🌙 Here it’s only ${c}, haha. Sleep well!`,ja:`おやすみ🌙 こっちはまだ${c}だけどね笑 ゆっくり寝てね！`,es:`¡Buenas noches! 🌙 Aquí solo son ${c}, jaja. ¡Que duermas bien!`,fr:`Bonne nuit ! 🌙 Ici, il n’est que ${c}, haha. Dors bien !`,de:`Gute Nacht! 🌙 Hier ist es erst ${c}, haha. Schlaf gut!`,ar:`تصبح على خير! 🌙 الساعة هنا ${c} فقط ههه. نم جيدا!`}[lg]})}}};
+const C10GEN=Object.assign({},C10G1,C10G2);
+/* ===== v10 friend chat, part G: follow-ups, small talk and the reply engine ===== */
+const C10FOLLOW={
+ busy:L6('I see! Good luck with everything today 💪','そっか！今日もがんばってね💪','¡Ya veo! Mucho ánimo hoy 💪','Je vois ! Bon courage pour aujourd’hui 💪','Verstehe! Viel Erfolg heute 💪','فهمت! بالتوفيق اليوم 💪'),
+ job:L6('Oh, cool! That sounds interesting 😊','へえ、すごい！おもしろそう😊','¡Qué guay! Suena interesante 😊','Trop bien ! Ça a l’air intéressant 😊','Cool! Das klingt spannend 😊','رائع! يبدو ممتعا 😊'),
+ plans:L6('Sounds fun! Have a great time 🎉','楽しそう！楽しんでね🎉','¡Suena genial! Que lo pases bien 🎉','Ça a l’air sympa ! Amuse-toi bien 🎉','Klingt toll! Viel Spaß 🎉','يبدو ممتعا! استمتع بوقتك 🎉'),
+ food:L6('Ooh, yummy! 😋 I want to try it!','おいしそう！😋 食べてみたい！','¡Qué rico! 😋 ¡Quiero probarlo!','Miam ! 😋 J’ai envie de goûter !','Lecker! 😋 Das will ich probieren!','لذيذ! 😋 أريد أن أجربه!'),
+ like:L6('Nice! That sounds fun 😄','いいね！楽しそう😄','¡Qué bien! Suena divertido 😄','Sympa ! Ça a l’air cool 😄','Schön! Das klingt nach Spaß 😄','جميل! يبدو ممتعا 😄'),
+ from:L6('Cool! I’d love to visit one day ✈️','いいね！いつか行ってみたい✈️','¡Qué guay! Me encantaría visitarlo algún día ✈️','Trop bien ! J’aimerais y aller un jour ✈️','Cool! Da will ich mal hin ✈️','رائع! أحب أن أزوره يوما ما ✈️'),
+ weather:L6('Oh, I see! Take care 😊','そうなんだ！体に気をつけてね😊','¡Ah, ya veo! Cuídate 😊','Ah, je vois ! Prends soin de toi 😊','Ach so! Pass auf dich auf 😊','فهمت! اعتنِ بنفسك 😊'),
+ eat:L6('Yummy! 😋 Now I’m hungry, haha.','おいしそう！😋 おなかすいてきた笑','¡Qué rico! 😋 Ahora tengo hambre, jaja.','Miam ! 😋 Ça me donne faim, haha.','Lecker! 😋 Jetzt habe ich Hunger, haha.','لذيذ! 😋 الآن جعت ههه.'),
+ married:L6('Oh, I see! 😊','そうなんだ！😊','¡Ah, ya veo! 😊','Ah, d’accord ! 😊','Ach so! 😊','آه، فهمت! 😊'),
+ pet:L6('Aww, cute! 🥰','かわいい！🥰','¡Qué mono! 🥰','Trop mignon ! 🥰','Wie süß! 🥰','لطيف جدا! 🥰'),
+ age:L6('Oh, nice! 😊','そうなんだ！😊','¡Ah, qué bien! 😊','Ah, cool ! 😊','Ah, cool! 😊','جميل! 😊'),
+ slept:L6('Good! ☀️ Have a nice day!','よかった！☀️ いい一日を！','¡Bien! ☀️ ¡Que tengas un buen día!','Super ! ☀️ Bonne journée !','Schön! ☀️ Hab einen schönen Tag!','جيد! ☀️ يومك سعيد!'),
+ day:L6('That’s good to hear! 😊','それはよかった！😊','¡Me alegro! 😊','Ça fait plaisir ! 😊','Schön zu hören! 😊','يسعدني سماع ذلك! 😊'),
+ doing:L6('Sounds fun! 😄','楽しそう！😄','¡Suena divertido! 😄','Ça a l’air sympa ! 😄','Klingt gut! 😄','يبدو ممتعا! 😄'),
+ going:L6('Have fun! 👋','いってらっしゃい！👋','¡Que te diviertas! 👋','Amuse-toi bien ! 👋','Viel Spaß! 👋','استمتع! 👋'),
+ how:L6('Glad to hear that! 😊','よかった！😊','¡Me alegro! 😊','Super ! 😊','Das freut mich! 😊','يسعدني ذلك! 😊')};
+/* new topics the friend brings up, so the chat keeps going */
+const C10TOPIC={
+ job:L6('By the way, what do you do? 😊','ところで、お仕事は何してるの？😊','Por cierto, ¿a qué te dedicas? 😊','Au fait, tu fais quoi dans la vie ? 😊','Übrigens, was machst du beruflich? 😊','بالمناسبة، ماذا تعمل؟ 😊'),
+ like:L6('What do you like to do in your free time?','休みの日は何してるの？','¿Qué te gusta hacer en tu tiempo libre?','Tu aimes faire quoi pendant ton temps libre ?','Was machst du gern in deiner Freizeit?','ماذا تحب أن تفعل في وقت فراغك؟'),
+ plans:L6('Any plans for the weekend? 🎉','週末の予定は？🎉','¿Tienes planes para el fin de semana? 🎉','Tu as des projets pour le week-end ? 🎉','Hast du Pläne fürs Wochenende? 🎉','هل عندك خطط لنهاية الأسبوع؟ 🎉'),
+ eat:L6('What did you eat today? 😋','今日は何食べた？😋','¿Qué comiste hoy? 😋','Tu as mangé quoi aujourd’hui ? 😋','Was hast du heute gegessen? 😋','ماذا أكلت اليوم؟ 😋'),
+ from:L6('Where do you live?','どこに住んでるの？','¿Dónde vives?','Tu habites où ?','Wo wohnst du?','أين تسكن؟'),
+ pet:L6('Do you have any pets? 🐾','ペット飼ってる？🐾','¿Tienes mascotas? 🐾','Tu as des animaux ? 🐾','Hast du Haustiere? 🐾','هل عندك حيوانات أليفة؟ 🐾'),
+ weather:L6('How’s the weather there? ☀️','そっちの天気はどう？☀️','¿Qué tiempo hace allí? ☀️','Il fait quel temps chez toi ? ☀️','Wie ist das Wetter bei dir? ☀️','كيف الطقس عندك؟ ☀️'),
+ day:L6('How’s your day going?','今日はどんな一日？','¿Qué tal tu día?','Ta journée se passe bien ?','Wie läuft dein Tag?','كيف يمضي يومك؟')};
+const C10REACT=[L6('Oh, really? 😄','へえ、そうなんだ！😄','¿Ah, sí? 😄','Ah bon ? 😄','Echt? 😄','حقا؟ 😄'),L6('I see! 😊','なるほど！😊','¡Ya veo! 😊','Je vois ! 😊','Verstehe! 😊','فهمت! 😊'),
+ L6('Haha, nice! 😆','あはは、いいね！😆','¡Jaja, qué bien! 😆','Haha, sympa ! 😆','Haha, cool! 😆','ههه، جميل! 😆'),L6('Oh, cool! ✨','すごい！✨','¡Qué guay! ✨','Trop cool ! ✨','Wie toll! ✨','رائع! ✨')];
+const C10HMM=[L6('Hmm, good question 🤔 I’m not sure!','うーん、いい質問🤔 わからないな！','Mmm, buena pregunta 🤔 ¡No lo sé!','Hmm, bonne question 🤔 Je ne sais pas trop !','Hmm, gute Frage 🤔 Keine Ahnung!','همم، سؤال جيد 🤔 لا أعرف!'),
+ L6('Haha, I don’t know 😅','あはは、わからない😅','Jaja, ni idea 😅','Haha, aucune idée 😅','Haha, weiß ich nicht 😅','ههه، ليست عندي فكرة 😅')];
+const C10EMO={myname:'😊',meet:'😊',confused:'🙂',bye:'👋',thanks:'😊',sorry:'🙏',hello:'👋',laugh:'😂',yes:'😄',no:'🙂',fine:'😊',bad:'🥺'};
+const c10hasEmoji=s=>/\p{Extended_Pictographic}/u.test(s);
+function c10tf(t){t=t.replace(/guten morgen/g,'');return /weekend|週末|しゅうまつ|土日|fin de semana|week-end|wochenende|نهاية الاسبوع|الويكند/.test(t)?'weekend':/tomorrow|明日|あした|manana|demain|morgen|بكر|غدا/.test(t)?'tomorrow':/tonight|今夜|こんや|今晩|esta noche|ce soir|heute abend|الليلة/.test(t)?'tonight':'today'}
+function c10isQ(raw,text){const r=raw.trim();if(/[?？؟]/.test(r))return true;
+ if(/[぀-ヿ一-龯]/.test(r))return /(か|かな|の|かい|何|なに|どこ|いつ|だれ|誰|どう|は|って|何歳|なんさい)[\s。！!]*$/.test(r.replace(/\s/g,''));
+ return /^(are|do|did|is|have|has|what|whats|what's|where|how|hows|how's|when|why|who|can|could|will|would|r|any|wanna|que|como|donde|cuando|por que|quien|cual|tienes|estas|eres|est-ce|qu'est-ce|ou|quand|pourquoi|comment|quel|quelle|wie|was|wo|wann|warum|wer|hast|bist|kannst|هل|ماذا|كيف|أين|اين|متى|لماذا|شو|ايش|وين)( |$)/.test(text)}
+function c10scan(text,langs,list,raw){const f=[],rw=String(raw||'').trim();for(const it of list){for(const lg of langs){if((it.p[lg]||[]).some(p=>chHas(text,p,lg))||it.rx&&it.rx[lg]&&it.rx[lg].test(rw)){f.push([it,lg]);break}}}return f}
+/* one answer per topic group, so 'what are you doing this weekend?' gets one reply, not two */
+const C10GRP={busy:1,worktoday:1,plans:1,doing:1,wherenow:1,going:1,past:1,dayhow:1,how:1,tired:1,job:1,workhow:1,eaten:2,favfood:2,hungry:2,likex:2,hobby:2,married:3,kids:3,sib:3,family:3,pet:4,cat:4,morning:5,evening:5,night:5};
+function c10topic(P,ctx){const all=Object.keys(C10TOPIC);ctx.asked=ctx.asked||[];let rest=all.filter(k=>!ctx.asked.includes(k));if(!rest.length){ctx.asked=[];rest=all}
+ const k=rest[Math.floor(c10hash(P.id+ctx.asked.length)*rest.length)%rest.length];ctx.asked.push(k);return k}
+const c10msg=(rl,en,loc)=>({f:'them',t:loc,tr:rl==='en'?'':en});
+/* the friend's reply: one message, or two when the question asked two things */
+function chatReply10(raw,id){const text=chNorm(raw);if(!text)return null;
+ const P=c10P(id),S=c10state(P),ctx=CH_CTX[id]||(CH_CTX[id]={}),course=L(),script=chDetect(raw),q=c10isQ(raw,text);ctx.n=(ctx.n||0)+1;
+ let base=script?[script]:[...new Set([course,'en'])],pm=c10scan(text,base,C10I,raw),vm=c10scan(text,base,CH_INTENTS);
+ if(!pm.length&&!vm.length&&!script&&!CH_EN_WORDS.test(text)){const o=C10L.filter(x=>!['ja','ar','en',course].includes(x));pm=c10scan(text,o,C10I,raw);vm=c10scan(text,o,CH_INTENTS)}
+ const rl=script||(pm[0]&&pm[0][1]!=='en'&&pm[0][1])||(vm[0]&&vm[0][1]!=='en'&&vm[0][1])||course;
+ const vid=new Set(vm.map(x=>x[0].id)),andYou=CH_ANDYOU.test(text),seed=ctx.n+text.length;
+ /* you said how you are (元気です, I'm fine), not asked it (元気ですか) */
+ const stated=(vid.has('fine')||vid.has('bad'))&&(!q||andYou)&&!/(元気|げんき)(です)?(か|？|\?)/.test(raw);
+ const withTopic=(r,force)=>{if(!force&&c10hash(P.id+text+ctx.n)>.6){ctx.ask='';return[c10msg(rl,r.en,r[rl])]}
+  const k=c10topic(P,ctx),t=C10TOPIC[k];ctx.ask=k;return[c10msg(rl,r.en+' '+t.en,r[rl]+' '+t[rl])]};
+ /* 1. you told the friend how you are ("元気です", "I'm fine, and you?", or just "元気" after they asked) */
+ const status=stated&&(!pm.length||pm[0][0].id==='how')&&(!q||andYou);
+ const bareHow=pm.length===1&&pm[0][0].id==='how'&&!q&&ctx.ask==='how';
+ if(status||bareHow){const bad=vid.has('bad')&&!vid.has('fine'),br=CH_INTENTS.find(x=>x.id==='bad').r,first=bad?c10E(lg=>(br[lg]||br.en)[seed%br.en.length]||br[lg][0]):C10FOLLOW.how;
+  if(andYou){const h=C10GEN.how(P,S,{}).r;ctx.ask='';return[c10msg(rl,first.en+' '+h.en,first[rl]+' '+h[rl])]}
+  return withTopic(first,true)}
+ /* 2. names and introductions stay with the v5 logic */
+ if(!pm.length&&(ctx.ask==='name'||vid.has('myname')||chIntro(raw))){const r=chatReply(raw,id);if(r)return r}
+ /* 3. persona questions: answered from the friend's job, family and routine, in their local time */
+ if(pm.length){const used=[];
+  const grp=k=>C10GRP[k]||k;for(const[it]of pm){if(used.length>=2)break;if(used.some(u=>grp(u)===grp(it.id))||(it.q&&!q))continue;used.push(it.id)}
+  if(used.length){const G=['morning','evening','night'];used.sort((a,b)=>G.includes(b)-G.includes(a));
+   const X={tf:c10tf(text),text,raw,free:/ひま|暇|時間ある|じかんある|空いてる|あいてる|(^| )free( |$)|libre|dispo|tienes tiempo|du temps|le temps|zeit|frei|فاضي|فاضية|عندك وقت|متفرغ/.test(text)},outs=used.map(k=>C10GEN[k](P,S,X)),hi=vid.has('hello')&&!G.includes(used[0])&&LANGS[rl]&&LANGS[rl].hello;
+   const msgs=outs.filter((g,i)=>!i||g.r[rl]!==outs[0].r[rl]).map((g,i,outs)=>{const last=i===outs.length-1,qq=last&&g.q;let loc=g.r[rl],en=g.r.en;
+    if(qq){loc+=' '+g.q[rl];en+=' '+g.q.en}if(i===0&&hi){loc=hi+' '+loc;en='Hi! '+en}
+    if(i===0&&stated&&!used.includes('how')){const f=vid.has('bad')&&!vid.has('fine')?L6('Oh no, take care 🥺','えっ、大丈夫？🥺','¡Oh, no! Cuídate 🥺','Oh non, prends soin de toi 🥺','Oh nein, pass auf dich auf 🥺','أوه، اعتنِ بنفسك 🥺'):C10FOLLOW.how;loc=f[rl]+' '+loc;en=f.en+' '+en}
+    return c10msg(rl,en,loc)});
+   const lastG=outs[outs.length-1];ctx.ask=lastG.q?lastG.ask:'';if(lastG.ask){ctx.asked=ctx.asked||[];if(!ctx.asked.includes(lastG.ask))ctx.asked.push(lastG.ask)}
+   return msgs}}
+ /* 4. you answered the friend's question ("yes", "I'm a student", "sushi!") */
+ const v0=vm[0]&&vm[0][0].id;
+ if(ctx.ask&&C10FOLLOW[ctx.ask]&&(!q&&!v0||['yes','no','fine','laugh'].includes(v0)))return withTopic(C10FOLLOW[ctx.ask]);
+ /* 5. everyday phrases (hello, thanks, sorry, bye…) from v5, with an emoji */
+ if(v0){const r=chatReply(raw,id);if(r){if(!c10hasEmoji(r.t))r.t+=' '+(C10EMO[v0]||'😊');return r}}
+ /* 6. anything else: a natural reaction and a new topic, never a quiz */
+ const pool=q?C10HMM:C10REACT;return withTopic(pool[seed%pool.length],true)}
 /* ===== v5 Community: "Ask your doubt" bar and pop-up composer with photo, camera and voice note ===== */
 Object.assign(IC,{
  photo:()=>svg('0 0 40 40',`<rect x="5" y="8" width="30" height="24" rx="6" fill="#34C77B"/><circle cx="14" cy="16" r="3.2" fill="#fff"/><path d="M8 29l8-8 5 5 5-6 7 9Z" fill="#fff" opacity=".92"/>`),
@@ -2633,12 +3234,12 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const today=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const addDays=(k,n)=>{const d=new Date(k+'T12:00');d.setDate(d.getDate()+n);return today(d)};
 const APP=$('#app');
-const KEY='polyneco-v9';
+const KEY='polyneco-v10';
 const DEFAULT=()=>({onboarded:false,toured:false,guest:false,account:null,name:'',coat:'noir',lang:'ja',langs:['ja'],level:'A1',goal:10,purpose:'',
  fish:0,coins:150,boosts:{hint:2,sunbeam:0,blanket:1},sunUntil:0,prog:{},recent:{},tasks:0,grade:0,trail:[],dayKey:'',dayFish:0,dayDone:{},claimed:{},trailClaimed:{},
  weekKey:'',weekFish:0,st:{},stamps:{},videos:{},books:{},seen:{},chats:{},liked:{},myPosts:[],corrections:{},comments:{},feedTop:0,bookings:[],coats:['noir','calblack','spotted','calico','charcoal','orange','white'],sound:true,notif:true,notifRead:false});
 let S;
-try{S=Object.assign(DEFAULT(),JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('polyneco-v8')||localStorage.getItem('polyneco-v7')||localStorage.getItem('polyneco-v6')||localStorage.getItem('polyneco-v5')||localStorage.getItem('polyneco-v4')||localStorage.getItem('polyneco-v3')||localStorage.getItem('polyneco-v2')||'{}'))}catch(e){S=DEFAULT()}
+try{S=Object.assign(DEFAULT(),JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('polyneco-v9')||localStorage.getItem('polyneco-v8')||localStorage.getItem('polyneco-v7')||localStorage.getItem('polyneco-v6')||localStorage.getItem('polyneco-v5')||localStorage.getItem('polyneco-v4')||localStorage.getItem('polyneco-v3')||localStorage.getItem('polyneco-v2')||'{}'))}catch(e){S=DEFAULT()}
 if(!S.v3){S.v3=1;if(!S.coats.includes('charcoal'))S.coats.unshift('charcoal');if(S.coat==='orange')S.coat='charcoal'}
 /* v5: Neko is the person's own ginger cat by default */
 /* a language set-up left half-way is not a course yet */
@@ -3560,17 +4161,19 @@ function chatView(id){const p=person(id),msgs=chatSeed(id);
  const box=$('#ms',d);
  const draw=()=>{box.innerHTML=msgs.map(m=>m.stk?`<div class="msg ${m.f} stk">${catSVG(m.stk,m.f==='me'?S.coat:(p.coat||'grey'))}</div>`:`<div class="msg ${m.f} ${/[぀-ヿ一-龯]/.test(m.t)?'ja':''}">${esc(m.t)}${m.tr?`<span class="tr">${esc(m.tr)}</span>`:''}</div>`).join('');box.scrollTop=box.scrollHeight};
  const send=(m)=>{msgs.push(m);save();draw();stamp('chat');S.dayDone.chat=1;setTimeout(()=>{const typing=document.createElement('div');typing.className='msg them';typing.textContent='…';box.appendChild(typing);box.scrollTop=box.scrollHeight;
-  setTimeout(()=>{typing.remove();msgs.push(botReply(m,id));save();draw();Sound.pop()},900)},400)};
+  const rs=[].concat(botReply(m,id)).filter(Boolean),wait=Math.min(1800,700+((rs[0]&&rs[0].t)||'').length*18);
+  setTimeout(()=>{typing.remove();if(!rs.length)return;msgs.push(rs[0]);save();draw();Sound.pop();
+   rs.slice(1).forEach((r,k)=>setTimeout(()=>{msgs.push(r);save();draw();Sound.pop()},900*(k+1)))},wait)},400)};
  $('#sd',d).onclick=()=>{const t=$('#in',d).value.trim();if(!t)return;$('#in',d).value='';send({f:'me',t})};
  $('#in',d).onkeydown=e=>{if(e.key==='Enter')$('#sd',d).click()};
  $('#st',d).onclick=()=>{const sb=$('#sb',d);sb.style.display=sb.style.display==='none'?'flex':'none'};
  $$('[data-stk]',d).forEach(b=>b.onclick=()=>send({f:'me',stk:b.dataset.stk}));
  $('#bk',d).onclick=()=>{CSEG=person(id).find?'find':'friends';go('community')};draw();
 }
-function botReply(m,id){const lg=L(),w=W(rnd(VOCAB)[0],lg);
+function botReply(m,id){
  if(m.stk)return{f:'them',stk:rnd(['happy','love','delighted'])};
- const r=chatReply(m.t,id);if(r)return r;
- return{f:'them',t:rnd([`Nice! Try saying “${w.word}” out loud.`,`Quiz time! What does “${w.word}” mean?`,`Did you know? ${rnd(TIPS[lg])}`]),tr:`${w.word} = ${w.en}`}}
+ /* v10: friends answer like real people, from their hidden persona and their local time */
+ return chatReply10(m.t,id)}
 
 /* ===== Profile (Figma: Profile) with expandable learning statistics ===== */
 let STATSEL=-1;
@@ -3772,6 +4375,6 @@ function shopSheet(coatsOnly=false){
 }
 
 /* ===== Boot ===== */
-window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,resultScreen,loading}};
+window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,chatReply10,c10state,c10P,CH_CTX,resultScreen,loading}};
 if(!S.onboarded)splash();else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
