@@ -777,7 +777,7 @@ h1,h2,h3,h4,p{margin:0}
 @media (prefers-reduced-motion:reduce){.nk-fx.wob,.neko *,.nks.br,.nk-fx.walking,.nk-fx.squish,.nk-fx.fright{animation:none!important}.nk-move{transition:none}}
 
 /* ===================== v2 ===================== */
-:root{--pw:min(290px,21vw,31vh);--ph:calc(var(--pw) * 2.1)}
+:root{--pw:min(290px,21vw,28vh);--ph:calc(var(--pw) * 2.1)}
 .n5.soft .n5-bodyg{transform:none!important}
 .n5 .sbf>.n5-dec{transform:translate(calc(var(--lx,0) * 4.5px),calc(var(--ly,0) * 3px));transition:transform .8s cubic-bezier(.45,0,.25,1)}
 
@@ -820,7 +820,7 @@ h1,h2,h3,h4,p{margin:0}
 .show .mega{height:clamp(70px,9.4vh,88px);font-size:clamp(23px,3.2vh,30px);padding:0 40px 0 38px}
 .show .mega .arr{width:clamp(44px,6vh,54px);height:clamp(44px,6vh,54px)}
 
-.stage{position:absolute;left:46%;right:0;top:0;bottom:0;perspective:1700px;z-index:4}
+.show .stage{position:absolute;left:46%;right:0;top:0;bottom:0;perspective:1700px;z-index:4}
 .rig{position:absolute;inset:0;transform-style:preserve-3d}
 .phone{position:absolute;width:var(--pw);height:var(--ph);border-radius:calc(var(--pw) * .17);background:#241A14;padding:calc(var(--pw) * .042);box-shadow:inset 0 0 0 2px #45352B,inset 0 0 0 5px #1A120D,0 50px 80px -24px rgba(90,45,10,.5),0 18px 30px -12px rgba(90,45,10,.35)}
 .phone::before,.phone::after{content:"";position:absolute;width:3px;border-radius:2px;background:#3A2C23}
@@ -831,7 +831,7 @@ h1,h2,h3,h4,p{margin:0}
 .phone:hover .isl{width:40%}
 .ifw{width:390px;height:844px;transform-origin:0 0}
 .ifw iframe{width:390px;height:844px;border:0;display:block;background:var(--cream)}
-.p-c{left:50%;margin-left:calc(var(--pw) / -2);top:calc(50% - var(--ph) / 2 + 58px);z-index:3}
+.p-c{left:50%;margin-left:calc(var(--pw) / -2);top:calc(50% - var(--ph) / 2 + 72px);z-index:3}
 .p-l{left:calc(50% - var(--pw) * 1.3);top:calc(50% - var(--ph) / 2 + 96px);rotate:-9deg;scale:.84;z-index:1}
 .p-r{left:calc(50% + var(--pw) * .3);top:calc(50% - var(--ph) / 2 + 96px);rotate:9deg;scale:.84;z-index:1}
 .show:not(.go) .phone{opacity:0}
@@ -843,12 +843,12 @@ h1,h2,h3,h4,p{margin:0}
 @keyframes phinr{from{opacity:0;transform:translate(-120px,120px) rotate(-19deg) scale(.83)}}
 .tryme{position:absolute;left:50%;bottom:-48px;transform:translateX(-50%);white-space:nowrap;font-weight:1000;font-size:14px;color:var(--o600);background:#fff;border-radius:99px;padding:8px 14px;box-shadow:var(--sh1);display:flex;gap:6px;align-items:center}
 .tryme::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);animation:live 1.8s ease-out infinite}
-.hcat{position:absolute;z-index:2;width:calc(var(--pw) * 1.3);height:calc(var(--pw) * 1.3 * 204 / 216);left:50%;margin-left:calc(var(--pw) * -.65);top:calc(50% - var(--ph) / 2 + 58px + var(--pw) * .05 - var(--pw) * 1.3 * 152 / 216)}
+.hcat{position:absolute;z-index:2;width:calc(var(--pw) * 1.3);height:calc(var(--pw) * 1.3 * 204 / 216);left:50%;margin-left:calc(var(--pw) * -.65);top:calc(50% - var(--ph) / 2 + 72px + var(--pw) * .05 - var(--pw) * 1.3 * 152 / 216)}
 .hcat .neko.n5{filter:none}
 .show:not(.go) .hcat{opacity:0}
 .show.go .hcat{animation:catup 1.1s var(--spring) 1.05s backwards}
 @keyframes catup{from{transform:translateY(55%)}}
-.ppaws{position:absolute;z-index:4;pointer-events:none;overflow:visible;width:calc(var(--pw) * 1.3);height:calc(var(--pw) * 1.3 * 204 / 216);left:50%;margin-left:calc(var(--pw) * -.65);top:calc(50% - var(--ph) / 2 + 58px + var(--pw) * .05 - var(--pw) * 1.3 * 152 / 216)}
+.ppaws{position:absolute;z-index:4;pointer-events:none;overflow:visible;width:calc(var(--pw) * 1.3);height:calc(var(--pw) * 1.3 * 204 / 216);left:50%;margin-left:calc(var(--pw) * -.65);top:calc(50% - var(--ph) / 2 + 72px + var(--pw) * .05 - var(--pw) * 1.3 * 152 / 216)}
 .ppaws .pg{transform:translate(var(--px,0),var(--py,0))}
 .ppaws .n5-pawb{stroke:none!important}
 .show:not(.go) .ppaws{opacity:0}
@@ -881,15 +881,15 @@ h1,h2,h3,h4,p{margin:0}
 
 /* ---- the app screens ---- */
 .srow{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px);margin-top:70px;align-items:start}
-.sp{margin:0;position:relative}
-.sp:nth-child(even){margin-top:60px}
-.sp::before{content:"";position:absolute;left:8%;right:8%;top:10%;aspect-ratio:1;border-radius:50%;background:var(--c);opacity:.16;transform:scale(1.15);transition:transform .7s var(--spring),opacity .4s}
-.sp:hover::before{transform:scale(1.35);opacity:.28}
+figure.sp{margin:0;position:relative}
+figure.sp:nth-child(even){margin-top:60px}
+figure.sp::before{content:"";position:absolute;left:8%;right:8%;top:10%;aspect-ratio:1;border-radius:50%;background:var(--c);opacity:.16;transform:scale(1.15);transition:transform .7s var(--spring),opacity .4s}
+figure.sp:hover::before{transform:scale(1.35);opacity:.28}
 .phone.sm{position:relative;width:100%;height:auto;aspect-ratio:1/2.1;--pw:260px;border-radius:44px;padding:11px}
 .phone.sm .scr{border-radius:34px}
 .phone.sm .isl{top:20px;height:20px}
-.sp figcaption{margin-top:26px;font-weight:800;color:var(--ink2);font-size:16px;line-height:1.4}
-.sp figcaption b{display:block;font-size:26px;font-weight:1000;color:var(--ink);letter-spacing:-.5px}
+figure.sp figcaption{margin-top:26px;font-weight:800;color:var(--ink2);font-size:16px;line-height:1.4}
+figure.sp figcaption b{display:block;font-size:26px;font-weight:1000;color:var(--ink);letter-spacing:-.5px}
 
 /* ---- richer motion everywhere ---- */
 .rv{opacity:0;transform:translateY(46px) scale(.975);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform 1.15s cubic-bezier(.16,1,.3,1);will-change:transform,opacity}
@@ -923,7 +923,7 @@ h1,h2,h3,h4,p{margin:0}
 .side .ni.on .ico{animation:jelly .7s var(--spring)}
 .pill .ico{transition:transform .5s var(--spring)}.pill:hover .ico{transform:rotate(-14deg) scale(1.2)}
 .mt,.dc .in,.flash .in{transition-timing-function:cubic-bezier(.3,1.5,.5,1)}
-@media (max-width:1100px){.srow{grid-template-columns:repeat(2,1fr)}.stage{left:40%}}
+@media (max-width:1100px){.srow{grid-template-columns:repeat(2,1fr)}.show .stage{left:40%}}
 @media (prefers-reduced-motion:reduce){.show .ch,.show .ent,.show .phone,.show .hcat,.show .ppaws,.show .chipf{opacity:1!important;animation:none!important}.show h1 .hl2::before{transform:rotate(-2.5deg)}}
 /* v3: screen recording in the center phone */
 .scr.rec .rf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transform:translate3d(0,3%,0) scale(1.015);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.16,1,.3,1);z-index:0;backface-visibility:hidden}
@@ -949,6 +949,38 @@ h1,h2,h3,h4,p{margin:0}
 .mega .arr{transition:transform .55s cubic-bezier(.34,1.3,.64,1)!important}
 .wall .stk,.marq .it,.step,.coat,.opt,.pill,.wchip,.side .ni{transition-timing-function:cubic-bezier(.34,1.3,.64,1)}
 @media (prefers-reduced-motion:reduce){.rv{transform:none;transition:opacity .4s}}
+
+/* v6: cat sounds instead of floating chips */
+.chipf.snd{padding:10px 18px;font-size:clamp(17px,2.2vh,21px);letter-spacing:-.2px;cursor:pointer}
+.chipf.s-a{left:2%;top:20%;background:var(--ink);color:#fff;rotate:-6deg}
+.chipf.s-b{right:4%;top:58%;rotate:5deg}
+.wall .stk.snd{font-size:26px;padding:14px 22px}
+/* big watching eyes (v7): JS springs --lx/--ly, so the follow is fluid; CSS only eases the size */
+.nk .n5 .eg{transition:transform .45s cubic-bezier(.34,1.5,.64,1)}
+.nk.stare .n5 .eg:not(:has(.ea)){transform:scale(var(--st,1.6))}
+.nk.stare .n5 .el{transform:translate(calc(var(--lx,0) * 4.6px),calc(var(--ly,0) * 3.8px));transition:none}
+.nk.stare .n5 .n5-face,.nk.stare .n5 .n5-tilt>.n5-dec{transform:translate(calc(var(--lx,0) * 8.5px),calc(var(--ly,0) * 5.5px));transition:none}
+.nk.stare .n5 .n5-bodyg{transform:skewX(calc(var(--lx,0) * -4deg));transition:none}
+.n5 .glint{fill:#fff;opacity:0;transition:opacity .3s;pointer-events:none}
+.nk.stare .n5 .glint{opacity:.95;transform:translate(calc(var(--lx,0) * -.9px),calc(var(--ly,0) * -.7px))}
+.nk.stare .n5.brup .eg:not(:has(.ea)){transform:scale(calc(var(--st,1.6) * 1.12))}
+@media (prefers-reduced-motion:reduce){.nk.stare .n5 .eg{transform:none!important}.nk.stare .n5 .n5-face{transform:none}}
+
+/* v7 design pass: spacing and overlap fixes */
+.lc.league .tro{bottom:142px}
+.lc.league:hover .tro{transform:translateY(-14px) rotate(-10deg) scale(1.15)}
+.bx.cards p{max-width:250px}
+.fcard{width:210px;height:150px;right:44px;bottom:40px}
+.dres{max-height:58px;overflow:hidden;padding-bottom:8px}
+.wall .note .fl{gap:5px}.wall .note .flag{margin-right:0;flex:none;overflow:hidden;display:block}.wall .note .flag>*{width:100%;height:100%;display:block;object-fit:cover}
+.bx.story{display:flex;flex-direction:column}
+.bx.story .storybox{margin-top:auto}
+.ward .coats{gap:12px}
+#hero .hero-copy{top:clamp(84px,11vh,130px)}
+#hero h1{font-size:clamp(54px,min(7vw,10.2vh),140px)}
+#hero .sub{margin-top:16px}
+#hero .ctas{margin-top:clamp(18px,2.6vh,30px)}
+.dres>span{display:inline-flex;align-items:center;gap:6px}
 
 </style></head><body class="mode-site"><div class="site" id="site"></div><div class="app" id="app"></div>
 <script>{
@@ -1887,7 +1919,7 @@ function showHero(){const top=$('#top');if(!top)return;
   if(busy||Math.abs(mx-cx)>.001||Math.abs(my-cy)>.001)raf=requestAnimationFrame(loop);else last=0};
  const kick=()=>{if(!raf&&!NK_RM())raf=requestAnimationFrame(loop)};
  top.addEventListener('pointermove',e=>{hov(e);const r=top.getBoundingClientRect();mx=(e.clientX-r.left)/r.width*2-1;my=(e.clientY-r.top)/r.height*2-1;kick();
-  const c=$('#hcat').getBoundingClientRect(),dx=e.clientX-(c.left+c.width/2),dy=e.clientY-(c.top+c.height*.42);pc.look(dx/(innerWidth*.28),dy/(innerHeight*.35),true);clearTimeout(pc._lt);pc._lt=setTimeout(()=>pc.alive()&&pc.look(0,0,true),2200)});
+  const c=$('#hcat').getBoundingClientRect(),dx=e.clientX-(c.left+c.width/2),dy=e.clientY-(c.top+c.height*.42);});
  top.addEventListener('pointerleave',()=>{mx=0;my=0;ph.forEach(o=>o.t=0);kick()});
  heroRig={scroll:y=>{sy=Math.min(y,900);kick()}};
  requestAnimationFrame(()=>top.classList.add('go'));
@@ -1924,6 +1956,44 @@ addEventListener('scroll',()=>{if(!mqr&&document.body.classList.contains('mode-s
 /* run the motion helpers whenever a view renders */
 const motionObs=new MutationObserver(()=>{clearTimeout(motionObs.t);motionObs.t=setTimeout(()=>{magnets();tilts()},60)});
 
+/* every cat on screen watches the cursor.
+   Eyes and face follow on a soft spring (a little overshoot), the eyes grow rounder the closer the cursor gets,
+   a fast flick makes Neko's brows jump and eyes pop, and Neko does a slow blink when the cursor rests. */
+const CATS=new Set();
+(function(){let raf=0,px=-1,py=-1,lastMove=0,speed=0,lx=0,ly=0,lt=0,seen=false,rested=true;
+ const glints=c=>{c.svg.querySelectorAll('.eg').forEach(g=>{if(g.querySelector('.glint')||g.querySelector('.ea'))return;const p=g.querySelector('.eb path');if(!p)return;
+  let b;try{b=p.getBBox()}catch(e){return}if(!b.width)return;const r=Math.max(.7,Math.min(b.width,b.height)*.2);
+  const n=document.createElementNS('http://www.w3.org/2000/svg','circle');n.setAttribute('class','glint');n.setAttribute('cx',(b.x+b.width*.66).toFixed(2));n.setAttribute('cy',(b.y+b.height*.3).toFixed(2));n.setAttribute('r',r.toFixed(2));p.parentNode.appendChild(n)})};
+ const relax=c=>{c.el.classList.remove('stare');c.el.style.removeProperty('--st');c._sp=null;c.look(0,0,true)};
+ const run=t=>{raf=0;const dt=Math.min(.04,lt?(t-lt)/1000:1/60);lt=t;let busy=false;const now=performance.now(),idle=now-lastMove;
+  CATS.forEach(c=>{if(!c.el||!c.el.isConnected){CATS.delete(c);return}
+   const asleep=/sleep/.test(c.state||'');const r=c.el.getBoundingClientRect();
+   if(!seen||asleep||!r.width||r.bottom<0||r.top>innerHeight||idle>3200){if(c._sp){relax(c)}return}
+   const hx=r.left+r.width/2,hy=r.top+r.height*.42,dx=px-hx,dy=py-hy,dist=Math.hypot(dx,dy);
+   const tx=Math.max(-1.25,Math.min(1.25,dx/Math.max(220,innerWidth*.26))),ty=Math.max(-1.1,Math.min(1.1,dy/Math.max(180,innerHeight*.3)));
+   const s=c._sp||(c._sp={x:0,y:0,vx:0,vy:0,pop:0,blink:0});
+   /* spring: stiff enough to feel alive, loose enough to overshoot a touch */
+   const K=150,D=15;s.vx+=((tx-s.x)*K-s.vx*D)*dt;s.vy+=((ty-s.y)*K-s.vy*D)*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;
+   /* closer cursor = bigger, rounder eyes */
+   const near=Math.max(0,1-dist/Math.max(320,r.width*2.2));
+   if(speed>2.4&&near>.15&&!s.pop){s.pop=1;c.brows&&c.brows(700)}
+   s.pop=Math.max(0,s.pop-dt*2.2);
+   const st=1.5+near*.55+s.pop*.35;
+   c.el.classList.add('stare');c.el.style.setProperty('--st',st.toFixed(3));
+   c.el.style.setProperty('--lx',Math.max(-1.25,Math.min(1.25,s.x)).toFixed(3));c.el.style.setProperty('--ly',Math.max(-1.1,Math.min(1.1,s.y)).toFixed(3));
+   c._lookT=c._lookT||0;if(now-c._lookT>120){c._lookT=now;c.look(s.x,s.y,true)}
+   glints(c);
+   if(idle>900&&!rested&&!s.blink){s.blink=1;c.svg.classList.add('blk');setTimeout(()=>{c.svg&&c.svg.classList.remove('blk')},170)}
+   if(Math.abs(tx-s.x)>.002||Math.abs(ty-s.y)>.002||Math.abs(s.vx)>.01||Math.abs(s.vy)>.01||s.pop>0)busy=true});
+  if(idle>900)rested=true;speed*=.85;
+  if(busy||idle<3400)raf=requestAnimationFrame(run);else lt=0};
+ const kick=()=>{if(!raf&&!NK_RM())raf=requestAnimationFrame(run)};
+ addEventListener('pointermove',e=>{const now=performance.now(),dtm=Math.max(8,now-lastMove);if(px>=0)speed=Math.max(speed,Math.hypot(e.clientX-px,e.clientY-py)/dtm);
+  px=e.clientX;py=e.clientY;lastMove=now;seen=true;rested=false;CATS.forEach(c=>{if(c._sp)c._sp.blink=0});kick()},{passive:true});
+ addEventListener('scroll',()=>{if(seen){lastMove=performance.now();kick()}},{passive:true});
+ document.addEventListener('pointerleave',()=>{seen=false;CATS.forEach(c=>c.el&&c._sp&&relax(c))});
+})();
+
 /* ======================================================================
    Polyneco website v1 — site + desktop learning hub
    Neko engine, icons and course content come straight from app v9.
@@ -1940,7 +2010,7 @@ const lgCls=lg=>lg==='ja'?'ja':lg==='ar'?'ar':'';
 const ARROW=`<svg viewBox="0 0 40 40"><path d="M9 20h21M21 11l9 9-9 9" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 /* ---------- state ---------- */
-const KEY='polyneco-web-v4';
+const KEY='polyneco-web-v7';
 const DEF=()=>({name:'',coat:'calblack',lang:'ja',fish:0,coins:150,prog:{},trail:[],stamps:{},lessons:0,right:0,total:0,weekKey:'',weekFish:0,day:{k:'',fish:0,lessons:0,combo:0},coats:['calblack','noir','spotted','calico','orange','charcoal','white'],sound:true,mood:'happy'});
 let S;try{S=Object.assign(DEF(),JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=DEF()}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -1982,7 +2052,7 @@ function confetti(n=90){const c=document.createElement('div');c.className='confe
  for(let i=0;i<n;i++){const p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.background=rnd(cols);p.style.animationDuration=(1.8+Math.random()*1.8)+'s';p.style.animationDelay=Math.random()*.5+'s';p.style.borderRadius=Math.random()<.4?'50%':'3px';c.appendChild(p)}
  document.body.appendChild(c);setTimeout(()=>c.remove(),4200)}
 function plusFx(el,n){const r=el.getBoundingClientRect(),p=document.createElement('div');p.className='plus';p.innerHTML=`+${n} ${ic('fish')}`;p.style.left=(r.left+r.width/2-30)+'px';p.style.top=(r.top+10)+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),1000)}
-function catIn(host,o={}){const c=new LiveCat(host,Object.assign({wander:false,coat:S.coat},o));return softify(c)}
+function catIn(host,o={}){const c=new LiveCat(host,Object.assign({wander:false,coat:S.coat},o));CATS.add(c);return softify(c)}
 function mute(c){clearTimeout(c.timer);c.tick=()=>{};NK_LIVE.delete(c);return c}
 const rv=()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});$$('.rv:not(.in)').forEach(el=>io.observe(el))};
 
@@ -2015,17 +2085,11 @@ function siteHTML(){
    <a class="btn mega mag ent" style="--d:.9s" href="#/learn" id="playweb"><span class="ears"><i></i><i></i></span>Play in your browser<span class="arr">${ARROW}</span></a>
   </div>
   <div class="stage" id="stage"><div class="rig" id="rig">
-   <div class="phone p-l" data-z="-60"><div class="scr"><img src="${SHOTS.profile}" alt="A Polyneco lesson on a phone"></div></div>
-   <div class="phone p-r" data-z="-60"><div class="scr"><img src="${SHOTS.library}" alt="The Polyneco library on a phone"></div></div>
    <div class="hcat" id="hcat"></div>
-   <div class="phone p-c" data-z="40"><div class="scr rec" id="rec">${REC.map((f,i)=>`<img class="rf ${i?'':'on'}" src="${SHOTS[f[0]]}" alt="">`).join('')}<span class="tap" id="tap"></span></div><span class="isl"></span><a class="tryme" href="#/learn">Real app screens · play it here</a></div>
+   <div class="phone p-c" data-z="40"><div class="scr rec" id="rec">${REC.map((f,i)=>`<img class="rf ${i?'':'on'}" src="${SHOTS[f[0]]}" alt="">`).join('')}<span class="tap" id="tap"></span></div><span class="isl"></span></div>
    <svg class="ppaws n5" id="ppaws" viewBox="-8 -10 216 204" preserveAspectRatio="xMidYMax meet" style="${nkVars(S.coat)}"><g class="pg l">${nkPawEl(73,143,1.25)}</g><g class="pg r">${nkPawEl(127,143,1.25)}</g></svg>
-   <div class="chipf f1" data-z="120"><span class="ico">${IC.fish('#3BA8F5')}</span>+10 fish</div>
-   <div class="chipf f2" data-z="160"><span class="ico">${IC.flame()}</span>5 in a row!</div>
-   <div class="chipf f3 ja" data-z="90" data-say="こんにちは" data-lg="ja">${flag('ja','r')}こんにちは!</div>
-   <div class="chipf f4" data-z="140"><span class="ico">${IC.trophy('#FFC93C')}</span>Gold League ↑</div>
-   <div class="chipf f5" data-z="70"><span class="ico">${IC.paw('#F07A1F')}</span>7-day Paw Trail</div>
-   <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
+   <div class="chipf snd s-a" data-z="120" data-say="にゃー" data-lg="ja">meow!</div>
+   <div class="chipf snd s-b" data-z="90" data-say="にゃー" data-lg="ja">prrr…</div>
   </div></div>
   <button class="scrollcue" data-go="hero" aria-label="Scroll down"><span></span></button>
  </header>
@@ -2043,9 +2107,8 @@ function siteHTML(){
   <svg class="pawsvg n5" id="paws" viewBox="-8 -10 216 204" preserveAspectRatio="xMidYMax meet" style="${nkVars(S.coat)}"><defs><clipPath id="pclip"><rect x="-40" y="-60" width="300" height="200"/></clipPath></defs>
    <g clip-path="url(#pclip)"><g class="pg l">${nkPawEl(70,119,1.45)}</g><g class="pg r">${nkPawEl(130,119,1.45)}</g></g></svg>
   <div class="wall" id="wall">
-   ${STICKERS.map(([t,c,l,r],i)=>`<span class="stk ${lgCls(l)}" data-say="${esc(t)}" data-lg="${l}" style="background:${c};--r:${r}deg;left:${[30,44,57,72,86,63][i]}%;top:${[18,46,20,52,22,58][i]}%"><small>${LANGS[l].name}</small>${esc(t)}</span>`).join('')}
-   <span class="stk circle" data-say="にゃー" data-lg="ja" style="background:var(--ink);--r:-10deg;left:5%;top:10%">psst!<br>meow!</span>
-   ${[[18,40],[23,60],[80,80],[94,62]].map(([x,y],i)=>`<span class="pp" style="left:${x}%;top:${y}%;transform:rotate(${i*14-20}deg)">${IC.paw('#9A4212')}</span>`).join('')}
+   <span class="stk snd" data-say="にゃー" data-lg="ja" style="background:var(--ink);--r:-8deg;left:8%;top:16%">meow!</span>
+   <span class="stk snd" data-say="にゃー" data-lg="ja" style="background:#fff;color:var(--ink);--r:6deg;left:80%;top:40%">prrr…</span>
    <span class="note"><span class="fl">${Object.keys(LANGS).map(k=>`<span class="flag" title="${LANGS[k].name}" data-hello="${k}">${FLAGS[k]}</span>`).join('')}</span>6 languages · free to start · no sign-up needed</span>
   </div>
  </section>
@@ -2172,7 +2235,7 @@ function renderSite(){
  if(!siteBound){siteBound=true;
   addEventListener('scroll',onScroll,{passive:true});
   addEventListener('pointermove',e=>{if(!document.body.classList.contains('mode-site')||!HERO||!HERO.alive())return;const r=$('#herocat').getBoundingClientRect();if(r.bottom<0)return;
-   const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.42);HERO.look(dx/(innerWidth*.3),dy/(innerHeight*.35),true);clearTimeout(HERO._lt);HERO._lt=setTimeout(()=>HERO&&HERO.look(0,0,true),2600)},{passive:true});
+   const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.42);},{passive:true});
   addEventListener('keydown',e=>{if(!document.body.classList.contains('mode-site'))return;const n=+e.key;if(n>=1&&n<=4){const r=$('#qcard').getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){const b=$$('#qcard .opt')[n-1];b&&b.click()}}});
  }
  onScroll();
