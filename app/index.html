@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#F07A1F"><meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>Polyneco app v10</title>
+<title>Polyneco app v11</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+JP:wght@500;700;900&family=Noto+Sans+Arabic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -1025,6 +1025,52 @@ button.notif:active{transform:scale(.98);background:#FFF8F1}
 /* v9: free course cards show just the object, a bit bigger */
 .fcard .fart{height:78px}
 .fcard .fart .fprop{left:0;right:auto;width:74px;height:74px}
+/* ===== v11 trial: livelier Neko (animation principles: anticipation, squash and stretch, follow-through, slow in and slow out) ===== */
+/* breathing: a slow inhale, a short pause, a longer exhale */
+.n5 .n5-all{animation:n11br 4.6s cubic-bezier(.45,0,.4,1) infinite}
+@keyframes n11br{0%,100%{transform:scale(1,1)}38%{transform:scale(1.011,1.012)}48%{transform:scale(1.012,1.013)}}
+/* tail: an uneven, more natural swing instead of a metronome */
+.n5 .n5-tail{animation:n11tail 5.6s ease-in-out infinite}
+@keyframes n11tail{0%,100%{transform:translate(0,0) rotate(0)}18%{transform:translate(-1.2px,-.6px) rotate(-6deg)}30%{transform:translate(-.5px,-.2px) rotate(-2.5deg)}
+ 47%{transform:translate(-1.8px,-1px) rotate(-9deg)}63%{transform:translate(.4px,.2px) rotate(2deg)}80%{transform:translate(-.8px,-.4px) rotate(-4deg)}}
+/* eyes move first, then the head follows and settles with a tiny overshoot */
+.n5 .el{transition:transform .34s cubic-bezier(.3,1.25,.5,1)}
+.n5 .n5-face,.n5 .n5-tilt>.n5-dec{transition:transform .78s cubic-bezier(.34,1.22,.5,1)}
+.n5 .n5-bodyg{transition:transform .9s cubic-bezier(.34,1.18,.5,1)}
+/* tap: crouch, jump (stretched), land (squashed), settle; the shadow shrinks while Neko is in the air */
+.n5.hop .n5-all{animation:n11hop .8s cubic-bezier(.33,0,.3,1)}
+@keyframes n11hop{0%{transform:translateY(0) scale(1,1)}17%{transform:translateY(0) scale(1.09,.88)}
+ 40%{transform:translateY(-17px) scale(.93,1.09)}55%{transform:translateY(-20px) scale(1,1)}
+ 75%{transform:translateY(0) scale(1.1,.9)}88%{transform:translateY(0) scale(.98,1.025)}100%{transform:translateY(0) scale(1,1)}}
+.n5 .n5-sh{transform-box:view-box;transform-origin:100px 187.5px}
+.n5.hop .n5-sh{animation:n11shd .8s cubic-bezier(.33,0,.3,1)}
+@keyframes n11shd{0%,100%{transform:scale(1);opacity:1}17%{transform:scale(1.06);opacity:1}48%{transform:scale(.7);opacity:.55}75%{transform:scale(1.08);opacity:1}}
+/* the tail lags behind the body and catches up (follow-through) */
+.n5.tflick .n5-tail{animation:n11tflick .95s cubic-bezier(.3,.7,.4,1)}
+@keyframes n11tflick{0%{transform:translate(0,0) rotate(0)}22%{transform:translate(1px,2px) rotate(8deg)}45%{transform:translate(-1.5px,-2.5px) rotate(-14deg)}
+ 66%{transform:translate(.8px,1px) rotate(6deg)}84%{transform:translate(-.4px,-.4px) rotate(-3deg)}100%{transform:translate(0,0) rotate(0)}}
+/* curious lean to one side, with a small overshoot before it settles */
+.n5.tiltl .n5-tilt{animation:n11tiltl 2.3s cubic-bezier(.4,0,.3,1)}
+.n5.tiltr .n5-tilt{animation:n11tiltr 2.3s cubic-bezier(.4,0,.3,1)}
+@keyframes n11tiltl{0%,100%{transform:rotate(0)}18%{transform:rotate(-5.5deg)}26%{transform:rotate(-4.2deg)}70%{transform:rotate(-4.6deg)}}
+@keyframes n11tiltr{0%,100%{transform:rotate(0)}18%{transform:rotate(5.5deg)}26%{transform:rotate(4.2deg)}70%{transform:rotate(4.6deg)}}
+/* shifting weight from one paw to the other */
+.n5.shift .n5-tilt{animation:n11shift 2.6s ease-in-out}
+@keyframes n11shift{0%,100%{transform:translateX(0) rotate(0)}30%,55%{transform:translateX(-2.4px) rotate(-1.6deg)}75%{transform:translateX(1px) rotate(.6deg)}}
+/* a big stretch up, then a relaxed settle */
+.n5.strch .n5-all{animation:n11strch 2.1s cubic-bezier(.45,0,.3,1)}
+@keyframes n11strch{0%,100%{transform:scale(1,1)}12%{transform:scale(1.04,.95)}40%,58%{transform:scale(.97,1.075)}78%{transform:scale(1.035,.965)}90%{transform:scale(.995,1.008)}}
+/* welcome: Neko drops in and lands softly */
+.nk-fx.enter{animation:n11enter .95s cubic-bezier(.3,.8,.35,1) both}
+@keyframes n11enter{0%{transform:translateY(-38px) scale(.92,1.1);opacity:0}38%{transform:translateY(0) scale(.95,1.06);opacity:1}
+ 55%{transform:translateY(0) scale(1.1,.88)}74%{transform:translateY(-4px) scale(.98,1.03)}100%{transform:translateY(0) scale(1,1)}}
+/* friend chat: animated typing dots */
+.msg.typing{display:inline-flex;gap:4px;align-items:center;padding:12px 14px}
+.msg.typing i{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.35;animation:n11dot 1.1s ease-in-out infinite}
+.msg.typing i:nth-child(2){animation-delay:.16s}.msg.typing i:nth-child(3){animation-delay:.32s}
+@keyframes n11dot{0%,60%,100%{transform:translateY(0);opacity:.35}30%{transform:translateY(-4px);opacity:.85}}
+@media (prefers-reduced-motion:reduce){.n5.hop .n5-all,.n5.hop .n5-sh,.n5.tflick .n5-tail,.n5.tiltl .n5-tilt,.n5.tiltr .n5-tilt,.n5.shift .n5-tilt,.n5.strch .n5-all,.nk-fx.enter,.msg.typing i{animation:none!important}
+ .n5 .el,.n5 .n5-face,.n5 .n5-tilt>.n5-dec,.n5 .n5-bodyg{transition:none}}
 </style></head><body><div id="app"></div><script>{
 /* ===== Jelly blob cats with big expressive eyes ===== */
 const INK='#2D221B';
@@ -1518,7 +1564,7 @@ class LiveCat{
   this.bodyEl=this.svg.querySelector('.n5-body');this.tailEl=this.svg.querySelector('.n5-tail');
   const fc=this.svg.querySelector('.n5-face'),dc=fc&&fc.querySelector(':scope>.n5-dec');if(dc)fc.after(dc);this.decEl=dc;
   this.clipEl=this.svg.querySelector('.n5-clip');this.patEls=[...this.svg.querySelectorAll('.n5-pat>g')];this.spots=nkSpotsOf(this.coat);this.fa=nkFaceAnchor(this.pose);
-  this.nextAmb=Date.now()+6500+Math.random()*5000;this.touched=Date.now();this.ambN=Math.random()<.5?0:1;NK_LIVE.add(this);this.blinkLoop();
+  this.nextAmb=Date.now()+6500+Math.random()*5000;this.touched=Date.now();this.ambN=Math.random()<.5?0:1;NK_LIVE.add(this);this.blinkLoop();this.earLoop();
   const B=NK5[nkBodyOf(this.pose)];this.pts=B.b.map(p=>p.slice());this.tc=B.t.slice();
   this.pets=[];this.busy=0;this.x=0;
   host.style.cursor='pointer';host.addEventListener('click',()=>this.pet());
@@ -1536,11 +1582,11 @@ class LiveCat{
   const B=NK5[nkBodyOf(pose)];
   if(o.via){const V=NK5[o.via];this.morph(V.b,V.t,o.D||470,nkEaseIn,()=>this.pose===pose&&this.morph(B.b,B.t,320,nkEaseOut))}
   else this.morph(B.b,B.t,o.D);
-  if(!o.via&&!/^flop/.test(was)&&!this.fxw.classList.contains('squish')&&!this.fxw.classList.contains('fright')){this.fxw.classList.remove('wob');void this.fxw.offsetWidth;this.fxw.classList.add('wob')}
+  if(!o.via&&!/^flop/.test(was)&&!this.fxw.classList.contains('squish')&&!this.fxw.classList.contains('fright')&&!this.svg.classList.contains('hop')){this.fxw.classList.remove('wob');void this.fxw.offsetWidth;this.fxw.classList.add('wob')}
   const face=this.q('.n5-face'),pawh=this.q('.n5-pawh');face.classList.add('shut');pawh.classList.add('shut');
   this.svg.querySelectorAll('.n5-fx:not(.out)').forEach(o=>{o.classList.add('out');setTimeout(()=>o.remove(),320)});
   setTimeout(()=>{if(this.pose!==pose||!this.alive())return;face.innerHTML=nkFaceHTML(pose,{dec:this.decEl?0:1});pawh.innerHTML=nkPawHTML(pose);
-   this.svg.setAttribute('class',`neko n5 p-${pose}${this.scene?' scn scn-'+this.scene:''}${['eating','twk','brup','sus','swish','blk'].filter(c=>this.svg.classList.contains(c)).map(c=>' '+c).join('')}`);
+   this.svg.setAttribute('class',`neko n5 p-${pose}${this.scene?' scn scn-'+this.scene:''}${['eating','twk','brup','sus','swish','blk','hop','tflick','tiltl','tiltr','shift','strch'].filter(c=>this.svg.classList.contains(c)).map(c=>' '+c).join('')}`);
    const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','n5-fx in');this.svg.querySelectorAll('.n5-fx:not(.out)').forEach(o=>{o.classList.add('out');setTimeout(()=>o.remove(),320)});g.innerHTML=nkFxHTML(pose);this.svg.appendChild(g);
    requestAnimationFrame(()=>{face.classList.remove('shut');pawh.classList.remove('shut')})},150);this.decTo(pose);this.faTo(pose)}
  paintPat(){if(!this.clipEl||!this.spots)return;const C=nkPatchC(this.pts,this.fa,this.spots);this.patEls.forEach((g,i)=>g.setAttribute('transform',nkTf(C[i])))}
@@ -1603,7 +1649,7 @@ class LiveCat{
    else if(r<.65)this.suspicious();
    else if(r<.72)this.nap();
    else if(r<.84)this.swish();
-   else if(r<.92)this.brows(800);}
+   else if(r<.88)this.brows(800);else if(r<.93)this.curious();else if(r<.97)this.shiftW();else this.stretchOut();}
   this.timer=setTimeout(()=>this.tick(),3600+Math.random()*3400)}
  nap(ms=6500){if(this.scene==='bowl'||this.scene==='box')return;this.set('flop',ms,{via:'flop2'})}
  swish(){this.svg.classList.remove('swish');void this.svg.getBoundingClientRect();this.svg.classList.add('swish');setTimeout(()=>this.alive()&&this.svg.classList.remove('swish'),2000)}
@@ -1620,8 +1666,27 @@ class LiveCat{
  fright(){this.fxw.classList.remove('fright','squish');void this.fxw.offsetWidth;this.fxw.classList.add('fright');setTimeout(()=>this.fxw.classList.remove('fright'),950)}
  hearts(){const g=this.q('.n5-fx:not(.out)');if(!g)return;g.classList.remove('in');void g.getBoundingClientRect();g.classList.add('in')}
  bounce(){this.fxw.classList.remove('squish','fright');void this.fxw.offsetWidth;this.fxw.classList.add('squish')}
- pet(){const now=Date.now();this.touched=now;this.bounce();this.svg.classList.remove('twk');void this.svg.getBoundingClientRect();this.svg.classList.add('twk');if(now<(this.mehUntil||0))return;this.pets=this.pets.filter(t=>now-t<3000);this.pets.push(now);try{Sound.meow(now-(this.lastMeow||0)<700);this.lastMeow=now}catch(e){}
+ pet(){const now=Date.now();this.touched=now;this.leap();this.svg.classList.remove('twk');void this.svg.getBoundingClientRect();this.svg.classList.add('twk');if(now<(this.mehUntil||0))return;this.pets=this.pets.filter(t=>now-t<3000);this.pets.push(now);try{Sound.meow(now-(this.lastMeow||0)<700);this.lastMeow=now}catch(e){}
   if(this.pets.length>=7){this.pets=[];this.mehUntil=now+1800;this.set('meh',1700)}else if(nkPose(this.state)!=='love')this.set('love',1800);else this.hearts();this.onPet&&this.onPet()}
+ /* v11 motion: restart a short CSS animation by class */
+ play(c,ms){this.svg.classList.remove(c);void this.svg.getBoundingClientRect();this.svg.classList.add(c);clearTimeout(this['_'+c]);this['_'+c]=setTimeout(()=>this.alive()&&this.svg.classList.remove(c),ms)}
+ /* tap: crouch first (anticipation), jump stretched, land squashed; the tail lags and catches up (follow-through) */
+ leap(){const now=Date.now();if(NK_RM()||this.scene||/^flop|sleep/.test(nkBodyOf(this.pose))||now-(this.lastLeap||0)<950){this.bounce();if(!NK_RM())this.play('tflick',1000);return}
+  this.lastLeap=now;this.play('hop',840);this.play('tflick',1000)}
+ curious(){if(NK_RM())return;this.busy=Date.now();this.brows(1700);this.play(Math.random()<.5?'tiltl':'tiltr',2350)}
+ shiftW(){if(NK_RM())return;this.play('shift',2650)}
+ stretchOut(){if(NK_RM()||this.scene)return;this.busy=Date.now();this.play('strch',2150);this.set('yawn',1900)}
+ /* ears twitch now and then, like a real cat hearing something */
+ earLoop(){clearTimeout(this.et);this.et=setTimeout(()=>{if(!this.alive())return;if(document.visibilityState!=='hidden'&&!this.ambOn)this.earFlick();this.earLoop()},4500+Math.random()*8000)}
+ earFlick(side){if(NK_RM()||!this.pts||this.pts.length!==120||Date.now()<this.busy+900)return;
+  const L=side==null?Math.random()<.5:side,lo=L?35:62,hi=L?60:86;let ti=lo;for(let i=lo;i<hi;i++)if(this.pts[i][1]<this.pts[ti][1])ti=i;
+  const tx=this.pts[ti][0],ty=this.pts[ti][1];if(ty>Math.min(this.pts[lo][1],this.pts[hi-1][1])-6)return;
+  const dir=L?-1:1,t0=performance.now(),D=460,raf0=this.raf,two=Math.random()<.55;
+  const step=now=>{if(!this.alive()||this.raf!==raf0)return;const p=Math.min(1,(now-t0)/D),a=two?Math.abs(Math.sin(p*Math.PI*2))*(p<.5?1:.65):Math.sin(p*Math.PI);
+   const q=this.pts.map((pt,i)=>{if(i<lo||i>=hi)return pt;const w=Math.max(0,1-Math.hypot(pt[0]-tx,pt[1]-ty)/21);return w?[pt[0]+dir*w*w*4.2*a,pt[1]+w*w*2.6*a]:pt});
+   const dd=nkPath(q);this.bodyEl.setAttribute('d',dd);if(this.clipEl)this.clipEl.setAttribute('d',dd);
+   if(p<1)requestAnimationFrame(step);else this.paint()};
+  requestAnimationFrame(step)}
  look(x,y,auto){if(!auto)this.busy=Date.now();this.el.style.setProperty('--lx',Math.max(-1,Math.min(1,x)).toFixed(2));this.el.style.setProperty('--ly',Math.max(-1,Math.min(1,y)).toFixed(2))}
 }
 /* static Neko for cards, lists and stickers */
@@ -3148,6 +3213,85 @@ function chatReply10(raw,id){const text=chNorm(raw);if(!text)return null;
  if(v0){const r=chatReply(raw,id);if(r){if(!c10hasEmoji(r.t))r.t+=' '+(C10EMO[v0]||'😊');return r}}
  /* 6. anything else: a natural reaction and a new topic, never a quiz */
  const pool=q?C10HMM:C10REACT;return withTopic(pool[seed%pool.length],true)}
+/* ===== v11 trial: friends reply with a real AI (Claude) =====
+   Each friend keeps the hidden persona from v10 (job, family, routine, city, local time) and the AI plays that person.
+   Where the reply comes from:
+   1. Inside Claude (the artifact), the page asks Claude directly. No key is needed.
+   2. On another host (GitHub Pages), set AI11_URL to a small proxy that keeps the API key secret.
+   3. With neither, or if the AI fails, the v10 pre-built replies answer instead. */
+const AI11_URL='';
+const AI11={fn:null,off:false,src:''};
+try{if(typeof window!=='undefined'&&window.claude&&typeof window.claude.use==='function')
+ window.claude.use('sample').then(s=>{if(s){AI11.fn=s;AI11.src='claude'}}).catch(()=>{})}catch(e){}
+if(AI11_URL)AI11.src=AI11.src||'proxy';
+const ai11on=()=>!AI11.off&&!!(AI11.fn||AI11_URL);
+const AI11WD=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const ai11h=h=>{const H=Math.floor(h)%24,m=Math.round((h%1)*60);return `${H%12||12}${m?':'+String(m).padStart(2,'0'):''} ${H<12?'am':'pm'}`};
+const ai11en=o=>{if(o==null)return'';const v=typeof o==='object'?(o.en!==undefined?o.en:o.d):o;return Array.isArray(v)?v[0]:String(v)};
+const AI11KIND={work:'work',class:'classes',part:'part-time job'};
+
+/* who the friend is, and what they are doing right now in their own time zone */
+function ai11who(id){const p=person(id)||{},P=c10P(id),X=c10state(P),z=X.z,w=c10wx(P,X),nm=ai11en(P.me);
+ const city=ai11en(P.c.n).replace(/^(à|a|en|in) /,''),ctry=ai11en(C10CTRY[P.c.c]);
+ const sh=P.sh.map(s=>`${AI11KIND[s[3]]||'work'} ${ai11en(s[4]?P.at2:P.at)} on ${s[0].map(d=>AI11WD[d]).join(', ')}, ${ai11h(s[1])} to ${ai11h(s[2])}`).join('; ');
+ const fam=[P.rel==='married'?`married to ${ai11en(P.sp)}`:P.rel==='partner'?`lives with partner ${ai11en(P.sp)}`:'single',
+  P.kids&&P.kids.length?`kids: ${P.kids.map(k=>`${ai11en(k[1])} (${k[0]==='f'?'girl':'boy'}, ${k[2]})`).join(', ')}`:'no kids',
+  P.sib?`${P.sib} sibling${P.sib>1?'s':''}`:'only child'].join('; ');
+ const pet=P.pet?`${ai11en(C10PET[P.pet.t])} called ${ai11en(P.pet.n)}`:'no pets';
+ const hob=P.hob.map(k=>ai11en(C10HOB[k])).join(', '),food=k=>C10FOOD[k]?ai11en(C10FOOD[k]):k;
+ const ph={work:X.cur?`at ${AI11KIND[X.cur[3]]||'work'} ${ai11en(X.cur[4]?P.at2:P.at)} until ${ai11h(X.cur[2])}, texting on a short break`:'at work',
+  sleep:'asleep in the middle of the night until the phone woke them, so replies are sleepy and short',
+  late:'getting ready for bed soon',wake:'just woke up',commute:X.next?`about to head to ${AI11KIND[X.next[3]]||'work'} (starts ${ai11h(X.next[1])})`:'heading out',
+  lunch:'having lunch',dinner:'having dinner',free:'a free day, relaxing',evening:'free for the evening'}[X.ph]||'relaxing';
+ const today=X.today.length?(X.done.length===X.today.length?'already finished work today':X.cur?'working now':`still has ${AI11KIND[X.next?X.next[3]:'work']||'work'} later today`):'no work today (day off)';
+ return {nm,lang:LANGS[p.flag]?LANGS[p.flag].name:'English',text:
+`Name: ${nm} (display name "${p.name||nm}"), ${P.age}-year-old ${P.g==='f'?'woman':'man'}.
+Lives in ${city}, ${ctry}. Native language: ${LANGS[p.flag]?LANGS[p.flag].name:'English'}.
+Learning ${LANGS[P.learn]?LANGS[P.learn].name:'English'} for ${P.yrs} year${P.yrs>1?'s':''} because ${ai11en(C10WHY[P.why]).replace(/\s*\S+$/u,'').replace(/^I /,'they ')}.
+Job: ${ai11en(P.job)}. Weekly schedule: ${sh}. Wakes up around ${ai11h(P.wake)}, goes to bed around ${ai11h(P.bed)}.
+Family: ${fam}. Pet: ${pet}.
+Hobbies: ${hob}. Favourite food: ${food(P.fav)}. Often eats: ${P.meals.map(food).join(', ')}.
+Right now where ${nm} lives it is ${AI11WD[z.dow]} ${ai11h(X.h)}. What ${nm} is doing: ${ph}; ${today}. Weather there: ${w.k==='sun'?(w.night?'clear night':'sunny'):w.k==='cloud'?'cloudy':w.k}, about ${w.t}°C.`}}
+
+/* the prompt: who to play, who you are talking with, how to answer, and the chat so far */
+function ai11prompt(id,msgs){const W=ai11who(id),lv=S.level||'A1',course=LG().name,me=myName();
+ const hist=msgs.slice(-14).map(m=>`${m.f==='me'?'Learner':W.nm}: ${m.stk?`[sends a ${m.stk} cat sticker]`:m.t}`).join('\n');
+ return `You are role-playing ${W.nm}, a real person chatting by text with a language learner in the app Polyneco. Stay in character the whole time.
+
+ABOUT YOU (private; use it naturally, never recite it):
+${W.text}
+
+THE LEARNER: ${me}, learning ${course} at CEFR level ${lv}.
+
+HOW TO REPLY:
+- Write like a friendly text message: 1 or 2 short sentences, at most about 25 words. Use 0 to 2 emojis.
+- Reply in ${course} unless the learner's last message is in another language; then reply in that language.
+- Match level ${lv}: ${/^A/.test(lv)?'simple everyday words and short sentences.':'natural everyday language.'}
+- Actually answer what they asked, using the facts above and what you are doing right now. Keep every fact consistent with earlier messages. If they ask something not covered above, make up a small, believable detail that fits.
+- Sometimes ask a short question back so the chat keeps going, but not every time.
+- Do not quiz or teach unless they ask for help. If they ask what a word means or how to say something, help in one line.
+- You are ${W.nm}, a person. Never say you are an AI, a bot or a language model.
+- Keep it friendly and safe. Do not share contact details, addresses or links, and do not agree to meet in person; say something kind and change the topic.
+
+CHAT SO FAR:
+${hist}
+
+Answer with JSON only, no other text: {"reply":"<your message>","en":"<English translation of your message, or empty if it is already English>"}`}
+
+function ai11parse(t){t=String(t||'').trim();const a=t.indexOf('{'),b=t.lastIndexOf('}');
+ if(a>=0&&b>a){try{const o=JSON.parse(t.slice(a,b+1));if(o&&typeof o.reply==='string'&&o.reply.trim())return{reply:o.reply.trim().slice(0,400),en:typeof o.en==='string'?o.en.trim().slice(0,400):''}}catch(e){}}
+ const s=t.replace(/^["'`]+|["'`]+$/g,'').trim();return s&&s[0]!=='{'?{reply:s.slice(0,400),en:''}:null}
+
+/* ask the AI; resolves to a chat message, or rejects so the caller can fall back to the pre-built replies */
+async function ai11reply(id,msgs){const prompt=ai11prompt(id,msgs);let text;
+ if(AI11.fn){try{text=(await AI11.fn(prompt,{modelTier:'quick',cache:false})).text}
+  catch(e){if(e&&e.code==='not_granted'){AI11.off=true;toast('AI replies are off, so friends use their built-in replies.')}throw e}}
+ else if(AI11_URL){const r=await fetch(AI11_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({prompt})});
+  if(!r.ok)throw new Error('proxy '+r.status);text=(await r.json()).text}
+ else throw new Error('no AI');
+ const o=ai11parse(text);if(!o)throw new Error('empty');
+ const same=o.en&&o.en.toLowerCase().replace(/\W/g,'')===o.reply.toLowerCase().replace(/\W/g,'');
+ return{f:'them',t:o.reply,...(o.en&&!same?{tr:o.en}:{}),ai:1}}
 /* ===== v5 Community: "Ask your doubt" bar and pop-up composer with photo, camera and voice note ===== */
 Object.assign(IC,{
  photo:()=>svg('0 0 40 40',`<rect x="5" y="8" width="30" height="24" rx="6" fill="#34C77B"/><circle cx="14" cy="16" r="3.2" fill="#fff"/><path d="M8 29l8-8 5 5 5-6 7 9Z" fill="#fff" opacity=".92"/>`),
@@ -3234,12 +3378,12 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const today=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const addDays=(k,n)=>{const d=new Date(k+'T12:00');d.setDate(d.getDate()+n);return today(d)};
 const APP=$('#app');
-const KEY='polyneco-v10';
+const KEY='polyneco-v11';
 const DEFAULT=()=>({onboarded:false,toured:false,guest:false,account:null,name:'',coat:'noir',lang:'ja',langs:['ja'],level:'A1',goal:10,purpose:'',
  fish:0,coins:150,boosts:{hint:2,sunbeam:0,blanket:1},sunUntil:0,prog:{},recent:{},tasks:0,grade:0,trail:[],dayKey:'',dayFish:0,dayDone:{},claimed:{},trailClaimed:{},
  weekKey:'',weekFish:0,st:{},stamps:{},videos:{},books:{},seen:{},chats:{},liked:{},myPosts:[],corrections:{},comments:{},feedTop:0,bookings:[],coats:['noir','calblack','spotted','calico','charcoal','orange','white'],sound:true,notif:true,notifRead:false});
 let S;
-try{S=Object.assign(DEFAULT(),JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('polyneco-v9')||localStorage.getItem('polyneco-v8')||localStorage.getItem('polyneco-v7')||localStorage.getItem('polyneco-v6')||localStorage.getItem('polyneco-v5')||localStorage.getItem('polyneco-v4')||localStorage.getItem('polyneco-v3')||localStorage.getItem('polyneco-v2')||'{}'))}catch(e){S=DEFAULT()}
+try{S=Object.assign(DEFAULT(),JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('polyneco-v10')||localStorage.getItem('polyneco-v9')||localStorage.getItem('polyneco-v8')||localStorage.getItem('polyneco-v7')||localStorage.getItem('polyneco-v6')||localStorage.getItem('polyneco-v5')||localStorage.getItem('polyneco-v4')||localStorage.getItem('polyneco-v3')||localStorage.getItem('polyneco-v2')||'{}'))}catch(e){S=DEFAULT()}
 if(!S.v3){S.v3=1;if(!S.coats.includes('charcoal'))S.coats.unshift('charcoal');if(S.coat==='orange')S.coat='charcoal'}
 /* v5: Neko is the person's own ginger cat by default */
 /* a language set-up left half-way is not a course yet */
@@ -3250,7 +3394,7 @@ function switchLang(k){S.course=S.course||{};S.course[S.lang]={level:S.level,goa
 /* first time on a new language: ask, then set level and daily time for it (the app tour is not repeated) */
 let OBADD=null;
 function askAddLang(k,{ask=true}={}){if(S.langs.includes(k)){switchLang(k);save();loading(()=>go('home'),1600,{say:LANGS[k].hello});return}
- const start=()=>{OBADD={lang:k,prev:L(),tab:TAB};switchLang(k);S.level='A1';save();setup(0)};
+ const start=()=>{OBADD={lang:k,prev:L(),tab:TAB};switchLang(k);S.level='A1';save();setupFresh()};
  if(!ask)return start();
  const v=sheet(`<div class="addlang-pop"><div class="catbox" id="alc"></div><h2 class="h2 mt8">Add ${esc(LANGS[k].name)}?</h2>
   <p class="muted b mt8">${flag(k)} Do you want to add ${esc(LANGS[k].name)} as another language? I’ll ask your level and how much time you have each day.</p>
@@ -3359,8 +3503,8 @@ function welcome(){
    <div class="row mt16 rise" style="animation-delay:.3s;gap:6px;justify-content:center">${Object.keys(LANGS).map(k=>flag(k,'r')).join('')}</div>
   </div>
   <div class="pad col wbtns"><button class="btn block" id="guest">Try as guest</button><button class="btn line block" id="su">Sign up</button><button class="btn ghost block" id="ph">${ic('phone')} Continue with phone</button></div>`,'ob welcome');
- const c=catIn($('#wc',d),{state:'happy'});setTimeout(()=>c.set('idle'),1500);
- $('#guest',d).onclick=()=>{Sound.tap();S.guest=true;S.account=null;S.name='';save();c.set('happy');setTimeout(()=>setup(0),350)};
+ const c=catIn($('#wc',d),{state:'happy'});if(c&&!NK_RM())c.fxw.classList.add('enter');setTimeout(()=>c.set('idle'),1500);
+ $('#guest',d).onclick=()=>{Sound.tap();S.guest=true;S.account=null;S.name='';save();c.set('happy');setTimeout(setupFresh,350)};
  $('#su',d).onclick=()=>signupSheet('signup');
  $('#li',d).onclick=()=>loginSheet('login');
  $('#ph',d).onclick=()=>phoneFlow('signup');
@@ -3396,7 +3540,7 @@ function signedIn(provider,mode){
  if(mode==='upgrade'){Sound.good();toast(`${ic('check')} Signed in with ${SOCNAME[provider]}. Your progress is saved.`);go(TAB||'home');return}
  if(mode==='login'&&S.onboarded){go('home');return}
  if(mode==='login'){S.onboarded=true;S.toured=true;save();Sound.win();loading(()=>{go('home');toast(`${ic('paw')} Welcome back, ${esc(S.name.split(' ')[0])}!`)},1600,{say:'Fetching your lessons…'});return}
- setup(0);
+ setupFresh();
 }
 function socialAuth(provider,mode){loading(()=>signedIn(provider,mode),1300,{say:`Connecting to ${SOCNAME[provider]}…`,tip:false})}
 function phoneFlow(mode){
@@ -3454,32 +3598,36 @@ const isGuest=()=>S.guest&&!S.account;
 const myName=()=>isGuest()?'Guest':(S.name||PROFILE.name);
 
 /* set-up steps (Figma: Language → About user → Purpose → Level → Time). Guests skip the name step. */
-let OB={step:0};
+let OB={step:0,pick:{}};
+/* v11: every set-up starts with nothing chosen */
+function setupFresh(){OB.pick={};setup(0)}
+OB.need=k=>['lang','purpose','level','time'].includes(k)&&!OB.pick[k];
 function setup(step){OB.step=step;const add=OBADD;
  const keys=add?['level','time']:isGuest()?['lang','purpose','level','time']:['lang','name','purpose','level','time'];
  const N=keys.length,key=keys[step],lgName=LANGS[S.lang].name;
  const steps={
-  lang:{say:'Which language do you want to learn?',mood:'idle',body:`<div class="opt-list">${Object.entries(LANGS).map(([k,l])=>`<button class="optrow ${S.lang===k?'on':''}" data-lang="${k}">${flag(k)}<div class="grow"><div>${l.name}</div><div class="small muted ${k==='ar'?'ar':k==='ja'?'ja':''}">${l.native}</div></div></button>`).join('')}</div>`},
+  lang:{say:'Which language do you want to learn?',mood:'idle',body:`<div class="opt-list">${Object.entries(LANGS).map(([k,l])=>`<button class="optrow ${OB.pick.lang===k?'on':''}" data-lang="${k}">${flag(k)}<div class="grow"><div>${l.name}</div><div class="small muted ${k==='ar'?'ar':k==='ja'?'ja':''}">${l.native}</div></div></button>`).join('')}</div>`},
   name:{say:'What should I call you?',mood:'playful',body:`<label class="field">${ic('paw')}<input id="nick" maxlength="24" placeholder="Your name" value="${esc(S.name||PROFILE.name)}" aria-label="Your name"></label>
     <div class="row mt12" style="flex-wrap:wrap;gap:8px">${[PROFILE.name,'Mochi','Tofu','Sunny'].map(n=>`<button class="chip" data-nick="${esc(n)}">${esc(n)}</button>`).join('')}</div>
     <p class="small muted b mt12">This name is shown on your profile. You can change it later.</p>`},
-  purpose:{say:`Why are you learning ${lgName}?`,mood:'happy',body:`<div class="grid2">${[['Travel','✈️'],['Study','🎓'],['Work','💼'],['Friends','💬'],['Culture','🎎'],['Just for fun','🎲']].map(([t,e])=>`<button class="tile ${S.purpose===t?'on':''}" data-p="${t}"><span class="em">${e}</span>${t}</button>`).join('')}</div>`},
-  level:{say:`Do you know some ${lgName} already?`,mood:'confused',body:`<button class="optrow" id="lvpick" style="width:100%"><span class="tag" style="background:${LEVELS[lvlIdx(S.level)].color};color:#fff;font-size:14px;padding:6px 10px">${S.level}</span><div class="grow">${LEVELS[lvlIdx(S.level)].name}</div><span class="ico" style="width:20px;height:20px">${IC.caret()}</span></button>
+  purpose:{say:`Why are you learning ${lgName}?`,mood:'happy',body:`<div class="grid2">${[['Travel','✈️'],['Study','🎓'],['Work','💼'],['Friends','💬'],['Culture','🎎'],['Just for fun','🎲']].map(([t,e])=>`<button class="tile ${OB.pick.purpose===t?'on':''}" data-p="${t}"><span class="em">${e}</span>${t}</button>`).join('')}</div>`},
+  level:{say:`Do you know some ${lgName} already?`,mood:'confused',body:`<button class="optrow ${OB.pick.level?'on':''}" id="lvpick" style="width:100%">${OB.pick.level?`<span class="tag" style="background:${LEVELS[lvlIdx(S.level)].color};color:#fff;font-size:14px;padding:6px 10px">${S.level}</span><div class="grow">${LEVELS[lvlIdx(S.level)].name}</div>`:`<span class="tag" style="background:var(--o50);color:var(--o600);font-size:14px;padding:6px 10px">?</span><div class="grow">Choose your level</div>`}<span class="ico" style="width:20px;height:20px">${IC.caret()}</span></button>
     <p class="small muted b mt12">Not sure? Start with A1. You can change it anytime.</p>`},
-  time:{say:'How much time can we play each day?',mood:'sleepy',body:`<div class="opt-list">${[[5,'Catnap','😴'],[10,'Stroll','🐾'],[15,'Play time','🧶'],[20,'Zoomies','⚡']].map(([m,n,e])=>`<button class="optrow ${S.goal===m?'on':''}" data-goal="${m}"><span class="em">${e}</span><div class="grow">${n}</div><span class="muted">${m} min</span></button>`).join('')}</div>`}
+  time:{say:'How much time can we play each day?',mood:'sleepy',body:`<div class="opt-list">${[[5,'Catnap','😴'],[10,'Stroll','🐾'],[15,'Play time','🧶'],[20,'Zoomies','⚡']].map(([m,n,e])=>`<button class="optrow ${OB.pick.time===m?'on':''}" data-goal="${m}"><span class="em">${e}</span><div class="grow">${n}</div><span class="muted">${m} min</span></button>`).join('')}</div>`}
  }[key];
  const d=screen(`<div class="obtop"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><div class="dots">${Array.from({length:N},(_,i)=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div>${add?`<span class="tag row" style="background:var(--o50);color:var(--o600);gap:6px">${flag(add.lang)}New</span>`:isGuest()?'<span class="tag" style="background:var(--o50);color:var(--o600)">Guest</span>':''}</div>
   <div class="obbody"><div class="catrow"><div class="catbox" id="oc"></div><div class="bubble left grow">${esc(steps.say)}</div></div>${steps.body}</div>
-  <div class="obfoot"><button class="btn block" id="next">${step===N-1?'Start learning':'Continue'}</button></div>`,'ob');
+  <div class="obfoot"><button class="btn block" id="next" ${OB.need(key)?'disabled':''}>${step===N-1?'Start learning':'Continue'}</button></div>`,'ob');
  const c=catIn($('#oc',d),{state:steps.mood});
  $('#bk',d).onclick=()=>{if(step)return setup(step-1);if(add){OBADD=null;switchLang(add.prev);save();go(add.tab);return}welcome()};
- $$('[data-lang]',d).forEach(b=>b.onclick=()=>{S.lang=b.dataset.lang;if(!S.langs.includes(S.lang))S.langs=[S.lang];save();$$('[data-lang]',d).forEach(x=>x.classList.toggle('on',x===b));c.set('happy',1200);Sound.tap();speak(LANGS[S.lang].hello,LANGS[S.lang].code)});
+ const ok=()=>{$('#next',d).disabled=false};
+ $$('[data-lang]',d).forEach(b=>b.onclick=()=>{S.lang=b.dataset.lang;OB.pick.lang=S.lang;ok();if(!S.langs.includes(S.lang))S.langs=[S.lang];save();$$('[data-lang]',d).forEach(x=>x.classList.toggle('on',x===b));c.set('happy',1200);Sound.tap();speak(LANGS[S.lang].hello,LANGS[S.lang].code)});
  const nick=$('#nick',d);if(nick){nick.oninput=()=>{S.name=nick.value.trim();save()};$$('[data-nick]',d).forEach(b=>b.onclick=()=>{nick.value=b.dataset.nick;S.name=b.dataset.nick;save();c.set('happy',900)})}
- $$('[data-p]',d).forEach(b=>b.onclick=()=>{S.purpose=b.dataset.p;save();$$('[data-p]',d).forEach(x=>x.classList.toggle('on',x===b));c.set('love',1000)});
- $$('[data-goal]',d).forEach(b=>b.onclick=()=>{S.goal=+b.dataset.goal;save();$$('[data-goal]',d).forEach(x=>x.classList.toggle('on',x===b));c.set(S.goal>=20?'scream':S.goal>=15?'playful':'idle',900)});
- const lp=$('#lvpick',d);if(lp)lp.onclick=()=>{const v=sheet(`<h2 class="h2">Choose your level</h2><div class="opt-list mt16">${LEVELS.map(l=>`<button class="optrow ${S.level===l.id?'on':''}" data-lv="${l.id}"><span class="tag" style="background:${l.color};color:#fff;font-size:14px;padding:6px 10px">${l.id}</span><div class="grow">${l.name}</div>${UNITS[l.id].some(playable)?'':`<span class="tag locktag">Soon</span>`}</button>`).join('')}</div>`);
-  $$('[data-lv]',v).forEach(b=>b.onclick=()=>{const id=b.dataset.lv;if(!UNITS[id].some(playable)){toast('B1 and up are coming soon. Start with A2 for now.');return}S.level=id;save();v.close();setup(step)})};
- $('#next',d).onclick=()=>{
+ $$('[data-p]',d).forEach(b=>b.onclick=()=>{S.purpose=b.dataset.p;OB.pick.purpose=S.purpose;ok();save();$$('[data-p]',d).forEach(x=>x.classList.toggle('on',x===b));c.set('love',1000)});
+ $$('[data-goal]',d).forEach(b=>b.onclick=()=>{S.goal=+b.dataset.goal;OB.pick.time=S.goal;ok();save();$$('[data-goal]',d).forEach(x=>x.classList.toggle('on',x===b));c.set(S.goal>=20?'scream':S.goal>=15?'playful':'idle',900)});
+ const lp=$('#lvpick',d);if(lp)lp.onclick=()=>{const v=sheet(`<h2 class="h2">Choose your level</h2><div class="opt-list mt16">${LEVELS.map(l=>`<button class="optrow ${OB.pick.level===l.id?'on':''}" data-lv="${l.id}"><span class="tag" style="background:${l.color};color:#fff;font-size:14px;padding:6px 10px">${l.id}</span><div class="grow">${l.name}</div>${UNITS[l.id].some(playable)?'':`<span class="tag locktag">Soon</span>`}</button>`).join('')}</div>`);
+  $$('[data-lv]',v).forEach(b=>b.onclick=()=>{const id=b.dataset.lv;if(!UNITS[id].some(playable)){toast('B1 and up are coming soon. Start with A2 for now.');return}S.level=id;OB.pick.level=id;save();v.close();setup(step)})};
+ $('#next',d).onclick=()=>{if(OB.need(key))return;
   if(key==='name'&&!S.name){S.name=($('#nick',d).value.trim())||PROFILE.name;save()}
   if(step<N-1){Sound.tap();setup(step+1);return}
   if(add){OBADD=null;if(!S.langs.includes(add.lang))S.langs.push(add.lang);S.course[add.lang]={level:S.level,goal:S.goal};save();Sound.win();
@@ -4160,10 +4308,15 @@ function chatView(id){const p=person(id),msgs=chatSeed(id);
   <div class="composer"><button class="iconbtn" id="st" style="background:var(--o50);border:0" aria-label="Stickers">${ic('paw')}</button><input id="in" placeholder="Message in ${esc(LG().name)}…" aria-label="Message"><button class="iconbtn" id="sd" style="background:var(--o500);border:0;border-radius:50%" aria-label="Send">${ic('send')}</button></div>`,'chat');
  const box=$('#ms',d);
  const draw=()=>{box.innerHTML=msgs.map(m=>m.stk?`<div class="msg ${m.f} stk">${catSVG(m.stk,m.f==='me'?S.coat:(p.coat||'grey'))}</div>`:`<div class="msg ${m.f} ${/[぀-ヿ一-龯]/.test(m.t)?'ja':''}">${esc(m.t)}${m.tr?`<span class="tr">${esc(m.tr)}</span>`:''}</div>`).join('');box.scrollTop=box.scrollHeight};
- const send=(m)=>{msgs.push(m);save();draw();stamp('chat');S.dayDone.chat=1;setTimeout(()=>{const typing=document.createElement('div');typing.className='msg them';typing.textContent='…';box.appendChild(typing);box.scrollTop=box.scrollHeight;
-  const rs=[].concat(botReply(m,id)).filter(Boolean),wait=Math.min(1800,700+((rs[0]&&rs[0].t)||'').length*18);
-  setTimeout(()=>{typing.remove();if(!rs.length)return;msgs.push(rs[0]);save();draw();Sound.pop();
-   rs.slice(1).forEach((r,k)=>setTimeout(()=>{msgs.push(r);save();draw();Sound.pop()},900*(k+1)))},wait)},400)};
+ const send=(m)=>{msgs.push(m);save();draw();stamp('chat');S.dayDone.chat=1;setTimeout(()=>{const typing=document.createElement('div');typing.className='msg them typing';typing.setAttribute('aria-label','typing');typing.innerHTML='<i></i><i></i><i></i>';box.appendChild(typing);box.scrollTop=box.scrollHeight;
+  const show=rs=>{const wait=Math.min(1800,700+((rs[0]&&rs[0].t)||'').length*18);
+   setTimeout(()=>{typing.remove();if(!rs.length)return;msgs.push(rs[0]);save();draw();Sound.pop();
+    rs.slice(1).forEach((r,k)=>setTimeout(()=>{msgs.push(r);save();draw();Sound.pop()},900*(k+1)))},wait)};
+  const built=()=>[].concat(botReply(m,id)).filter(Boolean);
+  /* v11: a real AI plays this friend; if it is not available or fails, the v10 replies answer */
+  if(m.stk||!ai11on())return show(built());
+  const t0=Date.now();
+  ai11reply(id,msgs).then(r=>setTimeout(()=>{typing.remove();msgs.push(r);save();draw();Sound.pop()},Math.max(0,900-(Date.now()-t0)))).catch(()=>show(built()))},400)};
  $('#sd',d).onclick=()=>{const t=$('#in',d).value.trim();if(!t)return;$('#in',d).value='';send({f:'me',t})};
  $('#in',d).onkeydown=e=>{if(e.key==='Enter')$('#sd',d).click()};
  $('#st',d).onclick=()=>{const sb=$('#sb',d);sb.style.display=sb.style.display==='none'?'flex':'none'};
@@ -4375,6 +4528,6 @@ function shopSheet(coatsOnly=false){
 }
 
 /* ===== Boot ===== */
-window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,chatReply10,c10state,c10P,CH_CTX,resultScreen,loading}};
+window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,chatReply10,c10state,c10P,CH_CTX,ai11prompt,ai11parse,ai11reply,AI11,setupFresh,OB,resultScreen,loading}};
 if(!S.onboarded)splash();else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
