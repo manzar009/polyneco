@@ -1,0 +1,32 @@
+# Makes the app's voice clips with Gemini TTS on the free tier, a bit each day until all are done.
+# Needs one repository secret: GEMINI_API_KEY (Settings > Secrets and variables > Actions).
+# Turn it off (Actions > Make voice clips > Disable) once it says "0 still to go".
+name: Make voice clips
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 3 * * *" # once a day
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Make clips (stops by itself at the free daily limit)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node tools/voice/make-voice.mjs app/audio
+      - name: Save the new clips
+        run: |
+          cp app/audio/*.json audio/
+          git config user.name "polyneco-voice-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add app/audio audio tools/voice/voice_done.json
+          git diff --cached --quiet || git commit -m "Add Gemini voice clips"
+          git push
