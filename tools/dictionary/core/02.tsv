@@ -1,0 +1,177 @@
+# people
+person	n	人	ひと	la persona	la personne	der Mensch	شخص	shakhṣ
+people	n	人々	ひとびと	la gente	les gens	die Leute	ناس	nās
+man	n	男の人	おとこのひと	el hombre	l'homme	der Mann	رجل	rajul
+woman	n	女の人	おんなのひと	la mujer	la femme	die Frau	امرأة	imraʾa
+child	n	子ども	こども	el niño	l'enfant	das Kind	طفل	ṭifl
+baby	n	赤ちゃん	あかちゃん	el bebé	le bébé	das Baby	رضيع	raḍīʿ
+boy	n	男の子	おとこのこ	el chico	le garçon	der Junge	ولد	walad
+girl	n	女の子	おんなのこ	la chica	la fille	das Mädchen	بنت	bint
+adult	n	大人	おとな	el adulto	l'adulte	der Erwachsene	بالغ	bāligh
+friend	n	友達	ともだち	el amigo	l'ami	der Freund	صديق	ṣadīq
+best friend	n	親友	しんゆう	el mejor amigo	le meilleur ami	der beste Freund	أعز صديق	aʿazz ṣadīq
+boyfriend	n	彼氏	かれし	el novio	le petit ami	der Freund	حبيب	ḥabīb
+girlfriend	n	彼女	かのじょ	la novia	la petite amie	die Freundin	حبيبة	ḥabība
+neighbor	n	隣人	りんじん	el vecino	le voisin	der Nachbar	جار	jār
+guest	n	お客さん	おきゃくさん	el invitado	l'invité	der Gast	ضيف	ḍayf
+stranger	n	知らない人	しらないひと	el desconocido	l'inconnu	der Fremde	غريب	gharīb
+name	n	名前	なまえ	el nombre	le nom	der Name	اسم	ism
+age	n	年齢	ねんれい	la edad	l'âge	das Alter	عمر	ʿumr
+# family
+family	n	家族	かぞく	la familia	la famille	die Familie	عائلة	ʿāʾila
+mother	n	母	はは	la madre	la mère	die Mutter	أم	umm
+father	n	父	ちち	el padre	le père	der Vater	أب	ab
+mom	n	お母さん	おかあさん	la mamá	la maman	die Mama	ماما	māmā
+dad	n	お父さん	おとうさん	el papá	le papa	der Papa	بابا	bābā
+parents	n	両親	りょうしん	los padres	les parents	die Eltern	والدان	wālidān
+son	n	息子	むすこ	el hijo	le fils	der Sohn	ابن	ibn
+daughter	n	娘	むすめ	la hija	la fille	die Tochter	ابنة	ibna
+brother	n	兄弟	きょうだい	el hermano	le frère	der Bruder	أخ	akh
+older brother	n	兄	あに	el hermano mayor	le grand frère	der ältere Bruder	الأخ الأكبر	al-akh al-akbar
+younger brother	n	弟	おとうと	el hermano menor	le petit frère	der jüngere Bruder	الأخ الأصغر	al-akh al-aṣghar
+sister	n	姉妹	しまい	la hermana	la sœur	die Schwester	أخت	ukht
+older sister	n	姉	あね	la hermana mayor	la grande sœur	die ältere Schwester	الأخت الكبرى	al-ukht al-kubrā
+younger sister	n	妹	いもうと	la hermana menor	la petite sœur	die jüngere Schwester	الأخت الصغرى	al-ukht aṣ-ṣughrā
+grandfather	n	祖父	そふ	el abuelo	le grand-père	der Großvater	جد	jadd
+grandmother	n	祖母	そぼ	la abuela	la grand-mère	die Großmutter	جدة	jadda
+grandchild	n	孫	まご	el nieto	le petit-enfant	das Enkelkind	حفيد	ḥafīd
+uncle	n	おじ	おじ	el tío	l'oncle	der Onkel	عم	ʿamm
+aunt	n	おば	おば	la tía	la tante	die Tante	عمة	ʿamma
+cousin	n	いとこ	いとこ	el primo	le cousin	der Cousin	ابن العم	ibn al-ʿamm
+husband	n	夫	おっと	el marido	le mari	der Ehemann	زوج	zawj
+wife	n	妻	つま	la esposa	la femme	die Ehefrau	زوجة	zawja
+nephew	n	甥	おい	el sobrino	le neveu	der Neffe	ابن الأخ	ibn al-akh
+niece	n	姪	めい	la sobrina	la nièce	die Nichte	ابنة الأخ	ibnat al-akh
+wedding	n	結婚式	けっこんしき	la boda	le mariage	die Hochzeit	زفاف	zifāf
+marriage	n	結婚	けっこん	el matrimonio	le mariage	die Ehe	زواج	zawāj
+# body
+body	n	体	からだ	el cuerpo	le corps	der Körper	جسم	jism
+head	n	頭	あたま	la cabeza	la tête	der Kopf	رأس	raʾs
+face	n	顔	かお	la cara	le visage	das Gesicht	وجه	wajh
+hair	n	髪	かみ	el pelo	les cheveux	das Haar	شعر	shaʿr
+eye	n	目	め	el ojo	l'œil	das Auge	عين	ʿayn
+ear	n	耳	みみ	la oreja	l'oreille	das Ohr	أذن	udhun
+nose	n	鼻	はな	la nariz	le nez	die Nase	أنف	anf
+mouth	n	口	くち	la boca	la bouche	der Mund	فم	fam
+lip	n	唇	くちびる	el labio	la lèvre	die Lippe	شفة	shafa
+tooth	n	歯	は	el diente	la dent	der Zahn	سن	sinn
+tongue	n	舌	した	la lengua	la langue	die Zunge	لسان	lisān
+neck	n	首	くび	el cuello	le cou	der Hals	رقبة	raqaba
+throat	n	喉	のど	la garganta	la gorge	die Kehle	حلق	ḥalq
+shoulder	n	肩	かた	el hombro	l'épaule	die Schulter	كتف	katif
+arm	n	腕	うで	el brazo	le bras	der Arm	ذراع	dhirāʿ
+hand	n	手	て	la mano	la main	die Hand	يد	yad
+finger	n	指	ゆび	el dedo	le doigt	der Finger	إصبع	iṣbaʿ
+nail	n	爪	つめ	la uña	l'ongle	der Nagel	ظفر	ẓufr
+chest	n	胸	むね	el pecho	la poitrine	die Brust	صدر	ṣadr
+back (body)	n	背中	せなか	la espalda	le dos	der Rücken	ظهر	ẓahr
+stomach	n	お腹	おなか	el estómago	le ventre	der Bauch	بطن	baṭn
+leg	n	脚	あし	la pierna	la jambe	das Bein	ساق	sāq
+knee	n	膝	ひざ	la rodilla	le genou	das Knie	ركبة	rukba
+foot	n	足	あし	el pie	le pied	der Fuß	قدم	qadam
+toe	n	足の指	あしのゆび	el dedo del pie	l'orteil	der Zeh	إصبع القدم	iṣbaʿ al-qadam
+skin	n	肌	はだ	la piel	la peau	die Haut	جلد	jild
+bone	n	骨	ほね	el hueso	l'os	der Knochen	عظم	ʿaẓm
+blood	n	血	ち	la sangre	le sang	das Blut	دم	dam
+heart	n	心臓	しんぞう	el corazón	le cœur	das Herz	قلب	qalb
+brain	n	脳	のう	el cerebro	le cerveau	das Gehirn	دماغ	dimāgh
+voice	n	声	こえ	la voz	la voix	die Stimme	صوت	ṣawt
+# health
+health	n	健康	けんこう	la salud	la santé	die Gesundheit	صحة	ṣiḥḥa
+sick	adj	病気	びょうき	enfermo	malade	krank	مريض	marīḍ
+illness	n	病気	びょうき	la enfermedad	la maladie	die Krankheit	مرض	maraḍ
+cold (illness)	n	風邪	かぜ	el resfriado	le rhume	die Erkältung	زكام	zukām
+fever	n	熱	ねつ	la fiebre	la fièvre	das Fieber	حمى	ḥummā
+cough	n	咳	せき	la tos	la toux	der Husten	سعال	suʿāl
+headache	n	頭痛	ずつう	el dolor de cabeza	le mal de tête	die Kopfschmerzen	صداع	ṣudāʿ
+pain	n	痛み	いたみ	el dolor	la douleur	der Schmerz	ألم	alam
+painful	adj	痛い	いたい	doloroso	douloureux	schmerzhaft	مؤلم	muʾlim
+injury	n	怪我	けが	la herida	la blessure	die Verletzung	إصابة	iṣāba
+medicine	n	薬	くすり	la medicina	le médicament	das Medikament	دواء	dawāʾ
+doctor	n	医者	いしゃ	el médico	le médecin	der Arzt	طبيب	ṭabīb
+nurse	n	看護師	かんごし	el enfermero	l'infirmier	der Krankenpfleger	ممرض	mumarriḍ
+hospital	n	病院	びょういん	el hospital	l'hôpital	das Krankenhaus	مستشفى	mustashfā
+pharmacy	n	薬局	やっきょく	la farmacia	la pharmacie	die Apotheke	صيدلية	ṣaydaliyya
+dentist	n	歯医者	はいしゃ	el dentista	le dentiste	der Zahnarzt	طبيب الأسنان	ṭabīb al-asnān
+ambulance	n	救急車	きゅうきゅうしゃ	la ambulancia	l'ambulance	der Krankenwagen	سيارة إسعاف	sayyārat isʿāf
+tired	adj	疲れた	つかれた	cansado	fatigué	müde	متعب	mutʿab
+sleepy	adj	眠い	ねむい	con sueño	somnolent	schläfrig	نعسان	naʿsān
+hungry	adj	お腹がすいた	おなかがすいた	hambriento	affamé	hungrig	جائع	jāʾiʿ
+thirsty	adj	喉が渇いた	のどがかわいた	sediento	assoiffé	durstig	عطشان	ʿaṭshān
+healthy	adj	健康な	けんこうな	sano	en bonne santé	gesund	صحي	ṣiḥḥī
+# food
+food	n	食べ物	たべもの	la comida	la nourriture	das Essen	طعام	ṭaʿām
+meal	n	食事	しょくじ	la comida	le repas	die Mahlzeit	وجبة	wajba
+breakfast	n	朝ご飯	あさごはん	el desayuno	le petit-déjeuner	das Frühstück	فطور	fuṭūr
+lunch	n	昼ご飯	ひるごはん	el almuerzo	le déjeuner	das Mittagessen	غداء	ghadāʾ
+dinner	n	晩ご飯	ばんごはん	la cena	le dîner	das Abendessen	عشاء	ʿashāʾ
+snack	n	おやつ	おやつ	el tentempié	le goûter	der Snack	وجبة خفيفة	wajba khafīfa
+bread	n	パン	パン	el pan	le pain	das Brot	خبز	khubz
+rice	n	ご飯	ごはん	el arroz	le riz	der Reis	أرز	aruzz
+noodles	n	麺	めん	los fideos	les nouilles	die Nudeln	معكرونة	maʿkarūna
+pasta	n	パスタ	パスタ	la pasta	les pâtes	die Nudeln	باستا	bāstā
+meat	n	肉	にく	la carne	la viande	das Fleisch	لحم	laḥm
+beef	n	牛肉	ぎゅうにく	la carne de res	le bœuf	das Rindfleisch	لحم بقر	laḥm baqar
+pork	n	豚肉	ぶたにく	la carne de cerdo	le porc	das Schweinefleisch	لحم خنزير	laḥm khinzīr
+chicken (meat)	n	鶏肉	とりにく	el pollo	le poulet	das Hähnchen	دجاج	dajāj
+fish (food)	n	魚	さかな	el pescado	le poisson	der Fisch	سمك	samak
+egg	n	卵	たまご	el huevo	l'œuf	das Ei	بيضة	bayḍa
+vegetable	n	野菜	やさい	la verdura	le légume	das Gemüse	خضار	khuḍār
+fruit	n	果物	くだもの	la fruta	le fruit	das Obst	فاكهة	fākiha
+apple	n	りんご	りんご	la manzana	la pomme	der Apfel	تفاحة	tuffāḥa
+banana	n	バナナ	バナナ	el plátano	la banane	die Banane	موزة	mawza
+orange (fruit)	n	オレンジ	オレンジ	la naranja	l'orange	die Orange	برتقالة	burtuqāla
+grape	n	ぶどう	ぶどう	la uva	le raisin	die Traube	عنب	ʿinab
+strawberry	n	いちご	いちご	la fresa	la fraise	die Erdbeere	فراولة	farāwla
+lemon	n	レモン	レモン	el limón	le citron	die Zitrone	ليمون	laymūn
+peach	n	桃	もも	el melocotón	la pêche	der Pfirsich	خوخ	khawkh
+watermelon	n	スイカ	すいか	la sandía	la pastèque	die Wassermelone	بطيخ	baṭṭīkh
+cherry	n	さくらんぼ	さくらんぼ	la cereza	la cerise	die Kirsche	كرز	karaz
+pear	n	梨	なし	la pera	la poire	die Birne	كمثرى	kummathrā
+melon	n	メロン	メロン	el melón	le melon	die Melone	شمام	shammām
+pineapple	n	パイナップル	パイナップル	la piña	l'ananas	die Ananas	أناناس	ananās
+mango	n	マンゴー	マンゴー	el mango	la mangue	die Mango	مانجو	mānjū
+tomato	n	トマト	トマト	el tomate	la tomate	die Tomate	طماطم	ṭamāṭim
+potato	n	じゃがいも	じゃがいも	la patata	la pomme de terre	die Kartoffel	بطاطس	baṭāṭis
+onion	n	玉ねぎ	たまねぎ	la cebolla	l'oignon	die Zwiebel	بصل	baṣal
+carrot	n	人参	にんじん	la zanahoria	la carotte	die Karotte	جزر	jazar
+cabbage	n	キャベツ	キャベツ	el repollo	le chou	der Kohl	ملفوف	malfūf
+lettuce	n	レタス	レタス	la lechuga	la laitue	der Salat	خس	khass
+cucumber	n	きゅうり	きゅうり	el pepino	le concombre	die Gurke	خيار	khiyār
+garlic	n	にんにく	にんにく	el ajo	l'ail	der Knoblauch	ثوم	thūm
+mushroom	n	きのこ	きのこ	la seta	le champignon	der Pilz	فطر	fuṭr
+corn	n	とうもろこし	とうもろこし	el maíz	le maïs	der Mais	ذرة	dhura
+bean	n	豆	まめ	el frijol	le haricot	die Bohne	فول	fūl
+salad	n	サラダ	サラダ	la ensalada	la salade	der Salat	سلطة	salaṭa
+soup	n	スープ	スープ	la sopa	la soupe	die Suppe	حساء	ḥasāʾ
+sandwich	n	サンドイッチ	サンドイッチ	el sándwich	le sandwich	das Sandwich	شطيرة	shaṭīra
+pizza	n	ピザ	ピザ	la pizza	la pizza	die Pizza	بيتزا	bītzā
+cheese	n	チーズ	チーズ	el queso	le fromage	der Käse	جبن	jubn
+butter	n	バター	バター	la mantequilla	le beurre	die Butter	زبدة	zubda
+salt	n	塩	しお	la sal	le sel	das Salz	ملح	milḥ
+sugar	n	砂糖	さとう	el azúcar	le sucre	der Zucker	سكر	sukkar
+pepper	n	胡椒	こしょう	la pimienta	le poivre	der Pfeffer	فلفل	filfil
+oil	n	油	あぶら	el aceite	l'huile	das Öl	زيت	zayt
+sauce	n	ソース	ソース	la salsa	la sauce	die Soße	صلصة	ṣalṣa
+soy sauce	n	醤油	しょうゆ	la salsa de soja	la sauce soja	die Sojasoße	صلصة الصويا	ṣalṣat aṣ-ṣūyā
+cake	n	ケーキ	ケーキ	el pastel	le gâteau	der Kuchen	كعكة	kaʿka
+cookie	n	クッキー	クッキー	la galleta	le biscuit	der Keks	بسكويت	baskawīt
+chocolate	n	チョコレート	チョコレート	el chocolate	le chocolat	die Schokolade	شوكولاتة	shūkūlāta
+candy	n	飴	あめ	el caramelo	le bonbon	die Süßigkeit	حلوى	ḥalwā
+ice cream	n	アイスクリーム	アイスクリーム	el helado	la glace	das Eis	آيس كريم	āys krīm
+honey	n	はちみつ	はちみつ	la miel	le miel	der Honig	عسل	ʿasal
+jam	n	ジャム	ジャム	la mermelada	la confiture	die Marmelade	مربى	murabbā
+sushi	n	寿司	すし	el sushi	le sushi	das Sushi	سوشي	sūshī
+dessert	n	デザート	デザート	el postre	le dessert	der Nachtisch	حلوى	ḥalwā
+# drinks
+drink (noun)	n	飲み物	のみもの	la bebida	la boisson	das Getränk	مشروب	mashrūb
+water	n	水	みず	el agua	l'eau	das Wasser	ماء	māʾ
+tea	n	お茶	おちゃ	el té	le thé	der Tee	شاي	shāy
+green tea	n	緑茶	りょくちゃ	el té verde	le thé vert	der grüne Tee	شاي أخضر	shāy akhḍar
+coffee	n	コーヒー	コーヒー	el café	le café	der Kaffee	قهوة	qahwa
+milk	n	牛乳	ぎゅうにゅう	la leche	le lait	die Milch	حليب	ḥalīb
+juice	n	ジュース	ジュース	el zumo	le jus	der Saft	عصير	ʿaṣīr
+beer	n	ビール	ビール	la cerveza	la bière	das Bier	بيرة	bīra
+wine	n	ワイン	ワイン	el vino	le vin	der Wein	نبيذ	nabīdh
+alcohol	n	お酒	おさけ	el alcohol	l'alcool	der Alkohol	كحول	kuḥūl
+ice	n	氷	こおり	el hielo	la glace	das Eis	ثلج	thalj
