@@ -85,7 +85,7 @@ try {
 if (process.env.SAMPLE) {
   const lines = (process.env.SAMPLE_LINES || "わたしはユキです。|昨日すごくいい映画を見た。|すみません、それはぼくのかさです。|ねこ").split("|");
   const voices = (process.env.SAMPLE_VOICES || "Kore,Leda").split(",");
-  const models = (process.env.SAMPLE_MODELS || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview").split(",");
+  const models = ((process.env.SAMPLE_MODELS || "").trim() || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview").split(",");
   const out = path.join(here, "samples"); fs.mkdirSync(out, { recursive: true });
   for (const m of models) for (const v of voices) for (let i = 0; i < lines.length; i++) {
     MODELS = [m];
