@@ -11,22 +11,25 @@ permissions:
 jobs:
   voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Make clips (stops by itself at the free daily limit)
+      - name: Make clips (stops by itself if Google's daily limit is reached)
+        timeout-minutes: 300
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GAP_MS: "2000" # paid key: no need to wait 21 seconds between clips
         run: node tools/voice/make-voice.mjs app/audio
       - name: Save the new clips
+        if: always()
         run: |
           cp app/audio/*.json audio/
           git config user.name "polyneco-voice-bot"
           git config user.email "actions@users.noreply.github.com"
           git add app/audio audio tools/voice/voice_done.json
           git diff --cached --quiet || git commit -m "Add Gemini voice clips"
-          git push
+          git pull --rebase -q origin main && git push
