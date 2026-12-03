@@ -1042,6 +1042,268 @@ html[dir=rtl] .fcard{right:auto;left:40px}
 .sk{white-space:nowrap}
 html[dir=rtl] .sk{padding:8px 8px 8px 14px}
 .stamps{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+
+/* ===== phone layout (v10) ===== */
+@media (max-width:760px){
+ :root{--pw:min(150px,38vw);--wallH:150px;--cw:min(300px,78vw)}
+ body{overflow-x:hidden}
+ .site,.app{overflow-x:clip}
+ /* nav */
+ .nav,.nav.solid{padding:10px 14px;gap:10px}
+ .nav .links,.nav .btn,.nav .pawc{display:none}
+ .nav .logo{font-size:24px}
+ .uisw-b{height:38px;font-size:14px;gap:7px;padding:0 10px 0 5px}
+ .uisw-b .flag.r{width:26px;height:26px}
+ .uisw-m{min-width:200px}
+ /* big type */
+ .h2x{font-size:clamp(36px,11vw,54px);line-height:.98}
+ .lead{font-size:17px;margin-top:16px}
+ .kick{font-size:12px;padding:6px 12px;letter-spacing:1px}
+ .sec{padding:72px 18px}
+ .mega{height:68px;font-size:22px;padding:0 22px 0 26px;gap:12px;box-shadow:0 7px 0 var(--o700),0 20px 36px -10px rgba(240,122,31,.45)}
+ .mega .arr{width:44px;height:44px}.mega .arr svg{width:24px;height:24px}
+ .mega .ears{display:none}
+ /* first screen */
+ .show{height:auto;min-height:0;max-height:none;padding:84px 18px 0}
+ .show-copy,html[dir=rtl] .show-copy{position:relative;left:auto;right:auto;top:auto;transform:none;width:auto}
+ .show .kick{font-size:11px}
+ .show h1{font-size:clamp(40px,12.6vw,60px);margin-top:16px}
+ .show h1 .ln{white-space:normal}
+ .show .sub{font-size:16px;margin-top:16px}
+ .show .dl{flex-wrap:wrap;gap:10px}
+ .show .store{transform:scale(.9);transform-origin:left center}
+ html[dir=rtl] .show .store{transform-origin:right center}
+ .show .mega{width:100%;height:66px;font-size:21px}
+ .show .stage,html[dir=rtl] .show .stage{position:relative;left:auto;right:auto;top:auto;bottom:auto;height:calc(var(--ph) + 170px);margin:14px -18px 0}
+ .show .chipf{font-size:13px;padding:8px 12px}
+ .show .chipf.s-a{left:4%!important;top:8%!important}
+ .show .chipf.s-b{left:auto!important;right:4%;top:16%!important}
+ .scrollcue{display:none}
+ .blob.b1{width:120vw;height:120vw;left:50%;top:auto;bottom:-20vw;translate:-50% 0}
+ html[dir=rtl] .blob.b1{left:50%}
+ .blob.b2{display:none}.blob.b3{left:-20px;top:auto;bottom:6%;width:70px;height:70px}
+ .show .bgdots{mask-image:none;-webkit-mask-image:none;opacity:.6}
+ /* marquee */
+ .marq{padding:16px 0}.marq .track{gap:30px}.marq .it{font-size:26px;gap:10px}.marq .it .flag{width:28px;height:28px}
+ /* psst section */
+ .hero,#hero.hero{height:auto;min-height:0;max-height:none;padding:70px 18px calc(var(--wallH) + var(--cw) * .62 + 70px)}
+ #hero .hero-copy{top:auto}
+ #hero h1{font-size:clamp(44px,14vw,66px)}
+ #hero .ctas{margin-top:22px}
+ .hero-copy,html[dir=rtl] .hero-copy{position:relative;left:auto;right:auto;top:auto;max-width:none}
+ .hero h1{font-size:clamp(44px,14vw,66px);line-height:.95}
+ .hero h1 .ln{white-space:normal}
+ .hero .sub{font-size:16px}
+ .hero .ctas{flex-wrap:wrap;gap:8px}
+ .hero .ctas .mega{width:100%}
+ .peek,.pawsvg{right:50%!important;left:auto!important;margin-right:calc(var(--cw) / -2)}
+ .hbub,html[dir=rtl] .hbub{right:auto;left:14px;bottom:calc(var(--wallH) + var(--cw) * .5);font-size:18px;padding:10px 14px}
+ .hbub::after{right:auto;left:30px}
+ .wall .stk{font-size:17px;padding:8px 14px}
+ .wall .stk:nth-of-type(1),html[dir=rtl] .wall .stk:nth-of-type(1){left:4%!important;right:auto!important;top:14%!important}
+ .wall .stk:nth-of-type(2),html[dir=rtl] .wall .stk:nth-of-type(2){left:auto!important;right:4%!important;top:14%!important}
+ .wall .note{left:14px!important;right:14px;bottom:14px!important;flex-wrap:wrap;font-size:12px}
+ /* try it */
+ .try{gap:30px}
+ .langpick{gap:8px;margin-top:22px}
+ .lp{font-size:15px;padding:8px 14px 8px 8px;gap:8px}.lp .flag{width:26px;height:26px}.lp .nat{font-size:13px}
+ .qcard{padding:20px;border-radius:30px}
+ .qcard .qq{gap:12px;margin-top:20px}
+ .qcard .qcat{width:80px;height:76px}
+ .qcard .qbub{font-size:17px;padding:12px 16px}
+ .qcard .qbub .tw{font-size:26px}
+ .opts{gap:10px;margin-top:20px}
+ .opt{height:104px;font-size:46px;border-radius:22px}
+ .qdone .big{font-size:38px}
+ .qdone div[style*="display:flex"]{flex-wrap:wrap}
+ /* game loop */
+ .loop{margin:0 10px;border-radius:36px}
+ .lgrid{grid-template-columns:1fr;gap:16px;margin-top:36px}
+ .lc{height:320px;padding:26px;border-radius:30px}
+ .lc h3{font-size:32px}
+ /* screens */
+ [style*="min-width:420px"]{min-width:0!important}
+ .srow{gap:22px 14px;margin-top:36px}
+ .sp figcaption{font-size:14px}
+ /* staircase */
+ .stairs{height:430px;margin-top:40px}
+ .step{padding:12px 5px;border-radius:18px 18px 0 0;width:calc(20% - 6px)!important;left:calc(var(--si) * 20% + 3px)!important}
+ .step .lvl{font-size:26px;letter-spacing:-1px}
+ .step .nm{font-size:9.5px;line-height:1.15;letter-spacing:-.2px}
+ .step .units{display:none}
+ .step .play,.step .soon,.step .play{font-size:9px;padding:5px 6px;letter-spacing:0;white-space:normal;text-align:center;line-height:1.1;max-width:100%;align-self:stretch}
+ .climber{width:96px;height:90px}
+ /* meet neko */
+ #neko{margin:0 10px!important;border-radius:36px!important}
+ .ward{gap:26px;margin-top:30px}
+ .ward .stage{height:320px}
+ .moods{gap:8px}.mood{font-size:13px;padding:10px 6px}.mood .mi{width:46px;height:42px}
+ .coats{grid-template-columns:repeat(7,1fr);gap:8px}
+ /* features */
+ .bento{grid-template-columns:1fr;grid-auto-rows:auto;gap:16px;margin-top:36px}
+ .bx{grid-column:auto!important;grid-row:auto!important;padding:24px;border-radius:30px;min-height:230px}
+ .bx h3{font-size:27px}
+ .bx.story h3,.bx.story>p{padding-inline-end:96px}
+ .bx .storycat{width:96px;height:90px;right:14px;top:14px}
+ html[dir=rtl] .bx .storycat{right:auto;left:14px}
+ .storybox{font-size:20px;padding:18px 20px;border-radius:22px;margin-top:20px}
+ .storybox .en{font-size:15px}
+ .bx.cards{min-height:340px}
+ .fcard{width:200px;height:140px;right:24px;bottom:24px}
+ .fcard .fa{font-size:32px}.fcard .fb{font-size:24px}
+ .dsearch{font-size:16px}
+ /* final + footer */
+ .final{padding:90px 18px 70px}
+ .final .h2x{font-size:clamp(48px,15vw,72px)}
+ .final .bedcat{width:min(320px,86vw);height:236px}
+ .foot{flex-wrap:wrap;justify-content:center;gap:12px 20px;padding:28px 18px 34px;text-align:center}
+ .foot .sp{display:none}
+ .foot>span:nth-child(2){width:100%}
+
+ /* ===== learning hub on a phone ===== */
+ .app{display:block}
+ .rail{display:none}
+ .side{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;z-index:70;flex-direction:row;align-items:stretch;gap:2px;padding:6px 6px calc(6px + env(safe-area-inset-bottom));border:0;border-top:2px solid var(--line);background:rgba(255,249,243,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+ html[dir=rtl] .side{border:0;border-top:2px solid var(--line)}
+ .side .logo,.side .sp,.side #snd{display:none}
+ .side .ni{flex:1;flex-direction:column;gap:3px;padding:7px 2px;font-size:10.5px;border-radius:14px;text-align:center;line-height:1.1;min-width:0}
+ .side .ni .ico{width:26px;height:26px}
+ .side .ni.mini{font-size:10.5px}
+ .side .uisw{position:fixed;top:12px;right:12px;margin:0;z-index:72}
+ .side{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#FFF9F3!important;transform:none!important}
+ .book h3{font-size:28px!important;max-width:62%!important;letter-spacing:-.5px}
+ .book .bc{width:150px!important;height:140px!important}
+ html[dir=rtl] .book .bc{right:auto;left:10px}
+ html[dir=rtl] .book{text-align:right;direction:rtl}
+ html[dir=rtl] .side .uisw{right:auto;left:12px}
+ .side .uisw-b{width:auto;height:40px}
+ .side .uisw-b .nm{display:none}
+ .side .uisw.up .uisw-m{top:calc(100% + 8px);bottom:auto;inset-inline-start:auto;inset-inline-end:0;transform-origin:top right}
+ .main{padding:14px 14px 110px}
+ .topbar{flex-wrap:wrap;gap:8px;margin-bottom:18px;padding-inline-end:76px}
+ .topbar .ttl{flex:1 0 100%;font-size:28px}
+ .pill{height:38px;padding:0 12px;font-size:15px}.pill .ico{width:22px;height:22px}
+ .langdd .menu{left:0;right:auto;width:220px}
+ html[dir=rtl] .langdd .menu{left:auto;right:0}
+ .cont{flex-direction:column-reverse;align-items:stretch;gap:0;padding:22px;border-radius:30px}
+ .cont .cc{width:130px;height:120px;align-self:flex-end;margin:-10px 0 -20px}
+ .cont h2{font-size:32px}
+ .cont .skrow{flex-wrap:wrap;gap:8px}
+ .cont::before{width:260px;height:260px}
+ .lvsec .lh{flex-wrap:wrap}
+ .lvsec .lh .pct{font-size:13px}
+ .ugrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .uc{height:186px;padding:16px;border-radius:24px}
+ .uc .nm{font-size:18px}.uc .ucat{width:90px;height:84px}
+ .ov{padding:10px}
+ .ov .mdl{padding:24px 18px;border-radius:28px;max-height:calc(100vh - 20px)}
+ .ov .mdl h2{font-size:30px!important;letter-spacing:-1px!important}
+ #umc{width:90px!important;height:84px!important}
+ .skgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .skb{padding:16px}.skb b{font-size:17px}.skb small{font-size:12px}
+ .lesson .lt{padding:14px 16px;gap:12px}
+ .lesson .lb{padding:0 16px 16px;justify-content:flex-start}
+ .lesson .qhead{gap:12px;margin-top:10px}
+ .lesson .qhead .lc2{width:80px;height:76px}
+ .lesson .qhead .qp{padding:14px 16px;border-radius:22px}
+ .lesson .qhead .qt{font-size:24px}
+ .lesson .opts,.lesson .opts.txt{grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+ .lesson .opt{height:120px;font-size:56px}
+ .lesson .opts.txt .opt{height:92px;font-size:21px;padding:0 14px}
+ .lesson .lf{padding:14px 16px calc(14px + env(safe-area-inset-bottom));gap:10px;flex-wrap:wrap}
+ .lesson .lf .hint{display:none}
+ .lesson .lf .msg{flex:1 0 100%}
+ .lesson .lf .msg:empty,.lesson .lf .msg:has(.hint){display:none}
+ .lesson .lf .msg .fc{width:56px;height:52px}
+ .lesson .lf .msg b{font-size:20px}
+ .lesson .lf .btn{flex:1}
+ .res .rc{width:200px;height:186px}
+ .res h2{font-size:40px}
+ .res .stats{flex-wrap:wrap;gap:10px}
+ .res .stats div{min-width:0;flex:1 0 40%;padding:14px}
+ .res .stats b{font-size:26px}
+ .prgrid,.books{grid-template-columns:1fr;gap:14px}
+ .prc{padding:24px;min-height:220px;border-radius:28px}
+ .prc h3{font-size:27px}.prc p{max-width:60%}
+ .prc .pc{width:120px;height:112px}
+ .mgrid{grid-template-columns:repeat(3,1fr);gap:10px}
+ .mt{height:96px;font-size:18px}.mt.e{font-size:42px}
+ .flash{height:280px}.flash .fa .w{font-size:46px}
+ .fnav{gap:10px;flex-wrap:wrap}
+ .book{min-height:220px;padding:24px;border-radius:28px}
+ .rhead{flex-wrap:wrap;gap:10px}
+ .rhead h2{flex:1 0 100%!important;order:-1}
+ .reader{padding:22px 18px!important;border-radius:28px!important}
+ .reader .pg{font-size:22px!important}
+ .dgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .tiers{flex-wrap:wrap}
+ .prof{grid-template-columns:1fr!important}
+ .prof .stamps{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ .prof .coats.shop{grid-template-columns:repeat(5,1fr)!important}
+ .pcard .pav{width:180px;height:170px}
+ .toast{max-width:calc(100vw - 28px)}
+}
+
+/* ===== simple phone page (v11): light, static, points people to the app ===== */
+.mode-mob .app{display:none!important}
+.mode-mob .n5 .n5-paw{display:none}
+.mode-mob,.mode-mob *{animation:none!important;transition:none!important}
+.mb{background:var(--cream);color:var(--ink);min-height:100vh;overflow-x:hidden}
+.mb-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:rgba(255,249,243,.97);border-bottom:2px solid var(--line)}
+.mb-nav .logo{font-size:24px}
+.mb .uisw-b{height:38px;font-size:14px;gap:7px;padding:0 10px 0 5px}
+.mb .uisw-b .flag.r{width:26px;height:26px}
+.mb .uisw-m{min-width:200px}
+.mb-sec{padding:44px 18px}
+.mb-kick{display:inline-block;font-size:12px;font-weight:1000;letter-spacing:1px;text-transform:uppercase;color:var(--o600);background:var(--o100);padding:6px 12px;border-radius:99px}
+html[lang=ja] .mb-kick,html[lang^=zh] .mb-kick,html[lang=ar] .mb-kick{letter-spacing:0}
+.mb h1{font-size:clamp(40px,12vw,56px);line-height:.98;font-weight:1000;letter-spacing:-.04em;margin-top:16px}
+.mb h1 .hl{background:var(--o500);color:#fff;padding:0 .14em;border-radius:.16em;display:inline-block;transform:rotate(-2deg)}
+.mb h2{font-size:clamp(30px,9vw,40px);line-height:1.02;font-weight:1000;letter-spacing:-.03em;margin-top:12px}
+html[lang=ja] .mb h1,html[lang=ja] .mb h2,html[lang^=zh] .mb h1,html[lang^=zh] .mb h2,html[lang=ar] .mb h1,html[lang=ar] .mb h2{letter-spacing:0;line-height:1.2}
+.mb p.lead{font-size:16.5px;font-weight:700;color:var(--ink2);line-height:1.5;margin-top:14px}
+.mb-cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;height:62px;margin-top:22px;border-radius:999px;background:var(--o500);color:#fff;font-size:21px;font-weight:1000;box-shadow:0 6px 0 var(--o700)}
+.mb-cta svg{width:24px;height:24px}
+html[dir=rtl] .mb-cta svg{transform:scaleX(-1)}
+.mb-stores{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.mb-store{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:16px;background:var(--ink);color:#fff;font-weight:1000;font-size:15px;line-height:1.1;min-width:0}
+.mb-store .si{width:24px;height:24px;flex:none}.mb-store .si svg{width:100%;height:100%}
+.mb-store small{display:block;font-size:10.5px;font-weight:800;opacity:.75}
+.mb-store.off{opacity:.55}
+.mb-note{margin-top:14px;font-size:13px;font-weight:800;color:var(--mute);text-align:center}
+.mb-shot{position:relative;margin:30px auto 0;width:min(250px,66vw)}
+.mb-shot .ph{border-radius:34px;padding:9px;background:var(--ink);box-shadow:0 24px 40px -18px rgba(60,40,30,.45)}
+.mb-shot .ph img{display:block;width:100%;border-radius:26px}
+.mb-shot .nk{position:absolute;width:42%;bottom:-6%;left:-24%}
+html[dir=rtl] .mb-shot .nk{left:auto;right:-24%}
+.mb-langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.mb-lang{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:99px;background:#fff;box-shadow:var(--sh1);font-weight:900;font-size:14px}
+html[dir=rtl] .mb-lang{padding:6px 6px 6px 12px}
+.mb-lang .flag{width:26px;height:26px;border-radius:50%;overflow:hidden;flex:none}
+.mb-lang .flag>*{width:100%;height:100%;display:block}
+.mb-lang small{color:var(--mute);font-weight:800}
+.mb-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.mb-card{background:#fff;border-radius:20px;padding:14px;box-shadow:var(--sh1)}
+.mb-card .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:22px}
+.mb-card b{display:block;margin-top:10px;font-size:16px;font-weight:1000;line-height:1.15}
+.mb-card span{display:block;margin-top:5px;font-size:13.5px;font-weight:700;color:var(--ink2);line-height:1.4}
+.mb-list{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.mb-row{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:20px;padding:14px;box-shadow:var(--sh1)}
+.mb-row .ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:23px;flex:none}
+.mb-row b{display:block;font-size:17px;font-weight:1000}
+.mb-row span{display:block;margin-top:3px;font-size:14px;font-weight:700;color:var(--ink2);line-height:1.4}
+.mb-dark{background:var(--ink);color:#fff;border-radius:32px;margin:0 10px;padding:40px 18px}
+.mb-dark .mb-kick{background:rgba(255,255,255,.12);color:#FFC48A}
+.mb-why{display:flex;flex-direction:column;gap:18px;margin-top:22px;padding:0;margin-inline:0}
+.mb-why li{list-style:none;display:flex;gap:14px}
+.mb-why .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--o500);display:grid;place-items:center;font-weight:1000;font-size:16px}
+.mb-why b{display:block;font-size:17.5px;font-weight:1000;line-height:1.2}
+.mb-why span{display:block;margin-top:4px;font-size:14.5px;font-weight:700;color:rgba(255,255,255,.75);line-height:1.45}
+.mb-fin{text-align:center;padding:52px 18px 40px}
+.mb-fin .nk{width:130px;margin:0 auto 6px}
+.mb-foot{text-align:center;padding:26px 18px 34px;border-top:2px solid var(--line);font-weight:800;color:var(--ink2);font-size:14px}
+.mb-foot .logo{font-size:22px;display:inline-flex}
+.mb-foot p{margin-top:8px}.mb-foot small{display:block;margin-top:8px;color:var(--mute)}
 </style></head><body class="mode-site"><div class="site" id="site"></div><div class="app" id="app"></div>
 <script>{
 const FLAGS={
@@ -2215,7 +2477,7 @@ function siteHTML(){
   <span class="kick rv">${TR('crs.kick')}</span>
   <h2 class="h2x rv d1">${TR('crs.h2')}</h2>
   <p class="lead rv d2">${TR('crs.lead')}</p>
-  <div class="stairs rv d2" id="stairs">${LEVELS.map((l,i)=>{const us=UNITS[l.id],open=us.some(playable);return `<div class="step" data-step="${i}" style="left:calc(${i*20}% + 6px);width:calc(20% - 12px);height:${44+i*14}%;background:${l.color}">
+  <div class="stairs rv d2" id="stairs">${LEVELS.map((l,i)=>{const us=UNITS[l.id],open=us.some(playable);return `<div class="step" data-step="${i}" style="--si:${i};left:calc(${i*20}% + 6px);width:calc(20% - 12px);height:${44+i*14}%;background:${l.color}">
     <span class="lvl">${l.id}</span><span class="nm">${l.name}</span><div class="units">${us.slice(0,i>2?2:4).map(u=>`<span>${u.em} ${esc(u.name)}</span>`).join('')}</div>${open?`<span class="play">${TR('crs.play',{x:l.id})}</span>`:`<span class="soon">${TR('crs.soon')}</span>`}</div>`}).join('')}
    <div class="climber" id="climber"></div></div>
  </section>
@@ -2253,7 +2515,8 @@ function siteHTML(){
  </section>
  <footer class="foot"><span class="logo" style="font-size:24px">P<span class="o"><i></i><i></i></span>lyneco</span><span>${TR('foot.tag')}</span><span class="sp"></span><a href="#/learn">${TR('foot.courses')}</a><a href="#/stories">${TR('foot.stories')}</a><a href="#/leagues">${TR('foot.leagues')}</a><span>© 2026 Polyneco</span></footer>`}
 
-let siteBound=false;
+let siteBound=false,STAIRS_HOME=()=>{};const TOUCH=()=>matchMedia('(hover:none)').matches;
+document.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&!e.target.closest('#stairs'))STAIRS_HOME()},{passive:true});
 function renderSite(){
  document.body.className='mode-site';const root=$('#site');root.innerHTML=siteHTML();
  /* hero cat */
@@ -2276,13 +2539,19 @@ function renderSite(){
  miniQuiz(true);
  /* stairs */
  const cl=$('#climber');const cc=catIn(cl,{state:'happy'});mute(cc);
- let cur=-1;const toStep=i=>{if(i===cur)return;const st=$$('.step')[i],W=$('#stairs').clientWidth;const x1=W*(i*.2+.1)-85,y1=st.offsetHeight-14;
-  if(cur<0){cl.style.transform=`translate(${x1}px,${-y1}px)`;cur=i;cl._p=[x1,y1];return}const [x0,y0]=cl._p;cur=i;cl._p=[x1,y1];
+ let cur=-1,goal=0,busy=false;const hopTo=(i,done)=>{if(i===cur){done&&done();return}const st=$$('.step')[i],W=$('#stairs').clientWidth;const x1=W*(i*.2+.1)-cl.offsetWidth/2,y1=st.offsetHeight-14;
+  if(cur<0){cl.style.transform=`translate(${x1}px,${-y1}px)`;cur=i;cl._p=[x1,y1];done&&done();return}const [x0,y0]=cl._p;cur=i;cl._p=[x1,y1];
   const top=Math.max(y0,y1)+90,ks=[];for(let t=0;t<=1.0001;t+=.1){const x=x0+(x1-x0)*t,y=(1-t)*(1-t)*y0+2*(1-t)*t*top+t*t*y1;ks.push({transform:`translate(${x}px,${-y}px) rotate(${(x1>x0?1:-1)*Math.sin(t*Math.PI)*10}deg)`})}
   cc.stretch&&cc.stretch();cc.set('surprised');cc.look(x1>x0?1:-1,-.4,true);cl.getAnimations().forEach(a=>a.cancel());
-  const a=cl.animate(ks,{duration:620,easing:'cubic-bezier(.35,0,.4,1)',fill:'forwards'});a.onfinish=()=>{cl.style.transform=`translate(${x1}px,${-y1}px)`;cc.jiggle&&cc.jiggle(14);cc.look(0,0,true);cc.set(i>1?'delighted':'happy')}};
- toStep(0);$$('.step').forEach(s=>{s.addEventListener('mouseenter',()=>toStep(+s.dataset.step));s.addEventListener('click',()=>{const l=LEVELS[+s.dataset.step];if(UNITS[l.id].some(playable)){location.hash='#/learn'}else{toast(TR('crs.toast',{x:`${l.id} ${l.name}`}));cc.set('cry',1600)}})});
- $('#stairs').addEventListener('mouseleave',()=>toStep(0));
+  const a=cl.animate(ks,{duration:430,easing:'cubic-bezier(.35,0,.4,1)',fill:'forwards'});a.onfinish=()=>{cl.style.transform=`translate(${x1}px,${-y1}px)`;cc.jiggle&&cc.jiggle(14);cc.look(0,0,true);cc.set(i>1?'delighted':'happy');setTimeout(()=>done&&done(),70)}};
+ /* one step at a time: climb up to the hovered level, hop back down the same way */
+ const walk=()=>{if(busy||goal===cur)return;busy=true;hopTo(cur+(goal>cur?1:-1),()=>{busy=false;walk()})};
+ const toStep=i=>{goal=i;if(cur<0){hopTo(i);return}walk()};
+ toStep(0);$$('.step').forEach(s=>{s.addEventListener('mouseenter',()=>toStep(+s.dataset.step));s.addEventListener('click',()=>{const si=+s.dataset.step;if(TOUCH()&&armed!==si){armed=si;toStep(si);return}const l=LEVELS[si];if(UNITS[l.id].some(playable)){location.hash='#/learn'}else{toast(TR('crs.toast',{x:`${l.id} ${l.name}`}));cc.set('cry',1600)}})});
+ $('#stairs').addEventListener('mouseleave',()=>{if(TOUCH())return;armed=-1;toStep(0)});
+ /* on a phone there is no hover: the first tap climbs, the second tap opens; scrolling away or tapping elsewhere sends Neko back down */
+ let armed=-1;STAIRS_HOME=()=>{armed=-1;toStep(0)};
+ new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)STAIRS_HOME()}),{threshold:0}).observe($('#stairs'));
  /* wardrobe */
  let wc=catIn($('#wardcat'),{state:S.mood||'happy',onPet:()=>Sound.purr()});
  $$('[data-mood]').forEach(b=>{b.addEventListener('mouseenter',()=>wc.set(b.dataset.mood));b.addEventListener('click',()=>{S.mood=b.dataset.mood;save();$$('[data-mood]').forEach(x=>x.classList.toggle('on',x===b));wc.set(S.mood);Sound.pop()})});
@@ -2611,7 +2880,7 @@ function uiSwitch(up){const u=UI(),c=UI_LANGS.find(x=>x[0]===u);
  return `<div class="uisw ${up?'up':''}"><button class="uisw-b" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(TR('ui.label'))}: ${esc(c[1])}" title="${esc(TR('ui.label'))}">${flag(u,'r')}<span class="nm" lang="${u}">${c[1]}</span><span class="ico cr">${IC.caret()}</span></button>
   <div class="uisw-m" role="menu">${UI_LANGS.map(([k,n])=>`<button type="button" role="menuitemradio" aria-checked="${k===u}" data-ui="${k}" class="${k===u?'on':''}">${flag(k,'r')}<span class="nm" lang="${k}">${n}</span>${k===u?`<span class="ico ck">${IC.check('#D9620C')}</span>`:''}</button>`).join('')}</div></div>`}
 function setUI(k){if(!I18N[k])return;S.ui=k;save();applyUI();
- if(document.body.classList.contains('mode-app'))renderApp(VIEW);else{const y=scrollY;renderSite();scrollTo({top:y,behavior:'instant'})}}
+ if(document.body.classList.contains('mode-app'))renderApp(VIEW);else{const y=scrollY;isMob()?renderMobile():renderSite();scrollTo({top:y,behavior:'instant'})}}
 document.addEventListener('click',e=>{const it=e.target.closest('[data-ui]');if(it){e.preventDefault();setUI(it.dataset.ui);return}
  const b=e.target.closest('.uisw-b');document.querySelectorAll('.uisw.open').forEach(w=>{if(!b||w!==b.parentNode){w.classList.remove('open');w.querySelector('.uisw-b').setAttribute('aria-expanded','false')}});
  if(b){const w=b.parentNode,o=w.classList.toggle('open');b.setAttribute('aria-expanded',String(o));if(o){const on=w.querySelector('.uisw-m .on');on&&on.focus({preventScroll:true})}}});
@@ -2620,8 +2889,61 @@ document.addEventListener('keydown',e=>{const w=document.querySelector('.uisw.op
  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();e.stopPropagation();const its=[...w.querySelectorAll('[data-ui]')],i=its.indexOf(document.activeElement);its[(i+(e.key==='ArrowDown'?1:-1)+its.length)%its.length].focus()}},true);
 applyUI();
 
+/* ===== simple phone page (v11) =====
+   On phones the website is a light, static page whose job is to send people to the app.
+   Paste the store links here when the app is listed; empty means the badge shows "Coming soon". */
+const STORE_LINKS={apple:'',play:''};
+const APP_URL='https://manzar009.github.io/polyneco/app/';
+const MB={"en": {"mb.open": "Open the app", "mb.soon": "Coming soon", "mb.langs": "Learn one of 6 languages", "mb.exK": "Exercises", "mb.exT": "Lots of ways to practise", "mb.exL": "Every lesson mixes short exercises, so you see, hear, read and use each word.", "mb.e1": "Picture choice", "mb.e1d": "See a word, tap the right picture.", "mb.e2": "Listening", "mb.e2d": "Hear a native speaker, pick what you heard.", "mb.e3": "Reading", "mb.e3d": "Read short lines in the real script.", "mb.e4": "Fill the gap", "mb.e4d": "Finish the sentence with the missing word.", "mb.e5": "Match game", "mb.e5d": "Pair words and pictures against the clock.", "mb.e6": "Flashcards", "mb.e6d": "Flip cards to learn and review words.", "mb.e7": "Stories", "mb.e7d": "Little stories at your level, with every word explained.", "mb.e8": "Quiz", "mb.e8d": "A mixed review of everything you have learned.", "mb.ftK": "Features", "mb.ftT": "Learning that feels like a game", "mb.f1": "Catch fish", "mb.f1d": "Every right answer lands a fish.", "mb.f2": "Paw Trail", "mb.f2d": "Learn a little every day and watch your streak grow.", "mb.f3": "Weekly leagues", "mb.f3d": "Climb from Cardboard to Starlight with other learners.", "mb.f4": "Paw stamps", "mb.f4d": "12 stamps for streaks, perfect runs and more.", "mb.f5": "Native audio", "mb.f5d": "Hear every word and sentence said by native speakers.", "mb.f6": "Dictionary", "mb.f6d": "Every word from every unit, with sound.", "mb.f7": "Five levels", "mb.f7d": "From A1 to C1, following the CEFR scale.", "mb.f8": "Your own Neko", "mb.f8d": "9 moods and 14 coats to unlock with paw coins.", "mb.dfK": "Why Polyneco", "mb.dfT": "Not just another language app", "mb.d1": "A study buddy, not a mascot", "mb.d1d": "Neko reacts to every answer, cheers you on and sulks a little when you skip a day.", "mb.d2": "Five minutes is enough", "mb.d2d": "Lessons are short enough for a bus ride. No long sessions, no guilt.", "mb.d3": "Real scripts from day one", "mb.d3d": "Japanese kana and Arabic letters from the start, with romaji and help when you need it.", "mb.d4": "Stories, not just drills", "mb.d4d": "You read real little stories at your level, not endless word lists.", "mb.d5": "Free to start", "mb.d5d": "No sign-up needed. Open the app and play your first lesson.", "mb.finT": "Ready to meet Neko?", "mb.finD": "Open the app and do your first lesson in five minutes."}, "ja": {"mb.open": "アプリをひらく", "mb.soon": "近日公開", "mb.langs": "6つの言語から選べます", "mb.exK": "練習問題", "mb.exT": "いろいろな練習で身につく", "mb.exL": "どのレッスンも短い練習の組み合わせ。見て、聞いて、読んで、使って覚えます。", "mb.e1": "絵をえらぶ", "mb.e1d": "単語を見て、正しい絵をタップ。", "mb.e2": "リスニング", "mb.e2d": "ネイティブの音声を聞いて、聞こえたものをえらぶ。", "mb.e3": "リーディング", "mb.e3d": "本物の文字で短い文を読む。", "mb.e4": "穴うめ", "mb.e4d": "足りない単語を入れて文を完成。", "mb.e5": "マッチゲーム", "mb.e5d": "時間内に単語と絵をペアにする。", "mb.e6": "単語カード", "mb.e6d": "カードをめくって単語を覚えて復習。", "mb.e7": "お話", "mb.e7d": "レベルに合った短いお話。どの単語も意味がわかる。", "mb.e8": "クイズ", "mb.e8d": "これまで学んだことをまとめて復習。", "mb.ftK": "機能", "mb.ftT": "ゲームみたいに楽しく学ぶ", "mb.f1": "魚をゲット", "mb.f1d": "正解するたびに魚がもらえます。", "mb.f2": "肉球トレイル", "mb.f2d": "毎日少しずつ続けて、連続記録をのばそう。", "mb.f3": "週間リーグ", "mb.f3d": "ほかの学習者と競って、ダンボールから星あかりへ。", "mb.f4": "肉球スタンプ", "mb.f4d": "連続記録やパーフェクトなどでもらえる12個のスタンプ。", "mb.f5": "ネイティブ音声", "mb.f5d": "すべての単語と文をネイティブの声で聞けます。", "mb.f6": "辞書", "mb.f6d": "すべてのユニットの単語を音声つきで。", "mb.f7": "5つのレベル", "mb.f7d": "CEFRに沿って A1 から C1 まで。", "mb.f8": "自分だけの Neko", "mb.f8d": "9つの気分と、肉球コインで集める14種類の毛色。", "mb.dfK": "Polyneco のちがい", "mb.dfT": "ただの語学アプリじゃない", "mb.d1": "マスコットではなく学習仲間", "mb.d1d": "Neko はすべての答えに反応して応援し、サボるとちょっとすねます。", "mb.d2": "5分で十分", "mb.d2d": "バスに乗っている間に終わる短いレッスン。長時間も罪悪感もなし。", "mb.d3": "最初から本物の文字", "mb.d3d": "かなやアラビア文字に最初からふれます。ローマ字やヒントもあります。", "mb.d4": "ドリルだけじゃなくお話も", "mb.d4d": "終わらない単語リストではなく、レベルに合った短いお話を読みます。", "mb.d5": "無料ではじめられる", "mb.d5d": "登録は不要。アプリをひらいて最初のレッスンへ。", "mb.finT": "Neko に会いにいこう", "mb.finD": "アプリをひらいて、5分で最初のレッスンを。"}, "zh": {"mb.open": "打开应用", "mb.soon": "即将上线", "mb.langs": "6 种语言任你选", "mb.exK": "练习", "mb.exT": "多种练习方式", "mb.exL": "每节课都由简短的练习组成,让你看、听、读、用每个单词。", "mb.e1": "看图选择", "mb.e1d": "看单词,点出正确的图片。", "mb.e2": "听力", "mb.e2d": "听母语者发音,选出你听到的内容。", "mb.e3": "阅读", "mb.e3d": "用真正的文字读短句。", "mb.e4": "填空", "mb.e4d": "补上缺少的单词,完成句子。", "mb.e5": "配对游戏", "mb.e5d": "限时把单词和图片配成对。", "mb.e6": "单词卡", "mb.e6d": "翻卡片学习和复习单词。", "mb.e7": "故事", "mb.e7d": "适合你水平的小故事,每个词都有解释。", "mb.e8": "测验", "mb.e8d": "综合复习你学过的所有内容。", "mb.ftK": "功能", "mb.ftT": "像玩游戏一样学习", "mb.f1": "抓小鱼", "mb.f1d": "每答对一题就得到一条鱼。", "mb.f2": "爪印足迹", "mb.f2d": "每天学一点,看着连续记录不断增长。", "mb.f3": "每周联赛", "mb.f3d": "和其他学习者一起,从纸箱联赛升到星光联赛。", "mb.f4": "爪印印章", "mb.f4d": "连续学习、全对等可获得 12 枚印章。", "mb.f5": "母语发音", "mb.f5d": "每个单词和句子都由母语者朗读。", "mb.f6": "词典", "mb.f6d": "所有单元的单词,附带发音。", "mb.f7": "五个级别", "mb.f7d": "从 A1 到 C1,遵循 CEFR 标准。", "mb.f8": "你的专属 Neko", "mb.f8d": "9 种心情,14 种毛色可用爪币解锁。", "mb.dfK": "为什么选 Polyneco", "mb.dfT": "不只是又一个语言应用", "mb.d1": "是学习伙伴,不只是吉祥物", "mb.d1d": "Neko 会对每个回答做出反应,为你加油,你偷懒时还会有点小情绪。", "mb.d2": "五分钟就够了", "mb.d2d": "课程短到坐一趟公交就能学完。不用花很久,也没有负担。", "mb.d3": "从第一天起学真正的文字", "mb.d3d": "一开始就接触日语假名和阿拉伯字母,需要时有罗马字和提示。", "mb.d4": "有故事,不只是练习", "mb.d4d": "读适合你水平的小故事,而不是没完没了的单词表。", "mb.d5": "免费开始", "mb.d5d": "无需注册。打开应用就能开始第一课。", "mb.finT": "准备好认识 Neko 了吗?", "mb.finD": "打开应用,五分钟完成第一课。"}, "ar": {"mb.open": "افتح التطبيق", "mb.soon": "قريبًا", "mb.langs": "تعلّم واحدة من 6 لغات", "mb.exK": "التمارين", "mb.exT": "طرق كثيرة للتدرّب", "mb.exL": "كل درس يجمع تمارين قصيرة، فترى كل كلمة وتسمعها وتقرؤها وتستخدمها.", "mb.e1": "اختر الصورة", "mb.e1d": "شاهد الكلمة واضغط على الصورة الصحيحة.", "mb.e2": "الاستماع", "mb.e2d": "استمع إلى متحدث أصلي واختر ما سمعته.", "mb.e3": "القراءة", "mb.e3d": "اقرأ جملًا قصيرة بالكتابة الأصلية.", "mb.e4": "املأ الفراغ", "mb.e4d": "أكمل الجملة بالكلمة الناقصة.", "mb.e5": "لعبة المطابقة", "mb.e5d": "طابق الكلمات مع الصور قبل انتهاء الوقت.", "mb.e6": "البطاقات", "mb.e6d": "اقلب البطاقات لتتعلّم الكلمات وتراجعها.", "mb.e7": "القصص", "mb.e7d": "قصص قصيرة تناسب مستواك، مع شرح كل كلمة.", "mb.e8": "اختبار", "mb.e8d": "مراجعة شاملة لكل ما تعلّمته.", "mb.ftK": "المزايا", "mb.ftT": "تعلّم يشبه اللعب", "mb.f1": "اصطد السمك", "mb.f1d": "كل إجابة صحيحة تمنحك سمكة.", "mb.f2": "أثر المخالب", "mb.f2d": "تعلّم قليلًا كل يوم وشاهد سلسلتك تكبر.", "mb.f3": "دوريات أسبوعية", "mb.f3d": "تنافس مع متعلّمين آخرين وارتقِ من الكرتون إلى ضوء النجوم.", "mb.f4": "أختام المخالب", "mb.f4d": "12 ختمًا للسلاسل والجولات المثالية وغيرها.", "mb.f5": "صوت أصلي", "mb.f5d": "استمع إلى كل كلمة وجملة بصوت متحدثين أصليين.", "mb.f6": "القاموس", "mb.f6d": "كل كلمات الوحدات مع النطق.", "mb.f7": "خمسة مستويات", "mb.f7d": "من A1 إلى C1 وفق الإطار الأوروبي المرجعي.", "mb.f8": "Neko الخاص بك", "mb.f8d": "9 حالات مزاجية و14 فراءً تفتحها بعملات المخالب.", "mb.dfK": "لماذا Polyneco", "mb.dfT": "ليس مجرد تطبيق لغات آخر", "mb.d1": "رفيق دراسة لا مجرد تميمة", "mb.d1d": "يتفاعل Neko مع كل إجابة ويشجّعك، ويزعل قليلًا إذا غبت يومًا.", "mb.d2": "خمس دقائق تكفي", "mb.d2d": "دروس قصيرة تناسب رحلة في الحافلة. لا جلسات طويلة ولا شعور بالذنب.", "mb.d3": "الكتابة الحقيقية من اليوم الأول", "mb.d3d": "تبدأ بالكانا اليابانية والحروف العربية مباشرة، مع الحروف اللاتينية والمساعدة عند الحاجة.", "mb.d4": "قصص لا تمارين فقط", "mb.d4d": "تقرأ قصصًا قصيرة حقيقية تناسب مستواك، لا قوائم كلمات لا تنتهي.", "mb.d5": "ابدأ مجانًا", "mb.d5d": "بدون تسجيل. افتح التطبيق وابدأ درسك الأول.", "mb.finT": "مستعد لمقابلة Neko؟", "mb.finD": "افتح التطبيق وأنهِ درسك الأول في خمس دقائق."}, "fr": {"mb.open": "Ouvrir l'appli", "mb.soon": "Bientôt", "mb.langs": "Apprends une langue parmi 6", "mb.exK": "Exercices", "mb.exT": "Plein de façons de s'entraîner", "mb.exL": "Chaque leçon mélange de courts exercices : tu vois, entends, lis et utilises chaque mot.", "mb.e1": "Choix d'image", "mb.e1d": "Lis un mot, touche la bonne image.", "mb.e2": "Écoute", "mb.e2d": "Écoute un locuteur natif et choisis ce que tu as entendu.", "mb.e3": "Lecture", "mb.e3d": "Lis de courtes phrases dans l'écriture d'origine.", "mb.e4": "Texte à trous", "mb.e4d": "Complète la phrase avec le mot manquant.", "mb.e5": "Jeu d'association", "mb.e5d": "Associe mots et images contre la montre.", "mb.e6": "Cartes mémoire", "mb.e6d": "Retourne les cartes pour apprendre et réviser.", "mb.e7": "Histoires", "mb.e7d": "De petites histoires à ton niveau, chaque mot expliqué.", "mb.e8": "Quiz", "mb.e8d": "Une révision de tout ce que tu as appris.", "mb.ftK": "Fonctionnalités", "mb.ftT": "Apprendre comme on joue", "mb.f1": "Attrape des poissons", "mb.f1d": "Chaque bonne réponse rapporte un poisson.", "mb.f2": "Piste de pattes", "mb.f2d": "Un peu chaque jour, et ta série grandit.", "mb.f3": "Ligues de la semaine", "mb.f3d": "Monte de Carton à Lumière d’étoile avec d'autres élèves.", "mb.f4": "Tampons de patte", "mb.f4d": "12 tampons pour les séries, les sans-faute et plus.", "mb.f5": "Audio natif", "mb.f5d": "Chaque mot et chaque phrase lus par des natifs.", "mb.f6": "Dictionnaire", "mb.f6d": "Tous les mots de toutes les unités, avec le son.", "mb.f7": "Cinq niveaux", "mb.f7d": "De A1 à C1, selon l'échelle du CECR.", "mb.f8": "Ton propre Neko", "mb.f8d": "9 humeurs et 14 pelages à débloquer avec des pièces.", "mb.dfK": "Pourquoi Polyneco", "mb.dfT": "Pas une appli de langues de plus", "mb.d1": "Un copain d'étude, pas une mascotte", "mb.d1d": "Neko réagit à chaque réponse, t’encourage et boude un peu quand tu sautes un jour.", "mb.d2": "Cinq minutes suffisent", "mb.d2d": "Des leçons assez courtes pour un trajet en bus. Pas de longues séances, pas de culpabilité.", "mb.d3": "La vraie écriture dès le premier jour", "mb.d3d": "Kana japonais et lettres arabes dès le début, avec romaji et aide si besoin.", "mb.d4": "Des histoires, pas que des exercices", "mb.d4d": "Tu lis de vraies petites histoires à ton niveau, pas des listes de mots sans fin.", "mb.d5": "Gratuit pour commencer", "mb.d5d": "Pas d'inscription. Ouvre l'appli et fais ta première leçon.", "mb.finT": "Prêt à rencontrer Neko ?", "mb.finD": "Ouvre l'appli et fais ta première leçon en cinq minutes."}, "de": {"mb.open": "App öffnen", "mb.soon": "Bald verfügbar", "mb.langs": "Lerne eine von 6 Sprachen", "mb.exK": "Übungen", "mb.exT": "Viele Arten zu üben", "mb.exL": "Jede Lektion mischt kurze Übungen: Du siehst, hörst, liest und benutzt jedes Wort.", "mb.e1": "Bildwahl", "mb.e1d": "Sieh ein Wort, tippe auf das richtige Bild.", "mb.e2": "Hören", "mb.e2d": "Hör Muttersprachlern zu und wähle, was du gehört hast.", "mb.e3": "Lesen", "mb.e3d": "Lies kurze Sätze in der echten Schrift.", "mb.e4": "Lückentext", "mb.e4d": "Ergänze den Satz mit dem fehlenden Wort.", "mb.e5": "Paare finden", "mb.e5d": "Wörter und Bilder gegen die Uhr zuordnen.", "mb.e6": "Karteikarten", "mb.e6d": "Karten umdrehen, Wörter lernen und wiederholen.", "mb.e7": "Geschichten", "mb.e7d": "Kleine Geschichten auf deinem Niveau, jedes Wort erklärt.", "mb.e8": "Quiz", "mb.e8d": "Eine Wiederholung von allem, was du gelernt hast.", "mb.ftK": "Funktionen", "mb.ftT": "Lernen wie ein Spiel", "mb.f1": "Fische fangen", "mb.f1d": "Jede richtige Antwort bringt einen Fisch.", "mb.f2": "Pfotenspur", "mb.f2d": "Lerne jeden Tag ein bisschen und sieh deine Serie wachsen.", "mb.f3": "Wöchentliche Ligen", "mb.f3d": "Steig mit anderen Lernenden von Karton bis Sternenlicht auf.", "mb.f4": "Pfotenstempel", "mb.f4d": "12 Stempel für Serien, fehlerfreie Runden und mehr.", "mb.f5": "Muttersprachliches Audio", "mb.f5d": "Jedes Wort und jeder Satz von Muttersprachlern gesprochen.", "mb.f6": "Wörterbuch", "mb.f6d": "Alle Wörter aus allen Einheiten, mit Ton.", "mb.f7": "Fünf Stufen", "mb.f7d": "Von A1 bis C1, nach dem GER.", "mb.f8": "Dein eigener Neko", "mb.f8d": "9 Stimmungen und 14 Fellfarben zum Freischalten.", "mb.dfK": "Warum Polyneco", "mb.dfT": "Nicht noch eine Sprach-App", "mb.d1": "Ein Lernbuddy, kein Maskottchen", "mb.d1d": "Neko reagiert auf jede Antwort, feuert dich an und schmollt ein bisschen, wenn du einen Tag auslässt.", "mb.d2": "Fünf Minuten reichen", "mb.d2d": "Lektionen, die in eine Busfahrt passen. Keine langen Sitzungen, kein schlechtes Gewissen.", "mb.d3": "Echte Schrift ab Tag eins", "mb.d3d": "Japanische Kana und arabische Buchstaben von Anfang an, mit Umschrift und Hilfe, wenn du sie brauchst.", "mb.d4": "Geschichten statt nur Drill", "mb.d4d": "Du liest echte kleine Geschichten auf deinem Niveau, keine endlosen Wortlisten.", "mb.d5": "Kostenlos starten", "mb.d5d": "Keine Anmeldung nötig. App öffnen und erste Lektion spielen.", "mb.finT": "Bereit für Neko?", "mb.finD": "Öffne die App und mach deine erste Lektion in fünf Minuten."}, "es": {"mb.open": "Abrir la app", "mb.soon": "Muy pronto", "mb.langs": "Aprende uno de 6 idiomas", "mb.exK": "Ejercicios", "mb.exT": "Muchas formas de practicar", "mb.exL": "Cada lección mezcla ejercicios cortos: ves, oyes, lees y usas cada palabra.", "mb.e1": "Elige la imagen", "mb.e1d": "Mira una palabra y toca la imagen correcta.", "mb.e2": "Escucha", "mb.e2d": "Oye a un hablante nativo y elige lo que escuchaste.", "mb.e3": "Lectura", "mb.e3d": "Lee frases cortas en la escritura real.", "mb.e4": "Completa el hueco", "mb.e4d": "Termina la frase con la palabra que falta.", "mb.e5": "Juego de parejas", "mb.e5d": "Une palabras e imágenes contra el reloj.", "mb.e6": "Tarjetas", "mb.e6d": "Gira tarjetas para aprender y repasar palabras.", "mb.e7": "Cuentos", "mb.e7d": "Cuentos cortos a tu nivel, con cada palabra explicada.", "mb.e8": "Quiz", "mb.e8d": "Un repaso mixto de todo lo que has aprendido.", "mb.ftK": "Funciones", "mb.ftT": "Aprender como un juego", "mb.f1": "Pesca peces", "mb.f1d": "Cada respuesta correcta te da un pez.", "mb.f2": "Rastro de huellas", "mb.f2d": "Aprende un poco cada día y mira crecer tu racha.", "mb.f3": "Ligas semanales", "mb.f3d": "Sube de Cartón a Luz de estrellas con otros estudiantes.", "mb.f4": "Sellos de huella", "mb.f4d": "12 sellos por rachas, rondas perfectas y más.", "mb.f5": "Audio nativo", "mb.f5d": "Cada palabra y frase dicha por hablantes nativos.", "mb.f6": "Diccionario", "mb.f6d": "Todas las palabras de todas las unidades, con sonido.", "mb.f7": "Cinco niveles", "mb.f7d": "De A1 a C1, según el MCER.", "mb.f8": "Tu propio Neko", "mb.f8d": "9 estados de ánimo y 14 pelajes para desbloquear.", "mb.dfK": "Por qué Polyneco", "mb.dfT": "No es otra app de idiomas más", "mb.d1": "Un compañero, no una mascota", "mb.d1d": "Neko reacciona a cada respuesta, te anima y se enfurruña un poco si te saltas un día.", "mb.d2": "Cinco minutos bastan", "mb.d2d": "Lecciones tan cortas como un viaje en bus. Sin sesiones largas, sin culpa.", "mb.d3": "Escritura real desde el primer día", "mb.d3d": "Kana japoneses y letras árabes desde el inicio, con romaji y ayuda cuando la necesites.", "mb.d4": "Cuentos, no solo ejercicios", "mb.d4d": "Lees cuentos cortos de verdad a tu nivel, no listas de palabras sin fin.", "mb.d5": "Gratis para empezar", "mb.d5d": "Sin registro. Abre la app y haz tu primera lección.", "mb.finT": "¿Listo para conocer a Neko?", "mb.finD": "Abre la app y haz tu primera lección en cinco minutos."}};
+Object.entries(MB).forEach(([k,d])=>{if(I18N[k])Object.assign(I18N[k],d)});
+const MOBQ=matchMedia('(max-width:760px)');const isMob=()=>MOBQ.matches;
+function mobHTML(){const cta=`<a class="mb-cta" href="${APP_URL}">${TR('mb.open')}${ARROW}</a>`;
+ const store=(k,ic,sm,nm)=>STORE_LINKS[k]?`<a class="mb-store" href="${STORE_LINKS[k]}" target="_blank" rel="noopener"><span class="si">${ic}</span><span><small>${TR(sm)}</small>${nm}</span></a>`:`<span class="mb-store off" aria-disabled="true"><span class="si">${ic}</span><span><small>${TR('mb.soon')}</small>${nm}</span></span>`;
+ const h1=TR('show.h1');const h1s=(Array.isArray(h1)?h1.join('<br>'):h1).replace(/<hl>(.*?)<\/hl>/,'<span class="hl">$1</span>');
+ const EX=[['🖼️','#FFE3CC'],['🎧','#D9EEFF'],['📖','#E3F7EA'],['✏️','#FFF1C9'],['🧩','#EDE4FF'],['🃏','#FFE0EA'],['📚','#D9EEFF'],['❓','#FFE3CC']];
+ const FT=[['🐟','#D9EEFF'],['🐾','#FFE3CC'],['🏆','#FFF1C9'],['🎖️','#FFE0EA'],['🔊','#E3F7EA'],['🔤','#EDE4FF'],['🪜','#D9EEFF'],['🐱','#FFE3CC']];
+ const cl=['ja','es','fr','de','ar','en'];
+ return `<div class="mb">
+ <header class="mb-nav"><a class="logo" href="#/" aria-label="Polyneco">P<span class="o"><i></i><i></i></span>lyneco</a>${uiSwitch(false)}</header>
+ <section class="mb-sec" style="padding-top:28px">
+  <span class="mb-kick">${TR('show.kick')}</span>
+  <h1>${h1s}</h1>
+  <p class="lead">${TR('show.sub')}</p>
+  ${cta}
+  <div class="mb-stores">${store('apple',APPLE,'store.apple','App Store')}${store('play',PLAY,'store.play','Google Play')}</div>
+  <p class="mb-note">${TR('wall.note')}</p>
+  <div class="mb-shot"><div class="ph"><img src="${SHOTS.home}" alt="${esc(TR('scr.alt',{x:TR('scr.home')}))}" loading="lazy"></div><div class="nk">${nekoSVG('happy',{coat:S.coat})}</div></div>
+ </section>
+ <section class="mb-sec" style="padding-top:20px">
+  <h2 style="font-size:24px">${TR('mb.langs')}</h2>
+  <div class="mb-langs">${cl.map(k=>`<span class="mb-lang">${flag(k)}${esc(LANGS[k].name)}${LANGS[k].native!==LANGS[k].name?` <small>${esc(LANGS[k].native)}</small>`:''}</span>`).join('')}</div>
+ </section>
+ <section class="mb-sec">
+  <span class="mb-kick">${TR('mb.exK')}</span><h2>${TR('mb.exT')}</h2><p class="lead">${TR('mb.exL')}</p>
+  <div class="mb-grid">${EX.map((e,i)=>`<div class="mb-card"><div class="ic" style="background:${e[1]}">${e[0]}</div><b>${TR('mb.e'+(i+1))}</b><span>${TR('mb.e'+(i+1)+'d')}</span></div>`).join('')}</div>
+ </section>
+ <section class="mb-sec" style="padding-top:12px">
+  <span class="mb-kick">${TR('mb.ftK')}</span><h2>${TR('mb.ftT')}</h2>
+  <div class="mb-list">${FT.map((e,i)=>`<div class="mb-row"><div class="ic" style="background:${e[1]}">${e[0]}</div><div><b>${TR('mb.f'+(i+1))}</b><span>${TR('mb.f'+(i+1)+'d')}</span></div></div>`).join('')}</div>
+ </section>
+ <section class="mb-dark">
+  <span class="mb-kick">${TR('mb.dfK')}</span><h2>${TR('mb.dfT')}</h2>
+  <ol class="mb-why">${[1,2,3,4,5].map(i=>`<li><span class="n">${i}</span><div><b>${TR('mb.d'+i)}</b><span>${TR('mb.d'+i+'d')}</span></div></li>`).join('')}</ol>
+ </section>
+ <section class="mb-fin">
+  <div class="nk">${nekoSVG('happy',{coat:S.coat})}</div>
+  <h2>${TR('mb.finT')}</h2><p class="lead">${TR('mb.finD')}</p>
+  ${cta}
+  <div class="mb-stores">${store('apple',APPLE,'store.apple','App Store')}${store('play',PLAY,'store.play','Google Play')}</div>
+ </section>
+ <footer class="mb-foot"><span class="logo">P<span class="o"><i></i><i></i></span>lyneco</span><p>${TR('foot.tag')}</p><small>© 2026 Polyneco</small></footer>
+</div>`}
+function renderMobile(){if(typeof LS!=='undefined'&&LS)closeLesson();document.body.className='mode-mob';$('#app').innerHTML='';$('#site').innerHTML=mobHTML()}
+MOBQ.addEventListener('change',()=>{if(isMob())renderMobile();else{$('#site').innerHTML='';route()}});
+
 /* ---------- router ---------- */
 function route(){const h=location.hash.replace(/^#\/?/,'');if(LS)closeLesson();document.querySelectorAll('.ov').forEach(o=>o.remove());
+ if(isMob()){if(h)history.replaceState(null,'',location.pathname+location.search);if(!document.body.classList.contains('mode-mob'))renderMobile();scrollTo(0,0);return}
  if(NAV.some(n=>n[0]===h))renderApp(h);else{if(!document.body.classList.contains('mode-site')||!$('#hero'))renderSite();}}
 addEventListener('hashchange',route);
 route();
