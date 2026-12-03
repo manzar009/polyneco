@@ -13,7 +13,7 @@ const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error("Set GEMINI_API_KEY first (see the guide)."); process.exit(1); }
 const DIR = process.argv[2] || "audio";
 const LANGS = (process.argv[3] || "ja,en,es,fr,de,ar").split(",");
-const MODELS = (process.env.TTS_MODEL || "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
+let MODELS = (process.env.TTS_MODEL || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
 const GAP_MS = Number(process.env.GAP_MS || 21000); // 21000 suits the free tier; a paid key can use 2000
 const MAX = Number(process.env.MAX_PER_RUN || 1e9);
 // one warm, clear voice per language (Gemini prebuilt voices)
@@ -75,17 +75,26 @@ const keyOf = (t) => vkey(t.split("||")[0]);
 const spokenOf = (t) => (t.includes("||") ? t.split("||")[1] : t);
 
 // SAMPLE=1: make a few lines in several voices into tools/voice/samples/ to compare, without touching the app's clips
+// log which speech models this key can use (listing costs no quota)
+try {
+  const lr = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": KEY } });
+  const names = ((await lr.json()).models || []).map((m) => m.name.replace("models/", "")).filter((n) => /tts|audio|speech/i.test(n));
+  console.log("Speech models for this key: " + (names.join(", ") || "none listed"));
+} catch (e) { console.log("Could not list models: " + e.message); }
+
 if (process.env.SAMPLE) {
   const lines = (process.env.SAMPLE_LINES || "わたしはユキです。|昨日すごくいい映画を見た。|すみません、それはぼくのかさです。|ねこ").split("|");
-  const voices = (process.env.SAMPLE_VOICES || "Kore,Leda,Aoede,Zephyr").split(",");
+  const voices = (process.env.SAMPLE_VOICES || "Kore,Leda").split(",");
+  const models = (process.env.SAMPLE_MODELS || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview").split(",");
   const out = path.join(here, "samples"); fs.mkdirSync(out, { recursive: true });
-  for (const v of voices) for (let i = 0; i < lines.length; i++) {
-    try { const r = await say(lines[i], "ja", v); if (r.limit) { console.log("limit: " + lastLimit); process.exit(0); }
-      fs.writeFileSync(path.join(out, `${v}-${i + 1}.mp3`), Buffer.from(toDataUri(r.pcm).split(",")[1], "base64")); console.log(`  ✓ ${v} ${lines[i]}`);
-    } catch (e) { console.log(`  skipped ${v} ${lines[i]}: ${e.message}`); }
+  for (const m of models) for (const v of voices) for (let i = 0; i < lines.length; i++) {
+    MODELS = [m];
+    try { const r = await say(lines[i], "ja", v); if (r.limit) { console.log(`limit on ${m}: ` + lastLimit); continue; }
+      fs.writeFileSync(path.join(out, `${m}-${v}-${i + 1}.mp3`), Buffer.from(toDataUri(r.pcm).split(",")[1], "base64")); console.log(`  ✓ ${m} ${v} ${lines[i]}`);
+    } catch (e) { console.log(`  skipped ${m} ${v} ${lines[i]}: ${e.message}`); }
     await sleep(GAP_MS);
   }
-  fs.writeFileSync(path.join(out, "lines.json"), JSON.stringify({ lines, voices }));
+  fs.writeFileSync(path.join(out, "lines.json"), JSON.stringify({ lines, voices, models }));
   process.exit(0);
 }
 outer: for (const lg of LANGS) {
