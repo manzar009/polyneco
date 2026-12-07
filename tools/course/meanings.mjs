@@ -9,6 +9,7 @@ import path from "node:path";
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error("Set GEMINI_API_KEY first."); process.exit(1); }
 const LG = process.argv[2];
+if (LG.endsWith("-gloss")) { await import("./gloss.mjs"); process.exit(0); }
 const NAME = { es: "Spanish", fr: "French", de: "German", en: "English", ar: "Arabic", ja: "Japanese" }[LG];
 const here = path.dirname(new URL(import.meta.url).pathname);
 const IN = path.join(here, `${LG}_candidates.json`), OUT = path.join(here, `${LG}_words.json`);
