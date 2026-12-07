@@ -13,7 +13,7 @@ const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error("Set GEMINI_API_KEY first (see the guide)."); process.exit(1); }
 const DIR = process.argv[2] || "audio";
 const LANGS = (process.argv[3] || "ja,en,es,fr,de,ar").split(",");
-let MODELS = (process.env.TTS_MODEL || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
+let MODELS = (process.env.TTS_MODEL || "gemini-3.8-flash-tts,gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
 const GAP_MS = Number(process.env.GAP_MS || 21000); // 21000 suits the free tier; a paid key can use 2000
 const MAX = Number(process.env.MAX_PER_RUN || 1e9);
 // one warm, clear voice per language (Gemini prebuilt voices)
