@@ -2172,7 +2172,7 @@ const COATNAME={noir:'Black calico',calblack:'Calico',spotted:'Moon spots',calic
 const COATSW=Object.fromEntries(Object.entries(NEKO_COATS).map(([k,v])=>[k,k==='noir'?`radial-gradient(circle at 30% 30%,#fff 0 18%,transparent 19%),radial-gradient(circle at 70% 66%,${v.p[0]} 0 25%,transparent 26%),${v.c}`:v.ps==='moon'?`radial-gradient(circle at 32% 66%,#fff 0 20%,transparent 21%),radial-gradient(circle at 70% 34%,#fff 0 15%,transparent 16%),${v.c}`:v.p?`radial-gradient(circle at 30% 28%,${v.p[1]} 0 21%,transparent 22%),radial-gradient(circle at 70% 66%,${v.p[0]} 0 27%,transparent 28%),${v.c}`:v.c]));
 const AVMOODS=[['happy','Happy'],['idle','Calm'],['love','In love'],['delighted','Excited'],['surprised','Surprised'],['confused','Confused'],['nervous','Nervous'],['phew','Relieved'],['meh','Unimpressed'],['sleepy','Sleepy'],['sleep','Asleep'],['bored','Bored'],['yawn','Yawning'],['playful','Playful'],['cry','Teary'],['angry','Grumpy']];
 const vkey=t=>String(t).normalize('NFC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
-const CLIP_LANGS=['ja','en','es','fr'],CLIPS={},CLIPLOAD={};
+const CLIP_LANGS=['ja','en','es','fr','de','ar'],CLIPS={},CLIPLOAD={};
 const Sound={ctx:null,
  t(f,d=.12,type='sine',v=.12,delay=0){if(!S.sound)return;try{this.ctx=this.ctx||new (window.AudioContext||window.webkitAudioContext)();const c=this.ctx,o=c.createOscillator(),g=c.createGain(),t0=c.currentTime+delay;o.type=type;o.frequency.setValueAtTime(f,t0);g.gain.setValueAtTime(v,t0);g.gain.exponentialRampToValueAtTime(.001,t0+d);o.connect(g).connect(c.destination);o.start(t0);o.stop(t0+d)}catch(e){}},
  tap(){this.t(520,.06,'sine',.06)},good(){this.t(660,.1);this.t(990,.16,'sine',.12,.08)},bad(){this.t(240,.18,'triangle',.12)},
