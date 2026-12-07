@@ -1,0 +1,156 @@
+# phrases
+hello	phr	こんにちは	こんにちは	hola	bonjour	hallo	مرحبا	marḥaban
+good morning	phr	おはようございます	おはようございます	buenos días	bonjour	guten Morgen	صباح الخير	ṣabāḥ al-khayr
+good evening	phr	こんばんは	こんばんは	buenas noches	bonsoir	guten Abend	مساء الخير	masāʾ al-khayr
+good night	phr	おやすみなさい	おやすみなさい	buenas noches	bonne nuit	gute Nacht	تصبح على خير	tuṣbiḥ ʿalā khayr
+goodbye	phr	さようなら	さようなら	adiós	au revoir	auf Wiedersehen	مع السلامة	maʿa as-salāma
+see you later	phr	またね	またね	hasta luego	à plus tard	bis später	أراك لاحقا	arāka lāḥiqan
+thank you	phr	ありがとう	ありがとう	gracias	merci	danke	شكرا	shukran
+thank you very much	phr	ありがとうございます	ありがとうございます	muchas gracias	merci beaucoup	vielen Dank	شكرا جزيلا	shukran jazīlan
+you're welcome	phr	どういたしまして	どういたしまして	de nada	de rien	gern geschehen	عفوا	ʿafwan
+please	phr	お願いします	おねがいします	por favor	s'il vous plaît	bitte	من فضلك	min faḍlik
+excuse me	phr	すみません	すみません	perdón	excusez-moi	Entschuldigung	عفوا	ʿafwan
+sorry	phr	ごめんなさい	ごめんなさい	lo siento	désolé	es tut mir leid	آسف	āsif
+yes	phr	はい	はい	sí	oui	ja	نعم	naʿam
+no	phr	いいえ	いいえ	no	non	nein	لا	lā
+OK	phr	大丈夫	だいじょうぶ	vale	d'accord	okay	حسنا	ḥasanan
+nice to meet you	phr	はじめまして	はじめまして	encantado	enchanté	freut mich	تشرفنا	tasharrafnā
+how are you?	phr	お元気ですか	おげんきですか	¿cómo estás?	comment ça va ?	wie geht's?	كيف حالك؟	kayfa ḥāluk?
+I'm fine	phr	元気です	げんきです	estoy bien	ça va bien	mir geht's gut	أنا بخير	anā bi-khayr
+what's your name?	phr	お名前は何ですか	おなまえはなんですか	¿cómo te llamas?	comment tu t'appelles ?	wie heißt du?	ما اسمك؟	mā ismuk?
+my name is	phr	私の名前は	わたしのなまえは	me llamo	je m'appelle	ich heiße	اسمي	ismī
+welcome	phr	ようこそ	ようこそ	bienvenido	bienvenue	willkommen	أهلا وسهلا	ahlan wa-sahlan
+congratulations	phr	おめでとう	おめでとう	felicidades	félicitations	herzlichen Glückwunsch	مبروك	mabrūk
+happy birthday	phr	お誕生日おめでとう	おたんじょうびおめでとう	feliz cumpleaños	joyeux anniversaire	alles Gute zum Geburtstag	عيد ميلاد سعيد	ʿīd mīlād saʿīd
+cheers	phr	乾杯	かんぱい	salud	santé	prost	في صحتك	fī ṣiḥḥatik
+good luck	phr	頑張って	がんばって	buena suerte	bonne chance	viel Glück	حظا سعيدا	ḥaẓẓan saʿīdan
+I don't understand	phr	分かりません	わかりません	no entiendo	je ne comprends pas	ich verstehe nicht	لا أفهم	lā afham
+I understand	phr	分かります	わかります	entiendo	je comprends	ich verstehe	أفهم	afham
+I don't know	phr	知りません	しりません	no sé	je ne sais pas	ich weiß nicht	لا أعرف	lā aʿrif
+help!	phr	助けて	たすけて	¡socorro!	au secours !	Hilfe!	النجدة!	an-najda!
+wait a moment	phr	ちょっと待って	ちょっとまって	espera un momento	attends un instant	warte kurz	انتظر لحظة	intaẓir laḥẓa
+how much is it?	phr	いくらですか	いくらですか	¿cuánto cuesta?	combien ça coûte ?	wie viel kostet das?	بكم هذا؟	bi-kam hādhā?
+where is the toilet?	phr	トイレはどこですか	トイレはどこですか	¿dónde está el baño?	où sont les toilettes ?	wo ist die Toilette?	أين الحمام؟	ayna al-ḥammām?
+I love you	phr	愛してる	あいしてる	te quiero	je t'aime	ich liebe dich	أحبك	uḥibbuk
+let's eat	phr	いただきます	いただきます	¡a comer!	bon appétit	guten Appetit	بالهناء والشفاء	bil-hanāʾ wash-shifāʾ
+of course	phr	もちろん	もちろん	claro	bien sûr	natürlich	طبعا	ṭabʿan
+maybe	phr	たぶん	たぶん	quizás	peut-être	vielleicht	ربما	rubbamā
+# numbers
+zero	num	零	ゼロ	cero	zéro	null	صفر	ṣifr
+one	num	一	いち	uno	un	eins	واحد	wāḥid
+two	num	二	に	dos	deux	zwei	اثنان	ithnān
+three	num	三	さん	tres	trois	drei	ثلاثة	thalātha
+four	num	四	よん	cuatro	quatre	vier	أربعة	arbaʿa
+five	num	五	ご	cinco	cinq	fünf	خمسة	khamsa
+six	num	六	ろく	seis	six	sechs	ستة	sitta
+seven	num	七	なな	siete	sept	sieben	سبعة	sabʿa
+eight	num	八	はち	ocho	huit	acht	ثمانية	thamāniya
+nine	num	九	きゅう	nueve	neuf	neun	تسعة	tisʿa
+ten	num	十	じゅう	diez	dix	zehn	عشرة	ʿashara
+eleven	num	十一	じゅういち	once	onze	elf	أحد عشر	aḥada ʿashar
+twelve	num	十二	じゅうに	doce	douze	zwölf	اثنا عشر	ithnā ʿashar
+thirteen	num	十三	じゅうさん	trece	treize	dreizehn	ثلاثة عشر	thalāthata ʿashar
+fourteen	num	十四	じゅうよん	catorce	quatorze	vierzehn	أربعة عشر	arbaʿata ʿashar
+fifteen	num	十五	じゅうご	quince	quinze	fünfzehn	خمسة عشر	khamsata ʿashar
+sixteen	num	十六	じゅうろく	dieciséis	seize	sechzehn	ستة عشر	sittata ʿashar
+seventeen	num	十七	じゅうなな	diecisiete	dix-sept	siebzehn	سبعة عشر	sabʿata ʿashar
+eighteen	num	十八	じゅうはち	dieciocho	dix-huit	achtzehn	ثمانية عشر	thamāniyata ʿashar
+nineteen	num	十九	じゅうきゅう	diecinueve	dix-neuf	neunzehn	تسعة عشر	tisʿata ʿashar
+twenty	num	二十	にじゅう	veinte	vingt	zwanzig	عشرون	ʿishrūn
+thirty	num	三十	さんじゅう	treinta	trente	dreißig	ثلاثون	thalāthūn
+forty	num	四十	よんじゅう	cuarenta	quarante	vierzig	أربعون	arbaʿūn
+fifty	num	五十	ごじゅう	cincuenta	cinquante	fünfzig	خمسون	khamsūn
+sixty	num	六十	ろくじゅう	sesenta	soixante	sechzig	ستون	sittūn
+seventy	num	七十	ななじゅう	setenta	soixante-dix	siebzig	سبعون	sabʿūn
+eighty	num	八十	はちじゅう	ochenta	quatre-vingts	achtzig	ثمانون	thamānūn
+ninety	num	九十	きゅうじゅう	noventa	quatre-vingt-dix	neunzig	تسعون	tisʿūn
+hundred	num	百	ひゃく	cien	cent	hundert	مئة	miʾa
+thousand	num	千	せん	mil	mille	tausend	ألف	alf
+ten thousand	num	一万	いちまん	diez mil	dix mille	zehntausend	عشرة آلاف	ʿasharat ālāf
+million	num	百万	ひゃくまん	millón	million	Million	مليون	milyūn
+first	adj	一番目	いちばんめ	primero	premier	erste	أول	awwal
+second (order)	adj	二番目	にばんめ	segundo	deuxième	zweite	ثاني	thānī
+third	adj	三番目	さんばんめ	tercero	troisième	dritte	ثالث	thālith
+last	adj	最後	さいご	último	dernier	letzte	أخير	akhīr
+half	n	半分	はんぶん	la mitad	la moitié	die Hälfte	نصف	niṣf
+number	n	数字	すうじ	el número	le nombre	die Zahl	رقم	raqm
+# time
+time	n	時間	じかん	el tiempo	le temps	die Zeit	وقت	waqt
+second (time)	n	秒	びょう	el segundo	la seconde	die Sekunde	ثانية	thāniya
+minute	n	分	ふん	el minuto	la minute	die Minute	دقيقة	daqīqa
+hour	n	時間	じかん	la hora	l'heure	die Stunde	ساعة	sāʿa
+day	n	日	ひ	el día	le jour	der Tag	يوم	yawm
+week	n	週	しゅう	la semana	la semaine	die Woche	أسبوع	usbūʿ
+month	n	月	つき	el mes	le mois	der Monat	شهر	shahr
+year	n	年	とし	el año	l'année	das Jahr	سنة	sana
+today	adv	今日	きょう	hoy	aujourd'hui	heute	اليوم	al-yawm
+tomorrow	adv	明日	あした	mañana	demain	morgen	غدا	ghadan
+yesterday	adv	昨日	きのう	ayer	hier	gestern	أمس	ams
+the day after tomorrow	adv	明後日	あさって	pasado mañana	après-demain	übermorgen	بعد غد	baʿda ghad
+the day before yesterday	adv	一昨日	おととい	anteayer	avant-hier	vorgestern	أول أمس	awwal ams
+now	adv	今	いま	ahora	maintenant	jetzt	الآن	al-ān
+later	adv	後で	あとで	más tarde	plus tard	später	لاحقا	lāḥiqan
+soon	adv	すぐ	すぐ	pronto	bientôt	bald	قريبا	qarīban
+morning	n	朝	あさ	la mañana	le matin	der Morgen	صباح	ṣabāḥ
+noon	n	昼	ひる	el mediodía	le midi	der Mittag	ظهر	ẓuhr
+afternoon	n	午後	ごご	la tarde	l'après-midi	der Nachmittag	بعد الظهر	baʿd aẓ-ẓuhr
+evening	n	夕方	ゆうがた	la tarde	le soir	der Abend	مساء	masāʾ
+night	n	夜	よる	la noche	la nuit	die Nacht	ليل	layl
+midnight	n	真夜中	まよなか	la medianoche	le minuit	die Mitternacht	منتصف الليل	muntaṣaf al-layl
+weekend	n	週末	しゅうまつ	el fin de semana	le week-end	das Wochenende	عطلة نهاية الأسبوع	ʿuṭlat nihāyat al-usbūʿ
+Monday	n	月曜日	げつようび	el lunes	le lundi	der Montag	الاثنين	al-ithnayn
+Tuesday	n	火曜日	かようび	el martes	le mardi	der Dienstag	الثلاثاء	ath-thulāthāʾ
+Wednesday	n	水曜日	すいようび	el miércoles	le mercredi	der Mittwoch	الأربعاء	al-arbiʿāʾ
+Thursday	n	木曜日	もくようび	el jueves	le jeudi	der Donnerstag	الخميس	al-khamīs
+Friday	n	金曜日	きんようび	el viernes	le vendredi	der Freitag	الجمعة	al-jumuʿa
+Saturday	n	土曜日	どようび	el sábado	le samedi	der Samstag	السبت	as-sabt
+Sunday	n	日曜日	にちようび	el domingo	le dimanche	der Sonntag	الأحد	al-aḥad
+January	n	一月	いちがつ	enero	janvier	der Januar	يناير	yanāyir
+February	n	二月	にがつ	febrero	février	der Februar	فبراير	fabrāyir
+March	n	三月	さんがつ	marzo	mars	der März	مارس	māris
+April	n	四月	しがつ	abril	avril	der April	أبريل	abrīl
+May	n	五月	ごがつ	mayo	mai	der Mai	مايو	māyū
+June	n	六月	ろくがつ	junio	juin	der Juni	يونيو	yūnyū
+July	n	七月	しちがつ	julio	juillet	der Juli	يوليو	yūlyū
+August	n	八月	はちがつ	agosto	août	der August	أغسطس	aghusṭus
+September	n	九月	くがつ	septiembre	septembre	der September	سبتمبر	sibtambir
+October	n	十月	じゅうがつ	octubre	octobre	der Oktober	أكتوبر	uktūbar
+November	n	十一月	じゅういちがつ	noviembre	novembre	der November	نوفمبر	nūfambir
+December	n	十二月	じゅうにがつ	diciembre	décembre	der Dezember	ديسمبر	dīsambir
+spring	n	春	はる	la primavera	le printemps	der Frühling	ربيع	rabīʿ
+summer	n	夏	なつ	el verano	l'été	der Sommer	صيف	ṣayf
+autumn	n	秋	あき	el otoño	l'automne	der Herbst	خريف	kharīf
+winter	n	冬	ふゆ	el invierno	l'hiver	der Winter	شتاء	shitāʾ
+season	n	季節	きせつ	la estación	la saison	die Jahreszeit	فصل	faṣl
+birthday	n	誕生日	たんじょうび	el cumpleaños	l'anniversaire	der Geburtstag	عيد ميلاد	ʿīd mīlād
+holiday	n	休日	きゅうじつ	las vacaciones	les vacances	der Urlaub	عطلة	ʿuṭla
+calendar	n	カレンダー	カレンダー	el calendario	le calendrier	der Kalender	تقويم	taqwīm
+clock	n	時計	とけい	el reloj	l'horloge	die Uhr	ساعة	sāʿa
+date (day)	n	日付	ひづけ	la fecha	la date	das Datum	تاريخ	tārīkh
+past	n	過去	かこ	el pasado	le passé	die Vergangenheit	ماضي	māḍī
+future	n	未来	みらい	el futuro	l'avenir	die Zukunft	مستقبل	mustaqbal
+early	adv	早く	はやく	temprano	tôt	früh	مبكرا	mubakkiran
+late	adv	遅く	おそく	tarde	tard	spät	متأخرا	mutaʾakhkhiran
+always	adv	いつも	いつも	siempre	toujours	immer	دائما	dāʾiman
+often	adv	よく	よく	a menudo	souvent	oft	غالبا	ghāliban
+sometimes	adv	時々	ときどき	a veces	parfois	manchmal	أحيانا	aḥyānan
+never	adv	決して	けっして	nunca	jamais	nie	أبدا	abadan
+already	adv	もう	もう	ya	déjà	schon	بالفعل	bil-fiʿl
+still	adv	まだ	まだ	todavía	encore	noch	ما زال	mā zāl
+again	adv	また	また	otra vez	encore	wieder	مرة أخرى	marra ukhrā
+every day	adv	毎日	まいにち	todos los días	tous les jours	jeden Tag	كل يوم	kull yawm
+# colors
+color	n	色	いろ	el color	la couleur	die Farbe	لون	lawn
+red	adj	赤い	あかい	rojo	rouge	rot	أحمر	aḥmar
+blue	adj	青い	あおい	azul	bleu	blau	أزرق	azraq
+yellow	adj	黄色い	きいろい	amarillo	jaune	gelb	أصفر	aṣfar
+green	adj	緑	みどり	verde	vert	grün	أخضر	akhḍar
+orange (color)	adj	オレンジ色	オレンジいろ	naranja	orange	orange	برتقالي	burtuqālī
+purple	adj	紫	むらさき	morado	violet	lila	بنفسجي	banafsajī
+pink	adj	ピンク	ピンク	rosa	rose	rosa	وردي	wardī
+brown	adj	茶色	ちゃいろ	marrón	marron	braun	بني	bunnī
+black	adj	黒い	くろい	negro	noir	schwarz	أسود	aswad
+white	adj	白い	しろい	blanco	blanc	weiß	أبيض	abyaḍ
+gray	adj	灰色	はいいろ	gris	gris	grau	رمادي	ramādī
+gold	n	金	きん	el oro	l'or	das Gold	ذهب	dhahab
+silver	n	銀	ぎん	la plata	l'argent	das Silber	فضة	fiḍḍa

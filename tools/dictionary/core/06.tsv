@@ -1,0 +1,214 @@
+# verbs
+be	v	だ	だ	ser	être	sein	يكون	yakūn
+be (location)	v	いる	いる	estar	être	sein	يوجد	yūjad
+have	v	持っている	もっている	tener	avoir	haben	يملك	yamlik
+do	v	する	する	hacer	faire	machen	يفعل	yafʿal
+make	v	作る	つくる	hacer	fabriquer	herstellen	يصنع	yaṣnaʿ
+go	v	行く	いく	ir	aller	gehen	يذهب	yadhhab
+come	v	来る	くる	venir	venir	kommen	يأتي	yaʾtī
+return	v	帰る	かえる	volver	revenir	zurückkehren	يعود	yaʿūd
+leave	v	出る	でる	salir	partir	verlassen	يغادر	yughādir
+arrive	v	着く	つく	llegar	arriver	ankommen	يصل	yaṣil
+enter	v	入る	はいる	entrar	entrer	eintreten	يدخل	yadkhul
+walk	v	歩く	あるく	caminar	marcher	gehen	يمشي	yamshī
+run	v	走る	はしる	correr	courir	laufen	يركض	yarkuḍ
+jump	v	跳ぶ	とぶ	saltar	sauter	springen	يقفز	yaqfiz
+fly	v	飛ぶ	とぶ	volar	voler	fliegen	يطير	yaṭīr
+swim	v	泳ぐ	およぐ	nadar	nager	schwimmen	يسبح	yasbaḥ
+drive	v	運転する	うんてんする	conducir	conduire	fahren	يقود	yaqūd
+ride	v	乗る	のる	montar	monter	fahren	يركب	yarkab
+get off	v	降りる	おりる	bajar	descendre	aussteigen	ينزل	yanzil
+eat	v	食べる	たべる	comer	manger	essen	يأكل	yaʾkul
+drink	v	飲む	のむ	beber	boire	trinken	يشرب	yashrab
+cook	v	料理する	りょうりする	cocinar	cuisiner	kochen	يطبخ	yaṭbukh
+sleep	v	寝る	ねる	dormir	dormir	schlafen	ينام	yanām
+wake up	v	起きる	おきる	despertarse	se réveiller	aufwachen	يستيقظ	yastayqiẓ
+rest	v	休む	やすむ	descansar	se reposer	sich ausruhen	يرتاح	yartāḥ
+sit	v	座る	すわる	sentarse	s'asseoir	sitzen	يجلس	yajlis
+stand	v	立つ	たつ	estar de pie	se lever	stehen	يقف	yaqif
+see	v	見る	みる	ver	voir	sehen	يرى	yarā
+look	v	見る	みる	mirar	regarder	schauen	ينظر	yanẓur
+watch	v	観る	みる	mirar	regarder	anschauen	يشاهد	yushāhid
+hear	v	聞こえる	きこえる	oír	entendre	hören	يسمع	yasmaʿ
+listen	v	聞く	きく	escuchar	écouter	zuhören	يستمع	yastamiʿ
+speak	v	話す	はなす	hablar	parler	sprechen	يتكلم	yatakallam
+say	v	言う	いう	decir	dire	sagen	يقول	yaqūl
+tell	v	伝える	つたえる	contar	raconter	erzählen	يخبر	yukhbir
+ask	v	聞く	きく	preguntar	demander	fragen	يسأل	yasʾal
+answer	v	答える	こたえる	responder	répondre	antworten	يجيب	yujīb
+call	v	電話する	でんわする	llamar	appeler	anrufen	يتصل	yattaṣil
+read	v	読む	よむ	leer	lire	lesen	يقرأ	yaqraʾ
+write	v	書く	かく	escribir	écrire	schreiben	يكتب	yaktub
+study	v	勉強する	べんきょうする	estudiar	étudier	lernen	يدرس	yadrus
+learn	v	学ぶ	まなぶ	aprender	apprendre	lernen	يتعلم	yataʿallam
+teach	v	教える	おしえる	enseñar	enseigner	unterrichten	يعلم	yuʿallim
+know	v	知る	しる	saber	savoir	wissen	يعرف	yaʿrif
+understand	v	分かる	わかる	entender	comprendre	verstehen	يفهم	yafham
+think	v	思う	おもう	pensar	penser	denken	يفكر	yufakkir
+remember	v	覚える	おぼえる	recordar	se souvenir	sich erinnern	يتذكر	yatadhakkar
+forget	v	忘れる	わすれる	olvidar	oublier	vergessen	ينسى	yansā
+believe	v	信じる	しんじる	creer	croire	glauben	يصدق	yuṣaddiq
+decide	v	決める	きめる	decidir	décider	entscheiden	يقرر	yuqarrir
+choose	v	選ぶ	えらぶ	elegir	choisir	wählen	يختار	yakhtār
+want	v	欲しい	ほしい	querer	vouloir	wollen	يريد	yurīd
+like	v	好き	すき	gustar	aimer	mögen	يحب	yuḥibb
+love	v	愛する	あいする	amar	aimer	lieben	يحب	yuḥibb
+hate	v	嫌う	きらう	odiar	détester	hassen	يكره	yakrah
+need	v	必要とする	ひつようとする	necesitar	avoir besoin	brauchen	يحتاج	yaḥtāj
+can	v	できる	できる	poder	pouvoir	können	يستطيع	yastaṭīʿ
+try	v	やってみる	やってみる	intentar	essayer	versuchen	يحاول	yuḥāwil
+start	v	始める	はじめる	empezar	commencer	anfangen	يبدأ	yabdaʾ
+finish	v	終わる	おわる	terminar	finir	beenden	ينهي	yunhī
+stop	v	止める	とめる	parar	arrêter	aufhören	يتوقف	yatawaqqaf
+continue	v	続ける	つづける	continuar	continuer	weitermachen	يستمر	yastamirr
+wait	v	待つ	まつ	esperar	attendre	warten	ينتظر	yantaẓir
+open	v	開ける	あける	abrir	ouvrir	öffnen	يفتح	yaftaḥ
+close	v	閉める	しめる	cerrar	fermer	schließen	يغلق	yughliq
+give	v	あげる	あげる	dar	donner	geben	يعطي	yuʿṭī
+receive	v	もらう	もらう	recibir	recevoir	bekommen	يستلم	yastalim
+take	v	取る	とる	tomar	prendre	nehmen	يأخذ	yaʾkhudh
+bring	v	持ってくる	もってくる	traer	apporter	bringen	يحضر	yuḥḍir
+carry	v	運ぶ	はこぶ	llevar	porter	tragen	يحمل	yaḥmil
+put	v	置く	おく	poner	mettre	legen	يضع	yaḍaʿ
+send	v	送る	おくる	enviar	envoyer	schicken	يرسل	yursil
+buy	v	買う	かう	comprar	acheter	kaufen	يشتري	yashtarī
+sell	v	売る	うる	vender	vendre	verkaufen	يبيع	yabīʿ
+pay	v	払う	はらう	pagar	payer	bezahlen	يدفع	yadfaʿ
+use	v	使う	つかう	usar	utiliser	benutzen	يستخدم	yastakhdim
+borrow	v	借りる	かりる	pedir prestado	emprunter	leihen	يستعير	yastaʿīr
+lend	v	貸す	かす	prestar	prêter	verleihen	يعير	yuʿīr
+find	v	見つける	みつける	encontrar	trouver	finden	يجد	yajid
+lose	v	なくす	なくす	perder	perdre	verlieren	يفقد	yafqid
+look for	v	探す	さがす	buscar	chercher	suchen	يبحث	yabḥath
+meet	v	会う	あう	conocer	rencontrer	treffen	يقابل	yuqābil
+live	v	住む	すむ	vivir	habiter	wohnen	يسكن	yaskun
+work	v	働く	はたらく	trabajar	travailler	arbeiten	يعمل	yaʿmal
+play	v	遊ぶ	あそぶ	jugar	jouer	spielen	يلعب	yalʿab
+sing	v	歌う	うたう	cantar	chanter	singen	يغني	yughannī
+dance	v	踊る	おどる	bailar	danser	tanzen	يرقص	yarquṣ
+draw	v	描く	かく	dibujar	dessiner	zeichnen	يرسم	yarsum
+laugh	v	笑う	わらう	reír	rire	lachen	يضحك	yaḍḥak
+cry	v	泣く	なく	llorar	pleurer	weinen	يبكي	yabkī
+smile	v	微笑む	ほほえむ	sonreír	sourire	lächeln	يبتسم	yabtasim
+help	v	手伝う	てつだう	ayudar	aider	helfen	يساعد	yusāʿid
+wash	v	洗う	あらう	lavar	laver	waschen	يغسل	yaghsil
+clean	v	掃除する	そうじする	limpiar	nettoyer	putzen	ينظف	yunaẓẓif
+wear	v	着る	きる	llevar	porter	tragen	يلبس	yalbas
+take off (clothes)	v	脱ぐ	ぬぐ	quitarse	enlever	ausziehen	يخلع	yakhlaʿ
+change	v	変える	かえる	cambiar	changer	ändern	يغير	yughayyir
+become	v	なる	なる	llegar a ser	devenir	werden	يصبح	yuṣbiḥ
+grow	v	育つ	そだつ	crecer	grandir	wachsen	ينمو	yanmū
+die	v	死ぬ	しぬ	morir	mourir	sterben	يموت	yamūt
+be born	v	生まれる	うまれる	nacer	naître	geboren werden	يولد	yūlad
+travel	v	旅行する	りょこうする	viajar	voyager	reisen	يسافر	yusāfir
+visit	v	訪ねる	たずねる	visitar	visiter	besuchen	يزور	yazūr
+invite	v	招待する	しょうたいする	invitar	inviter	einladen	يدعو	yadʿū
+show	v	見せる	みせる	mostrar	montrer	zeigen	يعرض	yaʿriḍ
+explain	v	説明する	せつめいする	explicar	expliquer	erklären	يشرح	yashraḥ
+practice	v	練習する	れんしゅうする	practicar	pratiquer	üben	يتدرب	yatadarrab
+win	v	勝つ	かつ	ganar	gagner	gewinnen	يفوز	yafūz
+lose (a game)	v	負ける	まける	perder	perdre	verlieren	يخسر	yakhsar
+fall	v	落ちる	おちる	caer	tomber	fallen	يسقط	yasquṭ
+throw	v	投げる	なげる	lanzar	lancer	werfen	يرمي	yarmī
+catch	v	捕まえる	つかまえる	atrapar	attraper	fangen	يمسك	yumsik
+push	v	押す	おす	empujar	pousser	drücken	يدفع	yadfaʿ
+pull	v	引く	ひく	tirar	tirer	ziehen	يسحب	yasḥab
+cut	v	切る	きる	cortar	couper	schneiden	يقطع	yaqṭaʿ
+break	v	壊す	こわす	romper	casser	kaputt machen	يكسر	yaksir
+fix	v	直す	なおす	arreglar	réparer	reparieren	يصلح	yuṣliḥ
+build	v	建てる	たてる	construir	construire	bauen	يبني	yabnī
+turn on	v	つける	つける	encender	allumer	einschalten	يشغل	yushaghghil
+turn off	v	消す	けす	apagar	éteindre	ausschalten	يطفئ	yuṭfiʾ
+turn	v	曲がる	まがる	girar	tourner	abbiegen	ينعطف	yanʿaṭif
+cross	v	渡る	わたる	cruzar	traverser	überqueren	يعبر	yaʿbur
+climb	v	登る	のぼる	subir	grimper	klettern	يتسلق	yatasallaq
+hold	v	持つ	もつ	sostener	tenir	halten	يمسك	yumsik
+touch	v	触る	さわる	tocar	toucher	berühren	يلمس	yalmas
+feel	v	感じる	かんじる	sentir	sentir	fühlen	يشعر	yashʿur
+smell	v	匂う	におう	oler	sentir	riechen	يشم	yashumm
+taste	v	味わう	あじわう	probar	goûter	schmecken	يتذوق	yatadhawwaq
+hurt	v	痛む	いたむ	doler	faire mal	wehtun	يؤلم	yuʾlim
+worry	v	心配する	しんぱいする	preocuparse	s'inquiéter	sich sorgen	يقلق	yaqlaq
+promise	v	約束する	やくそくする	prometer	promettre	versprechen	يعد	yaʿid
+agree	v	賛成する	さんせいする	estar de acuerdo	être d'accord	zustimmen	يوافق	yuwāfiq
+check	v	確認する	かくにんする	comprobar	vérifier	prüfen	يتحقق	yataḥaqqaq
+order	v	注文する	ちゅうもんする	pedir	commander	bestellen	يطلب	yaṭlub
+count	v	数える	かぞえる	contar	compter	zählen	يعد	yaʿudd
+save (money)	v	貯める	ためる	ahorrar	économiser	sparen	يدخر	yaddakhir
+spend	v	使う	つかう	gastar	dépenser	ausgeben	ينفق	yunfiq
+move (house)	v	引っ越す	ひっこす	mudarse	déménager	umziehen	ينتقل	yantaqil
+move	v	動く	うごく	moverse	bouger	bewegen	يتحرك	yataḥarrak
+hurry	v	急ぐ	いそぐ	darse prisa	se dépêcher	sich beeilen	يستعجل	yastaʿjil
+get married	v	結婚する	けっこんする	casarse	se marier	heiraten	يتزوج	yatazawwaj
+kiss	v	キスする	キスする	besar	embrasser	küssen	يقبل	yuqabbil
+hug	v	抱きしめる	だきしめる	abrazar	serrer dans ses bras	umarmen	يعانق	yuʿāniq
+shower	v	シャワーを浴びる	シャワーをあびる	ducharse	se doucher	duschen	يستحم	yastaḥimm
+brush (teeth)	v	磨く	みがく	cepillarse	se brosser	putzen	ينظف	yunaẓẓif
+rain (verb)	v	雨が降る	あめがふる	llover	pleuvoir	regnen	تمطر	tumṭir
+# words
+I	pron	私	わたし	yo	je	ich	أنا	anā
+you	pron	あなた	あなた	tú	tu	du	أنت	anta
+he	pron	彼	かれ	él	il	er	هو	huwa
+she	pron	彼女	かのじょ	ella	elle	sie	هي	hiya
+we	pron	私たち	わたしたち	nosotros	nous	wir	نحن	naḥnu
+they	pron	彼ら	かれら	ellos	ils	sie	هم	hum
+this	pron	これ	これ	esto	ceci	das	هذا	hādhā
+that	pron	それ	それ	eso	cela	das	ذلك	dhālik
+here	adv	ここ	ここ	aquí	ici	hier	هنا	hunā
+there	adv	そこ	そこ	allí	là	dort	هناك	hunāk
+what	pron	何	なに	qué	quoi	was	ماذا	mādhā
+who	pron	誰	だれ	quién	qui	wer	من	man
+where	adv	どこ	どこ	dónde	où	wo	أين	ayna
+when	adv	いつ	いつ	cuándo	quand	wann	متى	matā
+why	adv	なぜ	なぜ	por qué	pourquoi	warum	لماذا	limādhā
+how	adv	どう	どう	cómo	comment	wie	كيف	kayfa
+how much	adv	いくら	いくら	cuánto	combien	wie viel	كم	kam
+which	pron	どれ	どれ	cuál	lequel	welche	أي	ayy
+everyone	pron	みんな	みんな	todos	tout le monde	alle	الجميع	al-jamīʿ
+someone	pron	誰か	だれか	alguien	quelqu'un	jemand	شخص ما	shakhṣ mā
+nobody	pron	誰も	だれも	nadie	personne	niemand	لا أحد	lā aḥad
+something	pron	何か	なにか	algo	quelque chose	etwas	شيء ما	shayʾ mā
+nothing	pron	何も	なにも	nada	rien	nichts	لا شيء	lā shayʾ
+everything	pron	全部	ぜんぶ	todo	tout	alles	كل شيء	kull shayʾ
+thing	n	物	もの	la cosa	la chose	das Ding	شيء	shayʾ
+very	adv	とても	とても	muy	très	sehr	جدا	jiddan
+a little	adv	少し	すこし	un poco	un peu	ein bisschen	قليلا	qalīlan
+a lot	adv	たくさん	たくさん	mucho	beaucoup	viel	كثيرا	kathīran
+too (also)	adv	も	も	también	aussi	auch	أيضا	ayḍan
+only	adv	だけ	だけ	solo	seulement	nur	فقط	faqaṭ
+more	adv	もっと	もっと	más	plus	mehr	أكثر	akthar
+most	adv	一番	いちばん	lo más	le plus	am meisten	الأكثر	al-akthar
+and	conj	と	と	y	et	und	و	wa
+or	conj	または	または	o	ou	oder	أو	aw
+but	conj	でも	でも	pero	mais	aber	لكن	lākin
+because	conj	から	から	porque	parce que	weil	لأن	li-anna
+if	conj	もし	もし	si	si	wenn	إذا	idhā
+with	prep	と一緒に	といっしょに	con	avec	mit	مع	maʿa
+without	prep	なしで	なしで	sin	sans	ohne	بدون	bidūn
+in	prep	の中に	のなかに	en	dans	in	في	fī
+on	prep	の上に	のうえに	sobre	sur	auf	على	ʿalā
+under	prep	の下に	のしたに	debajo de	sous	unter	تحت	taḥta
+in front of	prep	の前に	のまえに	delante de	devant	vor	أمام	amāma
+behind	prep	の後ろに	のうしろに	detrás de	derrière	hinter	خلف	khalfa
+next to	prep	の隣に	のとなりに	al lado de	à côté de	neben	بجانب	bi-jānib
+between	prep	の間に	のあいだに	entre	entre	zwischen	بين	bayna
+inside	adv	中	なか	dentro	dedans	drinnen	داخل	dākhil
+outside	adv	外	そと	fuera	dehors	draußen	خارج	khārij
+up	adv	上	うえ	arriba	en haut	oben	فوق	fawqa
+down	adv	下	した	abajo	en bas	unten	تحت	taḥta
+before	prep	前に	まえに	antes	avant	vor	قبل	qabla
+after	prep	後に	あとに	después	après	nach	بعد	baʿda
+from	prep	から	から	de	de	von	من	min
+to	prep	へ	へ	a	à	zu	إلى	ilā
+for	prep	のために	のために	para	pour	für	لـ	li-
+about	prep	について	について	sobre	à propos de	über	حول	ḥawla
+all	adj	すべて	すべて	todo	tout	alle	كل	kull
+every	adj	毎	まい	cada	chaque	jeder	كل	kull
+other	adj	他の	ほかの	otro	autre	andere	آخر	ākhar
+really	adv	本当に	ほんとうに	de verdad	vraiment	wirklich	حقا	ḥaqqan
+probably	adv	多分	たぶん	probablemente	probablement	wahrscheinlich	على الأرجح	ʿalā al-arjaḥ
+quickly	adv	早く	はやく	rápidamente	vite	schnell	بسرعة	bi-surʿa
+slowly	adv	ゆっくり	ゆっくり	despacio	lentement	langsam	ببطء	bi-buṭʾ
+well	adv	上手に	じょうずに	bien	bien	gut	جيدا	jayyidan
+first (adverb)	adv	まず	まず	primero	d'abord	zuerst	أولا	awwalan
+then	adv	それから	それから	luego	ensuite	dann	ثم	thumma

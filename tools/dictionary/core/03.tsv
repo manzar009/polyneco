@@ -1,0 +1,176 @@
+# kitchen
+kitchen	n	台所	だいどころ	la cocina	la cuisine	die Küche	مطبخ	maṭbakh
+plate	n	皿	さら	el plato	l'assiette	der Teller	صحن	ṣaḥn
+bowl	n	お椀	おわん	el cuenco	le bol	die Schüssel	وعاء	wiʿāʾ
+cup	n	カップ	カップ	la taza	la tasse	die Tasse	فنجان	finjān
+glass (cup)	n	コップ	コップ	el vaso	le verre	das Glas	كوب	kūb
+bottle	n	瓶	びん	la botella	la bouteille	die Flasche	زجاجة	zujāja
+spoon	n	スプーン	スプーン	la cuchara	la cuillère	der Löffel	ملعقة	milʿaqa
+fork	n	フォーク	フォーク	el tenedor	la fourchette	die Gabel	شوكة	shawka
+knife	n	ナイフ	ナイフ	el cuchillo	le couteau	das Messer	سكين	sikkīn
+chopsticks	n	箸	はし	los palillos	les baguettes	die Stäbchen	عيدان الأكل	ʿīdān al-akl
+pot	n	鍋	なべ	la olla	la casserole	der Topf	قدر	qidr
+pan	n	フライパン	フライパン	la sartén	la poêle	die Pfanne	مقلاة	miqlāh
+refrigerator	n	冷蔵庫	れいぞうこ	la nevera	le réfrigérateur	der Kühlschrank	ثلاجة	thallāja
+oven	n	オーブン	オーブン	el horno	le four	der Ofen	فرن	furn
+microwave	n	電子レンジ	でんしレンジ	el microondas	le micro-ondes	die Mikrowelle	ميكروويف	mīkrūwayf
+# house
+house	n	家	いえ	la casa	la maison	das Haus	بيت	bayt
+home	n	家	うち	el hogar	le foyer	das Zuhause	منزل	manzil
+apartment	n	アパート	アパート	el piso	l'appartement	die Wohnung	شقة	shaqqa
+room	n	部屋	へや	la habitación	la pièce	das Zimmer	غرفة	ghurfa
+bedroom	n	寝室	しんしつ	el dormitorio	la chambre	das Schlafzimmer	غرفة النوم	ghurfat an-nawm
+living room	n	居間	いま	la sala de estar	le salon	das Wohnzimmer	غرفة المعيشة	ghurfat al-maʿīsha
+bathroom	n	浴室	よくしつ	el baño	la salle de bain	das Badezimmer	حمام	ḥammām
+toilet	n	トイレ	トイレ	el inodoro	les toilettes	die Toilette	مرحاض	mirḥāḍ
+bath	n	お風呂	おふろ	la bañera	le bain	das Bad	حوض الاستحمام	ḥawḍ al-istiḥmām
+shower	n	シャワー	シャワー	la ducha	la douche	die Dusche	دش	dush
+door	n	ドア	ドア	la puerta	la porte	die Tür	باب	bāb
+window	n	窓	まど	la ventana	la fenêtre	das Fenster	نافذة	nāfidha
+wall	n	壁	かべ	la pared	le mur	die Wand	جدار	jidār
+floor	n	床	ゆか	el suelo	le sol	der Boden	أرضية	arḍiyya
+ceiling	n	天井	てんじょう	el techo	le plafond	die Decke	سقف	saqf
+roof	n	屋根	やね	el tejado	le toit	das Dach	سطح	saṭḥ
+stairs	n	階段	かいだん	las escaleras	l'escalier	die Treppe	درج	daraj
+garden	n	庭	にわ	el jardín	le jardin	der Garten	حديقة	ḥadīqa
+key	n	鍵	かぎ	la llave	la clé	der Schlüssel	مفتاح	miftāḥ
+table	n	テーブル	テーブル	la mesa	la table	der Tisch	طاولة	ṭāwila
+desk	n	机	つくえ	el escritorio	le bureau	der Schreibtisch	مكتب	maktab
+chair	n	椅子	いす	la silla	la chaise	der Stuhl	كرسي	kursī
+sofa	n	ソファ	ソファ	el sofá	le canapé	das Sofa	أريكة	arīka
+bed	n	ベッド	ベッド	la cama	le lit	das Bett	سرير	sarīr
+pillow	n	枕	まくら	la almohada	l'oreiller	das Kissen	وسادة	wisāda
+blanket	n	毛布	もうふ	la manta	la couverture	die Decke	بطانية	baṭṭāniyya
+shelf	n	棚	たな	la estantería	l'étagère	das Regal	رف	raff
+box	n	箱	はこ	la caja	la boîte	die Kiste	صندوق	ṣundūq
+lamp	n	ランプ	ランプ	la lámpara	la lampe	die Lampe	مصباح	miṣbāḥ
+light	n	電気	でんき	la luz	la lumière	das Licht	ضوء	ḍawʾ
+mirror	n	鏡	かがみ	el espejo	le miroir	der Spiegel	مرآة	mirʾā
+clock (wall)	n	掛け時計	かけどけい	el reloj de pared	la pendule	die Wanduhr	ساعة حائط	sāʿat ḥāʾiṭ
+television	n	テレビ	テレビ	la televisión	la télévision	der Fernseher	تلفزيون	tilifizyūn
+air conditioner	n	エアコン	エアコン	el aire acondicionado	la climatisation	die Klimaanlage	مكيف	mukayyif
+washing machine	n	洗濯機	せんたくき	la lavadora	la machine à laver	die Waschmaschine	غسالة	ghassāla
+trash	n	ゴミ	ごみ	la basura	les ordures	der Müll	قمامة	qumāma
+soap	n	石鹸	せっけん	el jabón	le savon	die Seife	صابون	ṣābūn
+towel	n	タオル	タオル	la toalla	la serviette	das Handtuch	منشفة	minshafa
+toothbrush	n	歯ブラシ	はブラシ	el cepillo de dientes	la brosse à dents	die Zahnbürste	فرشاة أسنان	furshāt asnān
+umbrella	n	傘	かさ	el paraguas	le parapluie	der Regenschirm	مظلة	miẓalla
+# clothes
+clothes	n	服	ふく	la ropa	les vêtements	die Kleidung	ملابس	malābis
+shirt	n	シャツ	シャツ	la camisa	la chemise	das Hemd	قميص	qamīṣ
+T-shirt	n	Tシャツ	ティーシャツ	la camiseta	le t-shirt	das T-Shirt	تي شيرت	tī shirt
+pants	n	ズボン	ズボン	los pantalones	le pantalon	die Hose	بنطلون	banṭalūn
+jeans	n	ジーンズ	ジーンズ	los vaqueros	le jean	die Jeans	جينز	jīnz
+skirt	n	スカート	スカート	la falda	la jupe	der Rock	تنورة	tannūra
+dress	n	ドレス	ドレス	el vestido	la robe	das Kleid	فستان	fustān
+jacket	n	ジャケット	ジャケット	la chaqueta	la veste	die Jacke	سترة	sutra
+coat	n	コート	コート	el abrigo	le manteau	der Mantel	معطف	miʿṭaf
+sweater	n	セーター	セーター	el suéter	le pull	der Pullover	كنزة	kanza
+suit	n	スーツ	スーツ	el traje	le costume	der Anzug	بدلة	badla
+shoes	n	靴	くつ	los zapatos	les chaussures	die Schuhe	حذاء	ḥidhāʾ
+socks	n	靴下	くつした	los calcetines	les chaussettes	die Socken	جوارب	jawārib
+hat	n	帽子	ぼうし	el sombrero	le chapeau	der Hut	قبعة	qubbaʿa
+glasses	n	眼鏡	めがね	las gafas	les lunettes	die Brille	نظارة	naẓẓāra
+bag	n	鞄	かばん	el bolso	le sac	die Tasche	حقيبة	ḥaqība
+wallet	n	財布	さいふ	la cartera	le portefeuille	die Geldbörse	محفظة	miḥfaẓa
+watch	n	腕時計	うでどけい	el reloj	la montre	die Armbanduhr	ساعة يد	sāʿat yad
+ring	n	指輪	ゆびわ	el anillo	la bague	der Ring	خاتم	khātam
+pocket	n	ポケット	ポケット	el bolsillo	la poche	die Tasche	جيب	jayb
+button	n	ボタン	ボタン	el botón	le bouton	der Knopf	زر	zirr
+uniform	n	制服	せいふく	el uniforme	l'uniforme	die Uniform	زي موحد	ziyy muwaḥḥad
+# weather
+weather	n	天気	てんき	el tiempo	le temps	das Wetter	طقس	ṭaqs
+sun	n	太陽	たいよう	el sol	le soleil	die Sonne	شمس	shams
+sunny	adj	晴れ	はれ	soleado	ensoleillé	sonnig	مشمس	mushmis
+cloud	n	雲	くも	la nube	le nuage	die Wolke	سحابة	saḥāba
+cloudy	adj	曇り	くもり	nublado	nuageux	bewölkt	غائم	ghāʾim
+rain	n	雨	あめ	la lluvia	la pluie	der Regen	مطر	maṭar
+snow	n	雪	ゆき	la nieve	la neige	der Schnee	ثلج	thalj
+wind	n	風	かぜ	el viento	le vent	der Wind	ريح	rīḥ
+storm	n	嵐	あらし	la tormenta	la tempête	der Sturm	عاصفة	ʿāṣifa
+typhoon	n	台風	たいふう	el tifón	le typhon	der Taifun	إعصار	iʿṣār
+thunder	n	雷	かみなり	el trueno	le tonnerre	der Donner	رعد	raʿd
+rainbow	n	虹	にじ	el arcoíris	l'arc-en-ciel	der Regenbogen	قوس قزح	qaws quzaḥ
+fog	n	霧	きり	la niebla	le brouillard	der Nebel	ضباب	ḍabāb
+temperature	n	温度	おんど	la temperatura	la température	die Temperatur	درجة الحرارة	darajat al-ḥarāra
+hot (weather)	adj	暑い	あつい	caluroso	chaud	heiß	حار	ḥārr
+cold (weather)	adj	寒い	さむい	frío	froid	kalt	بارد	bārid
+warm	adj	暖かい	あたたかい	cálido	tiède	warm	دافئ	dāfiʾ
+cool	adj	涼しい	すずしい	fresco	frais	kühl	منعش	munʿish
+humid	adj	蒸し暑い	むしあつい	húmedo	humide	schwül	رطب	raṭb
+# nature
+nature	n	自然	しぜん	la naturaleza	la nature	die Natur	طبيعة	ṭabīʿa
+sky	n	空	そら	el cielo	le ciel	der Himmel	سماء	samāʾ
+moon	n	月	つき	la luna	la lune	der Mond	قمر	qamar
+star	n	星	ほし	la estrella	l'étoile	der Stern	نجمة	najma
+earth	n	地球	ちきゅう	la Tierra	la Terre	die Erde	الأرض	al-arḍ
+world	n	世界	せかい	el mundo	le monde	die Welt	عالم	ʿālam
+mountain	n	山	やま	la montaña	la montagne	der Berg	جبل	jabal
+river	n	川	かわ	el río	la rivière	der Fluss	نهر	nahr
+sea	n	海	うみ	el mar	la mer	das Meer	بحر	baḥr
+ocean	n	海洋	かいよう	el océano	l'océan	der Ozean	محيط	muḥīṭ
+lake	n	湖	みずうみ	el lago	le lac	der See	بحيرة	buḥayra
+beach	n	浜辺	はまべ	la playa	la plage	der Strand	شاطئ	shāṭiʾ
+island	n	島	しま	la isla	l'île	die Insel	جزيرة	jazīra
+forest	n	森	もり	el bosque	la forêt	der Wald	غابة	ghāba
+tree	n	木	き	el árbol	l'arbre	der Baum	شجرة	shajara
+flower	n	花	はな	la flor	la fleur	die Blume	زهرة	zahra
+grass	n	草	くさ	la hierba	l'herbe	das Gras	عشب	ʿushb
+leaf	n	葉	は	la hoja	la feuille	das Blatt	ورقة	waraqa
+rock	n	岩	いわ	la roca	le rocher	der Felsen	صخرة	ṣakhra
+stone	n	石	いし	la piedra	la pierre	der Stein	حجر	ḥajar
+sand	n	砂	すな	la arena	le sable	der Sand	رمل	raml
+fire	n	火	ひ	el fuego	le feu	das Feuer	نار	nār
+air	n	空気	くうき	el aire	l'air	die Luft	هواء	hawāʾ
+desert	n	砂漠	さばく	el desierto	le désert	die Wüste	صحراء	ṣaḥrāʾ
+field	n	畑	はたけ	el campo	le champ	das Feld	حقل	ḥaql
+hill	n	丘	おか	la colina	la colline	der Hügel	تل	tall
+wave	n	波	なみ	la ola	la vague	die Welle	موجة	mawja
+cherry blossom	n	桜	さくら	la flor de cerezo	la fleur de cerisier	die Kirschblüte	زهر الكرز	zahr al-karaz
+rose	n	バラ	バラ	la rosa	la rose	die Rose	وردة	warda
+plant	n	植物	しょくぶつ	la planta	la plante	die Pflanze	نبات	nabāt
+seed	n	種	たね	la semilla	la graine	der Samen	بذرة	bidhra
+# animals
+animal	n	動物	どうぶつ	el animal	l'animal	das Tier	حيوان	ḥayawān
+cat	n	猫	ねこ	el gato	le chat	die Katze	قطة	qiṭṭa
+kitten	n	子猫	こねこ	el gatito	le chaton	das Kätzchen	هريرة	hurayra
+dog	n	犬	いぬ	el perro	le chien	der Hund	كلب	kalb
+puppy	n	子犬	こいぬ	el cachorro	le chiot	der Welpe	جرو	jarw
+bird	n	鳥	とり	el pájaro	l'oiseau	der Vogel	طائر	ṭāʾir
+fish	n	魚	さかな	el pez	le poisson	der Fisch	سمكة	samaka
+mouse	n	ネズミ	ねずみ	el ratón	la souris	die Maus	فأر	faʾr
+rabbit	n	うさぎ	うさぎ	el conejo	le lapin	das Kaninchen	أرنب	arnab
+horse	n	馬	うま	el caballo	le cheval	das Pferd	حصان	ḥiṣān
+cow	n	牛	うし	la vaca	la vache	die Kuh	بقرة	baqara
+pig	n	豚	ぶた	el cerdo	le cochon	das Schwein	خنزير	khinzīr
+sheep	n	羊	ひつじ	la oveja	le mouton	das Schaf	خروف	kharūf
+goat	n	山羊	やぎ	la cabra	la chèvre	die Ziege	ماعز	māʿiz
+chicken	n	鶏	にわとり	la gallina	la poule	das Huhn	دجاجة	dajāja
+duck	n	アヒル	アヒル	el pato	le canard	die Ente	بطة	baṭṭa
+lion	n	ライオン	ライオン	el león	le lion	der Löwe	أسد	asad
+tiger	n	虎	とら	el tigre	le tigre	der Tiger	نمر	namir
+bear	n	熊	くま	el oso	l'ours	der Bär	دب	dubb
+elephant	n	象	ぞう	el elefante	l'éléphant	der Elefant	فيل	fīl
+monkey	n	猿	さる	el mono	le singe	der Affe	قرد	qird
+giraffe	n	キリン	キリン	la jirafa	la girafe	die Giraffe	زرافة	zarāfa
+camel	n	ラクダ	らくだ	el camello	le chameau	das Kamel	جمل	jamal
+fox	n	狐	きつね	el zorro	le renard	der Fuchs	ثعلب	thaʿlab
+wolf	n	狼	おおかみ	el lobo	le loup	der Wolf	ذئب	dhiʾb
+deer	n	鹿	しか	el ciervo	le cerf	der Hirsch	غزال	ghazāl
+panda	n	パンダ	パンダ	el panda	le panda	der Panda	باندا	bāndā
+snake	n	蛇	へび	la serpiente	le serpent	die Schlange	ثعبان	thuʿbān
+frog	n	カエル	かえる	la rana	la grenouille	der Frosch	ضفدع	ḍifdaʿ
+turtle	n	亀	かめ	la tortuga	la tortue	die Schildkröte	سلحفاة	sulaḥfāh
+insect	n	虫	むし	el insecto	l'insecte	das Insekt	حشرة	ḥashara
+butterfly	n	蝶	ちょう	la mariposa	le papillon	der Schmetterling	فراشة	farāsha
+bee	n	蜂	はち	la abeja	l'abeille	die Biene	نحلة	naḥla
+ant	n	蟻	あり	la hormiga	la fourmi	die Ameise	نملة	namla
+mosquito	n	蚊	か	el mosquito	le moustique	die Mücke	بعوضة	baʿūḍa
+spider	n	蜘蛛	くも	la araña	l'araignée	die Spinne	عنكبوت	ʿankabūt
+whale	n	鯨	くじら	la ballena	la baleine	der Wal	حوت	ḥūt
+dolphin	n	イルカ	イルカ	el delfín	le dauphin	der Delfin	دلفين	dilfīn
+shark	n	サメ	さめ	el tiburón	le requin	der Hai	قرش	qirsh
+penguin	n	ペンギン	ペンギン	el pingüino	le manchot	der Pinguin	بطريق	biṭrīq
+owl	n	フクロウ	ふくろう	el búho	la chouette	die Eule	بومة	būma
+tail	n	尻尾	しっぽ	la cola	la queue	der Schwanz	ذيل	dhayl
+pet	n	ペット	ペット	la mascota	l'animal de compagnie	das Haustier	حيوان أليف	ḥayawān alīf

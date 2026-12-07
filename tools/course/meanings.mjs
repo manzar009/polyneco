@@ -9,12 +9,25 @@ import path from "node:path";
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error("Set GEMINI_API_KEY first."); process.exit(1); }
 const LG = process.argv[2];
+if (LG.endsWith("-gloss")) { await import("./gloss.mjs"); process.exit(0); }
 const NAME = { es: "Spanish", fr: "French", de: "German", en: "English", ar: "Arabic", ja: "Japanese" }[LG];
 const here = path.dirname(new URL(import.meta.url).pathname);
 const IN = path.join(here, `${LG}_candidates.json`), OUT = path.join(here, `${LG}_words.json`);
 const words = JSON.parse(fs.readFileSync(IN, "utf8"));
 const done = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : {};
-const MODELS = (process.env.TEXT_MODEL || "gemini-2.5-pro,gemini-2.5-flash").split(",");
+let MODELS = (process.env.TEXT_MODEL || "").split(",").filter(Boolean);
+if (!MODELS.length) {
+  // pick the strongest text models this key offers: newest version first, pro before flash before lite
+  const lr = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=300", { headers: { "x-goog-api-key": KEY } });
+  const all = ((await lr.json()).models || []).filter((m) => (m.supportedGenerationMethods || []).includes("generateContent")).map((m) => m.name.replace("models/", ""));
+  const text = all.filter((n) => /^gemini-\d/.test(n) && !/tts|audio|image|embed|live|vision|robotics|computer|thinking-exp|-\d{3}$|preview-\d\d-\d\d/.test(n));
+  const ver = (n) => parseFloat(n.match(/^gemini-(\d+(?:\.\d+)?)/)[1]);
+  const tier = (n) => (/flash-lite/.test(n) ? 2 : /flash/.test(n) ? 1 : /pro/.test(n) ? 0 : 3);
+  text.sort((a, b) => ver(b) - ver(a) || tier(a) - tier(b) || a.length - b.length);
+  console.log("Text models for this key: " + text.join(", "));
+  MODELS = [...text.filter((n) => tier(n) === 0).slice(0, 1), ...text.filter((n) => tier(n) === 1).slice(0, 1)];
+}
+console.log("Using: " + MODELS.join(", "));
 const BATCH = 40;
 const UI = ["en", "ja", "zh", "es", "fr", "de", "ar"].filter((l) => l !== LG);
 const THEMES = "greetings, people, family, numbers, time, food, home, places, travel, things, clothes, body, nature, animals, colors, feelings, describing, free time, school, work, actions, little words";
@@ -28,7 +41,7 @@ For each ${NAME} word below (word | part of speech | extra | rough English hint)
 - "lemma": the word as a learner should see it${LG === "es" || LG === "fr" || LG === "de" ? ", nouns WITH their definite article (e.g. el libro, la casa / le livre, la maison / der Hund, die Katze, das Haus)" : ""}${LG === "ar" ? ", fully vowelled (with harakat)" : ""}
 - "tr": ${LG === "ar" ? "simple Latin transliteration" : LG === "ja" ? "the kana reading" : "empty string"}
 - "theme": one of: ${THEMES}
-- the most common everyday meaning (the one a beginner needs first), short like a dictionary entry, in each of these languages: ${UI.map((l) => `"${l}"`).join(", ")}${UI.includes("ja") ? ' (Japanese meanings in simple kana/kanji)' : ""}.
+${LG === "en" ? '- "en": a very short, simple English explanation a beginner understands\n' : ""}- the most common everyday meaning (the one a beginner needs first), short like a dictionary entry, in each of these languages: ${UI.map((l) => `"${l}"`).join(", ")}${UI.includes("ja") ? ' (Japanese meanings in simple kana/kanji)' : ""}.
 Return only a JSON array, no commentary.
 
 ${batch.map((w) => w.join(" | ")).join("\n")}`;
