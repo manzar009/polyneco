@@ -9,9 +9,10 @@ OUT=sys.argv[1]
 E=[]  # entries: dict(en,pos,ja,es,fr,de,ar,zh,lvl,src,topic)
 # --- core
 corekey={}; coreja={}
-for fn in sorted(os.listdir('/tmp/build/core')):
+CORE=os.path.join(os.path.dirname(os.path.abspath(__file__)),'core')
+for fn in sorted(os.listdir(CORE)):
     topic=''
-    for line in open('/tmp/build/core/'+fn,encoding='utf8'):
+    for line in open(os.path.join(CORE,fn),encoding='utf8'):
         line=line.rstrip('\n')
         if not line: continue
         if line.startswith('#'): topic=line[1:].strip(); continue
@@ -96,6 +97,47 @@ for rk,w in enumerate(open('/tmp/dl/g10k.txt').read().split()):
     E.append(e); ng+=1
 print('general',ng,'total',len(E))
 E=[e for e in E if e['src']!='w']
+
+# --- Gemini-written course meanings (tools/course/<lang>_words.json from the course thread)
+GD='/home/user/polyneco/tools/course/'
+def gload(l):
+    try: return json.load(open(GD+'%s_words.json'%l,encoding='utf8'))
+    except Exception: return {}
+def clean(v): return (v or '').strip()
+jw=gload('ja'); nfix=0
+byja={}
+for e in E:
+    if e['src']=='j': byja[e['ja'].split('|')[0]]=e
+for w,d in jw.items():
+    e=byja.get(w)
+    if not e: continue
+    got=False
+    for l in ['es','fr','de','ar','zh']:
+        if clean(d.get(l)): e[l]=clean(d[l]); got=True
+    if got: e['src']='g'; nfix+=1
+print('gemini fixed japanese course words',nfix)
+seen={l:set() for l in ['en','es','fr','de','ar']}
+for e in E:
+    for l in seen:
+        v=e[l].split('|')[0].lower()
+        if v: seen[l].add(re.sub(r'^(el|la|los|las|le|les|l\'|der|die|das) ','',v))
+nadd=0
+for C in ['es','fr','de','ar']:
+    for w,d in gload(C).items():
+        lem=clean(d.get('lemma') or w)
+        key=re.sub(r'^(el|la|los|las|le|les|l\'|der|die|das) ','',lem.lower())
+        if not lem or key in seen[C]: continue
+        en=clean(d.get('en')); ja=clean(d.get('ja'))
+        if not en: continue
+        seen[C].add(key)
+        e=dict(en=en,pos='',ja='',es='',fr='',de='',ar='',zh=clean(d.get('zh')),lvl='',src='g',topic='')
+        if ja:
+            rd=hira(ja); e['ja']='%s|%s|%s'%(ja,rd,romaji(rd))
+        for l in ['es','fr','de','ar']:
+            if l==C: e[l]=lem+('|'+clean(d.get('tr')) if l=='ar' and clean(d.get('tr')) else '')
+            else: e[l]=clean(d.get(l))
+        E.append(e); nadd+=1
+print('gemini course words added',nadd)
 os.makedirs(OUT,exist_ok=True)
 meta={'n':len(E),'pos':[e['pos'] for e in E],'lvl':[e['lvl'] for e in E],'src':''.join(e['src'] for e in E),'topic':[e['topic'] for e in E]}
 json.dump(meta,open(OUT+'/meta.json','w'),ensure_ascii=False,separators=(',',':'))
