@@ -40,7 +40,7 @@ For each ${NAME} word below (word | part of speech | extra | rough English hint)
 - "lemma": the word as a learner should see it${LG === "es" || LG === "fr" || LG === "de" ? ", nouns WITH their definite article (e.g. el libro, la casa / le livre, la maison / der Hund, die Katze, das Haus)" : ""}${LG === "ar" ? ", fully vowelled (with harakat)" : ""}
 - "tr": ${LG === "ar" ? "simple Latin transliteration" : LG === "ja" ? "the kana reading" : "empty string"}
 - "theme": one of: ${THEMES}
-- the most common everyday meaning (the one a beginner needs first), short like a dictionary entry, in each of these languages: ${UI.map((l) => `"${l}"`).join(", ")}${UI.includes("ja") ? ' (Japanese meanings in simple kana/kanji)' : ""}.
+${LG === "en" ? '- "en": a very short, simple English explanation a beginner understands\n' : ""}- the most common everyday meaning (the one a beginner needs first), short like a dictionary entry, in each of these languages: ${UI.map((l) => `"${l}"`).join(", ")}${UI.includes("ja") ? ' (Japanese meanings in simple kana/kanji)' : ""}.
 Return only a JSON array, no commentary.
 
 ${batch.map((w) => w.join(" | ")).join("\n")}`;
