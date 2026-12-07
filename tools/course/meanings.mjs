@@ -25,7 +25,8 @@ if (!MODELS.length) {
   const tier = (n) => (/flash-lite/.test(n) ? 2 : /flash/.test(n) ? 1 : /pro/.test(n) ? 0 : 3);
   text.sort((a, b) => ver(b) - ver(a) || tier(a) - tier(b) || a.length - b.length);
   console.log("Text models for this key: " + text.join(", "));
-  MODELS = [...text.filter((n) => tier(n) === 0).slice(0, 1), ...text.filter((n) => tier(n) === 1).slice(0, 1)];
+  // a free key has no pro quota and a busy flash model is common, so keep several flash models to fall back on
+  MODELS = [...text.filter((n) => tier(n) === 0).slice(0, 1), ...text.filter((n) => tier(n) === 1 && !/transcribe/.test(n)).slice(0, 3), ...text.filter((n) => tier(n) === 2).slice(0, 1)];
 }
 console.log("Using: " + MODELS.join(", "));
 const BATCH = 40;
