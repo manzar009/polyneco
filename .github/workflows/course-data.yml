@@ -1,0 +1,33 @@
+# Writes word meanings for a course in every app language with Gemini (run by hand).
+# Needs the repository secret GEMINI_API_KEY.
+name: Course word meanings
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: "Course language (es, fr, de, en, ar, ja)"
+        required: true
+        default: es
+permissions:
+  contents: write
+jobs:
+  meanings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Write meanings
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node tools/course/meanings.mjs "${{ inputs.lang }}"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "polyneco-course-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A tools/course
+          git diff --cached --quiet || git commit -m "Course word meanings: ${{ inputs.lang }}"
+          git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
