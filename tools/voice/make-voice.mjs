@@ -17,7 +17,7 @@ let MODELS = (process.env.TTS_MODEL || "gemini-3.8-flash-tts,gemini-2.5-pro-prev
 const GAP_MS = Number(process.env.GAP_MS || 21000); // 21000 suits the free tier; a paid key can use 2000
 const MAX = Number(process.env.MAX_PER_RUN || 1e9);
 // one warm, clear voice per language (Gemini prebuilt voices)
-const VOICE = { ja: "Kore", en: "Aoede", es: "Leda", fr: "Leda", de: "Kore", ar: "Aoede" };
+const VOICE = { ja: "Kore", en: "Kore", es: "Kore", fr: "Kore", de: "Kore", ar: "Kore" };
 const LANG_NAME = { ja: "Japanese", en: "English", es: "Spanish", fr: "French", de: "German", ar: "Arabic" };
 
 const here = path.dirname(new URL(import.meta.url).pathname);
