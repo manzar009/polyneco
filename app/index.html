@@ -21,6 +21,10 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;paddin
 input{font:inherit;color:inherit}
 #app{position:relative;width:100%;max-width:430px;height:100dvh;overflow:hidden;background:var(--cream)}
 @media(min-width:600px){body{align-items:center;background:radial-gradient(circle at 30% 20%,#FFE6D1,#F3E2D2 60%)}#app{height:min(900px,96dvh);border-radius:38px;box-shadow:0 30px 80px rgba(154,66,18,.25)}}
+html.embed,html.embed body{background:var(--cream)}html.embed body{align-items:stretch!important}
+html.embed #app{max-width:none!important;height:100dvh!important;border-radius:0!important;box-shadow:none!important}
+html.embed .tabs{display:none!important}html.embed .top:has(#lgsw){display:none}
+html.embed .scr>.scroll,html.embed .scr>.pad,html.embed .scr>.subhead,html.embed .scr>header,html.embed .scr>.top{width:100%;max-width:720px;margin-left:auto;margin-right:auto;box-sizing:border-box}
 .scr{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
 .scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding-bottom:110px}
 .scroll::-webkit-scrollbar{display:none}
@@ -5877,7 +5881,13 @@ try{Object.assign(window,{wordSheet,kanjiTap,toggleDeck,decksHTML,bindDecks})}ca
  $('.sheet',v).appendChild(box);$$('[data-wi]',box).forEach(b=>b.onclick=()=>wordSheet(b.dataset.wi));const m=$('#kmore2',box);if(m)m.onclick=()=>{v.close();dictionary(false,c)};return v}}
 
 /* ===== Boot ===== */
+const EMB=(()=>{try{const q=new URLSearchParams(location.search);return q.get('embed')?{view:q.get('view')||'learn',lang:q.get('lang'),ui:q.get('ui')}:null}catch(e){return null}})();
+if(EMB){document.documentElement.classList.add('embed');
+ if(EMB.lang&&LANGS[EMB.lang]){S.lang=EMB.lang;S.langs=S.langs||[];if(!S.langs.includes(EMB.lang))S.langs.push(EMB.lang)}
+ if(EMB.ui&&UI_LANGS.some(u=>(u[0]||u)===EMB.ui))S.ui=EMB.ui;
+ if(!S.onboarded){S.onboarded=true;S.guest=true;S.ui=S.ui||'en'}S.toured=true;save();
+ const post=()=>{try{parent.postMessage({polyneco:1,fish:S.fish,coins:S.coins,lang:S.lang},'*')}catch(e){}};setInterval(post,1500);post()}
 window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,chatReply10,c10state,c10P,CH_CTX,ai11prompt,ai11parse,ai11reply,AI11,setupFresh,OB,resultScreen,loading}};
 applyUiClass();if(S.ui&&S.ui!=='en')i18nRefresh();emoStart();{const ol=S.crsOn||[];Object.keys(COURSES).filter(l=>l!=='ja'&&!ol.includes(l)).forEach(l=>{if(S.prog&&S.prog[l])Object.keys(S.prog[l]).forEach(k=>{if(CRS_LV.includes(k.split('-')[0]))delete S.prog[l][k]});ol.push(l)});S.crsOn=ol;save()}{const jl=Object.keys(COURSES.ja.units),had=S.jpcLv||(S.v13?['A1']:[]),nw=jl.filter(l=>!had.includes(l));if(nw.length){if(S.prog&&S.prog.ja)Object.keys(S.prog.ja).forEach(k=>{if(nw.includes(k.split('-')[0]))delete S.prog.ja[k]});S.v13=1;S.jpcLv=jl;save()}}
-if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
+if(EMB){const v=EMB.view;if(v==='practice'||v==='learn')LFILTER=v==='practice'?'practice':'all';if(v==='practice')go('learn');else if(v==='dict'){go('library');setTimeout(()=>dictionary(),50)}else go(['learn','library','community','profile','home'].includes(v)?v:'learn')}else if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
