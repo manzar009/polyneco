@@ -2559,7 +2559,7 @@ const SILENT_MP3='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE
 const vkey=t=>String(t).normalize('NFC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
 const CLIP_LANGS=['ja','en','es','fr','de','ar'],CLIPS={},CLIPLOAD={};
 function loadClips(lg){if(!CLIP_LANGS.includes(lg))return Promise.resolve(null);if(CLIPS[lg])return Promise.resolve(CLIPS[lg]);
- return CLIPLOAD[lg]||(CLIPLOAD[lg]=fetch(`audio/${lg}.json`).then(r=>r.ok?r.json():{}).then(j=>CLIPS[lg]=j||{}).catch(()=>{delete CLIPLOAD[lg];return null}))}
+ return CLIPLOAD[lg]||(CLIPLOAD[lg]=fetch(`audio/${lg}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>CLIPS[lg]=j||{}).catch(()=>{delete CLIPLOAD[lg];return null}))}
 const AUD=(()=>{try{const a=new Audio();a.preload='auto';return a}catch(e){return null}})();
 let SPK=0,AUD_OK=false;
 /* iPhone only lets a page play sound after a tap: play a tiny silent clip on the first tap to unlock it */
@@ -2590,7 +2590,7 @@ function noVoice(lg){if(NOVOICE_TOLD[lg])return;NOVOICE_TOLD[lg]=1;try{toast(`${
 function stopVoice(){SPK++;try{AUD&&AUD.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 function clipFor(text,lg){const m=CLIPS[lg];return m?m[vkey(text)]:null}
 /* plays one text; resolves true when it finished, false when it was stopped or could not play */
-function sayOne(text,code,tok){return new Promise(res=>{const lg=(code||'').slice(0,2).toLowerCase();const c=(lg==='ja'&&naturalVoice(code))?null:clipFor(text,lg);
+function sayOne(text,code,tok){return new Promise(res=>{const lg=(code||'').slice(0,2).toLowerCase();const c=clipFor(text,lg);
  if(c&&AUD){let done=false;const fin=ok=>{if(done)return;done=true;AUD.onended=AUD.onerror=null;res(ok)};
   AUD.onended=()=>fin(tok===SPK);AUD.onerror=()=>{if(tok===SPK)tts(text,code,tok).then(fin);else fin(false)};
   try{AUD.pause();AUD.src=c;AUD.currentTime=0;AUD.volume=1;const p=AUD.play();p&&p.catch(()=>{if(!done&&tok===SPK)tts(text,code,tok).then(fin)})}catch(e){tts(text,code,tok).then(fin)}
