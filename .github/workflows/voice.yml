@@ -4,8 +4,17 @@
 name: Make voice clips
 on:
   workflow_dispatch:
+    inputs:
+      sample:
+        description: "Only make a few sample lines in several voices (to compare)"
+        type: boolean
+        default: false
+      models:
+        description: "Sample only: speech models to compare, comma separated"
+        type: string
+        default: ""
   schedule:
-    - cron: "30 3 * * *" # once a day
+    - cron: "30 9 * * *" # once a day, just after Google's daily limit resets
 permissions:
   contents: write
 jobs:
@@ -22,6 +31,8 @@ jobs:
         timeout-minutes: 300
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SAMPLE: ${{ inputs.sample && '1' || '' }}
+          SAMPLE_MODELS: ${{ inputs.models }}
           GAP_MS: "2000" # paid key: no need to wait 21 seconds between clips
         run: node tools/voice/make-voice.mjs app/audio
       - name: Save the new clips
@@ -30,6 +41,6 @@ jobs:
           cp app/audio/*.json audio/
           git config user.name "polyneco-voice-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add app/audio audio tools/voice/voice_done.json
+          git add -A app/audio audio tools/voice
           git diff --cached --quiet || git commit -m "Add Gemini voice clips"
-          git pull --rebase -q origin main && git push
+          git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}

@@ -13,7 +13,7 @@ const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error("Set GEMINI_API_KEY first (see the guide)."); process.exit(1); }
 const DIR = process.argv[2] || "audio";
 const LANGS = (process.argv[3] || "ja,en,es,fr,de,ar").split(",");
-const MODELS = (process.env.TTS_MODEL || "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
+let MODELS = (process.env.TTS_MODEL || "gemini-3.8-flash-tts,gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
 const GAP_MS = Number(process.env.GAP_MS || 21000); // 21000 suits the free tier; a paid key can use 2000
 const MAX = Number(process.env.MAX_PER_RUN || 1e9);
 // one warm, clear voice per language (Gemini prebuilt voices)
@@ -22,7 +22,7 @@ const LANG_NAME = { ja: "Japanese", en: "English", es: "Spanish", fr: "French", 
 
 const here = path.dirname(new URL(import.meta.url).pathname);
 const TEXTS = JSON.parse(fs.readFileSync(path.join(here, "voice_texts.json"), "utf8"));
-const DONE_F = path.join(here, "voice_done.json");
+const DONE_F = path.join(here, "voice_done_v2.json"); // v2: natural style (kanji text, normal pace); v1 clips are redone
 const done = fs.existsSync(DONE_F) ? JSON.parse(fs.readFileSync(DONE_F, "utf8")) : {};
 const vkey = (t) => String(t).normalize("NFC").toLowerCase().replace(/[\s\p{P}\p{S}]/gu, "");
 let hasFfmpeg = true; try { execFileSync("ffmpeg", ["-version"], { stdio: "ignore" }); } catch { hasFfmpeg = false; }
@@ -42,16 +42,19 @@ function toDataUri(pcm) {
   return "data:audio/mpeg;base64," + mp3.toString("base64");
 }
 
-async function say(text, lg) {
+async function say(text, lg, voice) {
   lastLimit = "";
-  const prompt = `Read this ${LANG_NAME[lg]} for a beginner language learner: clear, warm and natural, a little slower than normal. Say only the text:\n${text}`;
+  const word = !/[\s、。！？!?,.]/.test(text.trim()) && text.trim().length <= 8;
+  const prompt = word
+    ? `Say this one ${LANG_NAME[lg]} word the way a native speaker says it in everyday life, with natural standard pronunciation${lg === "ja" ? " and Tokyo pitch accent" : ""}. Say only the word:\n${text}`
+    : `Say this the way a friendly native ${LANG_NAME[lg]} speaker${lg === "ja" ? " from Tokyo" : ""} says it in everyday conversation: natural rhythm and intonation, normal relaxed pace, not slow and not like reading a textbook. Say only the text:\n${text}`;
   for (const model of MODELS) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: "POST",
       headers: { "content-type": "application/json", "x-goog-api-key": KEY },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE[lg] || "Kore" } } } },
+        generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice || VOICE[lg] || "Kore" } } } },
       }),
     });
     if (r.status === 404 || r.status === 400) continue; // model not offered to this key, try the next
@@ -68,29 +71,55 @@ async function say(text, lg) {
 }
 
 let made = 0, limitHits = 0, lastLimit = "";
+const keyOf = (t) => vkey(t.split("||")[0]);
+const spokenOf = (t) => (t.includes("||") ? t.split("||")[1] : t);
+
+// SAMPLE=1: make a few lines in several voices into tools/voice/samples/ to compare, without touching the app's clips
+// log which speech models this key can use (listing costs no quota)
+try {
+  const lr = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": KEY } });
+  const names = ((await lr.json()).models || []).map((m) => m.name.replace("models/", "")).filter((n) => /tts|audio|speech/i.test(n));
+  console.log("Speech models for this key: " + (names.join(", ") || "none listed"));
+} catch (e) { console.log("Could not list models: " + e.message); }
+
+if (process.env.SAMPLE) {
+  const lines = (process.env.SAMPLE_LINES || "わたしはユキです。|昨日すごくいい映画を見た。|すみません、それはぼくのかさです。|ねこ").split("|");
+  const voices = (process.env.SAMPLE_VOICES || "Kore,Leda").split(",");
+  const models = ((process.env.SAMPLE_MODELS || "").trim() || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview").split(",");
+  const out = path.join(here, "samples"); fs.mkdirSync(out, { recursive: true });
+  for (const m of models) for (const v of voices) for (let i = 0; i < lines.length; i++) {
+    MODELS = [m];
+    try { const r = await say(lines[i], "ja", v); if (r.limit) { console.log(`limit on ${m}: ` + lastLimit); continue; }
+      fs.writeFileSync(path.join(out, `${m}-${v}-${i + 1}.mp3`), Buffer.from(toDataUri(r.pcm).split(",")[1], "base64")); console.log(`  ✓ ${m} ${v} ${lines[i]}`);
+    } catch (e) { console.log(`  skipped ${m} ${v} ${lines[i]}: ${e.message}`); }
+    await sleep(GAP_MS);
+  }
+  fs.writeFileSync(path.join(out, "lines.json"), JSON.stringify({ lines, voices, models }));
+  process.exit(0);
+}
 outer: for (const lg of LANGS) {
   const f = path.join(DIR, `${lg}.json`);
   const clips = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
   done[lg] = done[lg] || [];
-  const todo = (TEXTS[lg] || []).filter((t) => !done[lg].includes(vkey(t)));
+  const todo = (TEXTS[lg] || []).filter((t) => !done[lg].includes(keyOf(t)));
   console.log(`${lg}: ${todo.length} to make`);
   for (const t of todo) {
     if (made >= MAX) break outer;
     let out;
-    try { out = await say(t, lg); } catch (e) { console.log(`  skipped "${t}": ${e.message}`); await sleep(GAP_MS); continue; }
+    try { out = await say(spokenOf(t), lg); } catch (e) { console.log(`  skipped "${t}": ${e.message}`); await sleep(GAP_MS); continue; }
     if (out.limit) {
       limitHits++;
       if (limitHits >= 3) { console.log("\nGoogle says the limit is reached: " + lastLimit + "\nThe limit for today is used up. Run the same command again tomorrow; it carries on where it stopped."); break outer; }
       console.log("  busy, waiting a minute… (" + lastLimit + ")"); await sleep(65000); continue;
     }
     limitHits = 0;
-    clips[vkey(t)] = toDataUri(out.pcm);
-    done[lg].push(vkey(t)); made++;
+    clips[keyOf(t)] = toDataUri(out.pcm);
+    done[lg].push(keyOf(t)); made++;
     fs.writeFileSync(f, JSON.stringify(clips));
     fs.writeFileSync(DONE_F, JSON.stringify(done));
-    console.log(`  ✓ ${lg} ${t}`);
+    console.log(`  ✓ ${lg} ${spokenOf(t)}`);
     await sleep(GAP_MS);
   }
 }
-const left = LANGS.reduce((n, lg) => n + (TEXTS[lg] || []).filter((t) => !(done[lg] || []).includes(vkey(t))).length, 0);
+const left = LANGS.reduce((n, lg) => n + (TEXTS[lg] || []).filter((t) => !(done[lg] || []).includes(keyOf(t))).length, 0);
 console.log(`\nMade ${made} clips this run. ${left} still to go.`);
