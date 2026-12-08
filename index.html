@@ -2733,7 +2733,7 @@ function vLearn(v){const k=nextUnit(),u=unitOf(k),pr=progOf(k).slice(0,LSK.lengt
  $$('[data-sk]',v).forEach(b=>b.addEventListener('click',()=>startLesson(k,+b.dataset.sk)));
  $$('[data-unit]',v).forEach(b=>{b.addEventListener('click',()=>unitModal(b.dataset.unit));b.addEventListener('mouseenter',()=>{BUDDY&&BUDDY.set('playful',900);buddySay(`${unitOf(b.dataset.unit).em} ${TR('learn.pick',{x:unitOf(b.dataset.unit).name})}`)})});
 }
-function modal(html){const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="mdl"><button class="x" aria-label="${TR('close')}">${ic('x')}</button>${html}</div>`;document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('show'));
+function modal(html){{const op=[...document.querySelectorAll('body>.ov')];while(op.length>=2)op.shift().remove()}const o=document.createElement('div');o.className='ov';o.innerHTML=`<div class="mdl"><button class="x" aria-label="${TR('close')}">${ic('x')}</button>${html}</div>`;document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add('show'));
  const close=()=>{o.classList.remove('show');setTimeout(()=>o.remove(),250);removeEventListener('keydown',k)},k=e=>{if(e.key==='Escape')close()};addEventListener('keydown',k);
  o.addEventListener('click',e=>{if(e.target===o)close()});$('.x',o).addEventListener('click',close);o.close=close;return o}
 function unitModal(k){const u=unitOf(k),lg=L(),pr=progOf(k);
@@ -3170,6 +3170,23 @@ function wordModal(id){const lg=L(),w=W(id,lg),ss=sentencesFor(w),kj=lg==='ja'&&
 /* ---- dictionary ---- */
 let DICTQ='',DICTTAB='words';
 const HIRA='あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ',KATA='アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポー';
+
+/* ---- dictionary list: recent searches, words by unit, kanji box on the left ---- */
+function dictRecent13(lg){S.drecent=S.drecent||{};return S.drecent[lg]=S.drecent[lg]||[]}
+function dictRemember13(id){const r=dictRecent13(L()),i=r.indexOf(id);if(i>=0)r.splice(i,1);r.unshift(id);r.length=Math.min(r.length,24);save()}
+function boxFz13(t){const n=[...String(t)].length;return n<=1?36:n<=2?30:n<=3?25:n<=5?19:15}
+function rowHTML13(w,lg){const ja=lg==='ja',box=ja&&w.kanji?w.kanji:w.word,rom=ja?String(w.rom||'').split(' · ')[0]:(w.rom||'');const h2=ja&&w.kanji&&w.kanji!==w.word?w.word:'',sub=ja?rom:(rom&&rom!==w.word?rom:'');
+ return `<div class="wcard13" data-id="${w.id}" role="button" tabindex="0"><span class="wbox13 ${lgCls(lg)}" dir="auto" style="font-size:${boxFz13(box)}px">${esc(box)}</span><div class="grow13">${h2?`<b class="ja">${esc(h2)}</b>`:''}${sub?`<span class="r">${esc(sub)}</span>`:''}<small>${esc(MEAN(w.id))}</small></div>${deckBtn(w.id)}</div>`}
+(function(){const st=document.createElement('style');st.textContent='.wbox13{flex:none;min-width:64px;max-width:48%;height:64px;padding:0 12px;border-radius:18px;background:var(--o50);display:grid;place-items:center;font-weight:1000;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.grow13 b{font-size:21px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.grow13 small{font-size:15px;font-weight:800;color:var(--ink2)}.dgrp13{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-top:10px}.dgrp13 b{font-size:19px;font-weight:1000}.dgrp13 i{width:14px;height:14px;border-radius:5px}.dgrp13 small{color:var(--mute);font-weight:900}.dgrp13 .sp{flex:1}.wm13 .wk{font-size:30px!important;color:var(--ink)!important}';document.head.appendChild(st)})();
+function dictHome13(box,lg){const rec=dictRecent13(lg).filter(id=>{try{return !!W(id,lg)}catch(e){return false}});const C=CRS();
+ if(rec.length)box.innerHTML=`<div class="dgrp13"><b>Recent searches</b><span class="sp"></span><button class="btn sm ghost" id="drclr">Clear</button></div>${rec.map(id=>rowHTML13(W(id,lg),lg)).join('')}`;
+ else box.innerHTML=Object.keys(C.units).flatMap(lv=>C.units[lv].map((u,i)=>({u,lv,i}))).slice(0,14).map(({u,lv,i})=>`<div class="dgrp13"><i style="background:${u.color||'#F07A1F'}"></i><b>${esc(u.name)}</b><small>${lv}</small><span class="sp"></span>${u.words.length>6?`<button class="btn sm ghost" data-more="${lv}-${i}">See all ${u.words.length}</button>`:''}</div>${u.words.slice(0,6).map(id=>rowHTML13(W(id,lg),lg)).join('')}`).join('');
+ const redo=()=>dictHome13(box,lg);
+ $$('.wcard13',box).forEach(c=>c.addEventListener('click',()=>{dictRemember13(c.dataset.id);wordModal(c.dataset.id)}));wireDeck(box);
+ const cl=$('#drclr',box);if(cl)cl.addEventListener('click',()=>{S.drecent[lg]=[];save();redo()});
+ $$('[data-more]',box).forEach(b=>b.addEventListener('click',()=>{const [lv,i]=b.dataset.more.split('-'),u=C.units[lv][+i],h=b.closest('.dgrp13');let n=h.nextElementSibling;while(n&&n.classList.contains('wcard13')){const x=n.nextElementSibling;n.remove();n=x}h.insertAdjacentHTML('afterend',u.words.map(id=>rowHTML13(W(id,lg),lg)).join(''));b.remove();
+  let m=h.nextElementSibling;while(m&&m.classList.contains('wcard13')){const c=m;c.addEventListener('click',()=>{dictRemember13(c.dataset.id);wordModal(c.dataset.id)});m=m.nextElementSibling}wireDeck(box)}))}
+
 const _vW13=vWords;vWords=function(v){const lg=L();if(!crsOn())return _vW13(v);const C=CRS(),ids=Object.keys(C.words);
  v.innerHTML=`${lg==='ja'?`<div class="tabs13">${[['words','Course words'],['hira','Hiragana'],['kata','Katakana'],['mine','My deck'],['all','Full dictionary']].map(([k,n])=>`<button class="${DICTTAB===k?'on':''}" data-t="${k}">${n}</button>`).join('')}</div>`:`<div class="tabs13">${[['words','Course words'],['mine','My deck'],['all','Full dictionary']].map(([k,n])=>`<button class="${DICTTAB===k?'on':''}" data-t="${k}">${n}</button>`).join('')}</div>`}
   <div id="dbody"></div>`;
@@ -3182,9 +3199,10 @@ const _vW13=vWords;vWords=function(v){const lg=L();if(!crsOn())return _vW13(v);c
  body.innerHTML=`<label class="search" style="margin-top:18px">${ic('search')}<input id="q" placeholder="${esc(mine?'Search My deck':`Search ${ids.length} words`)}" autocomplete="off"></label>${mine&&!myDeck().length?`<p class="lead" style="margin-top:20px">Your deck is empty. Open the Words tab and click the deck icon on any word to add it.</p>`:''}<div class="wlist13" id="dg"></div>`;
  const nrm=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0670]/g,'');
  const draw=q=>{q=nrm(q).trim();const src=mine?myDeck():ids;
+  if(!q&&!mine){dictHome13($('#dg',body),lg);return}
   const ws=src.map(id=>W(id,lg)).filter(w=>!q||[w.word,w.rom,w.kanji,MEAN(w.id),w.en].some(x=>nrm(x).includes(q))).slice(0,240);
-  $('#dg',body).innerHTML=ws.map(w=>`<div class="wcard13" data-id="${w.id}" role="button" tabindex="0"><div class="grow13"><b class="${lgCls(lg)}" dir="auto">${esc(lg==='ja'&&w.kanji?w.kanji:w.word)}</b>${lg==='ja'&&w.kanji&&w.kanji!==w.word?`<span class="ja r">${esc(w.word)}</span>`:w.rom?`<span class="r">${esc(w.rom)}</span>`:''}<small>${esc(MEAN(w.id))}</small></div>${deckBtn(w.id)}</div>`).join('')||(mine?'':`<p class="lead">${TR('d.none')}</p>`);
-  $$('.wcard13',body).forEach(c=>c.addEventListener('click',()=>wordModal(c.dataset.id)));wireDeck(body)};
+  $('#dg',body).innerHTML=ws.map(w=>rowHTML13(w,lg)).join('')||(mine?'':`<p class="lead">${TR('d.none')}</p>`);
+  $$('.wcard13',body).forEach(c=>c.addEventListener('click',()=>{dictRemember13(c.dataset.id);wordModal(c.dataset.id)}));wireDeck(body)};
  const qi=$('#q',body);qi.value=DICTQ;DICTQ='';draw(qi.value);qi.addEventListener('input',e=>draw(e.target.value))};
 /* ---- decks in Practice ---- */
 let DECKALL13=false;
