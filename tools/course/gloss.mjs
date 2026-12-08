@@ -32,20 +32,22 @@ ${batch.map(([w, s]) => `${w} | ${s}`).join("\n")}`;
 
 async function ask(p) {
   for (const model of MODELS) for (let t = 0; t < 3; t++) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    let r; try { r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": KEY },
       body: JSON.stringify({ contents: [{ parts: [{ text: p }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } }),
-    });
+    }); } catch { await sleep(15000); continue; }
     if (r.status === 429 || r.status >= 500) { await sleep(30000); continue; }
     if (!r.ok) { console.log(`  ${model}: ${r.status}`); break; }
-    const j = await r.json();
+    let j; try { j = await r.json(); } catch { continue; }
     try { return JSON.parse(j.candidates?.[0]?.content?.parts?.map((x) => x.text || "").join("") || ""); } catch { }
   }
   return null;
 }
 const todo = items.filter(([w]) => !done[w]);
 console.log(`${LG}: ${todo.length} story words to gloss`);
+const START = Date.now();
 for (let i = 0; i < todo.length; i += 60) {
+  if (Date.now() - START > 80 * 60000) { console.log("stopping: time is up for this run"); break; }
   const res = await ask(prompt(todo.slice(i, i + 60)));
   if (!res) { console.log("stopping: no answer"); break; }
   for (const o of res) if (o && o.w) { const { w, ...rest } = o; done[w] = rest; }
