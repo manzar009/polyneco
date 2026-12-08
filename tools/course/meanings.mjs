@@ -61,7 +61,7 @@ async function ask(p) {
       } catch (e) { console.log(`  ${model}: no reply (${e.cause?.code || e.message}), retrying…`); await sleep(15000); continue; }
       if (r.status === 429 || r.status >= 500) { console.log(`  ${model} busy (${r.status}), waiting…`); await sleep(30000); continue; }
       if (!r.ok) { console.log(`  ${model}: ${r.status} ${(await r.text()).slice(0, 200)}`); break; }
-      const j = await r.json();
+      let j; try { j = await r.json(); } catch { console.log("  broken reply, retrying"); continue; }
       const txt = j.candidates?.[0]?.content?.parts?.map((x) => x.text || "").join("") || "";
       try { return JSON.parse(txt); } catch { console.log("  could not read the answer, retrying"); }
     }
@@ -71,7 +71,9 @@ async function ask(p) {
 
 const todo = words.filter((w) => !done[w[0]]);
 console.log(`${LG}: ${todo.length} words to do`);
+const START = Date.now(); // stop well before the job's time limit so the run ends cleanly and saves
 for (let i = 0; i < todo.length; i += BATCH) {
+  if (Date.now() - START > 80 * 60000) { console.log("stopping: time is up for this run, the rest waits for the next one"); break; }
   const batch = todo.slice(i, i + BATCH);
   let res = await ask(prompt(batch));
   // free keys are often busy for a while: rest and try the batch again a few times before giving up
