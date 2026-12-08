@@ -8,6 +8,10 @@ on:
         description: "Course language (es, fr, de, en, ar, ja)"
         required: true
         default: es
+      models:
+        description: "Optional comma-separated Gemini models to use, best first"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -22,6 +26,7 @@ jobs:
       - name: Write meanings
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TEXT_MODEL: ${{ inputs.models }}
         run: node tools/course/meanings.mjs "${{ inputs.lang }}"
       - name: Save
         if: always()

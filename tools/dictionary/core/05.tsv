@@ -1,0 +1,134 @@
+# hobbies
+hobby	n	趣味	しゅみ	el pasatiempo	le loisir	das Hobby	هواية	hiwāya
+sport	n	スポーツ	スポーツ	el deporte	le sport	der Sport	رياضة	riyāḍa
+soccer	n	サッカー	サッカー	el fútbol	le football	der Fußball	كرة القدم	kurat al-qadam
+baseball	n	野球	やきゅう	el béisbol	le baseball	der Baseball	البيسبول	al-baysbūl
+basketball	n	バスケットボール	バスケットボール	el baloncesto	le basket	der Basketball	كرة السلة	kurat as-salla
+tennis	n	テニス	テニス	el tenis	le tennis	das Tennis	التنس	at-tinis
+swimming	n	水泳	すいえい	la natación	la natation	das Schwimmen	السباحة	as-sibāḥa
+ball	n	ボール	ボール	la pelota	la balle	der Ball	كرة	kura
+team	n	チーム	チーム	el equipo	l'équipe	die Mannschaft	فريق	farīq
+match (game)	n	試合	しあい	el partido	le match	das Spiel	مباراة	mubārāh
+movie	n	映画	えいが	la película	le film	der Film	فيلم	film
+song	n	歌	うた	la canción	la chanson	das Lied	أغنية	ughniya
+concert	n	コンサート	コンサート	el concierto	le concert	das Konzert	حفلة موسيقية	ḥafla mūsīqiyya
+guitar	n	ギター	ギター	la guitarra	la guitare	die Gitarre	غيتار	ghītār
+piano	n	ピアノ	ピアノ	el piano	le piano	das Klavier	بيانو	biyānū
+picture (drawing)	n	絵	え	el dibujo	le dessin	das Bild	رسم	rasm
+story	n	物語	ものがたり	la historia	l'histoire	die Geschichte	قصة	qiṣṣa
+party	n	パーティー	パーティー	la fiesta	la fête	die Party	حفلة	ḥafla
+festival	n	祭り	まつり	el festival	le festival	das Fest	مهرجان	mahrajān
+toy	n	おもちゃ	おもちゃ	el juguete	le jouet	das Spielzeug	لعبة	luʿba
+camping	n	キャンプ	キャンプ	la acampada	le camping	das Camping	تخييم	takhyīm
+# feelings
+feeling	n	気持ち	きもち	el sentimiento	le sentiment	das Gefühl	شعور	shuʿūr
+happy	adj	嬉しい	うれしい	feliz	heureux	glücklich	سعيد	saʿīd
+sad	adj	悲しい	かなしい	triste	triste	traurig	حزين	ḥazīn
+angry	adj	怒った	おこった	enfadado	fâché	wütend	غاضب	ghāḍib
+scared	adj	怖い	こわい	asustado	effrayé	ängstlich	خائف	khāʾif
+surprised	adj	驚いた	おどろいた	sorprendido	surpris	überrascht	متفاجئ	mutafājiʾ
+lonely	adj	寂しい	さびしい	solo	seul	einsam	وحيد	waḥīd
+nervous	adj	緊張した	きんちょうした	nervioso	nerveux	nervös	متوتر	mutawattir
+worried	adj	心配な	しんぱいな	preocupado	inquiet	besorgt	قلق	qaliq
+excited	adj	わくわくした	わくわくした	emocionado	excité	aufgeregt	متحمس	mutaḥammis
+bored	adj	退屈な	たいくつな	aburrido	ennuyé	gelangweilt	ملول	malūl
+embarrassed	adj	恥ずかしい	はずかしい	avergonzado	gêné	verlegen	محرج	muḥraj
+proud	adj	誇らしい	ほこらしい	orgulloso	fier	stolz	فخور	fakhūr
+calm	adj	落ち着いた	おちついた	tranquilo	calme	ruhig	هادئ	hādiʾ
+love	n	愛	あい	el amor	l'amour	die Liebe	حب	ḥubb
+joy	n	喜び	よろこび	la alegría	la joie	die Freude	فرح	faraḥ
+fear	n	恐怖	きょうふ	el miedo	la peur	die Angst	خوف	khawf
+dream	n	夢	ゆめ	el sueño	le rêve	der Traum	حلم	ḥulm
+hope	n	希望	きぼう	la esperanza	l'espoir	die Hoffnung	أمل	amal
+smile	n	笑顔	えがお	la sonrisa	le sourire	das Lächeln	ابتسامة	ibtisāma
+tears	n	涙	なみだ	las lágrimas	les larmes	die Tränen	دموع	dumūʿ
+# adjectives
+big	adj	大きい	おおきい	grande	grand	groß	كبير	kabīr
+small	adj	小さい	ちいさい	pequeño	petit	klein	صغير	ṣaghīr
+long	adj	長い	ながい	largo	long	lang	طويل	ṭawīl
+short	adj	短い	みじかい	corto	court	kurz	قصير	qaṣīr
+tall	adj	背が高い	せがたかい	alto	grand	groß	طويل	ṭawīl
+high	adj	高い	たかい	alto	haut	hoch	عال	ʿālin
+low	adj	低い	ひくい	bajo	bas	niedrig	منخفض	munkhafiḍ
+wide	adj	広い	ひろい	ancho	large	breit	واسع	wāsiʿ
+narrow	adj	狭い	せまい	estrecho	étroit	eng	ضيق	ḍayyiq
+heavy	adj	重い	おもい	pesado	lourd	schwer	ثقيل	thaqīl
+light (weight)	adj	軽い	かるい	ligero	léger	leicht	خفيف	khafīf
+fast	adj	速い	はやい	rápido	rapide	schnell	سريع	sarīʿ
+slow	adj	遅い	おそい	lento	lent	langsam	بطيء	baṭīʾ
+new	adj	新しい	あたらしい	nuevo	nouveau	neu	جديد	jadīd
+old (thing)	adj	古い	ふるい	viejo	vieux	alt	قديم	qadīm
+old (person)	adj	年をとった	としをとった	mayor	âgé	alt	مسن	musinn
+young	adj	若い	わかい	joven	jeune	jung	شاب	shābb
+good	adj	良い	よい	bueno	bon	gut	جيد	jayyid
+bad	adj	悪い	わるい	malo	mauvais	schlecht	سيئ	sayyiʾ
+beautiful	adj	美しい	うつくしい	hermoso	beau	schön	جميل	jamīl
+pretty	adj	きれい	きれい	bonito	joli	hübsch	جميل	jamīl
+cute	adj	可愛い	かわいい	mono	mignon	süß	لطيف	laṭīf
+ugly	adj	醜い	みにくい	feo	laid	hässlich	قبيح	qabīḥ
+cool (stylish)	adj	かっこいい	かっこいい	genial	cool	cool	رائع	rāʾiʿ
+easy	adj	簡単	かんたん	fácil	facile	einfach	سهل	sahl
+difficult	adj	難しい	むずかしい	difícil	difficile	schwierig	صعب	ṣaʿb
+interesting	adj	面白い	おもしろい	interesante	intéressant	interessant	مثير للاهتمام	muthīr lil-ihtimām
+fun	adj	楽しい	たのしい	divertido	amusant	lustig	ممتع	mumtiʿ
+boring	adj	つまらない	つまらない	aburrido	ennuyeux	langweilig	ممل	mumill
+important	adj	大切	たいせつ	importante	important	wichtig	مهم	muhimm
+busy	adj	忙しい	いそがしい	ocupado	occupé	beschäftigt	مشغول	mashghūl
+free (not busy)	adj	暇	ひま	libre	libre	frei	متفرغ	mutafarrigh
+quiet	adj	静か	しずか	tranquilo	calme	leise	هادئ	hādiʾ
+noisy	adj	うるさい	うるさい	ruidoso	bruyant	laut	صاخب	ṣākhib
+clean	adj	清潔	せいけつ	limpio	propre	sauber	نظيف	naẓīf
+dirty	adj	汚い	きたない	sucio	sale	schmutzig	متسخ	muttasikh
+bright	adj	明るい	あかるい	luminoso	lumineux	hell	مشرق	mushriq
+dark	adj	暗い	くらい	oscuro	sombre	dunkel	مظلم	muẓlim
+strong	adj	強い	つよい	fuerte	fort	stark	قوي	qawī
+weak	adj	弱い	よわい	débil	faible	schwach	ضعيف	ḍaʿīf
+rich	adj	金持ち	かねもち	rico	riche	reich	غني	ghanī
+poor	adj	貧しい	まずしい	pobre	pauvre	arm	فقير	faqīr
+kind	adj	優しい	やさしい	amable	gentil	nett	لطيف	laṭīf
+smart	adj	頭がいい	あたまがいい	listo	intelligent	klug	ذكي	dhakī
+funny	adj	面白い	おもしろい	gracioso	drôle	lustig	مضحك	muḍḥik
+famous	adj	有名	ゆうめい	famoso	célèbre	berühmt	مشهور	mashhūr
+popular	adj	人気がある	にんきがある	popular	populaire	beliebt	شعبي	shaʿbī
+safe	adj	安全	あんぜん	seguro	sûr	sicher	آمن	āmin
+dangerous	adj	危ない	あぶない	peligroso	dangereux	gefährlich	خطير	khaṭīr
+delicious	adj	美味しい	おいしい	delicioso	délicieux	lecker	لذيذ	ladhīdh
+sweet	adj	甘い	あまい	dulce	sucré	süß	حلو	ḥulw
+spicy	adj	辛い	からい	picante	épicé	scharf	حار	ḥārr
+salty	adj	しょっぱい	しょっぱい	salado	salé	salzig	مالح	māliḥ
+sour	adj	酸っぱい	すっぱい	ácido	acide	sauer	حامض	ḥāmiḍ
+bitter	adj	苦い	にがい	amargo	amer	bitter	مر	murr
+hot (temperature)	adj	熱い	あつい	caliente	chaud	heiß	ساخن	sākhin
+cold (to touch)	adj	冷たい	つめたい	frío	froid	kalt	بارد	bārid
+full (stomach)	adj	お腹いっぱい	おなかいっぱい	lleno	rassasié	satt	شبعان	shabʿān
+full	adj	いっぱい	いっぱい	lleno	plein	voll	ممتلئ	mumtaliʾ
+empty	adj	空っぽ	からっぽ	vacío	vide	leer	فارغ	fārigh
+near	adj	近い	ちかい	cerca	proche	nah	قريب	qarīb
+far	adj	遠い	とおい	lejos	loin	weit	بعيد	baʿīd
+many	adj	多い	おおい	muchos	beaucoup	viele	كثير	kathīr
+few	adj	少ない	すくない	pocos	peu	wenige	قليل	qalīl
+same	adj	同じ	おなじ	mismo	même	gleich	نفس	nafs
+different	adj	違う	ちがう	diferente	différent	anders	مختلف	mukhtalif
+correct	adj	正しい	ただしい	correcto	correct	richtig	صحيح	ṣaḥīḥ
+wrong	adj	間違った	まちがった	incorrecto	faux	falsch	خاطئ	khāṭiʾ
+true	adj	本当	ほんとう	verdadero	vrai	wahr	حقيقي	ḥaqīqī
+possible	adj	可能	かのう	posible	possible	möglich	ممكن	mumkin
+impossible	adj	不可能	ふかのう	imposible	impossible	unmöglich	مستحيل	mustaḥīl
+convenient	adj	便利	べんり	práctico	pratique	praktisch	مريح	murīḥ
+soft	adj	柔らかい	やわらかい	suave	doux	weich	ناعم	nāʿim
+hard	adj	硬い	かたい	duro	dur	hart	صلب	ṣulb
+thick	adj	厚い	あつい	grueso	épais	dick	سميك	samīk
+thin	adj	薄い	うすい	delgado	mince	dünn	رقيق	raqīq
+fat	adj	太った	ふとった	gordo	gros	dick	سمين	samīn
+round	adj	丸い	まるい	redondo	rond	rund	دائري	dāʾirī
+wet	adj	濡れた	ぬれた	mojado	mouillé	nass	مبلل	muballal
+dry	adj	乾いた	かわいた	seco	sec	trocken	جاف	jāff
+alone	adj	一人	ひとり	solo	seul	allein	وحده	waḥdah
+together	adv	一緒に	いっしょに	juntos	ensemble	zusammen	معا	maʿan
+favorite	adj	大好き	だいすき	favorito	préféré	Lieblings-	مفضل	mufaḍḍal
+real	adj	本物	ほんもの	real	réel	echt	حقيقي	ḥaqīqī
+special	adj	特別	とくべつ	especial	spécial	besonders	خاص	khāṣṣ
+simple	adj	単純	たんじゅん	sencillo	simple	einfach	بسيط	basīṭ
+strange	adj	変	へん	raro	bizarre	seltsam	غريب	gharīb
+perfect	adj	完璧	かんぺき	perfecto	parfait	perfekt	مثالي	mithālī
+ready	adj	準備ができた	じゅんびができた	listo	prêt	bereit	جاهز	jāhiz

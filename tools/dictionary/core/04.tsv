@@ -1,0 +1,181 @@
+# places
+city	n	都市	とし	la ciudad	la ville	die Stadt	مدينة	madīna
+town	n	町	まち	el pueblo	la petite ville	die Kleinstadt	بلدة	balda
+village	n	村	むら	el pueblo	le village	das Dorf	قرية	qarya
+country	n	国	くに	el país	le pays	das Land	بلد	balad
+countryside	n	田舎	いなか	el campo	la campagne	das Land	ريف	rīf
+street	n	通り	とおり	la calle	la rue	die Straße	شارع	shāriʿ
+road	n	道	みち	el camino	la route	der Weg	طريق	ṭarīq
+corner	n	角	かど	la esquina	le coin	die Ecke	زاوية	zāwiya
+bridge	n	橋	はし	el puente	le pont	die Brücke	جسر	jisr
+park	n	公園	こうえん	el parque	le parc	der Park	حديقة عامة	ḥadīqa ʿāmma
+station	n	駅	えき	la estación	la gare	der Bahnhof	محطة	maḥaṭṭa
+airport	n	空港	くうこう	el aeropuerto	l'aéroport	der Flughafen	مطار	maṭār
+port	n	港	みなと	el puerto	le port	der Hafen	ميناء	mīnāʾ
+shop	n	店	みせ	la tienda	le magasin	das Geschäft	متجر	matjar
+supermarket	n	スーパー	スーパー	el supermercado	le supermarché	der Supermarkt	سوبرماركت	sūbarmārkit
+convenience store	n	コンビニ	コンビニ	la tienda de conveniencia	la supérette	der Späti	بقالة	baqqāla
+market	n	市場	いちば	el mercado	le marché	der Markt	سوق	sūq
+restaurant	n	レストラン	レストラン	el restaurante	le restaurant	das Restaurant	مطعم	maṭʿam
+café	n	喫茶店	きっさてん	la cafetería	le café	das Café	مقهى	maqhā
+bakery	n	パン屋	パンや	la panadería	la boulangerie	die Bäckerei	مخبز	makhbaz
+bank (money)	n	銀行	ぎんこう	el banco	la banque	die Bank	بنك	bank
+post office	n	郵便局	ゆうびんきょく	la oficina de correos	la poste	die Post	مكتب البريد	maktab al-barīd
+library	n	図書館	としょかん	la biblioteca	la bibliothèque	die Bibliothek	مكتبة	maktaba
+museum	n	博物館	はくぶつかん	el museo	le musée	das Museum	متحف	matḥaf
+movie theater	n	映画館	えいがかん	el cine	le cinéma	das Kino	سينما	sīnimā
+hotel	n	ホテル	ホテル	el hotel	l'hôtel	das Hotel	فندق	funduq
+school	n	学校	がっこう	la escuela	l'école	die Schule	مدرسة	madrasa
+university	n	大学	だいがく	la universidad	l'université	die Universität	جامعة	jāmiʿa
+office	n	事務所	じむしょ	la oficina	le bureau	das Büro	مكتب	maktab
+company	n	会社	かいしゃ	la empresa	l'entreprise	die Firma	شركة	sharika
+factory	n	工場	こうじょう	la fábrica	l'usine	die Fabrik	مصنع	maṣnaʿ
+church	n	教会	きょうかい	la iglesia	l'église	die Kirche	كنيسة	kanīsa
+mosque	n	モスク	モスク	la mezquita	la mosquée	die Moschee	مسجد	masjid
+temple	n	寺	てら	el templo	le temple	der Tempel	معبد	maʿbad
+shrine	n	神社	じんじゃ	el santuario	le sanctuaire	der Schrein	ضريح	ḍarīḥ
+police station	n	警察署	けいさつしょ	la comisaría	le commissariat	die Polizeiwache	مركز الشرطة	markaz ash-shurṭa
+zoo	n	動物園	どうぶつえん	el zoológico	le zoo	der Zoo	حديقة الحيوان	ḥadīqat al-ḥayawān
+building	n	建物	たてもの	el edificio	le bâtiment	das Gebäude	مبنى	mabnā
+tower	n	塔	とう	la torre	la tour	der Turm	برج	burj
+castle	n	城	しろ	el castillo	le château	die Burg	قلعة	qalʿa
+square (place)	n	広場	ひろば	la plaza	la place	der Platz	ساحة	sāḥa
+entrance	n	入口	いりぐち	la entrada	l'entrée	der Eingang	مدخل	madkhal
+exit	n	出口	でぐち	la salida	la sortie	der Ausgang	مخرج	makhraj
+parking lot	n	駐車場	ちゅうしゃじょう	el aparcamiento	le parking	der Parkplatz	موقف سيارات	mawqif sayyārāt
+traffic light	n	信号	しんごう	el semáforo	le feu	die Ampel	إشارة المرور	ishārat al-murūr
+map	n	地図	ちず	el mapa	la carte	die Karte	خريطة	kharīṭa
+address	n	住所	じゅうしょ	la dirección	l'adresse	die Adresse	عنوان	ʿunwān
+# transport
+car	n	車	くるま	el coche	la voiture	das Auto	سيارة	sayyāra
+bus	n	バス	バス	el autobús	le bus	der Bus	حافلة	ḥāfila
+train	n	電車	でんしゃ	el tren	le train	der Zug	قطار	qiṭār
+subway	n	地下鉄	ちかてつ	el metro	le métro	die U-Bahn	مترو	mitrū
+taxi	n	タクシー	タクシー	el taxi	le taxi	das Taxi	سيارة أجرة	sayyārat ujra
+bicycle	n	自転車	じてんしゃ	la bicicleta	le vélo	das Fahrrad	دراجة	darrāja
+motorcycle	n	バイク	バイク	la moto	la moto	das Motorrad	دراجة نارية	darrāja nāriyya
+airplane	n	飛行機	ひこうき	el avión	l'avion	das Flugzeug	طائرة	ṭāʾira
+ship	n	船	ふね	el barco	le bateau	das Schiff	سفينة	safīna
+truck	n	トラック	トラック	el camión	le camion	der Lastwagen	شاحنة	shāḥina
+ticket	n	切符	きっぷ	el billete	le billet	die Fahrkarte	تذكرة	tadhkira
+passport	n	パスポート	パスポート	el pasaporte	le passeport	der Reisepass	جواز سفر	jawāz safar
+luggage	n	荷物	にもつ	el equipaje	les bagages	das Gepäck	أمتعة	amtiʿa
+suitcase	n	スーツケース	スーツケース	la maleta	la valise	der Koffer	حقيبة سفر	ḥaqībat safar
+trip	n	旅行	りょこう	el viaje	le voyage	die Reise	رحلة	riḥla
+tourist	n	観光客	かんこうきゃく	el turista	le touriste	der Tourist	سائح	sāʾiḥ
+driver	n	運転手	うんてんしゅ	el conductor	le chauffeur	der Fahrer	سائق	sāʾiq
+seat	n	席	せき	el asiento	la place	der Sitzplatz	مقعد	maqʿad
+reservation	n	予約	よやく	la reserva	la réservation	die Reservierung	حجز	ḥajz
+left	n	左	ひだり	la izquierda	la gauche	links	يسار	yasār
+right (direction)	n	右	みぎ	la derecha	la droite	rechts	يمين	yamīn
+straight ahead	adv	まっすぐ	まっすぐ	todo recto	tout droit	geradeaus	إلى الأمام مباشرة	ilā al-amām mubāsharatan
+north	n	北	きた	el norte	le nord	der Norden	شمال	shamāl
+south	n	南	みなみ	el sur	le sud	der Süden	جنوب	janūb
+east	n	東	ひがし	el este	l'est	der Osten	شرق	sharq
+west	n	西	にし	el oeste	l'ouest	der Westen	غرب	gharb
+# school
+student	n	学生	がくせい	el estudiante	l'étudiant	der Student	طالب	ṭālib
+teacher	n	先生	せんせい	el profesor	le professeur	der Lehrer	معلم	muʿallim
+class	n	授業	じゅぎょう	la clase	le cours	der Unterricht	درس	dars
+classroom	n	教室	きょうしつ	el aula	la salle de classe	das Klassenzimmer	فصل دراسي	faṣl dirāsī
+lesson	n	レッスン	レッスン	la lección	la leçon	die Lektion	درس	dars
+homework	n	宿題	しゅくだい	los deberes	les devoirs	die Hausaufgaben	واجب منزلي	wājib manzilī
+test	n	テスト	テスト	el examen	l'examen	die Prüfung	امتحان	imtiḥān
+question	n	質問	しつもん	la pregunta	la question	die Frage	سؤال	suʾāl
+answer	n	答え	こたえ	la respuesta	la réponse	die Antwort	جواب	jawāb
+book	n	本	ほん	el libro	le livre	das Buch	كتاب	kitāb
+notebook	n	ノート	ノート	el cuaderno	le cahier	das Heft	دفتر	daftar
+pen	n	ペン	ペン	el bolígrafo	le stylo	der Kuli	قلم	qalam
+pencil	n	鉛筆	えんぴつ	el lápiz	le crayon	der Bleistift	قلم رصاص	qalam raṣāṣ
+eraser	n	消しゴム	けしゴム	la goma	la gomme	der Radiergummi	ممحاة	mimḥāh
+paper	n	紙	かみ	el papel	le papier	das Papier	ورق	waraq
+dictionary	n	辞書	じしょ	el diccionario	le dictionnaire	das Wörterbuch	قاموس	qāmūs
+word	n	言葉	ことば	la palabra	le mot	das Wort	كلمة	kalima
+sentence	n	文	ぶん	la oración	la phrase	der Satz	جملة	jumla
+language	n	言語	げんご	el idioma	la langue	die Sprache	لغة	lugha
+grammar	n	文法	ぶんぽう	la gramática	la grammaire	die Grammatik	قواعد	qawāʿid
+vocabulary	n	語彙	ごい	el vocabulario	le vocabulaire	der Wortschatz	مفردات	mufradāt
+meaning	n	意味	いみ	el significado	le sens	die Bedeutung	معنى	maʿnā
+letter (alphabet)	n	文字	もじ	la letra	la lettre	der Buchstabe	حرف	ḥarf
+English (language)	n	英語	えいご	el inglés	l'anglais	Englisch	الإنجليزية	al-injlīziyya
+Japanese (language)	n	日本語	にほんご	el japonés	le japonais	Japanisch	اليابانية	al-yābāniyya
+Spanish (language)	n	スペイン語	スペインご	el español	l'espagnol	Spanisch	الإسبانية	al-isbāniyya
+French (language)	n	フランス語	フランスご	el francés	le français	Französisch	الفرنسية	al-faransiyya
+German (language)	n	ドイツ語	ドイツご	el alemán	l'allemand	Deutsch	الألمانية	al-almāniyya
+Arabic (language)	n	アラビア語	アラビアご	el árabe	l'arabe	Arabisch	العربية	al-ʿarabiyya
+Chinese (language)	n	中国語	ちゅうごくご	el chino	le chinois	Chinesisch	الصينية	aṣ-ṣīniyya
+math	n	数学	すうがく	las matemáticas	les mathématiques	die Mathematik	رياضيات	riyāḍiyyāt
+science	n	科学	かがく	la ciencia	la science	die Wissenschaft	علوم	ʿulūm
+history	n	歴史	れきし	la historia	l'histoire	die Geschichte	تاريخ	tārīkh
+music	n	音楽	おんがく	la música	la musique	die Musik	موسيقى	mūsīqā
+art	n	美術	びじゅつ	el arte	l'art	die Kunst	فن	fann
+knowledge	n	知識	ちしき	el conocimiento	la connaissance	das Wissen	معرفة	maʿrifa
+example	n	例	れい	el ejemplo	l'exemple	das Beispiel	مثال	mithāl
+mistake	n	間違い	まちがい	el error	l'erreur	der Fehler	خطأ	khaṭaʾ
+# work
+work (job)	n	仕事	しごと	el trabajo	le travail	die Arbeit	عمل	ʿamal
+job	n	職業	しょくぎょう	el empleo	le métier	der Beruf	وظيفة	waẓīfa
+meeting	n	会議	かいぎ	la reunión	la réunion	die Besprechung	اجتماع	ijtimāʿ
+boss	n	上司	じょうし	el jefe	le patron	der Chef	مدير	mudīr
+coworker	n	同僚	どうりょう	el compañero de trabajo	le collègue	der Kollege	زميل	zamīl
+employee	n	社員	しゃいん	el empleado	l'employé	der Angestellte	موظف	muwaẓẓaf
+customer	n	お客様	おきゃくさま	el cliente	le client	der Kunde	زبون	zabūn
+salary	n	給料	きゅうりょう	el sueldo	le salaire	das Gehalt	راتب	rātib
+plan	n	計画	けいかく	el plan	le projet	der Plan	خطة	khuṭṭa
+project	n	プロジェクト	プロジェクト	el proyecto	le projet	das Projekt	مشروع	mashrūʿ
+problem	n	問題	もんだい	el problema	le problème	das Problem	مشكلة	mushkila
+document	n	書類	しょるい	el documento	le document	das Dokument	وثيقة	wathīqa
+schedule	n	予定	よてい	el horario	l'emploi du temps	der Zeitplan	جدول	jadwal
+interview	n	面接	めんせつ	la entrevista	l'entretien	das Vorstellungsgespräch	مقابلة	muqābala
+cook (person)	n	料理人	りょうりにん	el cocinero	le cuisinier	der Koch	طباخ	ṭabbākh
+police officer	n	警察官	けいさつかん	el policía	le policier	der Polizist	شرطي	shurṭī
+firefighter	n	消防士	しょうぼうし	el bombero	le pompier	der Feuerwehrmann	رجل إطفاء	rajul iṭfāʾ
+engineer	n	エンジニア	エンジニア	el ingeniero	l'ingénieur	der Ingenieur	مهندس	muhandis
+lawyer	n	弁護士	べんごし	el abogado	l'avocat	der Anwalt	محام	muḥāmī
+farmer	n	農家	のうか	el agricultor	l'agriculteur	der Bauer	مزارع	muzāriʿ
+artist	n	芸術家	げいじゅつか	el artista	l'artiste	der Künstler	فنان	fannān
+singer	n	歌手	かしゅ	el cantante	le chanteur	der Sänger	مغني	mughannī
+writer	n	作家	さっか	el escritor	l'écrivain	der Schriftsteller	كاتب	kātib
+waiter	n	ウェイター	ウェイター	el camarero	le serveur	der Kellner	نادل	nādil
+shop assistant	n	店員	てんいん	el dependiente	le vendeur	der Verkäufer	بائع	bāʾiʿ
+pilot	n	パイロット	パイロット	el piloto	le pilote	der Pilot	طيار	ṭayyār
+scientist	n	科学者	かがくしゃ	el científico	le scientifique	der Wissenschaftler	عالم	ʿālim
+# technology
+computer	n	パソコン	パソコン	el ordenador	l'ordinateur	der Computer	حاسوب	ḥāsūb
+smartphone	n	スマホ	スマホ	el móvil	le portable	das Handy	هاتف ذكي	hātif dhakī
+telephone	n	電話	でんわ	el teléfono	le téléphone	das Telefon	هاتف	hātif
+internet	n	インターネット	インターネット	internet	internet	das Internet	الإنترنت	al-intarnit
+email	n	メール	メール	el correo electrónico	l'e-mail	die E-Mail	بريد إلكتروني	barīd iliktrūnī
+message	n	メッセージ	メッセージ	el mensaje	le message	die Nachricht	رسالة	risāla
+website	n	ウェブサイト	ウェブサイト	el sitio web	le site web	die Webseite	موقع إلكتروني	mawqiʿ iliktrūnī
+app	n	アプリ	アプリ	la aplicación	l'application	die App	تطبيق	taṭbīq
+password	n	パスワード	パスワード	la contraseña	le mot de passe	das Passwort	كلمة المرور	kalimat al-murūr
+camera	n	カメラ	カメラ	la cámara	l'appareil photo	die Kamera	كاميرا	kāmirā
+photo	n	写真	しゃしん	la foto	la photo	das Foto	صورة	ṣūra
+video	n	動画	どうが	el vídeo	la vidéo	das Video	فيديو	fīdiyū
+game	n	ゲーム	ゲーム	el juego	le jeu	das Spiel	لعبة	luʿba
+battery	n	電池	でんち	la batería	la batterie	der Akku	بطارية	baṭṭāriyya
+electricity	n	電気	でんき	la electricidad	l'électricité	der Strom	كهرباء	kahrabāʾ
+machine	n	機械	きかい	la máquina	la machine	die Maschine	آلة	āla
+robot	n	ロボット	ロボット	el robot	le robot	der Roboter	روبوت	rūbūt
+screen	n	画面	がめん	la pantalla	l'écran	der Bildschirm	شاشة	shāsha
+keyboard	n	キーボード	キーボード	el teclado	le clavier	die Tastatur	لوحة المفاتيح	lawḥat al-mafātīḥ
+news	n	ニュース	ニュース	las noticias	les nouvelles	die Nachrichten	أخبار	akhbār
+newspaper	n	新聞	しんぶん	el periódico	le journal	die Zeitung	جريدة	jarīda
+magazine	n	雑誌	ざっし	la revista	le magazine	die Zeitschrift	مجلة	majalla
+radio	n	ラジオ	ラジオ	la radio	la radio	das Radio	راديو	rādyū
+letter (mail)	n	手紙	てがみ	la carta	la lettre	der Brief	رسالة	risāla
+# shopping
+money	n	お金	おかね	el dinero	l'argent	das Geld	مال	māl
+price	n	値段	ねだん	el precio	le prix	der Preis	سعر	siʿr
+cash	n	現金	げんきん	el efectivo	l'argent liquide	das Bargeld	نقد	naqd
+credit card	n	クレジットカード	クレジットカード	la tarjeta de crédito	la carte de crédit	die Kreditkarte	بطاقة ائتمان	biṭāqat iʾtimān
+coin	n	硬貨	こうか	la moneda	la pièce	die Münze	عملة معدنية	ʿumla maʿdiniyya
+receipt	n	レシート	レシート	el recibo	le reçu	die Quittung	إيصال	īṣāl
+change (money)	n	お釣り	おつり	el cambio	la monnaie	das Wechselgeld	الباقي	al-bāqī
+sale	n	セール	セール	las rebajas	les soldes	der Ausverkauf	تخفيضات	takhfīḍāt
+gift	n	プレゼント	プレゼント	el regalo	le cadeau	das Geschenk	هدية	hadiyya
+cheap	adj	安い	やすい	barato	bon marché	billig	رخيص	rakhīṣ
+expensive	adj	高い	たかい	caro	cher	teuer	غالي	ghālī
+free (no cost)	adj	無料	むりょう	gratis	gratuit	kostenlos	مجاني	majjānī
+size	n	サイズ	サイズ	la talla	la taille	die Größe	مقاس	maqās
