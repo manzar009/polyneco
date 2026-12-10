@@ -27,7 +27,6 @@ jobs:
       - name: Make clips
         env:
           MINUTES: "170"
-          LIMIT: "4"
         run: python tools/voice/open_voice.py
       - name: Save
         if: always()
