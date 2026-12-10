@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { askHard, sleep, checkpoint } from "./gemini.mjs";
 const here = path.dirname(new URL(import.meta.url).pathname);
-const [LG, LV] = (process.env.TASK_ARGS || "es A1").trim().split(/\s+/);
+const [LG, LV, ONLY] = (process.env.TASK_ARGS || "es A1").trim().split(/\s+/);
 const NAME = { es: "Spanish", fr: "French", de: "German", en: "English", ar: "Arabic", ja: "Japanese" }[LG];
 const plan = JSON.parse(fs.readFileSync(path.join(here, "plan", `${LG}_${LV}.json`), "utf8"));
 fs.mkdirSync(path.join(here, "out"), { recursive: true });
@@ -45,6 +45,7 @@ function balance() {
 }
 const groups = st.groups ? st.groups.map((g) => g.map((id) => plan.words.find((w) => w[0] === id)).filter(Boolean)) : balance();
 st.groups = groups.map((g) => g.map((w) => w[0])); save();
+if (ONLY === "assign") { console.log(`${LG} ${LV}: words placed, lessons are written by hand`); }
 // 3. write the lesson sentences, three lessons per request
 const isJa = LG === "ja";
 const spec = (k) => { const u = U[k], ws = groups[k], [gT, gP] = u.grammar, need = Math.max(0, 12 - ws.length);
@@ -63,7 +64,7 @@ ${isJa ? `- give "t": the sentence in hiragana/katakana, written the way Japanes
 When a lesson needs extra words, give that many more useful ${LV} words for its topic that are not in its list, each {"w": the word${LG === "ar" ? " fully vowelled" : ""}${["es", "fr", "de"].includes(LG) ? " (nouns with the definite article)" : ""}, "tr": ${isJa ? "the kana reading" : LG === "ar" ? "simple Latin transliteration" : "\"\""}, ${isJa ? '"kanji": kanji form or "", ' : ""}"en": short English meaning${LG === "en" ? " (simple explanation)" : ""}, ${["ja", "zh", "es", "fr", "de", "ar"].filter((x) => x !== LG).map((x) => `"${x}"`).join(", ")}: short meanings in those languages}.
 Avoid anything violent, sexual, political or religious. Use names like Mia, Ken, Yuki, Ana, Leo.
 Return only JSON: {"lessons": [{"n": <lesson number>, "sentences": [...], "extra": [...]}, ...]}`;
-const todoL = U.map((_, k) => k).filter((k) => !st.units[k]);
+const todoL = ONLY === "assign" ? [] : U.map((_, k) => k).filter((k) => !st.units[k]);
 for (let i = 0; i < todoL.length; i += 3) {
   const ks = todoL.slice(i, i + 3);
   const res = await askHard(`You write lessons of a ${NAME} ${LV} course in Polyneco, a friendly language app. Learners know the earlier lessons.

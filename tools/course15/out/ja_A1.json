@@ -2873,7 +2873,1303 @@
    22
   ]
  },
- "units": {},
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "{はい}、そうです。",
+     "kanji": "{はい}、そうです。",
+     "en": "Yes, that's right."
+    },
+    {
+     "t": "{どうも} ありがとう ございます。",
+     "kanji": "{どうも} ありがとう ございます。",
+     "en": "Thank you very much."
+    },
+    {
+     "t": "{いいえ}、どういたしまして。",
+     "kanji": "{いいえ}、どういたしまして。",
+     "en": "No, you're welcome."
+    },
+    {
+     "t": "{みなさん}、こんにちは。",
+     "kanji": "{皆さん}、こんにちは。",
+     "en": "Hello, everyone."
+    },
+    {
+     "t": "{じゃ}、また あした。",
+     "kanji": "{じゃ}、また 明日。",
+     "en": "Well then, see you tomorrow."
+    },
+    {
+     "t": "{どうぞ} よろしく おねがいします。",
+     "kanji": "{どうぞ} よろしく お願いします。",
+     "en": "Nice to meet you."
+    }
+   ],
+   "extra": []
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "はじめまして。{わたし}は ミアです。",
+     "kanji": "初めまして。{私}は ミアです。",
+     "en": "Nice to meet you. I'm Mia."
+    },
+    {
+     "t": "こちらは ともだちの {ケンさん}です。",
+     "kanji": "こちらは 友達の {ケンさん}です。",
+     "en": "This is my friend Ken."
+    },
+    {
+     "t": "{おなまえ}は なんですか。",
+     "kanji": "{お名前}は 何ですか。",
+     "en": "What's your name?"
+    },
+    {
+     "t": "あの ひとは {だれ}ですか。",
+     "kanji": "あの 人は {誰}ですか。",
+     "en": "Who is that person?"
+    },
+    {
+     "t": "ユキさんは {ともだち}じゃないです。",
+     "kanji": "ユキさんは {友達}じゃないです。",
+     "en": "Yuki isn't my friend."
+    },
+    {
+     "t": "これは わたしの {なまえ}じゃないです。",
+     "kanji": "これは 私の {名前}じゃないです。",
+     "en": "This isn't my name."
+    }
+   ],
+   "extra": []
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "ミアさんは {がいこくじん}ですか。",
+     "kanji": "ミアさんは {外国人}ですか。",
+     "en": "Are you a foreigner, Mia?"
+    },
+    {
+     "t": "{えいご}が わかりますか。",
+     "kanji": "{英語}が 分かりますか。",
+     "en": "Do you understand English?"
+    },
+    {
+     "t": "おくには {どちら}ですか。",
+     "kanji": "お国は {どちら}ですか。",
+     "en": "Which country are you from?"
+    },
+    {
+     "t": "レオさんは {りゅうがくせい}ですか。",
+     "kanji": "レオさんは {留学生}ですか。",
+     "en": "Leo, are you an international student?"
+    },
+    {
+     "t": "これは ひらがなですか、{かたかな}ですか。",
+     "kanji": "これは 平仮名ですか、{片仮名}ですか。",
+     "en": "Is this hiragana or katakana?"
+    },
+    {
+     "t": "にほんごを {はなします}か。",
+     "kanji": "日本語を {話します}か。",
+     "en": "Do you speak Japanese?"
+    }
+   ],
+   "extra": []
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "これは わたしの {かぞく}です。",
+     "kanji": "これは 私の {家族}です。",
+     "en": "This is my family."
+    },
+    {
+     "t": "{あに}は がくせいです。",
+     "kanji": "{兄}は 学生です。",
+     "en": "My older brother is a student."
+    },
+    {
+     "t": "{いもうと}も がくせいです。",
+     "kanji": "{妹}も 学生です。",
+     "en": "My younger sister is a student too."
+    },
+    {
+     "t": "{ちち}は いしゃです。",
+     "kanji": "{父}は 医者です。",
+     "en": "My father is a doctor."
+    },
+    {
+     "t": "ケンさんの {おかあさん}ですか。",
+     "kanji": "ケンさんの {お母さん}ですか。",
+     "en": "Is she your mother, Ken?"
+    },
+    {
+     "t": "{きょうだい}は ふたりです。",
+     "kanji": "{兄弟}は 二人です。",
+     "en": "I have two siblings."
+    }
+   ],
+   "extra": []
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "{いくつ}ですか。",
+     "kanji": "{いくつ}ですか。",
+     "en": "How old are you?"
+    },
+    {
+     "t": "いもうとは {ななつ}です。",
+     "kanji": "妹は {七つ}です。",
+     "en": "My younger sister is seven."
+    },
+    {
+     "t": "わたしの でんわばんごうは {ゼロ}きゅうゼロの…",
+     "kanji": "私の 電話番号は {ゼロ}九ゼロの…",
+     "en": "My phone number is zero-nine-zero…"
+    },
+    {
+     "t": "りんごを {ひとつ} ください。",
+     "kanji": "りんごを {一つ} ください。",
+     "en": "One apple, please."
+    },
+    {
+     "t": "ノートは {ごさつ}です。",
+     "kanji": "ノートは {五冊}です。",
+     "en": "There are five notebooks."
+    },
+    {
+     "t": "これは {はんぶん}です。",
+     "kanji": "これは {半分}です。",
+     "en": "This is half."
+    }
+   ],
+   "extra": []
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "ちちは {いしゃ}です。",
+     "kanji": "父は {医者}です。",
+     "en": "My father is a doctor."
+    },
+    {
+     "t": "これは わたしの {かいしゃ}です。",
+     "kanji": "これは 私の {会社}です。",
+     "en": "This is my company."
+    },
+    {
+     "t": "あの ひとは {せんせい}ですか。",
+     "kanji": "あの 人は {先生}ですか。",
+     "en": "Is that person a teacher?"
+    },
+    {
+     "t": "それは だれの {ネクタイ}ですか。",
+     "kanji": "それは 誰の {ネクタイ}ですか。",
+     "en": "Whose tie is that?"
+    },
+    {
+     "t": "あれは {けいかん}です。",
+     "kanji": "あれは {警官}です。",
+     "en": "That's a police officer."
+    },
+    {
+     "t": "{しごと}は なんですか。",
+     "kanji": "{仕事}は 何ですか。",
+     "en": "What's your job?"
+    }
+   ],
+   "extra": []
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "{きょう}は かようびです。",
+     "kanji": "{今日}は 火曜日です。",
+     "en": "Today is Tuesday."
+    },
+    {
+     "t": "{いま} なんじですか。",
+     "kanji": "{今} 何時ですか。",
+     "en": "What time is it now?"
+    },
+    {
+     "t": "ここは {ごぜん}ですか、ごごですか。",
+     "kanji": "ここは {午前}ですか、午後ですか。",
+     "en": "Is this the morning or the afternoon?"
+    },
+    {
+     "t": "テストは {いつ}ですか。",
+     "kanji": "テストは {いつ}ですか。",
+     "en": "When is the test?"
+    },
+    {
+     "t": "{とけい}は どこですか。",
+     "kanji": "{時計}は どこですか。",
+     "en": "Where is the clock?"
+    },
+    {
+     "t": "かいぎは {げつようび}の ごごです。",
+     "kanji": "会議は {月曜日}の 午後です。",
+     "en": "The meeting is Monday afternoon."
+    }
+   ],
+   "extra": []
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "{まいあさ} しちじに おきます。",
+     "kanji": "{毎朝} 七時に 起きます。",
+     "en": "I get up at seven every morning."
+    },
+    {
+     "t": "あさごはんを {たべます}。",
+     "kanji": "朝ご飯を {食べます}。",
+     "en": "I eat breakfast."
+    },
+    {
+     "t": "{いつも} シャワーを あびます。",
+     "kanji": "{いつも} シャワーを 浴びます。",
+     "en": "I always take a shower."
+    },
+    {
+     "t": "はを {みがきます}。",
+     "kanji": "歯を {磨きます}。",
+     "en": "I brush my teeth."
+    },
+    {
+     "t": "{まいばん} じゅうじに ねます。",
+     "kanji": "{毎晩} 十時に 寝ます。",
+     "en": "I go to bed at ten every night."
+    },
+    {
+     "t": "きょうは {いそがしい}です。",
+     "kanji": "今日は {忙しい}です。",
+     "en": "I'm busy today."
+    }
+   ],
+   "extra": []
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "{あさごはん}が あります。",
+     "kanji": "{朝ご飯}が あります。",
+     "en": "There's breakfast."
+    },
+    {
+     "t": "{たまご}が ありますか。",
+     "kanji": "{卵}が ありますか。",
+     "en": "Are there any eggs?"
+    },
+    {
+     "t": "れいぞうこに {やさい}が あります。",
+     "kanji": "冷蔵庫に {野菜}が あります。",
+     "en": "There are vegetables in the fridge."
+    },
+    {
+     "t": "この カレーは {からい}です。",
+     "kanji": "この カレーは {辛い}です。",
+     "en": "This curry is spicy."
+    },
+    {
+     "t": "{ばんごはん}は なんですか。",
+     "kanji": "{晩ご飯}は 何ですか。",
+     "en": "What's for dinner?"
+    },
+    {
+     "t": "ははの {りょうり}は おいしいです。",
+     "kanji": "母の {料理}は おいしいです。",
+     "en": "My mother's cooking is delicious."
+    }
+   ],
+   "extra": []
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "{コーヒー}を のみます。",
+     "kanji": "{コーヒー}を 飲みます。",
+     "en": "I drink coffee."
+    },
+    {
+     "t": "{おちゃ}を ください。",
+     "kanji": "{お茶}を ください。",
+     "en": "Tea, please."
+    },
+    {
+     "t": "{つめたい} みずを ください。",
+     "kanji": "{冷たい} 水を ください。",
+     "en": "Cold water, please."
+    },
+    {
+     "t": "{きっさてん}で こうちゃを のみます。",
+     "kanji": "{喫茶店}で 紅茶を 飲みます。",
+     "en": "I drink black tea at the café."
+    },
+    {
+     "t": "{ぎゅうにゅう}は のみません。",
+     "kanji": "{牛乳}は 飲みません。",
+     "en": "I don't drink milk."
+    },
+    {
+     "t": "{のみもの}は なにが いいですか。",
+     "kanji": "{飲み物}は 何が いいですか。",
+     "en": "What would you like to drink?"
+    }
+   ],
+   "extra": []
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "{だいどころ}は あそこです。",
+     "kanji": "{台所}は あそこです。",
+     "en": "The kitchen is over there."
+    },
+    {
+     "t": "{はし}を ください。",
+     "kanji": "{箸}を ください。",
+     "en": "Chopsticks, please."
+    },
+    {
+     "t": "{まど}を あけます。",
+     "kanji": "{窓}を 開けます。",
+     "en": "I'll open the window."
+    },
+    {
+     "t": "{いす}が ありません。",
+     "kanji": "{椅子}が ありません。",
+     "en": "There's no chair."
+    },
+    {
+     "t": "テレビを {つけません}。",
+     "kanji": "テレビを {つけません}。",
+     "en": "I don't turn on the TV."
+    },
+    {
+     "t": "{かぎ}は つくえの うえです。",
+     "kanji": "{鍵}は 机の 上です。",
+     "en": "The key is on the desk."
+    }
+   ],
+   "extra": []
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "{えき}は どこですか。",
+     "kanji": "{駅}は どこですか。",
+     "en": "Where is the station?"
+    },
+    {
+     "t": "{ぎんこう}へ いきました。",
+     "kanji": "{銀行}へ 行きました。",
+     "en": "I went to the bank."
+    },
+    {
+     "t": "{ゆうびんきょく}は しまりました。",
+     "kanji": "{郵便局}は 閉まりました。",
+     "en": "The post office has closed."
+    },
+    {
+     "t": "{でぐち}は あちらです。",
+     "kanji": "{出口}は あちらです。",
+     "en": "The exit is that way."
+    },
+    {
+     "t": "きのう {えいがかん}へ いきませんでした。",
+     "kanji": "昨日 {映画館}へ 行きませんでした。",
+     "en": "I didn't go to the cinema yesterday."
+    },
+    {
+     "t": "{こうばん}で みちを ききました。",
+     "kanji": "{交番}で 道を 聞きました。",
+     "en": "I asked the way at the police box."
+    }
+   ],
+   "extra": []
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "{ちず}を みます。",
+     "kanji": "{地図}を 見ます。",
+     "en": "I look at the map."
+    },
+    {
+     "t": "つぎの {かど}を みぎへ まがります。",
+     "kanji": "次の {角}を 右へ 曲がります。",
+     "en": "Turn right at the next corner."
+    },
+    {
+     "t": "えきは {ちかい}ですか。",
+     "kanji": "駅は {近い}ですか。",
+     "en": "Is the station close?"
+    },
+    {
+     "t": "{はし}を わたります。",
+     "kanji": "{橋}を 渡ります。",
+     "en": "I cross the bridge."
+    },
+    {
+     "t": "ぎんこうの {となり}です。",
+     "kanji": "銀行の {隣}です。",
+     "en": "It's next to the bank."
+    },
+    {
+     "t": "こうえんは {とおい}です。",
+     "kanji": "公園は {遠い}です。",
+     "en": "The park is far."
+    }
+   ],
+   "extra": []
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "これは {いくら}ですか。",
+     "kanji": "これは {いくら}ですか。",
+     "en": "How much is this?"
+    },
+    {
+     "t": "{デパート}へ いきます。",
+     "kanji": "{デパート}へ 行きます。",
+     "en": "I'm going to the department store."
+    },
+    {
+     "t": "あの {かばん}を みせて ください。",
+     "kanji": "あの {かばん}を 見せて ください。",
+     "en": "Please show me that bag."
+    },
+    {
+     "t": "{さいふ}を かいました。",
+     "kanji": "{財布}を 買いました。",
+     "en": "I bought a wallet."
+    },
+    {
+     "t": "この みせは {やすい}です。",
+     "kanji": "この 店は {安い}です。",
+     "en": "This shop is cheap."
+    },
+    {
+     "t": "{ぜんぶ}で せんえんです。",
+     "kanji": "{全部}で 千円です。",
+     "en": "That's 1,000 yen in total."
+    }
+   ],
+   "extra": []
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "{あかい} シャツを かいました。",
+     "kanji": "{赤い} シャツを 買いました。",
+     "en": "I bought a red shirt."
+    },
+    {
+     "t": "すきな {いろ}は なんですか。",
+     "kanji": "好きな {色}は 何ですか。",
+     "en": "What's your favourite colour?"
+    },
+    {
+     "t": "くつしたは {しろ}です。",
+     "kanji": "靴下は {白}です。",
+     "en": "The socks are white."
+    },
+    {
+     "t": "しちじに {セーター}を きます。",
+     "kanji": "七時に {セーター}を 着ます。",
+     "en": "I put on a sweater at seven."
+    },
+    {
+     "t": "{くつ}を ぬぎます。",
+     "kanji": "{靴}を 脱ぎます。",
+     "en": "I take off my shoes."
+    },
+    {
+     "t": "くろい {ズボン}を はきます。",
+     "kanji": "黒い {ズボン}を はきます。",
+     "en": "I wear black trousers."
+    }
+   ],
+   "extra": []
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "きょうは {さむい}です。",
+     "kanji": "今日は {寒い}です。",
+     "en": "It's cold today."
+    },
+    {
+     "t": "{あめ}が ふります。",
+     "kanji": "{雨}が 降ります。",
+     "en": "It's going to rain."
+    },
+    {
+     "t": "{かさ}を もって いきます。",
+     "kanji": "{傘}を 持って 行きます。",
+     "en": "I'll take an umbrella."
+    },
+    {
+     "t": "あしたは {はれ}です。",
+     "kanji": "明日は {晴れ}です。",
+     "en": "It'll be sunny tomorrow."
+    },
+    {
+     "t": "かぜが {つよい}です。",
+     "kanji": "風が {強い}です。",
+     "en": "The wind is strong."
+    },
+    {
+     "t": "ほっかいどうで {ゆき}が ふりました。",
+     "kanji": "北海道で {雪}が 降りました。",
+     "en": "It snowed in Hokkaido."
+    }
+   ],
+   "extra": []
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "{ひま}な とき、なにを しますか。",
+     "kanji": "{暇}な 時、何を しますか。",
+     "en": "What do you do in your free time?"
+    },
+    {
+     "t": "{ギター}を ひきます。",
+     "kanji": "{ギター}を 弾きます。",
+     "en": "I play the guitar."
+    },
+    {
+     "t": "カメラで {しゃしん}を とります。",
+     "kanji": "カメラで {写真}を 撮ります。",
+     "en": "I take photos with a camera."
+    },
+    {
+     "t": "{えいが}が すきです。",
+     "kanji": "{映画}が 好きです。",
+     "en": "I like movies."
+    },
+    {
+     "t": "スマホで {おんがく}を ききます。",
+     "kanji": "スマホで {音楽}を 聞きます。",
+     "en": "I listen to music on my phone."
+    },
+    {
+     "t": "この {ほん}は おもしろいです。",
+     "kanji": "この {本}は 面白いです。",
+     "en": "This book is interesting."
+    }
+   ],
+   "extra": []
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "ともだちと {プール}へ いきます。",
+     "kanji": "友達と {プール}へ 行きます。",
+     "en": "I go to the pool with a friend."
+    },
+    {
+     "t": "まいあさ こうえんを {はしります}。",
+     "kanji": "毎朝 公園を {走ります}。",
+     "en": "I run in the park every morning."
+    },
+    {
+     "t": "ケンさんと {およぎました}。",
+     "kanji": "ケンさんと {泳ぎました}。",
+     "en": "I swam with Ken."
+    },
+    {
+     "t": "すきな {スポーツ}は なんですか。",
+     "kanji": "好きな {スポーツ}は 何ですか。",
+     "en": "What sport do you like?"
+    },
+    {
+     "t": "サッカーが {いちばん} すきです。",
+     "kanji": "サッカーが {一番} 好きです。",
+     "en": "I like soccer the most."
+    },
+    {
+     "t": "あにが テニスを {おしえます}。",
+     "kanji": "兄が テニスを {教えます}。",
+     "en": "My brother teaches tennis."
+    }
+   ],
+   "extra": []
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "{あたま}が いたいです。",
+     "kanji": "{頭}が 痛いです。",
+     "en": "I have a headache."
+    },
+    {
+     "t": "{かぜ}を ひきました。",
+     "kanji": "{風邪}を ひきました。",
+     "en": "I caught a cold."
+    },
+    {
+     "t": "{びょういん}は くじから ごじまでです。",
+     "kanji": "{病院}は 九時から 五時までです。",
+     "en": "The hospital is open from nine to five."
+    },
+    {
+     "t": "この {くすり}を のみます。",
+     "kanji": "この {薬}を 飲みます。",
+     "en": "I take this medicine."
+    },
+    {
+     "t": "{おなか}が いたいです。",
+     "kanji": "{お腹}が 痛いです。",
+     "en": "My stomach hurts."
+    },
+    {
+     "t": "きょうは {げんき}です。",
+     "kanji": "今日は {元気}です。",
+     "en": "I'm fine today."
+    }
+   ],
+   "extra": []
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "きょうは {つかれました}。",
+     "kanji": "今日は {疲れました}。",
+     "en": "I'm tired today."
+    },
+    {
+     "t": "この えいがは {つまらない}です。",
+     "kanji": "この 映画は {つまらない}です。",
+     "en": "This movie is boring."
+    },
+    {
+     "t": "となりの へやが {うるさい}です。",
+     "kanji": "隣の 部屋が {うるさい}です。",
+     "en": "The room next door is noisy."
+    },
+    {
+     "t": "ピーマンが {きらい}です。",
+     "kanji": "ピーマンが {嫌い}です。",
+     "en": "I don't like green peppers."
+    },
+    {
+     "t": "しゅくだいが おおくて {こまります}。",
+     "kanji": "宿題が 多くて {困ります}。",
+     "en": "I have so much homework, it's a pain."
+    },
+    {
+     "t": "きぶんが {わるい}です。",
+     "kanji": "気分が {悪い}です。",
+     "en": "I feel sick."
+    }
+   ],
+   "extra": []
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "{ねこ}が すきです。",
+     "kanji": "{猫}が 好きです。",
+     "en": "I like cats."
+    },
+    {
+     "t": "{いぬ}を にひき かって います。",
+     "kanji": "{犬}を 二匹 飼って います。",
+     "en": "I have two dogs."
+    },
+    {
+     "t": "にわに {とり}が います。",
+     "kanji": "庭に {鳥}が います。",
+     "en": "There's a bird in the garden."
+    },
+    {
+     "t": "きれいな {さかな}ですね。",
+     "kanji": "きれいな {魚}ですね。",
+     "en": "What a pretty fish."
+    },
+    {
+     "t": "{ペット}が いますか。",
+     "kanji": "{ペット}が いますか。",
+     "en": "Do you have a pet?"
+    },
+    {
+     "t": "{どうぶつ}が すきな ひとが おおいです。",
+     "kanji": "{動物}が 好きな 人が 多いです。",
+     "en": "Many people like animals."
+    }
+   ],
+   "extra": []
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "{がっこう}は ちかくないです。",
+     "kanji": "{学校}は 近くないです。",
+     "en": "My school isn't close."
+    },
+    {
+     "t": "{しゅくだい}は むずかしくないです。",
+     "kanji": "{宿題}は 難しくないです。",
+     "en": "The homework isn't hard."
+    },
+    {
+     "t": "{としょかん}で ほんを よみます。",
+     "kanji": "{図書館}で 本を 読みます。",
+     "en": "I read books in the library."
+    },
+    {
+     "t": "{しつもん}が あります。",
+     "kanji": "{質問}が あります。",
+     "en": "I have a question."
+    },
+    {
+     "t": "{じしょ}を かして ください。",
+     "kanji": "{辞書}を 貸して ください。",
+     "en": "Please lend me a dictionary."
+    },
+    {
+     "t": "あしたは {テスト}です。",
+     "kanji": "明日は {テスト}です。",
+     "en": "There's a test tomorrow."
+    }
+   ],
+   "extra": []
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "{バス}で がっこうへ いきます。",
+     "kanji": "{バス}で 学校へ 行きます。",
+     "en": "I go to school by bus."
+    },
+    {
+     "t": "{じてんしゃ}が すきです。",
+     "kanji": "{自転車}が 好きです。",
+     "en": "I like bicycles."
+    },
+    {
+     "t": "{ちかてつ}は べんりです。",
+     "kanji": "{地下鉄}は 便利です。",
+     "en": "The subway is convenient."
+    },
+    {
+     "t": "{きっぷ}を かいます。",
+     "kanji": "{切符}を 買います。",
+     "en": "I buy a ticket."
+    },
+    {
+     "t": "つぎの えきで {おります}。",
+     "kanji": "次の 駅で {降ります}。",
+     "en": "I get off at the next station."
+    },
+    {
+     "t": "{くるま}の うんてんが じょうずです。",
+     "kanji": "{車}の 運転が 上手です。",
+     "en": "She's good at driving."
+    }
+   ],
+   "extra": []
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "{どようび}に なにを しますか。",
+     "kanji": "{土曜日}に 何を しますか。",
+     "en": "What are you doing on Saturday?"
+    },
+    {
+     "t": "あたらしい かばんが {ほしい}です。",
+     "kanji": "新しい かばんが {欲しい}です。",
+     "en": "I want a new bag."
+    },
+    {
+     "t": "{にちようび}は やすみです。",
+     "kanji": "{日曜日}は 休みです。",
+     "en": "Sunday is my day off."
+    },
+    {
+     "t": "{いっしょ}に いきませんか。",
+     "kanji": "{一緒}に 行きませんか。",
+     "en": "Won't you come with me?"
+    },
+    {
+     "t": "しゅうまつは しゅくだいが {たくさん} あります。",
+     "kanji": "週末は 宿題が {沢山} あります。",
+     "en": "I have lots of homework this weekend."
+    },
+    {
+     "t": "{やすみ}は いつですか。",
+     "kanji": "{休み}は いつですか。",
+     "en": "When is your day off?"
+    }
+   ],
+   "extra": []
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "あの {おとこ}の ひとは せが たかいです。",
+     "kanji": "あの {男}の 人は 背が 高いです。",
+     "en": "That man is tall."
+    },
+    {
+     "t": "いもうとは {かわいい}です。",
+     "kanji": "妹は {可愛い}です。",
+     "en": "My little sister is cute."
+    },
+    {
+     "t": "ケンさんは {めがね}を かけて います。",
+     "kanji": "ケンさんは {眼鏡}を かけて います。",
+     "en": "Ken wears glasses."
+    },
+    {
+     "t": "{わかい} せんせいですね。",
+     "kanji": "{若い} 先生ですね。",
+     "en": "What a young teacher."
+    },
+    {
+     "t": "ミアさんは {どんな} ひとですか。",
+     "kanji": "ミアさんは {どんな} 人ですか。",
+     "en": "What kind of person is Mia?"
+    },
+    {
+     "t": "あの {おんなのこ}に あいたいです。",
+     "kanji": "あの {女の子}に 会いたいです。",
+     "en": "I want to meet that girl."
+    }
+   ],
+   "extra": []
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "この かばんは {おもい}です。",
+     "kanji": "この かばんは {重い}です。",
+     "en": "This bag is heavy."
+    },
+    {
+     "t": "{あたらしい} くるまですね。",
+     "kanji": "{新しい} 車ですね。",
+     "en": "That's a new car."
+    },
+    {
+     "t": "あの へやは {ひろい}です。",
+     "kanji": "あの 部屋は {広い}です。",
+     "en": "That room is spacious."
+    },
+    {
+     "t": "もっと {ちいさい} のは ありますか。",
+     "kanji": "もっと {小さい} のは ありますか。",
+     "en": "Do you have a smaller one?"
+    },
+    {
+     "t": "この スマホは {べんり}です。",
+     "kanji": "この スマホは {便利}です。",
+     "en": "This smartphone is handy."
+    },
+    {
+     "t": "{おなじ} いろに しましょう。",
+     "kanji": "{同じ} 色に しましょう。",
+     "en": "Let's go with the same colour."
+    }
+   ],
+   "extra": []
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "たんじょうびは {しちがつ}です。",
+     "kanji": "誕生日は {七月}です。",
+     "en": "My birthday is in July."
+    },
+    {
+     "t": "{らいげつ} にほんへ いきます。",
+     "kanji": "{来月} 日本へ 行きます。",
+     "en": "I'm going to Japan next month."
+    },
+    {
+     "t": "{あき}が いちばん すきです。",
+     "kanji": "{秋}が 一番 好きです。",
+     "en": "I like autumn the best."
+    },
+    {
+     "t": "{カレンダー}を みて ください。",
+     "kanji": "{カレンダー}を 見て ください。",
+     "en": "Please look at the calendar."
+    },
+    {
+     "t": "きょうは {ついたち}です。",
+     "kanji": "今日は {一日}です。",
+     "en": "Today is the first."
+    },
+    {
+     "t": "{まいとし} うみへ いきます。",
+     "kanji": "{毎年} 海へ 行きます。",
+     "en": "I go to the sea every year."
+    }
+   ],
+   "extra": []
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "きょうは ともだちの {たんじょうび}です。",
+     "kanji": "今日は 友達の {誕生日}です。",
+     "en": "Today is my friend's birthday."
+    },
+    {
+     "t": "いま {パーティー}を して います。",
+     "kanji": "今 {パーティー}を して います。",
+     "en": "We're having a party now."
+    },
+    {
+     "t": "あには らいねん {けっこん}します。",
+     "kanji": "兄は 来年 {結婚}します。",
+     "en": "My brother is getting married next year."
+    },
+    {
+     "t": "ケンさんは {はたち}に なりました。",
+     "kanji": "ケンさんは {二十歳}に なりました。",
+     "en": "Ken turned twenty."
+    },
+    {
+     "t": "プレゼントを {あげます}。",
+     "kanji": "プレゼントを {あげます}。",
+     "en": "I'll give a present."
+    },
+    {
+     "t": "みんな {はやく} きて います。",
+     "kanji": "みんな {早く} 来て います。",
+     "en": "Everyone has come early."
+    }
+   ],
+   "extra": []
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "{もしもし}、ミアです。",
+     "kanji": "{もしもし}、ミアです。",
+     "en": "Hello, this is Mia."
+    },
+    {
+     "t": "あとで {でんわ}を かけます。",
+     "kanji": "後で {電話}を かけます。",
+     "en": "I'll call you later."
+    },
+    {
+     "t": "{てがみ}を かいて、だします。",
+     "kanji": "{手紙}を 書いて、出します。",
+     "en": "I'll write a letter and send it."
+    },
+    {
+     "t": "でんわ{ばんごう}を おしえて ください。",
+     "kanji": "電話{番号}を 教えて ください。",
+     "en": "Please tell me your phone number."
+    },
+    {
+     "t": "メールを よんで、へんじを {かきます}。",
+     "kanji": "メールを 読んで、返事を {書きます}。",
+     "en": "I read the email and write a reply."
+    },
+    {
+     "t": "{ニュース}を ききましたか。",
+     "kanji": "{ニュース}を 聞きましたか。",
+     "en": "Did you hear the news?"
+    }
+   ],
+   "extra": []
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "わたしの {まち}は しずかです。",
+     "kanji": "私の {町}は 静かです。",
+     "en": "My town is quiet."
+    },
+    {
+     "t": "{アパート}に すんで います。",
+     "kanji": "{アパート}に 住んで います。",
+     "en": "I live in an apartment."
+    },
+    {
+     "t": "ここに すわっても {いい}ですか。",
+     "kanji": "ここに 座っても {いい}ですか。",
+     "en": "May I sit here?"
+    },
+    {
+     "t": "えきの まえは {にぎやか}です。",
+     "kanji": "駅の 前は {にぎやか}です。",
+     "en": "It's lively in front of the station."
+    },
+    {
+     "t": "{へや}に はいっても いいですか。",
+     "kanji": "{部屋}に 入っても いいですか。",
+     "en": "May I come into the room?"
+    },
+    {
+     "t": "この まちは おまつりで {ゆうめい}です。",
+     "kanji": "この 町は お祭りで {有名}です。",
+     "en": "This town is famous for its festival."
+    }
+   ],
+   "extra": []
+  },
+  "30": {
+   "sentences": [
+    {
+     "t": "{こうえん}を さんぽします。",
+     "kanji": "{公園}を 散歩します。",
+     "en": "I take a walk in the park."
+    },
+    {
+     "t": "{はな}を とらないで ください。",
+     "kanji": "{花}を 取らないで ください。",
+     "en": "Please don't pick the flowers."
+    },
+    {
+     "t": "{やま}に のぼりましょう。",
+     "kanji": "{山}に 登りましょう。",
+     "en": "Let's climb the mountain."
+    },
+    {
+     "t": "{おべんとう}を もって いきます。",
+     "kanji": "{お弁当}を 持って 行きます。",
+     "en": "I'll bring a packed lunch."
+    },
+    {
+     "t": "{かわ}で およがないで ください。",
+     "kanji": "{川}で 泳がないで ください。",
+     "en": "Please don't swim in the river."
+    },
+    {
+     "t": "{なつやすみ}に うみへ いきました。",
+     "kanji": "{夏休み}に 海へ 行きました。",
+     "en": "I went to the sea in the summer holidays."
+    }
+   ],
+   "extra": []
+  },
+  "31": {
+   "sentences": [
+    {
+     "t": "この {レストラン}は おいしいから、よく きます。",
+     "kanji": "この {レストラン}は おいしいから、よく 来ます。",
+     "en": "This restaurant is good, so I come often."
+    },
+    {
+     "t": "{カレー}を ひとつ おねがいします。",
+     "kanji": "{カレー}を 一つ お願いします。",
+     "en": "One curry, please."
+    },
+    {
+     "t": "メニューを {たのみます}。",
+     "kanji": "メニューを {頼みます}。",
+     "en": "I'll ask for the menu."
+    },
+    {
+     "t": "{おさら}を もう いちまい ください。",
+     "kanji": "{お皿}を もう 一枚 ください。",
+     "en": "Could I have another plate?"
+    },
+    {
+     "t": "すみません、{テーブル}は ありますか。",
+     "kanji": "すみません、{テーブル}は ありますか。",
+     "en": "Excuse me, do you have a table?"
+    },
+    {
+     "t": "とても {おいしい}です。",
+     "kanji": "とても {美味しい}です。",
+     "en": "It's very delicious."
+    }
+   ],
+   "extra": []
+  },
+  "32": {
+   "sentences": [
+    {
+     "t": "ピアノが {できます}。",
+     "kanji": "ピアノが {できます}。",
+     "en": "I can play the piano."
+    },
+    {
+     "t": "にほんごは {むずかしい}ですが、たのしいです。",
+     "kanji": "日本語は {難しい}ですが、楽しいです。",
+     "en": "Japanese is hard, but fun."
+    },
+    {
+     "t": "りょうりが {へた}です。",
+     "kanji": "料理が {下手}です。",
+     "en": "I'm bad at cooking."
+    },
+    {
+     "t": "ギターを {ならって} います。",
+     "kanji": "ギターを {習って} います。",
+     "en": "I'm learning the guitar."
+    },
+    {
+     "t": "およぐのが {じょうず}ですね。",
+     "kanji": "泳ぐのが {上手}ですね。",
+     "en": "You're good at swimming."
+    },
+    {
+     "t": "この もんだいは {やさしい}です。",
+     "kanji": "この 問題は {易しい}です。",
+     "en": "This problem is easy."
+    }
+   ],
+   "extra": []
+  },
+  "33": {
+   "sentences": [
+    {
+     "t": "あたらしい くつが {ほしい}です。",
+     "kanji": "新しい 靴が {欲しい}です。",
+     "en": "I want new shoes."
+    },
+    {
+     "t": "これは あれより {やすい}です。",
+     "kanji": "これは あれより {安い}です。",
+     "en": "This is cheaper than that."
+    },
+    {
+     "t": "{ひとつ} だけ ください。",
+     "kanji": "{一つ} だけ ください。",
+     "en": "Just one, please."
+    },
+    {
+     "t": "なんさい{くらい}ですか。",
+     "kanji": "何歳{くらい}ですか。",
+     "en": "About how old is he?"
+    },
+    {
+     "t": "いちまんえん{ぐらい}の かばんが ほしいです。",
+     "kanji": "一万円{ぐらい}の かばんが 欲しいです。",
+     "en": "I want a bag for about 10,000 yen."
+    },
+    {
+     "t": "{よる}は ひるより さむいです。",
+     "kanji": "{夜}は 昼より 寒いです。",
+     "en": "Nights are colder than days."
+    }
+   ],
+   "extra": []
+  },
+  "34": {
+   "sentences": [
+    {
+     "t": "{きのう} えいがを みました。",
+     "kanji": "{昨日} 映画を 見ました。",
+     "en": "I saw a movie yesterday."
+    },
+    {
+     "t": "{せんしゅう} きょうとへ いきました。",
+     "kanji": "{先週} 京都へ 行きました。",
+     "en": "I went to Kyoto last week."
+    },
+    {
+     "t": "すしを たべた ことが {あります}か。",
+     "kanji": "すしを 食べた ことが {あります}か。",
+     "en": "Have you ever eaten sushi?"
+    },
+    {
+     "t": "{もう} しゅくだいを しました。",
+     "kanji": "{もう} 宿題を しました。",
+     "en": "I've already done my homework."
+    },
+    {
+     "t": "{きょねん} ふじさんに のぼりました。",
+     "kanji": "{去年} 富士山に 登りました。",
+     "en": "I climbed Mt Fuji last year."
+    },
+    {
+     "t": "{ゆうがた} ともだちに あいました。",
+     "kanji": "{夕方} 友達に 会いました。",
+     "en": "I met a friend in the evening."
+    }
+   ],
+   "extra": []
+  },
+  "35": {
+   "sentences": [
+    {
+     "t": "{あした} いっしょに えいがを みませんか。",
+     "kanji": "{明日} 一緒に 映画を 見ませんか。",
+     "en": "Shall we see a movie together tomorrow?"
+    },
+    {
+     "t": "{らいしゅう}の どようびは どうですか。",
+     "kanji": "{来週}の 土曜日は どうですか。",
+     "en": "How about Saturday next week?"
+    },
+    {
+     "t": "しごとの あとで {れんしゅう}します。",
+     "kanji": "仕事の 後で {練習}します。",
+     "en": "I'll practise after work."
+    },
+    {
+     "t": "ねる まえに はを {みがきます}。",
+     "kanji": "寝る 前に 歯を {磨きます}。",
+     "en": "I brush my teeth before bed."
+    },
+    {
+     "t": "かさを {わすれない}で ください。",
+     "kanji": "傘を {忘れない}で ください。",
+     "en": "Please don't forget your umbrella."
+    },
+    {
+     "t": "{らいねん} にほんへ いきたいです。",
+     "kanji": "{来年} 日本へ 行きたいです。",
+     "en": "I want to go to Japan next year."
+    }
+   ],
+   "extra": []
+  },
+  "36": {
+   "sentences": [
+    {
+     "t": "にほんごは {どう}ですか。",
+     "kanji": "日本語は {どう}ですか。",
+     "en": "How is your Japanese going?"
+    },
+    {
+     "t": "{だいじょうぶ}ですか。",
+     "kanji": "{大丈夫}ですか。",
+     "en": "Are you OK?"
+    },
+    {
+     "t": "{すこし} さむく なりましたね。",
+     "kanji": "{少し} 寒く なりましたね。",
+     "en": "It's got a little cold, hasn't it?"
+    },
+    {
+     "t": "{どうして} にほんごを べんきょうしますか。",
+     "kanji": "{どうして} 日本語を 勉強しますか。",
+     "en": "Why do you study Japanese?"
+    },
+    {
+     "t": "{まだ} じょうずじゃないです。",
+     "kanji": "{まだ} 上手じゃないです。",
+     "en": "I'm not good at it yet."
+    },
+    {
+     "t": "{ほんとう}ですか。すごいですね。",
+     "kanji": "{本当}ですか。すごいですね。",
+     "en": "Really? That's amazing."
+    }
+   ],
+   "extra": []
+  }
+ },
  "groups": [
   [
    "j1",

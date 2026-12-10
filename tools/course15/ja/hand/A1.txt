@@ -1,0 +1,259 @@
+## 1
+{はい}、そうです。|{はい}、そうです。|Yes, that's right.
+{どうも} ありがとう ございます。|{どうも} ありがとう ございます。|Thank you very much.
+{いいえ}、どういたしまして。|{いいえ}、どういたしまして。|No, you're welcome.
+{みなさん}、こんにちは。|{皆さん}、こんにちは。|Hello, everyone.
+{じゃ}、また あした。|{じゃ}、また 明日。|Well then, see you tomorrow.
+{どうぞ} よろしく おねがいします。|{どうぞ} よろしく お願いします。|Nice to meet you.
+## 2
+はじめまして。{わたし}は ミアです。|初めまして。{私}は ミアです。|Nice to meet you. I'm Mia.
+こちらは ともだちの {ケンさん}です。|こちらは 友達の {ケンさん}です。|This is my friend Ken.
+{おなまえ}は なんですか。|{お名前}は 何ですか。|What's your name?
+あの ひとは {だれ}ですか。|あの 人は {誰}ですか。|Who is that person?
+ユキさんは {ともだち}じゃないです。|ユキさんは {友達}じゃないです。|Yuki isn't my friend.
+これは わたしの {なまえ}じゃないです。|これは 私の {名前}じゃないです。|This isn't my name.
+## 3
+ミアさんは {がいこくじん}ですか。|ミアさんは {外国人}ですか。|Are you a foreigner, Mia?
+{えいご}が わかりますか。|{英語}が 分かりますか。|Do you understand English?
+おくには {どちら}ですか。|お国は {どちら}ですか。|Which country are you from?
+レオさんは {りゅうがくせい}ですか。|レオさんは {留学生}ですか。|Leo, are you an international student?
+これは ひらがなですか、{かたかな}ですか。|これは 平仮名ですか、{片仮名}ですか。|Is this hiragana or katakana?
+にほんごを {はなします}か。|日本語を {話します}か。|Do you speak Japanese?
+## 4
+これは わたしの {かぞく}です。|これは 私の {家族}です。|This is my family.
+{あに}は がくせいです。|{兄}は 学生です。|My older brother is a student.
+{いもうと}も がくせいです。|{妹}も 学生です。|My younger sister is a student too.
+{ちち}は いしゃです。|{父}は 医者です。|My father is a doctor.
+ケンさんの {おかあさん}ですか。|ケンさんの {お母さん}ですか。|Is she your mother, Ken?
+{きょうだい}は ふたりです。|{兄弟}は 二人です。|I have two siblings.
+## 5
+{いくつ}ですか。|{いくつ}ですか。|How old are you?
+いもうとは {ななつ}です。|妹は {七つ}です。|My younger sister is seven.
+わたしの でんわばんごうは {ゼロ}きゅうゼロの…|私の 電話番号は {ゼロ}九ゼロの…|My phone number is zero-nine-zero…
+りんごを {ひとつ} ください。|りんごを {一つ} ください。|One apple, please.
+ノートは {ごさつ}です。|ノートは {五冊}です。|There are five notebooks.
+これは {はんぶん}です。|これは {半分}です。|This is half.
+## 6
+ちちは {いしゃ}です。|父は {医者}です。|My father is a doctor.
+これは わたしの {かいしゃ}です。|これは 私の {会社}です。|This is my company.
+あの ひとは {せんせい}ですか。|あの 人は {先生}ですか。|Is that person a teacher?
+それは だれの {ネクタイ}ですか。|それは 誰の {ネクタイ}ですか。|Whose tie is that?
+あれは {けいかん}です。|あれは {警官}です。|That's a police officer.
+{しごと}は なんですか。|{仕事}は 何ですか。|What's your job?
+## 7
+{きょう}は かようびです。|{今日}は 火曜日です。|Today is Tuesday.
+{いま} なんじですか。|{今} 何時ですか。|What time is it now?
+ここは {ごぜん}ですか、ごごですか。|ここは {午前}ですか、午後ですか。|Is this the morning or the afternoon?
+テストは {いつ}ですか。|テストは {いつ}ですか。|When is the test?
+{とけい}は どこですか。|{時計}は どこですか。|Where is the clock?
+かいぎは {げつようび}の ごごです。|会議は {月曜日}の 午後です。|The meeting is Monday afternoon.
+## 8
+{まいあさ} しちじに おきます。|{毎朝} 七時に 起きます。|I get up at seven every morning.
+あさごはんを {たべます}。|朝ご飯を {食べます}。|I eat breakfast.
+{いつも} シャワーを あびます。|{いつも} シャワーを 浴びます。|I always take a shower.
+はを {みがきます}。|歯を {磨きます}。|I brush my teeth.
+{まいばん} じゅうじに ねます。|{毎晩} 十時に 寝ます。|I go to bed at ten every night.
+きょうは {いそがしい}です。|今日は {忙しい}です。|I'm busy today.
+## 9
+{あさごはん}が あります。|{朝ご飯}が あります。|There's breakfast.
+{たまご}が ありますか。|{卵}が ありますか。|Are there any eggs?
+れいぞうこに {やさい}が あります。|冷蔵庫に {野菜}が あります。|There are vegetables in the fridge.
+この カレーは {からい}です。|この カレーは {辛い}です。|This curry is spicy.
+{ばんごはん}は なんですか。|{晩ご飯}は 何ですか。|What's for dinner?
+ははの {りょうり}は おいしいです。|母の {料理}は おいしいです。|My mother's cooking is delicious.
+## 10
+{コーヒー}を のみます。|{コーヒー}を 飲みます。|I drink coffee.
+{おちゃ}を ください。|{お茶}を ください。|Tea, please.
+{つめたい} みずを ください。|{冷たい} 水を ください。|Cold water, please.
+{きっさてん}で こうちゃを のみます。|{喫茶店}で 紅茶を 飲みます。|I drink black tea at the café.
+{ぎゅうにゅう}は のみません。|{牛乳}は 飲みません。|I don't drink milk.
+{のみもの}は なにが いいですか。|{飲み物}は 何が いいですか。|What would you like to drink?
+## 11
+{だいどころ}は あそこです。|{台所}は あそこです。|The kitchen is over there.
+{はし}を ください。|{箸}を ください。|Chopsticks, please.
+{まど}を あけます。|{窓}を 開けます。|I'll open the window.
+{いす}が ありません。|{椅子}が ありません。|There's no chair.
+テレビを {つけません}。|テレビを {つけません}。|I don't turn on the TV.
+{かぎ}は つくえの うえです。|{鍵}は 机の 上です。|The key is on the desk.
+## 12
+{えき}は どこですか。|{駅}は どこですか。|Where is the station?
+{ぎんこう}へ いきました。|{銀行}へ 行きました。|I went to the bank.
+{ゆうびんきょく}は しまりました。|{郵便局}は 閉まりました。|The post office has closed.
+{でぐち}は あちらです。|{出口}は あちらです。|The exit is that way.
+きのう {えいがかん}へ いきませんでした。|昨日 {映画館}へ 行きませんでした。|I didn't go to the cinema yesterday.
+{こうばん}で みちを ききました。|{交番}で 道を 聞きました。|I asked the way at the police box.
+## 13
+{ちず}を みます。|{地図}を 見ます。|I look at the map.
+つぎの {かど}を みぎへ まがります。|次の {角}を 右へ 曲がります。|Turn right at the next corner.
+えきは {ちかい}ですか。|駅は {近い}ですか。|Is the station close?
+{はし}を わたります。|{橋}を 渡ります。|I cross the bridge.
+ぎんこうの {となり}です。|銀行の {隣}です。|It's next to the bank.
+こうえんは {とおい}です。|公園は {遠い}です。|The park is far.
+## 14
+これは {いくら}ですか。|これは {いくら}ですか。|How much is this?
+{デパート}へ いきます。|{デパート}へ 行きます。|I'm going to the department store.
+あの {かばん}を みせて ください。|あの {かばん}を 見せて ください。|Please show me that bag.
+{さいふ}を かいました。|{財布}を 買いました。|I bought a wallet.
+この みせは {やすい}です。|この 店は {安い}です。|This shop is cheap.
+{ぜんぶ}で せんえんです。|{全部}で 千円です。|That's 1,000 yen in total.
+## 15
+{あかい} シャツを かいました。|{赤い} シャツを 買いました。|I bought a red shirt.
+すきな {いろ}は なんですか。|好きな {色}は 何ですか。|What's your favourite colour?
+くつしたは {しろ}です。|靴下は {白}です。|The socks are white.
+しちじに {セーター}を きます。|七時に {セーター}を 着ます。|I put on a sweater at seven.
+{くつ}を ぬぎます。|{靴}を 脱ぎます。|I take off my shoes.
+くろい {ズボン}を はきます。|黒い {ズボン}を はきます。|I wear black trousers.
+## 16
+きょうは {さむい}です。|今日は {寒い}です。|It's cold today.
+{あめ}が ふります。|{雨}が 降ります。|It's going to rain.
+{かさ}を もって いきます。|{傘}を 持って 行きます。|I'll take an umbrella.
+あしたは {はれ}です。|明日は {晴れ}です。|It'll be sunny tomorrow.
+かぜが {つよい}です。|風が {強い}です。|The wind is strong.
+ほっかいどうで {ゆき}が ふりました。|北海道で {雪}が 降りました。|It snowed in Hokkaido.
+## 17
+{ひま}な とき、なにを しますか。|{暇}な 時、何を しますか。|What do you do in your free time?
+{ギター}を ひきます。|{ギター}を 弾きます。|I play the guitar.
+カメラで {しゃしん}を とります。|カメラで {写真}を 撮ります。|I take photos with a camera.
+{えいが}が すきです。|{映画}が 好きです。|I like movies.
+スマホで {おんがく}を ききます。|スマホで {音楽}を 聞きます。|I listen to music on my phone.
+この {ほん}は おもしろいです。|この {本}は 面白いです。|This book is interesting.
+## 18
+ともだちと {プール}へ いきます。|友達と {プール}へ 行きます。|I go to the pool with a friend.
+まいあさ こうえんを {はしります}。|毎朝 公園を {走ります}。|I run in the park every morning.
+ケンさんと {およぎました}。|ケンさんと {泳ぎました}。|I swam with Ken.
+すきな {スポーツ}は なんですか。|好きな {スポーツ}は 何ですか。|What sport do you like?
+サッカーが {いちばん} すきです。|サッカーが {一番} 好きです。|I like soccer the most.
+あにが テニスを {おしえます}。|兄が テニスを {教えます}。|My brother teaches tennis.
+## 19
+{あたま}が いたいです。|{頭}が 痛いです。|I have a headache.
+{かぜ}を ひきました。|{風邪}を ひきました。|I caught a cold.
+{びょういん}は くじから ごじまでです。|{病院}は 九時から 五時までです。|The hospital is open from nine to five.
+この {くすり}を のみます。|この {薬}を 飲みます。|I take this medicine.
+{おなか}が いたいです。|{お腹}が 痛いです。|My stomach hurts.
+きょうは {げんき}です。|今日は {元気}です。|I'm fine today.
+## 20
+きょうは {つかれました}。|今日は {疲れました}。|I'm tired today.
+この えいがは {つまらない}です。|この 映画は {つまらない}です。|This movie is boring.
+となりの へやが {うるさい}です。|隣の 部屋が {うるさい}です。|The room next door is noisy.
+ピーマンが {きらい}です。|ピーマンが {嫌い}です。|I don't like green peppers.
+しゅくだいが おおくて {こまります}。|宿題が 多くて {困ります}。|I have so much homework, it's a pain.
+きぶんが {わるい}です。|気分が {悪い}です。|I feel sick.
+## 21
+{ねこ}が すきです。|{猫}が 好きです。|I like cats.
+{いぬ}を にひき かって います。|{犬}を 二匹 飼って います。|I have two dogs.
+にわに {とり}が います。|庭に {鳥}が います。|There's a bird in the garden.
+きれいな {さかな}ですね。|きれいな {魚}ですね。|What a pretty fish.
+{ペット}が いますか。|{ペット}が いますか。|Do you have a pet?
+{どうぶつ}が すきな ひとが おおいです。|{動物}が 好きな 人が 多いです。|Many people like animals.
+## 22
+{がっこう}は ちかくないです。|{学校}は 近くないです。|My school isn't close.
+{しゅくだい}は むずかしくないです。|{宿題}は 難しくないです。|The homework isn't hard.
+{としょかん}で ほんを よみます。|{図書館}で 本を 読みます。|I read books in the library.
+{しつもん}が あります。|{質問}が あります。|I have a question.
+{じしょ}を かして ください。|{辞書}を 貸して ください。|Please lend me a dictionary.
+あしたは {テスト}です。|明日は {テスト}です。|There's a test tomorrow.
+## 23
+{バス}で がっこうへ いきます。|{バス}で 学校へ 行きます。|I go to school by bus.
+{じてんしゃ}が すきです。|{自転車}が 好きです。|I like bicycles.
+{ちかてつ}は べんりです。|{地下鉄}は 便利です。|The subway is convenient.
+{きっぷ}を かいます。|{切符}を 買います。|I buy a ticket.
+つぎの えきで {おります}。|次の 駅で {降ります}。|I get off at the next station.
+{くるま}の うんてんが じょうずです。|{車}の 運転が 上手です。|She's good at driving.
+## 24
+{どようび}に なにを しますか。|{土曜日}に 何を しますか。|What are you doing on Saturday?
+あたらしい かばんが {ほしい}です。|新しい かばんが {欲しい}です。|I want a new bag.
+{にちようび}は やすみです。|{日曜日}は 休みです。|Sunday is my day off.
+{いっしょ}に いきませんか。|{一緒}に 行きませんか。|Won't you come with me?
+しゅうまつは しゅくだいが {たくさん} あります。|週末は 宿題が {沢山} あります。|I have lots of homework this weekend.
+{やすみ}は いつですか。|{休み}は いつですか。|When is your day off?
+## 25
+あの {おとこ}の ひとは せが たかいです。|あの {男}の 人は 背が 高いです。|That man is tall.
+いもうとは {かわいい}です。|妹は {可愛い}です。|My little sister is cute.
+ケンさんは {めがね}を かけて います。|ケンさんは {眼鏡}を かけて います。|Ken wears glasses.
+{わかい} せんせいですね。|{若い} 先生ですね。|What a young teacher.
+ミアさんは {どんな} ひとですか。|ミアさんは {どんな} 人ですか。|What kind of person is Mia?
+あの {おんなのこ}に あいたいです。|あの {女の子}に 会いたいです。|I want to meet that girl.
+## 26
+この かばんは {おもい}です。|この かばんは {重い}です。|This bag is heavy.
+{あたらしい} くるまですね。|{新しい} 車ですね。|That's a new car.
+あの へやは {ひろい}です。|あの 部屋は {広い}です。|That room is spacious.
+もっと {ちいさい} のは ありますか。|もっと {小さい} のは ありますか。|Do you have a smaller one?
+この スマホは {べんり}です。|この スマホは {便利}です。|This smartphone is handy.
+{おなじ} いろに しましょう。|{同じ} 色に しましょう。|Let's go with the same colour.
+## 27
+たんじょうびは {しちがつ}です。|誕生日は {七月}です。|My birthday is in July.
+{らいげつ} にほんへ いきます。|{来月} 日本へ 行きます。|I'm going to Japan next month.
+{あき}が いちばん すきです。|{秋}が 一番 好きです。|I like autumn the best.
+{カレンダー}を みて ください。|{カレンダー}を 見て ください。|Please look at the calendar.
+きょうは {ついたち}です。|今日は {一日}です。|Today is the first.
+{まいとし} うみへ いきます。|{毎年} 海へ 行きます。|I go to the sea every year.
+## 28
+きょうは ともだちの {たんじょうび}です。|今日は 友達の {誕生日}です。|Today is my friend's birthday.
+いま {パーティー}を して います。|今 {パーティー}を して います。|We're having a party now.
+あには らいねん {けっこん}します。|兄は 来年 {結婚}します。|My brother is getting married next year.
+ケンさんは {はたち}に なりました。|ケンさんは {二十歳}に なりました。|Ken turned twenty.
+プレゼントを {あげます}。|プレゼントを {あげます}。|I'll give a present.
+みんな {はやく} きて います。|みんな {早く} 来て います。|Everyone has come early.
+## 29
+{もしもし}、ミアです。|{もしもし}、ミアです。|Hello, this is Mia.
+あとで {でんわ}を かけます。|後で {電話}を かけます。|I'll call you later.
+{てがみ}を かいて、だします。|{手紙}を 書いて、出します。|I'll write a letter and send it.
+でんわ{ばんごう}を おしえて ください。|電話{番号}を 教えて ください。|Please tell me your phone number.
+メールを よんで、へんじを {かきます}。|メールを 読んで、返事を {書きます}。|I read the email and write a reply.
+{ニュース}を ききましたか。|{ニュース}を 聞きましたか。|Did you hear the news?
+## 30
+わたしの {まち}は しずかです。|私の {町}は 静かです。|My town is quiet.
+{アパート}に すんで います。|{アパート}に 住んで います。|I live in an apartment.
+ここに すわっても {いい}ですか。|ここに 座っても {いい}ですか。|May I sit here?
+えきの まえは {にぎやか}です。|駅の 前は {にぎやか}です。|It's lively in front of the station.
+{へや}に はいっても いいですか。|{部屋}に 入っても いいですか。|May I come into the room?
+この まちは おまつりで {ゆうめい}です。|この 町は お祭りで {有名}です。|This town is famous for its festival.
+## 31
+{こうえん}を さんぽします。|{公園}を 散歩します。|I take a walk in the park.
+{はな}を とらないで ください。|{花}を 取らないで ください。|Please don't pick the flowers.
+{やま}に のぼりましょう。|{山}に 登りましょう。|Let's climb the mountain.
+{おべんとう}を もって いきます。|{お弁当}を 持って 行きます。|I'll bring a packed lunch.
+{かわ}で およがないで ください。|{川}で 泳がないで ください。|Please don't swim in the river.
+{なつやすみ}に うみへ いきました。|{夏休み}に 海へ 行きました。|I went to the sea in the summer holidays.
+## 32
+この {レストラン}は おいしいから、よく きます。|この {レストラン}は おいしいから、よく 来ます。|This restaurant is good, so I come often.
+{カレー}を ひとつ おねがいします。|{カレー}を 一つ お願いします。|One curry, please.
+メニューを {たのみます}。|メニューを {頼みます}。|I'll ask for the menu.
+{おさら}を もう いちまい ください。|{お皿}を もう 一枚 ください。|Could I have another plate?
+すみません、{テーブル}は ありますか。|すみません、{テーブル}は ありますか。|Excuse me, do you have a table?
+とても {おいしい}です。|とても {美味しい}です。|It's very delicious.
+## 33
+ピアノが {できます}。|ピアノが {できます}。|I can play the piano.
+にほんごは {むずかしい}ですが、たのしいです。|日本語は {難しい}ですが、楽しいです。|Japanese is hard, but fun.
+りょうりが {へた}です。|料理が {下手}です。|I'm bad at cooking.
+ギターを {ならって} います。|ギターを {習って} います。|I'm learning the guitar.
+およぐのが {じょうず}ですね。|泳ぐのが {上手}ですね。|You're good at swimming.
+この もんだいは {やさしい}です。|この 問題は {易しい}です。|This problem is easy.
+## 34
+あたらしい くつが {ほしい}です。|新しい 靴が {欲しい}です。|I want new shoes.
+これは あれより {やすい}です。|これは あれより {安い}です。|This is cheaper than that.
+{ひとつ} だけ ください。|{一つ} だけ ください。|Just one, please.
+なんさい{くらい}ですか。|何歳{くらい}ですか。|About how old is he?
+いちまんえん{ぐらい}の かばんが ほしいです。|一万円{ぐらい}の かばんが 欲しいです。|I want a bag for about 10,000 yen.
+{よる}は ひるより さむいです。|{夜}は 昼より 寒いです。|Nights are colder than days.
+## 35
+{きのう} えいがを みました。|{昨日} 映画を 見ました。|I saw a movie yesterday.
+{せんしゅう} きょうとへ いきました。|{先週} 京都へ 行きました。|I went to Kyoto last week.
+すしを たべた ことが {あります}か。|すしを 食べた ことが {あります}か。|Have you ever eaten sushi?
+{もう} しゅくだいを しました。|{もう} 宿題を しました。|I've already done my homework.
+{きょねん} ふじさんに のぼりました。|{去年} 富士山に 登りました。|I climbed Mt Fuji last year.
+{ゆうがた} ともだちに あいました。|{夕方} 友達に 会いました。|I met a friend in the evening.
+## 36
+{あした} いっしょに えいがを みませんか。|{明日} 一緒に 映画を 見ませんか。|Shall we see a movie together tomorrow?
+{らいしゅう}の どようびは どうですか。|{来週}の 土曜日は どうですか。|How about Saturday next week?
+しごとの あとで {れんしゅう}します。|仕事の 後で {練習}します。|I'll practise after work.
+ねる まえに はを {みがきます}。|寝る 前に 歯を {磨きます}。|I brush my teeth before bed.
+かさを {わすれない}で ください。|傘を {忘れない}で ください。|Please don't forget your umbrella.
+{らいねん} にほんへ いきたいです。|{来年} 日本へ 行きたいです。|I want to go to Japan next year.
+## 37
+にほんごは {どう}ですか。|日本語は {どう}ですか。|How is your Japanese going?
+{だいじょうぶ}ですか。|{大丈夫}ですか。|Are you OK?
+{すこし} さむく なりましたね。|{少し} 寒く なりましたね。|It's got a little cold, hasn't it?
+{どうして} にほんごを べんきょうしますか。|{どうして} 日本語を 勉強しますか。|Why do you study Japanese?
+{まだ} じょうずじゃないです。|{まだ} 上手じゃないです。|I'm not good at it yet.
+{ほんとう}ですか。すごいですね。|{本当}ですか。すごいですね。|Really? That's amazing.
