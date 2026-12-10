@@ -43,7 +43,9 @@ def nextid(words,lg):
     while True:
         n+=1;yield f'{PFX[lg]}{n}'
 def build_a(lg,lv,C):
-    f=os.path.join(H,'out',f'{lg}_{lv}.json');plan=json.load(open(os.path.join(H,'plan',f'{lg}_{lv}.json')))
+    f=os.path.join(H,'out',f'hand_{lg}_{lv}.json')
+    if not os.path.exists(f):f=os.path.join(H,'out',f'{lg}_{lv}.json')
+    plan=json.load(open(os.path.join(H,'plan',f'{lg}_{lv}.json')))
     if not os.path.exists(f):report.append(f'{lg} {lv}: no output yet, kept as it was');return
     st=json.load(open(f));U=plan['units']
     if len(st.get('units',{}))<len(U):report.append(f'{lg} {lv}: only {len(st.get("units",{}))}/{len(U)} lessons written, kept as it was');return

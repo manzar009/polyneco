@@ -1,1 +1,5238 @@
-{"lang": "es", "level": "A2", "units": [{"topic": "Last weekend", "em": "🗓️", "about": "what you did, past events, weekend", "g": 0, "grammar": ["Ser or estar?", "es aburrido · está aburrido", "Ser is what something is like; estar is how it is right now."]}, {"topic": "When I was a child", "em": "🧒", "about": "childhood, memories, used to", "g": 1, "grammar": ["Past: what happened", "hablé · comí · viví", "The pretérito tells finished events."]}, {"topic": "Friends", "em": "🤝", "about": "friends, meeting people, relationships", "g": 2, "grammar": ["Past of ir and ser", "fui · fuiste · fue", "Ir and ser share the same past forms."]}, {"topic": "Home and furniture", "em": "🛋️", "about": "flat, house, furniture, moving", "g": 3, "grammar": ["Irregular past", "hice · tuve · estuve · pude", "Some common verbs have their own past stem and no accent."]}, {"topic": "Housework", "em": "🧹", "about": "cleaning, washing, chores, helping at home", "g": 4, "grammar": ["Used to", "hablaba · comía", "The imperfecto is for habits and background in the past."]}, {"topic": "Cooking", "em": "🍳", "about": "cooking, recipes, ingredients, kitchen", "g": 5, "grammar": ["Two pasts together", "estaba … cuando …", "Imperfecto sets the scene, pretérito is what happened."]}, {"topic": "Eating out", "em": "🍝", "about": "restaurants, ordering, tastes, recommendations", "g": 6, "grammar": ["Have done", "he comido · has visto", "Haber + -ado/-ido: things done up to now."]}, {"topic": "Shopping and prices", "em": "🛍️", "about": "shopping, prices, sales, cheap, expensive", "g": 7, "grammar": ["Irregular -ado forms", "hecho · visto · dicho · escrito", "A few verbs have their own form after haber."]}, {"topic": "Clothes and fashion", "em": "👗", "about": "fashion, trying on, sizes, style", "g": 8, "grammar": ["Comparing", "más … que · menos … que · tan … como", "Más que, menos que, tan como."]}, {"topic": "At the doctor's", "em": "🩺", "about": "illness, symptoms, medicine, advice", "g": 9, "grammar": ["The best, the most", "el más … · mejor · peor", "Bueno and malo become mejor and peor."]}, {"topic": "Keeping fit", "em": "🏃", "about": "exercise, sport, healthy habits", "g": 10, "grammar": ["Him, her, it", "lo · la · los · las", "These go before the verb."]}, {"topic": "Holidays", "em": "🏖️", "about": "holidays, travel, beach, mountains", "g": 11, "grammar": ["To him, to her", "le · les · se lo", "Le for to him or her. Le + lo becomes se lo."]}, {"topic": "At the hotel", "em": "🏨", "about": "booking, rooms, reception, problems", "g": 12, "grammar": ["Telling someone to do it", "¡Habla! · ¡Come! · ¡Ven!", "The tú command looks like the he/she form."]}, {"topic": "Trains, buses and planes", "em": "✈️", "about": "tickets, timetables, airport, station", "g": 13, "grammar": ["Don't!", "no hables · no comas", "For no + command, swap the vowel: -ar to -es, -er to -as."]}, {"topic": "Asking the way", "em": "🗺️", "about": "directions, maps, landmarks", "g": 14, "grammar": ["For and by", "por · para", "Para is the goal; por is the reason, the route or the exchange."]}, {"topic": "Nature and weather", "em": "🌦️", "about": "nature, seasons, weather forecast", "g": 15, "grammar": ["It's been … since", "hace + time", "Hace dos años: two years ago."]}, {"topic": "Work", "em": "💼", "about": "jobs, workplace, colleagues, meetings", "g": 16, "grammar": ["Will", "hablaré · comeré · iré", "The future: add the ending to the whole verb."]}, {"topic": "Studying", "em": "📚", "about": "school, exams, studying, languages", "g": 17, "grammar": ["Would", "me gustaría · podría", "The conditional makes things polite."]}, {"topic": "Phones and computers", "em": "💻", "about": "technology, internet, apps, messages", "g": 18, "grammar": ["Should", "debería · hay que", "Debería is advice; hay que is what everyone has to do."]}, {"topic": "Films, music and books", "em": "🎬", "about": "entertainment, likes, recommendations", "g": 19, "grammar": ["Already, still, not yet", "ya · todavía · todavía no", "Ya is already; todavía no is not yet."]}, {"topic": "Festivals", "em": "🎆", "about": "festivals, holidays, traditions", "g": 20, "grammar": ["Someone, nobody", "alguien · nadie · algo · nada", "Spanish uses double negatives: no veo nada."]}, {"topic": "Making plans", "em": "📅", "about": "invitations, accepting, declining, arranging to meet", "g": 21, "grammar": ["Feelings: it hurts, it worries me", "me duele · me preocupa", "These work like gustar."]}, {"topic": "Comparing things", "em": "⚖️", "about": "comparisons, better, the best, more, less", "g": 22, "grammar": ["Opinions", "creo que · me parece que", "Creo que + what you think."]}, {"topic": "Rules and advice", "em": "🚦", "about": "must, should, rules, advice", "g": 23, "grammar": ["Wishes", "espero que · ojalá + subjunctive", "After espero que and ojalá the verb changes mood."]}, {"topic": "Problems", "em": "🔧", "about": "things going wrong, complaints, help", "g": 24, "grammar": ["When I…, after I…", "cuando + subjunctive", "For the future, cuando takes the subjunctive."]}, {"topic": "Feelings and opinions", "em": "💭", "about": "opinions, agreeing, feelings, reasons", "g": 25, "grammar": ["Shopping", "¿Cuánto cuesta? · talla · me lo llevo", "Me lo llevo: I'll take it."]}, {"topic": "Our planet", "em": "🌍", "about": "environment, recycling, nature", "g": 26, "grammar": ["At the doctor", "me duele · tengo fiebre · desde", "Desde + when it started."]}, {"topic": "City and countryside", "em": "🌾", "about": "city life, country life, differences", "g": 27, "grammar": ["Directions", "sigue recto · gira · a la derecha", "Sigue, gira, cruza: everyday direction words."]}, {"topic": "Dreams and plans", "em": "🌠", "about": "future, dreams, plans, hopes", "g": 28, "grammar": ["Which, who, that", "que · donde · quien", "Que joins two ideas: the man that…"]}, {"topic": "Telling a story", "em": "📖", "about": "stories, sequence, then, after that", "g": 29, "grammar": ["Making plans", "¿Quedamos? · ¿Te apetece…?", "Quedar is to meet up. ¿Te apetece? is do you fancy?"]}], "words": [["es701", "la disculpa", "", "", "apology"], ["es702", "el vecino", "", "", "neighbor"], ["es703", "el caballero", "", "", "gentleman"], ["es704", "la sociedad", "", "", "society"], ["es705", "el paciente", "", "", "patient"], ["es706", "el miembro", "", "", "member"], ["es707", "el cliente", "", "", "client"], ["es708", "el contacto", "", "", "contact"], ["es709", "el encuentro", "", "", "meeting"], ["es710", "la comunidad", "", "", "community"], ["es711", "americano", "", "", "American"], ["es712", "el testigo", "", "", "witness"], ["es713", "la pareja", "", "", "couple"], ["es714", "el héroe", "", "", "hero"], ["es715", "el líder", "", "", "leader"], ["es716", "el dulce", "", "", "candy"], ["es717", "cenar", "", "", "to dine"], ["es718", "la botella", "", "", "bottle"], ["es719", "el pedazo", "", "", "piece"], ["es720", "fresco", "", "", "fresh"], ["es721", "el cuchillo", "", "", "knife"], ["es722", "la bebida", "", "", "drink"], ["es723", "el color", "", "", "color"], ["es724", "la sala", "", "", "living room"], ["es725", "el departamento", "", "", "apartment, department"], ["es726", "la televisión", "", "", "television"], ["es727", "la pared", "", "", "wall"], ["es728", "el hogar", "", "", "home"], ["es729", "la basura", "", "", "trash"], ["es730", "la propiedad", "", "", "property"], ["es731", "el cuadro", "", "", "painting"], ["es732", "el apartamento", "", "", "apartment"], ["es733", "el jardín", "", "", "garden"], ["es734", "la escalera", "", "", "stairs"], ["es735", "el gas", "", "", "gas"], ["es736", "ya", "", "", "already, now"], ["es737", "luego", "", "", "then"], ["es738", "todavía", "", "", "still"], ["es739", "el fin", "", "", "end"], ["es740", "pronto", "", "", "soon"], ["es741", "el verano", "", "", "summer"], ["es742", "anoche", "", "", "last night"], ["es743", "el siglo", "", "", "century"], ["es744", "la cita", "", "", "appointment"], ["es745", "presente", "", "", "present"], ["es746", "la época", "", "", "time period"], ["es747", "el rato", "", "", "while"], ["es748", "la ocasión", "", "", "occasion"], ["es749", "actual", "", "", "current"], ["es750", "la prisa", "", "", "hurry"], ["es751", "la fecha", "", "", "date"], ["es752", "inmediato", "", "", "immediate"], ["es753", "enseguida", "", "", "immediately"], ["es754", "el período", "", "", "period"], ["es755", "julio", "", "", "July"], ["es756", "temprano", "", "", "early"], ["es757", "inmediatamente", "", "", "immediately"], ["es758", "el reloj", "", "", "clock"], ["es759", "el comienzo", "", "", "beginning"], ["es760", "la temporada", "", "", "season"], ["es761", "durar", "", "", "to last"], ["es762", "el dolor", "", "", "pain"], ["es763", "la salud", "", "", "health"], ["es764", "la mente", "", "", "mind"], ["es765", "la enfermedad", "", "", "illness"], ["es766", "la espalda", "", "", "back"], ["es767", "doler", "", "", "to hurt"], ["es768", "oler", "", "", "to smell"], ["es769", "el cerebro", "", "", "brain"], ["es770", "la piel", "", "", "skin"], ["es771", "respirar", "", "", "to breathe"], ["es772", "la mirada", "", "", "look"], ["es773", "el tratamiento", "", "", "treatment"], ["es774", "el cuello", "", "", "neck"], ["es775", "el diente", "", "", "tooth"], ["es776", "la lengua", "", "", "tongue / language"], ["es777", "el rostro", "", "", "face"], ["es778", "la visión", "", "", "vision"], ["es779", "el pecho", "", "", "chest"], ["es780", "la nariz", "", "", "nose"], ["es781", "el hueso", "", "", "bone"], ["es782", "embarazado", "", "", "pregnant"], ["es783", "lastimar", "", "", "to hurt"], ["es784", "el cabello", "", "", "hair"], ["es785", "dentro", "", "", "inside"], ["es786", "cerca", "", "", "near"], ["es787", "lejos", "", "", "far"], ["es788", "el interior", "", "", "interior"], ["es789", "la fuente", "", "", "fountain"], ["es790", "la izquierda", "", "", "left"], ["es791", "la derecha", "", "", "right"], ["es792", "la entrada", "", "", "entrance"], ["es793", "el edificio", "", "", "building"], ["es794", "el norte", "", "", "north"], ["es795", "la salida", "", "", "exit"], ["es796", "el área", "", "", "area"], ["es797", "el sur", "", "", "south"], ["es798", "el cine", "", "", "cinema"], ["es799", "perder", "", "", "to lose"], ["es800", "recordar", "", "", "to remember"], ["es801", "cambiar", "", "", "to change"], ["es802", "olvidar", "", "", "to forget"], ["es803", "ganar", "", "", "to win"], ["es804", "enviar", "", "", "to send"], ["es805", "elegir", "", "", "to choose"], ["es806", "probar", "", "", "to try"], ["es807", "llorar", "", "", "to cry"], ["es808", "reír", "", "", "to laugh"], ["es809", "saltar", "", "", "to jump"], ["es810", "apagar", "", "", "to turn off"], ["es811", "encender", "", "", "to turn on"], ["es812", "proteger", "", "", "to protect"], ["es813", "abandonar", "", "", "to abandon"], ["es814", "crear", "", "", "to create"], ["es815", "dirigir", "", "", "to direct"], ["es816", "el movimiento", "", "", "movement"], ["es817", "capaz", "", "", "capable"], ["es818", "increíble", "", "", "incredible"], ["es819", "divertido", "", "", "fun"], ["es820", "principal", "", "", "main"], ["es821", "económico", "", "", "economic"], ["es822", "distinto", "", "", "different"], ["es823", "normal", "", "", "normal"], ["es824", "querido", "", "", "dear"], ["es825", "completo", "", "", "complete"], ["es826", "maravilloso", "", "", "wonderful"], ["es827", "imposible", "", "", "impossible"], ["es828", "privado", "", "", "private"], ["es829", "común", "", "", "common"], ["es830", "preparado", "", "", "prepared"], ["es831", "interesante", "", "", "interesting"], ["es832", "menor", "", "", "smaller"], ["es833", "peligroso", "", "", "dangerous"], ["es834", "sentir", "", "", "to feel"], ["es835", "sufrir", "", "", "to suffer"], ["es836", "la pena", "", "", "pity"], ["es837", "el interés", "", "", "interest"], ["es838", "el deseo", "", "", "wish"], ["es839", "el gusto", "", "", "taste"], ["es840", "disfrutar", "", "", "to enjoy"], ["es841", "odiar", "", "", "to hate"], ["es842", "el placer", "", "", "pleasure"], ["es843", "interesar", "", "", "to interest"], ["es844", "el hambre", "", "", "hunger"], ["es845", "la sorpresa", "", "", "surprise"], ["es846", "preocupado", "", "", "worried"], ["es847", "asustar", "", "", "to scare"], ["es848", "calmar", "", "", "to calm"], ["es849", "la esperanza", "", "", "hope"], ["es850", "el sentimiento", "", "", "feeling"], ["es851", "la fiesta", "", "", "party"], ["es852", "el arte", "", "", "art"], ["es853", "la canción", "", "", "song"], ["es854", "la actividad", "", "", "activity"], ["es855", "el club", "", "", "club"], ["es856", "la escena", "", "", "scene"], ["es857", "la visita", "", "", "visit"], ["es858", "la broma", "", "", "joke"], ["es859", "la serie", "", "", "series"], ["es860", "celebrar", "", "", "to celebrate"], ["es861", "divertir", "", "", "to entertain"], ["es862", "descansar", "", "", "to rest"], ["es863", "la banda", "", "", "band"], ["es864", "el baile", "", "", "dance"], ["es865", "la victoria", "", "", "victory"], ["es866", "el personaje", "", "", "character"], ["es867", "el premio", "", "", "prize"], ["es868", "pintar", "", "", "to paint"], ["es869", "el fútbol", "", "", "football"], ["es870", "la pintura", "", "", "painting"], ["es871", "el espectáculo", "", "", "show"], ["es872", "el cuento", "", "", "story"], ["es873", "la revista", "", "", "magazine"], ["es874", "la disco", "", "", "club"], ["es875", "el ejercicio", "", "", "exercise"], ["es876", "la fotografía", "", "", "photograph"], ["es877", "el profesor", "", "", "teacher"], ["es878", "el maestro", "", "", "teacher"], ["es879", "la nota", "", "", "note"], ["es880", "la regla", "", "", "rule"], ["es881", "investigar", "", "", "to investigate"], ["es882", "el estudiante", "", "", "student"], ["es883", "la ciencia", "", "", "science"], ["es884", "el inglés", "", "", "English"], ["es885", "el grado", "", "", "degree"], ["es886", "el escrito", "", "", "writing"], ["es887", "el conocimiento", "", "", "knowledge"], ["es888", "la página", "", "", "page"], ["es889", "la educación", "", "", "education"], ["es890", "el término", "", "", "term"], ["es891", "la teoría", "", "", "theory"], ["es892", "la tarea", "", "", "homework"], ["es893", "la solución", "", "", "solution"], ["es894", "la práctica", "", "", "practice"], ["es895", "el título", "", "", "title"], ["es896", "el curso", "", "", "course"], ["es897", "el texto", "", "", "text"], ["es898", "el sujeto", "", "", "subject"], ["es899", "el instituto", "", "", "institute"], ["es900", "el análisis", "", "", "analysis"], ["es901", "el examen", "", "", "exam"], ["es902", "la materia", "", "", "subject"], ["es903", "el médico", "", "", "doctor"], ["es904", "el cargo", "", "", "position"], ["es905", "el proyecto", "", "", "project"], ["es906", "la carrera", "", "", "career"], ["es907", "la experiencia", "", "", "experience"], ["es908", "el informe", "", "", "report"], ["es909", "el desarrollo", "", "", "development"], ["es910", "el éxito", "", "", "success"], ["es911", "despedir", "", "", "to fire, to dismiss"], ["es912", "profesional", "", "", "professional"], ["es913", "el actor", "", "", "actor"], ["es914", "la organización", "", "", "organization"], ["es915", "el secretario", "", "", "secretary"], ["es916", "la junta", "", "", "board"], ["es917", "la comisión", "", "", "committee"], ["es918", "el capital", "", "", "capital (money)"], ["es919", "la declaración", "", "", "statement"], ["es920", "la comunicación", "", "", "communication"], ["es921", "la producción", "", "", "production"], ["es922", "la responsabilidad", "", "", "responsibility"], ["es923", "contratar", "", "", "to hire"], ["es924", "la venta", "", "", "sale"], ["es925", "el viaje", "", "", "trip"], ["es926", "el hotel", "", "", "hotel"], ["es927", "el vuelo", "", "", "flight"], ["es928", "el barco", "", "", "boat"], ["es929", "el avión", "", "", "airplane"], ["es930", "el metro", "", "", "meter"], ["es931", "la nave", "", "", "ship"], ["es932", "el destino", "", "", "destination"], ["es933", "el regreso", "", "", "return"], ["es934", "la distancia", "", "", "distance"], ["es935", "la vía", "", "", "track / route"], ["es936", "el asiento", "", "", "seat"], ["es937", "el camión", "", "", "truck"], ["es938", "el kilómetro", "", "", "kilometer"], ["es939", "la carretera", "", "", "highway"], ["es940", "la vacación", "", "", "vacation"], ["es941", "el vehículo", "", "", "vehicle"], ["es942", "el taxi", "", "", "taxi"], ["es943", "el sol", "", "", "sun"], ["es944", "el viento", "", "", "wind"], ["es945", "la lluvia", "", "", "rain"], ["es946", "la estrella", "", "", "star"], ["es947", "el suelo", "", "", "ground"], ["es948", "la especie", "", "", "species"], ["es949", "la flor", "", "", "flower"], ["es950", "la isla", "", "", "island"], ["es951", "la luna", "", "", "moon"], ["es952", "el planeta", "", "", "planet"], ["es953", "la naturaleza", "", "", "nature"], ["es954", "la piedra", "", "", "stone"], ["es955", "la costa", "", "", "coast"], ["es956", "el bosque", "", "", "forest"], ["es957", "el calor", "", "", "heat"], ["es958", "el rayo", "", "", "ray"], ["es959", "la huella", "", "", "footprint"], ["es960", "el ambiente", "", "", "environment"], ["es961", "la corriente", "", "", "current"], ["es962", "el terreno", "", "", "land"], ["es963", "el universo", "", "", "universe"], ["es964", "la hoja", "", "", "leaf"], ["es965", "la luz", "", "", "light"], ["es966", "la posibilidad", "", "", "possibility"], ["es967", "el consejo", "", "", "advice"], ["es968", "el daño", "", "", "damage"], ["es969", "la base", "", "", "base"], ["es970", "la mayoría", "", "", "majority"], ["es971", "la condición", "", "", "condition"], ["es972", "el efecto", "", "", "effect"], ["es973", "la libertad", "", "", "freedom"], ["es974", "la caja", "", "", "box"], ["es975", "la causa", "", "", "cause"], ["es976", "el trato", "", "", "deal"], ["es977", "el objetivo", "", "", "objective"], ["es978", "la posición", "", "", "position"], ["es979", "la medida", "", "", "measurement"], ["es980", "la diferencia", "", "", "difference"], ["es981", "el precio", "", "", "price"], ["es982", "la opinión", "", "", "opinion"], ["es983", "solo", "", "", "only"], ["es984", "encima", "", "", "above"], ["es985", "delante", "", "", "in front"], ["es986", "vuestro", "", "", "your"], ["es987", "jamás", "", "", "never"], ["es988", "alrededor", "", "", "around"], ["es989", "apenas", "", "", "barely"], ["es990", "totalmente", "", "", "totally"], ["es991", "finalmente", "", "", "finally"], ["es992", "completamente", "", "", "completely"], ["es993", "aun", "", "", "even"], ["es994", "adónde", "", "", "where to"], ["es995", "especialmente", "", "", "especially"], ["es996", "acá", "", "", "here"], ["es997", "la consecuencia", "", "", "consequence"], ["es998", "adentro", "", "", "inside"], ["es999", "la conversación", "", "", "conversation"], ["es1000", "el autor", "", "", "author"], ["es1001", "el jugador", "", "", "player"], ["es1002", "la población", "", "", "population"], ["es1003", "el artista", "", "", "artist"], ["es1004", "el nene", "", "", "baby"], ["es1005", "el dueño", "", "", "owner"], ["es1006", "el carácter", "", "", "character"], ["es1007", "la actitud", "", "", "attitude"], ["es1008", "el príncipe", "", "", "prince"], ["es1009", "el ciudadano", "", "", "citizen"], ["es1010", "el extranjero", "", "", "foreigner"], ["es1011", "italiano", "", "", "Italian"], ["es1012", "el experto", "", "", "expert"], ["es1013", "la pista", "", "", "track"], ["es1014", "el teatro", "", "", "theater"], ["es1015", "la nación", "", "", "nation"], ["es1016", "la región", "", "", "region"], ["es1017", "la plaza", "", "", "square / plaza"], ["es1018", "el laboratorio", "", "", "laboratory"], ["es1019", "el acceso", "", "", "access"], ["es1020", "el puente", "", "", "bridge"], ["es1021", "el escenario", "", "", "stage"], ["es1022", "el barrio", "", "", "neighborhood"], ["es1023", "la institución", "", "", "institution"], ["es1024", "la construcción", "", "", "construction"], ["es1025", "el canal", "", "", "channel"], ["es1026", "ocupar", "", "", "to occupy"], ["es1027", "volar", "", "", "to fly"], ["es1028", "crecer", "", "", "to grow"], ["es1029", "alcanzar", "", "", "to reach"], ["es1030", "entregar", "", "", "to deliver"], ["es1031", "recuperar", "", "", "to recover"], ["es1032", "merecer", "", "", "to deserve"], ["es1033", "incluir", "", "", "to include"], ["es1034", "cortar", "", "", "to cut"], ["es1035", "formar", "", "", "to form"], ["es1036", "guardar", "", "", "to save"], ["es1037", "controlar", "", "", "to control"], ["es1038", "observar", "", "", "to observe"], ["es1039", "señalar", "", "", "to point"], ["es1040", "negar", "", "", "to deny"], ["es1041", "marchar", "", "", "to walk"], ["es1042", "nacer", "", "", "to be born"], ["es1043", "esconder", "", "", "to hide"], ["es1044", "salvo", "", "", "safe"], ["es1045", "simple", "", "", "simple"], ["es1046", "debido", "", "", "due"], ["es1047", "internacional", "", "", "international"], ["es1048", "total", "", "", "total"], ["es1049", "equivocado", "", "", "wrong"], ["es1050", "natural", "", "", "natural"], ["es1051", "local", "", "", "local"], ["es1052", "terrible", "", "", "terrible"], ["es1053", "cerrado", "", "", "closed"], ["es1054", "el aspecto", "", "", "appearance"], ["es1055", "contrario", "", "", "opposite"], ["es1056", "central", "", "", "central"], ["es1057", "horrible", "", "", "horrible"], ["es1058", "el peso", "", "", "weight"], ["es1059", "alemán", "", "", "German"], ["es1060", "superior", "", "", "superior"], ["es1061", "nervioso", "", "", "nervous"], ["es1062", "el honor", "", "", "honor"], ["es1063", "el respeto", "", "", "respect"], ["es1064", "la locura", "", "", "madness"], ["es1065", "la intención", "", "", "intention"], ["es1066", "orgulloso", "", "", "proud"], ["es1067", "la felicidad", "", "", "happiness"], ["es1068", "encantado", "", "", "delighted"], ["es1069", "la confianza", "", "", "trust"], ["es1070", "la calma", "", "", "calm"], ["es1071", "el beso", "", "", "kiss"], ["es1072", "asustado", "", "", "scared"], ["es1073", "la voluntad", "", "", "will / wish"], ["es1074", "interesado", "", "", "interested"], ["es1075", "la sensación", "", "", "sensation"], ["es1076", "la conciencia", "", "", "conscience"], ["es1077", "el documento", "", "", "document"], ["es1078", "el registro", "", "", "record"], ["es1079", "el contrato", "", "", "contract"], ["es1080", "el trabajador", "", "", "worker"], ["es1081", "el colega", "", "", "colleague"], ["es1082", "la economía", "", "", "economy"], ["es1083", "el pago", "", "", "payment"], ["es1084", "el discurso", "", "", "speech"], ["es1085", "el archivo", "", "", "file"], ["es1086", "el socio", "", "", "partner"], ["es1087", "la entrevista", "", "", "interview"], ["es1088", "el empleo", "", "", "job"], ["es1089", "el periodista", "", "", "journalist"], ["es1090", "la administración", "", "", "administration"], ["es1091", "la propuesta", "", "", "proposal"], ["es1092", "la firma", "", "", "signature"], ["es1093", "el escritor", "", "", "writer"], ["es1094", "la industria", "", "", "industry"], ["es1095", "el candidato", "", "", "candidate"], ["es1096", "el compromiso", "", "", "commitment"], ["es1097", "el empleado", "", "", "employee"], ["es1098", "el silencio", "", "", "silence"], ["es1099", "la necesidad", "", "", "need"], ["es1100", "la energía", "", "", "energy"], ["es1101", "la señal", "", "", "sign"], ["es1102", "la muestra", "", "", "sample"], ["es1103", "la cuestión", "", "", "matter, issue"], ["es1104", "el dato", "", "", "piece of information, data"], ["es1105", "el motivo", "", "", "reason"], ["es1106", "la unidad", "", "", "unit"], ["es1107", "el montón", "", "", "pile, a lot"], ["es1108", "el peligro", "", "", "danger"], ["es1109", "el producto", "", "", "product"], ["es1110", "el oro", "", "", "gold"], ["es1111", "el acto", "", "", "act, action"], ["es1112", "la radio", "", "", "radio"], ["es1113", "el intento", "", "", "attempt"], ["es1114", "el riesgo", "", "", "risk"], ["es1115", "el uso", "", "", "use"], ["es1116", "solamente", "", "", "only"], ["es1117", "acaso", "", "", "perhaps"], ["es1118", "aquél", "", "", "that one"], ["es1119", "excepto", "", "", "except"], ["es1120", "el porqué", "", "", "reason"], ["es1121", "definitivamente", "", "", "definitely"], ["es1122", "mediante", "", "", "by means of"], ["es1123", "absolutamente", "", "", "absolutely"], ["es1124", "directamente", "", "", "directly"], ["es1125", "precisamente", "", "", "precisely"], ["es1126", "ojalá", "", "", "hopefully"], ["es1127", "u", "", "", "or"], ["es1128", "seguramente", "", "", "surely"], ["es1129", "la expresión", "", "", "expression"], ["es1130", "obviamente", "", "", "obviously"], ["es1131", "costar", "", "", "to cost"], ["es1132", "soltar", "", "", "to let go"], ["es1133", "jurar", "", "", "to swear"], ["es1134", "agradecer", "", "", "to thank"], ["es1135", "unir", "", "", "to join"], ["es1136", "acordar", "", "", "to agree"], ["es1137", "enfrentar", "", "", "to face, to confront"], ["es1138", "representar", "", "", "to represent"], ["es1139", "construir", "", "", "to build"], ["es1140", "mencionar", "", "", "to mention"], ["es1141", "revisar", "", "", "to check, to review"], ["es1142", "atrapar", "", "", "to catch"], ["es1143", "manejar", "", "", "to drive, to handle"], ["es1144", "cometer", "", "", "to commit (a mistake)"], ["es1145", "huir", "", "", "to flee, to run away"], ["es1146", "informar", "", "", "to inform"], ["es1147", "hallar", "", "", "to find"], ["es1148", "enterar", "", "", "to inform"], ["es1149", "sentado", "", "", "seated"], ["es1150", "oscuro", "", "", "dark"], ["es1151", "gracioso", "", "", "funny"], ["es1152", "responsable", "", "", "responsible"], ["es1153", "físico", "", "", "physical"], ["es1154", "amable", "", "", "kind"], ["es1155", "francés", "", "", "French"], ["es1156", "entero", "", "", "whole"], ["es1157", "científico", "", "", "scientific"], ["es1158", "falso", "", "", "false"], ["es1159", "dispuesto", "", "", "willing"], ["es1160", "directo", "", "", "direct"], ["es1161", "limpio", "", "", "clean"], ["es1162", "europeo", "", "", "European"], ["es1163", "inteligente", "", "", "intelligent"], ["es1164", "grave", "", "", "serious"], ["es1165", "enorme", "", "", "enormous"], ["es1166", "el cabo", "", "", "end"], ["es1167", "el corte", "", "", "cut"], ["es1168", "la opción", "", "", "option"], ["es1169", "el objeto", "", "", "object"], ["es1170", "la prensa", "", "", "press"], ["es1171", "el modelo", "", "", "model"], ["es1172", "la bolsa", "", "", "bag"], ["es1173", "el diario", "", "", "diary"], ["es1174", "la memoria", "", "", "memory"], ["es1175", "el artículo", "", "", "article"], ["es1176", "la presencia", "", "", "presence"], ["es1177", "la máquina", "", "", "machine"], ["es1178", "el permiso", "", "", "permission"], ["es1179", "la función", "", "", "function"], ["es1180", "el apoyo", "", "", "support"], ["es1181", "el estilo", "", "", "style"], ["es1182", "el material", "", "", "material"], ["es1183", "la figura", "", "", "figure"], ["es1184", "depender", "", "", "to depend"], ["es1185", "compartir", "", "", "to share"], ["es1186", "besar", "", "", "to kiss"], ["es1187", "pertenecer", "", "", "to belong"], ["es1188", "repetir", "", "", "to repeat"], ["es1189", "cubrir", "", "", "to cover"], ["es1190", "permanecer", "", "", "to stay"], ["es1191", "apartar", "", "", "to separate"], ["es1192", "desarrollar", "", "", "to develop"], ["es1193", "prestar", "", "", "to lend"], ["es1194", "discutir", "", "", "to argue"], ["es1195", "pegar", "", "", "to stick"], ["es1196", "defender", "", "", "to defend"], ["es1197", "superar", "", "", "to overcome"], ["es1198", "bromear", "", "", "to joke"], ["es1199", "encargar", "", "", "to entrust"], ["es1200", "declarar", "", "", "to declare"], ["es1201", "colocar", "", "", "to place"], ["es1202", "popular", "", "", "popular"], ["es1203", "civil", "", "", "civil"], ["es1204", "absoluto", "", "", "absolute"], ["es1205", "excelente", "", "", "excellent"], ["es1206", "mundial", "", "", "worldwide"], ["es1207", "precioso", "", "", "beautiful"], ["es1208", "máximo", "", "", "maximum"], ["es1209", "agradable", "", "", "pleasant"], ["es1210", "bello", "", "", "beautiful"], ["es1211", "guapo", "", "", "handsome"], ["es1212", "ocupado", "", "", "busy"], ["es1213", "famoso", "", "", "famous"], ["es1214", "roto", "", "", "broken"], ["es1215", "puro", "", "", "pure"], ["es1216", "exacto", "", "", "exact"], ["es1217", "inocente", "", "", "innocent"], ["es1218", "fantástico", "", "", "fantastic"], ["es1219", "el periódico", "", "", "newspaper"], ["es1220", "el detalle", "", "", "detail"], ["es1221", "el recurso", "", "", "resource"], ["es1222", "la red", "", "", "network"], ["es1223", "la presión", "", "", "pressure"], ["es1224", "la cultura", "", "", "culture"], ["es1225", "la marca", "", "", "brand"], ["es1226", "la tarjeta", "", "", "card"], ["es1227", "el elemento", "", "", "element"], ["es1228", "el propósito", "", "", "purpose"], ["es1229", "la capacidad", "", "", "ability"], ["es1230", "la pieza", "", "", "piece"], ["es1231", "el sonido", "", "", "sound"], ["es1232", "el pensamiento", "", "", "thought"], ["es1233", "la importancia", "", "", "importance"], ["es1234", "la compra", "", "", "purchase"], ["es1235", "el toque", "", "", "touch"], ["es1236", "el ruido", "", "", "noise"], ["es1237", "indicar", "", "", "to indicate"], ["es1238", "causar", "", "", "to cause"], ["es1239", "afirmar", "", "", "to state"], ["es1240", "iniciar", "", "", "to begin"], ["es1241", "retirar", "", "", "to remove"], ["es1242", "arruinar", "", "", "to ruin"], ["es1243", "pretender", "", "", "to intend"], ["es1244", "agarrar", "", "", "to grab"], ["es1245", "sobrevivir", "", "", "to survive"], ["es1246", "establecer", "", "", "to establish"], ["es1247", "lanzar", "", "", "to throw"], ["es1248", "ordenar", "", "", "to order"], ["es1249", "provocar", "", "", "to cause"], ["es1250", "sorprender", "", "", "to surprise"], ["es1251", "ocultar", "", "", "to hide"], ["es1252", "publicar", "", "", "to publish"], ["es1253", "añadir", "", "", "to add"], ["es1254", "cruzar", "", "", "to cross"], ["es1255", "seguido", "", "", "consecutive"], ["es1256", "exterior", "", "", "exterior"], ["es1257", "interno", "", "", "internal"], ["es1258", "sucio", "", "", "dirty"], ["es1259", "adecuado", "", "", "adequate"], ["es1260", "estupendo", "", "", "great / stupendous"], ["es1261", "ridículo", "", "", "ridiculous"], ["es1262", "ruso", "", "", "Russian"], ["es1263", "comercial", "", "", "commercial"], ["es1264", "particular", "", "", "particular / specific"], ["es1265", "mínimo", "", "", "minimum"], ["es1266", "diverso", "", "", "diverse"], ["es1267", "poderoso", "", "", "powerful"], ["es1268", "dormido", "", "", "asleep"], ["es1269", "la altura", "", "", "height"], ["es1270", "cercano", "", "", "nearby"], ["es1271", "legal", "", "", "legal"], ["es1272", "el código", "", "", "code"], ["es1273", "la calidad", "", "", "quality"], ["es1274", "el pedido", "", "", "order"], ["es1275", "la medicina", "", "", "medicine"], ["es1276", "la oferta", "", "", "offer"], ["es1277", "la pérdida", "", "", "loss"], ["es1278", "la velocidad", "", "", "speed"], ["es1279", "la tontería", "", "", "nonsense / foolishness"], ["es1280", "el límite", "", "", "limit"], ["es1281", "el fantasma", "", "", "ghost"], ["es1282", "la estructura", "", "", "structure"], ["es1283", "la carga", "", "", "load"], ["es1284", "el origen", "", "", "origin"], ["es1285", "la unión", "", "", "union"], ["es1286", "la evidencia", "", "", "evidence"], ["es1287", "el turno", "", "", "turn"], ["es1288", "la emergencia", "", "", "emergency"], ["es1289", "la cadena", "", "", "chain"], ["es1290", "acostar", "", "", "to put to bed"], ["es1291", "vigilar", "", "", "to watch"], ["es1292", "confirmar", "", "", "to confirm"], ["es1293", "el esfuerzo", "", "", "effort"], ["es1294", "equivocar", "", "", "to make a mistake"], ["es1295", "participar", "", "", "to participate"], ["es1296", "aumentar", "", "", "to increase"], ["es1297", "sugerir", "", "", "to suggest"], ["es1298", "aguantar", "", "", "to endure"], ["es1299", "avisar", "", "", "to notify"], ["es1300", "obligar", "", "", "to force"], ["es1301", "registrar", "", "", "to register"], ["es1302", "anunciar", "", "", "to announce"], ["es1303", "separar", "", "", "to separate"], ["es1304", "expresar", "", "", "to express"], ["es1305", "mejorar", "", "", "to improve"], ["es1306", "notar", "", "", "to notice"], ["es1307", "apuntar", "", "", "to point"], ["es1308", "parecido", "", "", "similar"], ["es1309", "original", "", "", "original"], ["es1310", "moral", "", "", "moral"], ["es1311", "la belleza", "", "", "beauty"], ["es1312", "histórico", "", "", "historical"], ["es1313", "débil", "", "", "weak"], ["es1314", "moderno", "", "", "modern"], ["es1315", "quieto", "", "", "still"], ["es1316", "el tamaño", "", "", "size"], ["es1317", "efectivo", "", "", "effective"], ["es1318", "cultural", "", "", "cultural"], ["es1319", "positivo", "", "", "positive"], ["es1320", "norteamericano", "", "", "North American"], ["es1321", "sencillo", "", "", "simple"], ["es1322", "atrapado", "", "", "trapped"], ["es1323", "el monstruo", "", "", "monster"], ["es1324", "el crédito", "", "", "credit"], ["es1325", "el vistazo", "", "", "glance"], ["es1326", "la tecnología", "", "", "technology"], ["es1327", "el mando", "", "", "remote control"], ["es1328", "la circunstancia", "", "", "circumstance"], ["es1329", "la existencia", "", "", "existence"], ["es1330", "la protección", "", "", "protection"], ["es1331", "el concepto", "", "", "concept"], ["es1332", "el beneficio", "", "", "benefit"], ["es1333", "el método", "", "", "method"], ["es1334", "la deuda", "", "", "debt"], ["es1335", "la clave", "", "", "key"], ["es1336", "la norma", "", "", "rule"], ["es1337", "la boda", "", "", "wedding"], ["es1338", "casado", "", "", "married"], ["es1339", "familiar", "", "", "familiar"], ["es1340", "el matrimonio", "", "", "marriage"], ["es1341", "asumir", "", "", "to assume"], ["es1342", "atreverse", "", "", "to dare"], ["es1343", "firmar", "", "", "to sign"], ["es1344", "convencer", "", "", "to convince"], ["es1345", "atender", "", "", "to assist"], ["es1346", "insistir", "", "", "to insist"], ["es1347", "identificar", "", "", "to identify"], ["es1348", "impedir", "", "", "to prevent"], ["es1349", "relajar", "", "", "to relax"], ["es1350", "colgar", "", "", "to hang"], ["es1351", "dedicar", "", "", "to dedicate"], ["es1352", "contener", "", "", "to contain"], ["es1353", "dudar", "", "", "to doubt"], ["es1354", "quemar", "", "", "to burn"], ["es1355", "mudar", "", "", "to move (relocate)"], ["es1356", "adivinar", "", "", "to guess"], ["es1357", "rodear", "", "", "to surround"], ["es1358", "planear", "", "", "to plan"], ["es1359", "tercero", "", "", "third"], ["es1360", "la mitad", "", "", "half"], ["es1361", "la cantidad", "", "", "amount"], ["es1362", "doble", "", "", "double"], ["es1363", "ciento", "", "", "one hundred"], ["es1364", "el animal", "", "", "animal"], ["es1365", "el ganado", "", "", "cattle"], ["es1366", "el cerdo", "", "", "pig"], ["es1367", "el mono", "", "", "monkey"], ["es1368", "el traje", "", "", "suit"], ["es1369", "el conjunto", "", "", "outfit"], ["es1370", "el anillo", "", "", "ring"], ["es1371", "vestir", "", "", "to dress"], ["es1372", "eliminar", "", "", "to eliminate"], ["es1373", "poseer", "", "", "to own"], ["es1374", "deshacer", "", "", "to undo"], ["es1375", "exigir", "", "", "to demand"], ["es1376", "llenar", "", "", "to fill"], ["es1377", "perseguir", "", "", "to chase"], ["es1378", "escoger", "", "", "to choose"], ["es1379", "solicitar", "", "", "to request"], ["es1380", "describir", "", "", "to describe"], ["es1381", "cobrar", "", "", "to charge"], ["es1382", "gastar", "", "", "to spend"], ["es1383", "inventar", "", "", "to invent"], ["es1384", "requerir", "", "", "to require"], ["es1385", "revelar", "", "", "to reveal"], ["es1386", "montar", "", "", "to ride"], ["es1387", "respetar", "", "", "to respect"], ["es1388", "corresponder", "", "", "to correspond"], ["es1389", "empujar", "", "", "to push"], ["es1390", "lavar", "", "", "to wash"], ["es1391", "confesar", "", "", "to confess"], ["es1392", "practicar", "", "", "to practice"], ["es1393", "la búsqueda", "", "", "search"], ["es1394", "organizar", "", "", "to organize"], ["es1395", "ignorar", "", "", "to ignore"], ["es1396", "aplicar", "", "", "to apply"], ["es1397", "arrancar", "", "", "to start (engine)"], ["es1398", "fallar", "", "", "to fail"], ["es1399", "conservar", "", "", "to keep"], ["es1400", "rogar", "", "", "to beg"]]}
+{
+ "lang": "es",
+ "level": "A2",
+ "units": [
+  {
+   "topic": "Last weekend",
+   "em": "🗓️",
+   "about": "what you did, past events, weekend",
+   "g": 0,
+   "grammar": [
+    "Ser or estar?",
+    "es aburrido · está aburrido",
+    "Ser is what something is like; estar is how it is right now."
+   ]
+  },
+  {
+   "topic": "When I was a child",
+   "em": "🧒",
+   "about": "childhood, memories, used to",
+   "g": 1,
+   "grammar": [
+    "Past: what happened",
+    "hablé · comí · viví",
+    "The pretérito tells finished events."
+   ]
+  },
+  {
+   "topic": "Friends",
+   "em": "🤝",
+   "about": "friends, meeting people, relationships",
+   "g": 2,
+   "grammar": [
+    "Past of ir and ser",
+    "fui · fuiste · fue",
+    "Ir and ser share the same past forms."
+   ]
+  },
+  {
+   "topic": "Home and furniture",
+   "em": "🛋️",
+   "about": "flat, house, furniture, moving",
+   "g": 3,
+   "grammar": [
+    "Irregular past",
+    "hice · tuve · estuve · pude",
+    "Some common verbs have their own past stem and no accent."
+   ]
+  },
+  {
+   "topic": "Housework",
+   "em": "🧹",
+   "about": "cleaning, washing, chores, helping at home",
+   "g": 4,
+   "grammar": [
+    "Used to",
+    "hablaba · comía",
+    "The imperfecto is for habits and background in the past."
+   ]
+  },
+  {
+   "topic": "Cooking",
+   "em": "🍳",
+   "about": "cooking, recipes, ingredients, kitchen",
+   "g": 5,
+   "grammar": [
+    "Two pasts together",
+    "estaba … cuando …",
+    "Imperfecto sets the scene, pretérito is what happened."
+   ]
+  },
+  {
+   "topic": "Eating out",
+   "em": "🍝",
+   "about": "restaurants, ordering, tastes, recommendations",
+   "g": 6,
+   "grammar": [
+    "Have done",
+    "he comido · has visto",
+    "Haber + -ado/-ido: things done up to now."
+   ]
+  },
+  {
+   "topic": "Shopping and prices",
+   "em": "🛍️",
+   "about": "shopping, prices, sales, cheap, expensive",
+   "g": 7,
+   "grammar": [
+    "Irregular -ado forms",
+    "hecho · visto · dicho · escrito",
+    "A few verbs have their own form after haber."
+   ]
+  },
+  {
+   "topic": "Clothes and fashion",
+   "em": "👗",
+   "about": "fashion, trying on, sizes, style",
+   "g": 8,
+   "grammar": [
+    "Comparing",
+    "más … que · menos … que · tan … como",
+    "Más que, menos que, tan como."
+   ]
+  },
+  {
+   "topic": "At the doctor's",
+   "em": "🩺",
+   "about": "illness, symptoms, medicine, advice",
+   "g": 9,
+   "grammar": [
+    "The best, the most",
+    "el más … · mejor · peor",
+    "Bueno and malo become mejor and peor."
+   ]
+  },
+  {
+   "topic": "Keeping fit",
+   "em": "🏃",
+   "about": "exercise, sport, healthy habits",
+   "g": 10,
+   "grammar": [
+    "Him, her, it",
+    "lo · la · los · las",
+    "These go before the verb."
+   ]
+  },
+  {
+   "topic": "Holidays",
+   "em": "🏖️",
+   "about": "holidays, travel, beach, mountains",
+   "g": 11,
+   "grammar": [
+    "To him, to her",
+    "le · les · se lo",
+    "Le for to him or her. Le + lo becomes se lo."
+   ]
+  },
+  {
+   "topic": "At the hotel",
+   "em": "🏨",
+   "about": "booking, rooms, reception, problems",
+   "g": 12,
+   "grammar": [
+    "Telling someone to do it",
+    "¡Habla! · ¡Come! · ¡Ven!",
+    "The tú command looks like the he/she form."
+   ]
+  },
+  {
+   "topic": "Trains, buses and planes",
+   "em": "✈️",
+   "about": "tickets, timetables, airport, station",
+   "g": 13,
+   "grammar": [
+    "Don't!",
+    "no hables · no comas",
+    "For no + command, swap the vowel: -ar to -es, -er to -as."
+   ]
+  },
+  {
+   "topic": "Asking the way",
+   "em": "🗺️",
+   "about": "directions, maps, landmarks",
+   "g": 14,
+   "grammar": [
+    "For and by",
+    "por · para",
+    "Para is the goal; por is the reason, the route or the exchange."
+   ]
+  },
+  {
+   "topic": "Nature and weather",
+   "em": "🌦️",
+   "about": "nature, seasons, weather forecast",
+   "g": 15,
+   "grammar": [
+    "It's been … since",
+    "hace + time",
+    "Hace dos años: two years ago."
+   ]
+  },
+  {
+   "topic": "Work",
+   "em": "💼",
+   "about": "jobs, workplace, colleagues, meetings",
+   "g": 16,
+   "grammar": [
+    "Will",
+    "hablaré · comeré · iré",
+    "The future: add the ending to the whole verb."
+   ]
+  },
+  {
+   "topic": "Studying",
+   "em": "📚",
+   "about": "school, exams, studying, languages",
+   "g": 17,
+   "grammar": [
+    "Would",
+    "me gustaría · podría",
+    "The conditional makes things polite."
+   ]
+  },
+  {
+   "topic": "Phones and computers",
+   "em": "💻",
+   "about": "technology, internet, apps, messages",
+   "g": 18,
+   "grammar": [
+    "Should",
+    "debería · hay que",
+    "Debería is advice; hay que is what everyone has to do."
+   ]
+  },
+  {
+   "topic": "Films, music and books",
+   "em": "🎬",
+   "about": "entertainment, likes, recommendations",
+   "g": 19,
+   "grammar": [
+    "Already, still, not yet",
+    "ya · todavía · todavía no",
+    "Ya is already; todavía no is not yet."
+   ]
+  },
+  {
+   "topic": "Festivals",
+   "em": "🎆",
+   "about": "festivals, holidays, traditions",
+   "g": 20,
+   "grammar": [
+    "Someone, nobody",
+    "alguien · nadie · algo · nada",
+    "Spanish uses double negatives: no veo nada."
+   ]
+  },
+  {
+   "topic": "Aches and worries",
+   "em": "🤕",
+   "about": "invitations, accepting, declining, arranging to meet",
+   "g": 21,
+   "grammar": [
+    "Feelings: it hurts, it worries me",
+    "me duele · me preocupa",
+    "These work like gustar."
+   ]
+  },
+  {
+   "topic": "Feelings and opinions",
+   "em": "💭",
+   "about": "comparisons, better, the best, more, less",
+   "g": 22,
+   "grammar": [
+    "Opinions",
+    "creo que · me parece que",
+    "Creo que + what you think."
+   ]
+  },
+  {
+   "topic": "Rules and advice",
+   "em": "🚦",
+   "about": "must, should, rules, advice",
+   "g": 23,
+   "grammar": [
+    "Wishes",
+    "espero que · ojalá + subjunctive",
+    "After espero que and ojalá the verb changes mood."
+   ]
+  },
+  {
+   "topic": "Problems",
+   "em": "🔧",
+   "about": "things going wrong, complaints, help",
+   "g": 24,
+   "grammar": [
+    "When I…, after I…",
+    "cuando + subjunctive",
+    "For the future, cuando takes the subjunctive."
+   ]
+  },
+  {
+   "topic": "At the shops",
+   "em": "🛍️",
+   "about": "opinions, agreeing, feelings, reasons",
+   "g": 25,
+   "grammar": [
+    "Shopping",
+    "¿Cuánto cuesta? · talla · me lo llevo",
+    "Me lo llevo: I'll take it."
+   ]
+  },
+  {
+   "topic": "Feeling unwell",
+   "em": "🤒",
+   "about": "environment, recycling, nature",
+   "g": 26,
+   "grammar": [
+    "At the doctor",
+    "me duele · tengo fiebre · desde",
+    "Desde + when it started."
+   ]
+  },
+  {
+   "topic": "City and countryside",
+   "em": "🌾",
+   "about": "city life, country life, differences",
+   "g": 27,
+   "grammar": [
+    "Directions",
+    "sigue recto · gira · a la derecha",
+    "Sigue, gira, cruza: everyday direction words."
+   ]
+  },
+  {
+   "topic": "Dreams and plans",
+   "em": "🌠",
+   "about": "future, dreams, plans, hopes",
+   "g": 28,
+   "grammar": [
+    "Which, who, that",
+    "que · donde · quien",
+    "Que joins two ideas: the man that…"
+   ]
+  },
+  {
+   "topic": "Meeting up",
+   "em": "☕",
+   "about": "stories, sequence, then, after that",
+   "g": 29,
+   "grammar": [
+    "Making plans",
+    "¿Quedamos? · ¿Te apetece…?",
+    "Quedar is to meet up. ¿Te apetece? is do you fancy?"
+   ]
+  }
+ ],
+ "words": [
+  [
+   "es701",
+   "la disculpa",
+   "",
+   "",
+   "apology"
+  ],
+  [
+   "es702",
+   "el vecino",
+   "",
+   "",
+   "neighbor"
+  ],
+  [
+   "es703",
+   "el caballero",
+   "",
+   "",
+   "gentleman"
+  ],
+  [
+   "es704",
+   "la sociedad",
+   "",
+   "",
+   "society"
+  ],
+  [
+   "es705",
+   "el paciente",
+   "",
+   "",
+   "patient"
+  ],
+  [
+   "es706",
+   "el miembro",
+   "",
+   "",
+   "member"
+  ],
+  [
+   "es707",
+   "el cliente",
+   "",
+   "",
+   "client"
+  ],
+  [
+   "es708",
+   "el contacto",
+   "",
+   "",
+   "contact"
+  ],
+  [
+   "es709",
+   "el encuentro",
+   "",
+   "",
+   "meeting"
+  ],
+  [
+   "es710",
+   "la comunidad",
+   "",
+   "",
+   "community"
+  ],
+  [
+   "es711",
+   "americano",
+   "",
+   "",
+   "American"
+  ],
+  [
+   "es712",
+   "el testigo",
+   "",
+   "",
+   "witness"
+  ],
+  [
+   "es713",
+   "la pareja",
+   "",
+   "",
+   "couple"
+  ],
+  [
+   "es714",
+   "el héroe",
+   "",
+   "",
+   "hero"
+  ],
+  [
+   "es715",
+   "el líder",
+   "",
+   "",
+   "leader"
+  ],
+  [
+   "es716",
+   "el dulce",
+   "",
+   "",
+   "candy"
+  ],
+  [
+   "es717",
+   "cenar",
+   "",
+   "",
+   "to dine"
+  ],
+  [
+   "es718",
+   "la botella",
+   "",
+   "",
+   "bottle"
+  ],
+  [
+   "es719",
+   "el pedazo",
+   "",
+   "",
+   "piece"
+  ],
+  [
+   "es720",
+   "fresco",
+   "",
+   "",
+   "fresh"
+  ],
+  [
+   "es721",
+   "el cuchillo",
+   "",
+   "",
+   "knife"
+  ],
+  [
+   "es722",
+   "la bebida",
+   "",
+   "",
+   "drink"
+  ],
+  [
+   "es723",
+   "el color",
+   "",
+   "",
+   "color"
+  ],
+  [
+   "es724",
+   "la sala",
+   "",
+   "",
+   "living room"
+  ],
+  [
+   "es725",
+   "el departamento",
+   "",
+   "",
+   "apartment, department"
+  ],
+  [
+   "es726",
+   "la televisión",
+   "",
+   "",
+   "television"
+  ],
+  [
+   "es727",
+   "la pared",
+   "",
+   "",
+   "wall"
+  ],
+  [
+   "es728",
+   "el hogar",
+   "",
+   "",
+   "home"
+  ],
+  [
+   "es729",
+   "la basura",
+   "",
+   "",
+   "trash"
+  ],
+  [
+   "es730",
+   "la propiedad",
+   "",
+   "",
+   "property"
+  ],
+  [
+   "es731",
+   "el cuadro",
+   "",
+   "",
+   "painting"
+  ],
+  [
+   "es732",
+   "el apartamento",
+   "",
+   "",
+   "apartment"
+  ],
+  [
+   "es733",
+   "el jardín",
+   "",
+   "",
+   "garden"
+  ],
+  [
+   "es734",
+   "la escalera",
+   "",
+   "",
+   "stairs"
+  ],
+  [
+   "es735",
+   "el gas",
+   "",
+   "",
+   "gas"
+  ],
+  [
+   "es736",
+   "ya",
+   "",
+   "",
+   "already, now"
+  ],
+  [
+   "es737",
+   "luego",
+   "",
+   "",
+   "then"
+  ],
+  [
+   "es738",
+   "todavía",
+   "",
+   "",
+   "still"
+  ],
+  [
+   "es739",
+   "el fin",
+   "",
+   "",
+   "end"
+  ],
+  [
+   "es740",
+   "pronto",
+   "",
+   "",
+   "soon"
+  ],
+  [
+   "es741",
+   "el verano",
+   "",
+   "",
+   "summer"
+  ],
+  [
+   "es742",
+   "anoche",
+   "",
+   "",
+   "last night"
+  ],
+  [
+   "es743",
+   "el siglo",
+   "",
+   "",
+   "century"
+  ],
+  [
+   "es744",
+   "la cita",
+   "",
+   "",
+   "appointment"
+  ],
+  [
+   "es745",
+   "presente",
+   "",
+   "",
+   "present"
+  ],
+  [
+   "es746",
+   "la época",
+   "",
+   "",
+   "time period"
+  ],
+  [
+   "es747",
+   "el rato",
+   "",
+   "",
+   "while"
+  ],
+  [
+   "es748",
+   "la ocasión",
+   "",
+   "",
+   "occasion"
+  ],
+  [
+   "es749",
+   "actual",
+   "",
+   "",
+   "current"
+  ],
+  [
+   "es750",
+   "la prisa",
+   "",
+   "",
+   "hurry"
+  ],
+  [
+   "es751",
+   "la fecha",
+   "",
+   "",
+   "date"
+  ],
+  [
+   "es752",
+   "inmediato",
+   "",
+   "",
+   "immediate"
+  ],
+  [
+   "es753",
+   "enseguida",
+   "",
+   "",
+   "immediately"
+  ],
+  [
+   "es754",
+   "el período",
+   "",
+   "",
+   "period"
+  ],
+  [
+   "es755",
+   "julio",
+   "",
+   "",
+   "July"
+  ],
+  [
+   "es756",
+   "temprano",
+   "",
+   "",
+   "early"
+  ],
+  [
+   "es757",
+   "inmediatamente",
+   "",
+   "",
+   "immediately"
+  ],
+  [
+   "es758",
+   "el reloj",
+   "",
+   "",
+   "clock"
+  ],
+  [
+   "es759",
+   "el comienzo",
+   "",
+   "",
+   "beginning"
+  ],
+  [
+   "es760",
+   "la temporada",
+   "",
+   "",
+   "season"
+  ],
+  [
+   "es761",
+   "durar",
+   "",
+   "",
+   "to last"
+  ],
+  [
+   "es762",
+   "el dolor",
+   "",
+   "",
+   "pain"
+  ],
+  [
+   "es763",
+   "la salud",
+   "",
+   "",
+   "health"
+  ],
+  [
+   "es764",
+   "la mente",
+   "",
+   "",
+   "mind"
+  ],
+  [
+   "es765",
+   "la enfermedad",
+   "",
+   "",
+   "illness"
+  ],
+  [
+   "es766",
+   "la espalda",
+   "",
+   "",
+   "back"
+  ],
+  [
+   "es767",
+   "doler",
+   "",
+   "",
+   "to hurt"
+  ],
+  [
+   "es768",
+   "oler",
+   "",
+   "",
+   "to smell"
+  ],
+  [
+   "es769",
+   "el cerebro",
+   "",
+   "",
+   "brain"
+  ],
+  [
+   "es770",
+   "la piel",
+   "",
+   "",
+   "skin"
+  ],
+  [
+   "es771",
+   "respirar",
+   "",
+   "",
+   "to breathe"
+  ],
+  [
+   "es772",
+   "la mirada",
+   "",
+   "",
+   "look"
+  ],
+  [
+   "es773",
+   "el tratamiento",
+   "",
+   "",
+   "treatment"
+  ],
+  [
+   "es774",
+   "el cuello",
+   "",
+   "",
+   "neck"
+  ],
+  [
+   "es775",
+   "el diente",
+   "",
+   "",
+   "tooth"
+  ],
+  [
+   "es776",
+   "la lengua",
+   "",
+   "",
+   "tongue / language"
+  ],
+  [
+   "es777",
+   "el rostro",
+   "",
+   "",
+   "face"
+  ],
+  [
+   "es778",
+   "la visión",
+   "",
+   "",
+   "vision"
+  ],
+  [
+   "es779",
+   "el pecho",
+   "",
+   "",
+   "chest"
+  ],
+  [
+   "es780",
+   "la nariz",
+   "",
+   "",
+   "nose"
+  ],
+  [
+   "es781",
+   "el hueso",
+   "",
+   "",
+   "bone"
+  ],
+  [
+   "es782",
+   "embarazado",
+   "",
+   "",
+   "pregnant"
+  ],
+  [
+   "es783",
+   "lastimar",
+   "",
+   "",
+   "to hurt"
+  ],
+  [
+   "es784",
+   "el cabello",
+   "",
+   "",
+   "hair"
+  ],
+  [
+   "es785",
+   "dentro",
+   "",
+   "",
+   "inside"
+  ],
+  [
+   "es786",
+   "cerca",
+   "",
+   "",
+   "near"
+  ],
+  [
+   "es787",
+   "lejos",
+   "",
+   "",
+   "far"
+  ],
+  [
+   "es788",
+   "el interior",
+   "",
+   "",
+   "interior"
+  ],
+  [
+   "es789",
+   "la fuente",
+   "",
+   "",
+   "fountain"
+  ],
+  [
+   "es790",
+   "la izquierda",
+   "",
+   "",
+   "left"
+  ],
+  [
+   "es791",
+   "la derecha",
+   "",
+   "",
+   "right"
+  ],
+  [
+   "es792",
+   "la entrada",
+   "",
+   "",
+   "entrance"
+  ],
+  [
+   "es793",
+   "el edificio",
+   "",
+   "",
+   "building"
+  ],
+  [
+   "es794",
+   "el norte",
+   "",
+   "",
+   "north"
+  ],
+  [
+   "es795",
+   "la salida",
+   "",
+   "",
+   "exit"
+  ],
+  [
+   "es796",
+   "el área",
+   "",
+   "",
+   "area"
+  ],
+  [
+   "es797",
+   "el sur",
+   "",
+   "",
+   "south"
+  ],
+  [
+   "es798",
+   "el cine",
+   "",
+   "",
+   "cinema"
+  ],
+  [
+   "es799",
+   "perder",
+   "",
+   "",
+   "to lose"
+  ],
+  [
+   "es800",
+   "recordar",
+   "",
+   "",
+   "to remember"
+  ],
+  [
+   "es801",
+   "cambiar",
+   "",
+   "",
+   "to change"
+  ],
+  [
+   "es802",
+   "olvidar",
+   "",
+   "",
+   "to forget"
+  ],
+  [
+   "es803",
+   "ganar",
+   "",
+   "",
+   "to win"
+  ],
+  [
+   "es804",
+   "enviar",
+   "",
+   "",
+   "to send"
+  ],
+  [
+   "es805",
+   "elegir",
+   "",
+   "",
+   "to choose"
+  ],
+  [
+   "es806",
+   "probar",
+   "",
+   "",
+   "to try"
+  ],
+  [
+   "es807",
+   "llorar",
+   "",
+   "",
+   "to cry"
+  ],
+  [
+   "es808",
+   "reír",
+   "",
+   "",
+   "to laugh"
+  ],
+  [
+   "es809",
+   "saltar",
+   "",
+   "",
+   "to jump"
+  ],
+  [
+   "es810",
+   "apagar",
+   "",
+   "",
+   "to turn off"
+  ],
+  [
+   "es811",
+   "encender",
+   "",
+   "",
+   "to turn on"
+  ],
+  [
+   "es812",
+   "proteger",
+   "",
+   "",
+   "to protect"
+  ],
+  [
+   "es813",
+   "abandonar",
+   "",
+   "",
+   "to abandon"
+  ],
+  [
+   "es814",
+   "crear",
+   "",
+   "",
+   "to create"
+  ],
+  [
+   "es815",
+   "dirigir",
+   "",
+   "",
+   "to direct"
+  ],
+  [
+   "es816",
+   "el movimiento",
+   "",
+   "",
+   "movement"
+  ],
+  [
+   "es817",
+   "capaz",
+   "",
+   "",
+   "capable"
+  ],
+  [
+   "es818",
+   "increíble",
+   "",
+   "",
+   "incredible"
+  ],
+  [
+   "es819",
+   "divertido",
+   "",
+   "",
+   "fun"
+  ],
+  [
+   "es820",
+   "principal",
+   "",
+   "",
+   "main"
+  ],
+  [
+   "es821",
+   "económico",
+   "",
+   "",
+   "economic"
+  ],
+  [
+   "es822",
+   "distinto",
+   "",
+   "",
+   "different"
+  ],
+  [
+   "es823",
+   "normal",
+   "",
+   "",
+   "normal"
+  ],
+  [
+   "es824",
+   "querido",
+   "",
+   "",
+   "dear"
+  ],
+  [
+   "es825",
+   "completo",
+   "",
+   "",
+   "complete"
+  ],
+  [
+   "es826",
+   "maravilloso",
+   "",
+   "",
+   "wonderful"
+  ],
+  [
+   "es827",
+   "imposible",
+   "",
+   "",
+   "impossible"
+  ],
+  [
+   "es828",
+   "privado",
+   "",
+   "",
+   "private"
+  ],
+  [
+   "es829",
+   "común",
+   "",
+   "",
+   "common"
+  ],
+  [
+   "es830",
+   "preparado",
+   "",
+   "",
+   "prepared"
+  ],
+  [
+   "es831",
+   "interesante",
+   "",
+   "",
+   "interesting"
+  ],
+  [
+   "es832",
+   "menor",
+   "",
+   "",
+   "smaller"
+  ],
+  [
+   "es833",
+   "peligroso",
+   "",
+   "",
+   "dangerous"
+  ],
+  [
+   "es834",
+   "sentir",
+   "",
+   "",
+   "to feel"
+  ],
+  [
+   "es835",
+   "sufrir",
+   "",
+   "",
+   "to suffer"
+  ],
+  [
+   "es836",
+   "la pena",
+   "",
+   "",
+   "pity"
+  ],
+  [
+   "es837",
+   "el interés",
+   "",
+   "",
+   "interest"
+  ],
+  [
+   "es838",
+   "el deseo",
+   "",
+   "",
+   "wish"
+  ],
+  [
+   "es839",
+   "el gusto",
+   "",
+   "",
+   "taste"
+  ],
+  [
+   "es840",
+   "disfrutar",
+   "",
+   "",
+   "to enjoy"
+  ],
+  [
+   "es841",
+   "odiar",
+   "",
+   "",
+   "to hate"
+  ],
+  [
+   "es842",
+   "el placer",
+   "",
+   "",
+   "pleasure"
+  ],
+  [
+   "es843",
+   "interesar",
+   "",
+   "",
+   "to interest"
+  ],
+  [
+   "es844",
+   "el hambre",
+   "",
+   "",
+   "hunger"
+  ],
+  [
+   "es845",
+   "la sorpresa",
+   "",
+   "",
+   "surprise"
+  ],
+  [
+   "es846",
+   "preocupado",
+   "",
+   "",
+   "worried"
+  ],
+  [
+   "es847",
+   "asustar",
+   "",
+   "",
+   "to scare"
+  ],
+  [
+   "es848",
+   "calmar",
+   "",
+   "",
+   "to calm"
+  ],
+  [
+   "es849",
+   "la esperanza",
+   "",
+   "",
+   "hope"
+  ],
+  [
+   "es850",
+   "el sentimiento",
+   "",
+   "",
+   "feeling"
+  ],
+  [
+   "es851",
+   "la fiesta",
+   "",
+   "",
+   "party"
+  ],
+  [
+   "es852",
+   "el arte",
+   "",
+   "",
+   "art"
+  ],
+  [
+   "es853",
+   "la canción",
+   "",
+   "",
+   "song"
+  ],
+  [
+   "es854",
+   "la actividad",
+   "",
+   "",
+   "activity"
+  ],
+  [
+   "es855",
+   "el club",
+   "",
+   "",
+   "club"
+  ],
+  [
+   "es856",
+   "la escena",
+   "",
+   "",
+   "scene"
+  ],
+  [
+   "es857",
+   "la visita",
+   "",
+   "",
+   "visit"
+  ],
+  [
+   "es858",
+   "la broma",
+   "",
+   "",
+   "joke"
+  ],
+  [
+   "es859",
+   "la serie",
+   "",
+   "",
+   "series"
+  ],
+  [
+   "es860",
+   "celebrar",
+   "",
+   "",
+   "to celebrate"
+  ],
+  [
+   "es861",
+   "divertir",
+   "",
+   "",
+   "to entertain"
+  ],
+  [
+   "es862",
+   "descansar",
+   "",
+   "",
+   "to rest"
+  ],
+  [
+   "es863",
+   "la banda",
+   "",
+   "",
+   "band"
+  ],
+  [
+   "es864",
+   "el baile",
+   "",
+   "",
+   "dance"
+  ],
+  [
+   "es865",
+   "la victoria",
+   "",
+   "",
+   "victory"
+  ],
+  [
+   "es866",
+   "el personaje",
+   "",
+   "",
+   "character"
+  ],
+  [
+   "es867",
+   "el premio",
+   "",
+   "",
+   "prize"
+  ],
+  [
+   "es868",
+   "pintar",
+   "",
+   "",
+   "to paint"
+  ],
+  [
+   "es869",
+   "el fútbol",
+   "",
+   "",
+   "football"
+  ],
+  [
+   "es870",
+   "la pintura",
+   "",
+   "",
+   "painting"
+  ],
+  [
+   "es871",
+   "el espectáculo",
+   "",
+   "",
+   "show"
+  ],
+  [
+   "es872",
+   "el cuento",
+   "",
+   "",
+   "story"
+  ],
+  [
+   "es873",
+   "la revista",
+   "",
+   "",
+   "magazine"
+  ],
+  [
+   "es874",
+   "la disco",
+   "",
+   "",
+   "club"
+  ],
+  [
+   "es875",
+   "el ejercicio",
+   "",
+   "",
+   "exercise"
+  ],
+  [
+   "es876",
+   "la fotografía",
+   "",
+   "",
+   "photograph"
+  ],
+  [
+   "es877",
+   "el profesor",
+   "",
+   "",
+   "teacher"
+  ],
+  [
+   "es878",
+   "el maestro",
+   "",
+   "",
+   "teacher"
+  ],
+  [
+   "es879",
+   "la nota",
+   "",
+   "",
+   "note"
+  ],
+  [
+   "es880",
+   "la regla",
+   "",
+   "",
+   "rule"
+  ],
+  [
+   "es881",
+   "investigar",
+   "",
+   "",
+   "to investigate"
+  ],
+  [
+   "es882",
+   "el estudiante",
+   "",
+   "",
+   "student"
+  ],
+  [
+   "es883",
+   "la ciencia",
+   "",
+   "",
+   "science"
+  ],
+  [
+   "es884",
+   "el inglés",
+   "",
+   "",
+   "English"
+  ],
+  [
+   "es885",
+   "el grado",
+   "",
+   "",
+   "degree"
+  ],
+  [
+   "es886",
+   "el escrito",
+   "",
+   "",
+   "writing"
+  ],
+  [
+   "es887",
+   "el conocimiento",
+   "",
+   "",
+   "knowledge"
+  ],
+  [
+   "es888",
+   "la página",
+   "",
+   "",
+   "page"
+  ],
+  [
+   "es889",
+   "la educación",
+   "",
+   "",
+   "education"
+  ],
+  [
+   "es890",
+   "el término",
+   "",
+   "",
+   "term"
+  ],
+  [
+   "es891",
+   "la teoría",
+   "",
+   "",
+   "theory"
+  ],
+  [
+   "es892",
+   "la tarea",
+   "",
+   "",
+   "homework"
+  ],
+  [
+   "es893",
+   "la solución",
+   "",
+   "",
+   "solution"
+  ],
+  [
+   "es894",
+   "la práctica",
+   "",
+   "",
+   "practice"
+  ],
+  [
+   "es895",
+   "el título",
+   "",
+   "",
+   "title"
+  ],
+  [
+   "es896",
+   "el curso",
+   "",
+   "",
+   "course"
+  ],
+  [
+   "es897",
+   "el texto",
+   "",
+   "",
+   "text"
+  ],
+  [
+   "es898",
+   "el sujeto",
+   "",
+   "",
+   "subject"
+  ],
+  [
+   "es899",
+   "el instituto",
+   "",
+   "",
+   "institute"
+  ],
+  [
+   "es900",
+   "el análisis",
+   "",
+   "",
+   "analysis"
+  ],
+  [
+   "es901",
+   "el examen",
+   "",
+   "",
+   "exam"
+  ],
+  [
+   "es902",
+   "la materia",
+   "",
+   "",
+   "subject"
+  ],
+  [
+   "es903",
+   "el médico",
+   "",
+   "",
+   "doctor"
+  ],
+  [
+   "es904",
+   "el cargo",
+   "",
+   "",
+   "position"
+  ],
+  [
+   "es905",
+   "el proyecto",
+   "",
+   "",
+   "project"
+  ],
+  [
+   "es906",
+   "la carrera",
+   "",
+   "",
+   "career"
+  ],
+  [
+   "es907",
+   "la experiencia",
+   "",
+   "",
+   "experience"
+  ],
+  [
+   "es908",
+   "el informe",
+   "",
+   "",
+   "report"
+  ],
+  [
+   "es909",
+   "el desarrollo",
+   "",
+   "",
+   "development"
+  ],
+  [
+   "es910",
+   "el éxito",
+   "",
+   "",
+   "success"
+  ],
+  [
+   "es911",
+   "despedir",
+   "",
+   "",
+   "to fire, to dismiss"
+  ],
+  [
+   "es912",
+   "profesional",
+   "",
+   "",
+   "professional"
+  ],
+  [
+   "es913",
+   "el actor",
+   "",
+   "",
+   "actor"
+  ],
+  [
+   "es914",
+   "la organización",
+   "",
+   "",
+   "organization"
+  ],
+  [
+   "es915",
+   "el secretario",
+   "",
+   "",
+   "secretary"
+  ],
+  [
+   "es916",
+   "la junta",
+   "",
+   "",
+   "board"
+  ],
+  [
+   "es917",
+   "la comisión",
+   "",
+   "",
+   "committee"
+  ],
+  [
+   "es918",
+   "el capital",
+   "",
+   "",
+   "capital (money)"
+  ],
+  [
+   "es919",
+   "la declaración",
+   "",
+   "",
+   "statement"
+  ],
+  [
+   "es920",
+   "la comunicación",
+   "",
+   "",
+   "communication"
+  ],
+  [
+   "es921",
+   "la producción",
+   "",
+   "",
+   "production"
+  ],
+  [
+   "es922",
+   "la responsabilidad",
+   "",
+   "",
+   "responsibility"
+  ],
+  [
+   "es923",
+   "contratar",
+   "",
+   "",
+   "to hire"
+  ],
+  [
+   "es924",
+   "la venta",
+   "",
+   "",
+   "sale"
+  ],
+  [
+   "es925",
+   "el viaje",
+   "",
+   "",
+   "trip"
+  ],
+  [
+   "es926",
+   "el hotel",
+   "",
+   "",
+   "hotel"
+  ],
+  [
+   "es927",
+   "el vuelo",
+   "",
+   "",
+   "flight"
+  ],
+  [
+   "es928",
+   "el barco",
+   "",
+   "",
+   "boat"
+  ],
+  [
+   "es929",
+   "el avión",
+   "",
+   "",
+   "airplane"
+  ],
+  [
+   "es930",
+   "el metro",
+   "",
+   "",
+   "meter"
+  ],
+  [
+   "es931",
+   "la nave",
+   "",
+   "",
+   "ship"
+  ],
+  [
+   "es932",
+   "el destino",
+   "",
+   "",
+   "destination"
+  ],
+  [
+   "es933",
+   "el regreso",
+   "",
+   "",
+   "return"
+  ],
+  [
+   "es934",
+   "la distancia",
+   "",
+   "",
+   "distance"
+  ],
+  [
+   "es935",
+   "la vía",
+   "",
+   "",
+   "track / route"
+  ],
+  [
+   "es936",
+   "el asiento",
+   "",
+   "",
+   "seat"
+  ],
+  [
+   "es937",
+   "el camión",
+   "",
+   "",
+   "truck"
+  ],
+  [
+   "es938",
+   "el kilómetro",
+   "",
+   "",
+   "kilometer"
+  ],
+  [
+   "es939",
+   "la carretera",
+   "",
+   "",
+   "highway"
+  ],
+  [
+   "es940",
+   "la vacación",
+   "",
+   "",
+   "vacation"
+  ],
+  [
+   "es941",
+   "el vehículo",
+   "",
+   "",
+   "vehicle"
+  ],
+  [
+   "es942",
+   "el taxi",
+   "",
+   "",
+   "taxi"
+  ],
+  [
+   "es943",
+   "el sol",
+   "",
+   "",
+   "sun"
+  ],
+  [
+   "es944",
+   "el viento",
+   "",
+   "",
+   "wind"
+  ],
+  [
+   "es945",
+   "la lluvia",
+   "",
+   "",
+   "rain"
+  ],
+  [
+   "es946",
+   "la estrella",
+   "",
+   "",
+   "star"
+  ],
+  [
+   "es947",
+   "el suelo",
+   "",
+   "",
+   "ground"
+  ],
+  [
+   "es948",
+   "la especie",
+   "",
+   "",
+   "species"
+  ],
+  [
+   "es949",
+   "la flor",
+   "",
+   "",
+   "flower"
+  ],
+  [
+   "es950",
+   "la isla",
+   "",
+   "",
+   "island"
+  ],
+  [
+   "es951",
+   "la luna",
+   "",
+   "",
+   "moon"
+  ],
+  [
+   "es952",
+   "el planeta",
+   "",
+   "",
+   "planet"
+  ],
+  [
+   "es953",
+   "la naturaleza",
+   "",
+   "",
+   "nature"
+  ],
+  [
+   "es954",
+   "la piedra",
+   "",
+   "",
+   "stone"
+  ],
+  [
+   "es955",
+   "la costa",
+   "",
+   "",
+   "coast"
+  ],
+  [
+   "es956",
+   "el bosque",
+   "",
+   "",
+   "forest"
+  ],
+  [
+   "es957",
+   "el calor",
+   "",
+   "",
+   "heat"
+  ],
+  [
+   "es958",
+   "el rayo",
+   "",
+   "",
+   "ray"
+  ],
+  [
+   "es959",
+   "la huella",
+   "",
+   "",
+   "footprint"
+  ],
+  [
+   "es960",
+   "el ambiente",
+   "",
+   "",
+   "environment"
+  ],
+  [
+   "es961",
+   "la corriente",
+   "",
+   "",
+   "current"
+  ],
+  [
+   "es962",
+   "el terreno",
+   "",
+   "",
+   "land"
+  ],
+  [
+   "es963",
+   "el universo",
+   "",
+   "",
+   "universe"
+  ],
+  [
+   "es964",
+   "la hoja",
+   "",
+   "",
+   "leaf"
+  ],
+  [
+   "es965",
+   "la luz",
+   "",
+   "",
+   "light"
+  ],
+  [
+   "es966",
+   "la posibilidad",
+   "",
+   "",
+   "possibility"
+  ],
+  [
+   "es967",
+   "el consejo",
+   "",
+   "",
+   "advice"
+  ],
+  [
+   "es968",
+   "el daño",
+   "",
+   "",
+   "damage"
+  ],
+  [
+   "es969",
+   "la base",
+   "",
+   "",
+   "base"
+  ],
+  [
+   "es970",
+   "la mayoría",
+   "",
+   "",
+   "majority"
+  ],
+  [
+   "es971",
+   "la condición",
+   "",
+   "",
+   "condition"
+  ],
+  [
+   "es972",
+   "el efecto",
+   "",
+   "",
+   "effect"
+  ],
+  [
+   "es973",
+   "la libertad",
+   "",
+   "",
+   "freedom"
+  ],
+  [
+   "es974",
+   "la caja",
+   "",
+   "",
+   "box"
+  ],
+  [
+   "es975",
+   "la causa",
+   "",
+   "",
+   "cause"
+  ],
+  [
+   "es976",
+   "el trato",
+   "",
+   "",
+   "deal"
+  ],
+  [
+   "es977",
+   "el objetivo",
+   "",
+   "",
+   "objective"
+  ],
+  [
+   "es978",
+   "la posición",
+   "",
+   "",
+   "position"
+  ],
+  [
+   "es979",
+   "la medida",
+   "",
+   "",
+   "measurement"
+  ],
+  [
+   "es980",
+   "la diferencia",
+   "",
+   "",
+   "difference"
+  ],
+  [
+   "es981",
+   "el precio",
+   "",
+   "",
+   "price"
+  ],
+  [
+   "es982",
+   "la opinión",
+   "",
+   "",
+   "opinion"
+  ],
+  [
+   "es983",
+   "solo",
+   "",
+   "",
+   "only"
+  ],
+  [
+   "es984",
+   "encima",
+   "",
+   "",
+   "above"
+  ],
+  [
+   "es985",
+   "delante",
+   "",
+   "",
+   "in front"
+  ],
+  [
+   "es986",
+   "vuestro",
+   "",
+   "",
+   "your"
+  ],
+  [
+   "es987",
+   "jamás",
+   "",
+   "",
+   "never"
+  ],
+  [
+   "es988",
+   "alrededor",
+   "",
+   "",
+   "around"
+  ],
+  [
+   "es989",
+   "apenas",
+   "",
+   "",
+   "barely"
+  ],
+  [
+   "es990",
+   "totalmente",
+   "",
+   "",
+   "totally"
+  ],
+  [
+   "es991",
+   "finalmente",
+   "",
+   "",
+   "finally"
+  ],
+  [
+   "es992",
+   "completamente",
+   "",
+   "",
+   "completely"
+  ],
+  [
+   "es993",
+   "aun",
+   "",
+   "",
+   "even"
+  ],
+  [
+   "es994",
+   "adónde",
+   "",
+   "",
+   "where to"
+  ],
+  [
+   "es995",
+   "especialmente",
+   "",
+   "",
+   "especially"
+  ],
+  [
+   "es996",
+   "acá",
+   "",
+   "",
+   "here"
+  ],
+  [
+   "es997",
+   "la consecuencia",
+   "",
+   "",
+   "consequence"
+  ],
+  [
+   "es998",
+   "adentro",
+   "",
+   "",
+   "inside"
+  ],
+  [
+   "es999",
+   "la conversación",
+   "",
+   "",
+   "conversation"
+  ],
+  [
+   "es1000",
+   "el autor",
+   "",
+   "",
+   "author"
+  ],
+  [
+   "es1001",
+   "el jugador",
+   "",
+   "",
+   "player"
+  ],
+  [
+   "es1002",
+   "la población",
+   "",
+   "",
+   "population"
+  ],
+  [
+   "es1003",
+   "el artista",
+   "",
+   "",
+   "artist"
+  ],
+  [
+   "es1004",
+   "el nene",
+   "",
+   "",
+   "baby"
+  ],
+  [
+   "es1005",
+   "el dueño",
+   "",
+   "",
+   "owner"
+  ],
+  [
+   "es1006",
+   "el carácter",
+   "",
+   "",
+   "character"
+  ],
+  [
+   "es1007",
+   "la actitud",
+   "",
+   "",
+   "attitude"
+  ],
+  [
+   "es1008",
+   "el príncipe",
+   "",
+   "",
+   "prince"
+  ],
+  [
+   "es1009",
+   "el ciudadano",
+   "",
+   "",
+   "citizen"
+  ],
+  [
+   "es1010",
+   "el extranjero",
+   "",
+   "",
+   "foreigner"
+  ],
+  [
+   "es1011",
+   "italiano",
+   "",
+   "",
+   "Italian"
+  ],
+  [
+   "es1012",
+   "el experto",
+   "",
+   "",
+   "expert"
+  ],
+  [
+   "es1013",
+   "la pista",
+   "",
+   "",
+   "track"
+  ],
+  [
+   "es1014",
+   "el teatro",
+   "",
+   "",
+   "theater"
+  ],
+  [
+   "es1015",
+   "la nación",
+   "",
+   "",
+   "nation"
+  ],
+  [
+   "es1016",
+   "la región",
+   "",
+   "",
+   "region"
+  ],
+  [
+   "es1017",
+   "la plaza",
+   "",
+   "",
+   "square / plaza"
+  ],
+  [
+   "es1018",
+   "el laboratorio",
+   "",
+   "",
+   "laboratory"
+  ],
+  [
+   "es1019",
+   "el acceso",
+   "",
+   "",
+   "access"
+  ],
+  [
+   "es1020",
+   "el puente",
+   "",
+   "",
+   "bridge"
+  ],
+  [
+   "es1021",
+   "el escenario",
+   "",
+   "",
+   "stage"
+  ],
+  [
+   "es1022",
+   "el barrio",
+   "",
+   "",
+   "neighborhood"
+  ],
+  [
+   "es1023",
+   "la institución",
+   "",
+   "",
+   "institution"
+  ],
+  [
+   "es1024",
+   "la construcción",
+   "",
+   "",
+   "construction"
+  ],
+  [
+   "es1025",
+   "el canal",
+   "",
+   "",
+   "channel"
+  ],
+  [
+   "es1026",
+   "ocupar",
+   "",
+   "",
+   "to occupy"
+  ],
+  [
+   "es1027",
+   "volar",
+   "",
+   "",
+   "to fly"
+  ],
+  [
+   "es1028",
+   "crecer",
+   "",
+   "",
+   "to grow"
+  ],
+  [
+   "es1029",
+   "alcanzar",
+   "",
+   "",
+   "to reach"
+  ],
+  [
+   "es1030",
+   "entregar",
+   "",
+   "",
+   "to deliver"
+  ],
+  [
+   "es1031",
+   "recuperar",
+   "",
+   "",
+   "to recover"
+  ],
+  [
+   "es1032",
+   "merecer",
+   "",
+   "",
+   "to deserve"
+  ],
+  [
+   "es1033",
+   "incluir",
+   "",
+   "",
+   "to include"
+  ],
+  [
+   "es1034",
+   "cortar",
+   "",
+   "",
+   "to cut"
+  ],
+  [
+   "es1035",
+   "formar",
+   "",
+   "",
+   "to form"
+  ],
+  [
+   "es1036",
+   "guardar",
+   "",
+   "",
+   "to save"
+  ],
+  [
+   "es1037",
+   "controlar",
+   "",
+   "",
+   "to control"
+  ],
+  [
+   "es1038",
+   "observar",
+   "",
+   "",
+   "to observe"
+  ],
+  [
+   "es1039",
+   "señalar",
+   "",
+   "",
+   "to point"
+  ],
+  [
+   "es1040",
+   "negar",
+   "",
+   "",
+   "to deny"
+  ],
+  [
+   "es1041",
+   "marchar",
+   "",
+   "",
+   "to walk"
+  ],
+  [
+   "es1042",
+   "nacer",
+   "",
+   "",
+   "to be born"
+  ],
+  [
+   "es1043",
+   "esconder",
+   "",
+   "",
+   "to hide"
+  ],
+  [
+   "es1044",
+   "salvo",
+   "",
+   "",
+   "safe"
+  ],
+  [
+   "es1045",
+   "simple",
+   "",
+   "",
+   "simple"
+  ],
+  [
+   "es1046",
+   "debido",
+   "",
+   "",
+   "due"
+  ],
+  [
+   "es1047",
+   "internacional",
+   "",
+   "",
+   "international"
+  ],
+  [
+   "es1048",
+   "total",
+   "",
+   "",
+   "total"
+  ],
+  [
+   "es1049",
+   "equivocado",
+   "",
+   "",
+   "wrong"
+  ],
+  [
+   "es1050",
+   "natural",
+   "",
+   "",
+   "natural"
+  ],
+  [
+   "es1051",
+   "local",
+   "",
+   "",
+   "local"
+  ],
+  [
+   "es1052",
+   "terrible",
+   "",
+   "",
+   "terrible"
+  ],
+  [
+   "es1053",
+   "cerrado",
+   "",
+   "",
+   "closed"
+  ],
+  [
+   "es1054",
+   "el aspecto",
+   "",
+   "",
+   "appearance"
+  ],
+  [
+   "es1055",
+   "contrario",
+   "",
+   "",
+   "opposite"
+  ],
+  [
+   "es1056",
+   "central",
+   "",
+   "",
+   "central"
+  ],
+  [
+   "es1057",
+   "horrible",
+   "",
+   "",
+   "horrible"
+  ],
+  [
+   "es1058",
+   "el peso",
+   "",
+   "",
+   "weight"
+  ],
+  [
+   "es1059",
+   "alemán",
+   "",
+   "",
+   "German"
+  ],
+  [
+   "es1060",
+   "superior",
+   "",
+   "",
+   "superior"
+  ],
+  [
+   "es1061",
+   "nervioso",
+   "",
+   "",
+   "nervous"
+  ],
+  [
+   "es1062",
+   "el honor",
+   "",
+   "",
+   "honor"
+  ],
+  [
+   "es1063",
+   "el respeto",
+   "",
+   "",
+   "respect"
+  ],
+  [
+   "es1064",
+   "la locura",
+   "",
+   "",
+   "madness"
+  ],
+  [
+   "es1065",
+   "la intención",
+   "",
+   "",
+   "intention"
+  ],
+  [
+   "es1066",
+   "orgulloso",
+   "",
+   "",
+   "proud"
+  ],
+  [
+   "es1067",
+   "la felicidad",
+   "",
+   "",
+   "happiness"
+  ],
+  [
+   "es1068",
+   "encantado",
+   "",
+   "",
+   "delighted"
+  ],
+  [
+   "es1069",
+   "la confianza",
+   "",
+   "",
+   "trust"
+  ],
+  [
+   "es1070",
+   "la calma",
+   "",
+   "",
+   "calm"
+  ],
+  [
+   "es1071",
+   "el beso",
+   "",
+   "",
+   "kiss"
+  ],
+  [
+   "es1072",
+   "asustado",
+   "",
+   "",
+   "scared"
+  ],
+  [
+   "es1073",
+   "la voluntad",
+   "",
+   "",
+   "will / wish"
+  ],
+  [
+   "es1074",
+   "interesado",
+   "",
+   "",
+   "interested"
+  ],
+  [
+   "es1075",
+   "la sensación",
+   "",
+   "",
+   "sensation"
+  ],
+  [
+   "es1076",
+   "la conciencia",
+   "",
+   "",
+   "conscience"
+  ],
+  [
+   "es1077",
+   "el documento",
+   "",
+   "",
+   "document"
+  ],
+  [
+   "es1078",
+   "el registro",
+   "",
+   "",
+   "record"
+  ],
+  [
+   "es1079",
+   "el contrato",
+   "",
+   "",
+   "contract"
+  ],
+  [
+   "es1080",
+   "el trabajador",
+   "",
+   "",
+   "worker"
+  ],
+  [
+   "es1081",
+   "el colega",
+   "",
+   "",
+   "colleague"
+  ],
+  [
+   "es1082",
+   "la economía",
+   "",
+   "",
+   "economy"
+  ],
+  [
+   "es1083",
+   "el pago",
+   "",
+   "",
+   "payment"
+  ],
+  [
+   "es1084",
+   "el discurso",
+   "",
+   "",
+   "speech"
+  ],
+  [
+   "es1085",
+   "el archivo",
+   "",
+   "",
+   "file"
+  ],
+  [
+   "es1086",
+   "el socio",
+   "",
+   "",
+   "partner"
+  ],
+  [
+   "es1087",
+   "la entrevista",
+   "",
+   "",
+   "interview"
+  ],
+  [
+   "es1088",
+   "el empleo",
+   "",
+   "",
+   "job"
+  ],
+  [
+   "es1089",
+   "el periodista",
+   "",
+   "",
+   "journalist"
+  ],
+  [
+   "es1090",
+   "la administración",
+   "",
+   "",
+   "administration"
+  ],
+  [
+   "es1091",
+   "la propuesta",
+   "",
+   "",
+   "proposal"
+  ],
+  [
+   "es1092",
+   "la firma",
+   "",
+   "",
+   "signature"
+  ],
+  [
+   "es1093",
+   "el escritor",
+   "",
+   "",
+   "writer"
+  ],
+  [
+   "es1094",
+   "la industria",
+   "",
+   "",
+   "industry"
+  ],
+  [
+   "es1095",
+   "el candidato",
+   "",
+   "",
+   "candidate"
+  ],
+  [
+   "es1096",
+   "el compromiso",
+   "",
+   "",
+   "commitment"
+  ],
+  [
+   "es1097",
+   "el empleado",
+   "",
+   "",
+   "employee"
+  ],
+  [
+   "es1098",
+   "el silencio",
+   "",
+   "",
+   "silence"
+  ],
+  [
+   "es1099",
+   "la necesidad",
+   "",
+   "",
+   "need"
+  ],
+  [
+   "es1100",
+   "la energía",
+   "",
+   "",
+   "energy"
+  ],
+  [
+   "es1101",
+   "la señal",
+   "",
+   "",
+   "sign"
+  ],
+  [
+   "es1102",
+   "la muestra",
+   "",
+   "",
+   "sample"
+  ],
+  [
+   "es1103",
+   "la cuestión",
+   "",
+   "",
+   "matter, issue"
+  ],
+  [
+   "es1104",
+   "el dato",
+   "",
+   "",
+   "piece of information, data"
+  ],
+  [
+   "es1105",
+   "el motivo",
+   "",
+   "",
+   "reason"
+  ],
+  [
+   "es1106",
+   "la unidad",
+   "",
+   "",
+   "unit"
+  ],
+  [
+   "es1107",
+   "el montón",
+   "",
+   "",
+   "pile, a lot"
+  ],
+  [
+   "es1108",
+   "el peligro",
+   "",
+   "",
+   "danger"
+  ],
+  [
+   "es1109",
+   "el producto",
+   "",
+   "",
+   "product"
+  ],
+  [
+   "es1110",
+   "el oro",
+   "",
+   "",
+   "gold"
+  ],
+  [
+   "es1111",
+   "el acto",
+   "",
+   "",
+   "act, action"
+  ],
+  [
+   "es1112",
+   "la radio",
+   "",
+   "",
+   "radio"
+  ],
+  [
+   "es1113",
+   "el intento",
+   "",
+   "",
+   "attempt"
+  ],
+  [
+   "es1114",
+   "el riesgo",
+   "",
+   "",
+   "risk"
+  ],
+  [
+   "es1115",
+   "el uso",
+   "",
+   "",
+   "use"
+  ],
+  [
+   "es1116",
+   "solamente",
+   "",
+   "",
+   "only"
+  ],
+  [
+   "es1117",
+   "acaso",
+   "",
+   "",
+   "perhaps"
+  ],
+  [
+   "es1118",
+   "aquél",
+   "",
+   "",
+   "that one"
+  ],
+  [
+   "es1119",
+   "excepto",
+   "",
+   "",
+   "except"
+  ],
+  [
+   "es1120",
+   "el porqué",
+   "",
+   "",
+   "reason"
+  ],
+  [
+   "es1121",
+   "definitivamente",
+   "",
+   "",
+   "definitely"
+  ],
+  [
+   "es1122",
+   "mediante",
+   "",
+   "",
+   "by means of"
+  ],
+  [
+   "es1123",
+   "absolutamente",
+   "",
+   "",
+   "absolutely"
+  ],
+  [
+   "es1124",
+   "directamente",
+   "",
+   "",
+   "directly"
+  ],
+  [
+   "es1125",
+   "precisamente",
+   "",
+   "",
+   "precisely"
+  ],
+  [
+   "es1126",
+   "ojalá",
+   "",
+   "",
+   "hopefully"
+  ],
+  [
+   "es1127",
+   "u",
+   "",
+   "",
+   "or"
+  ],
+  [
+   "es1128",
+   "seguramente",
+   "",
+   "",
+   "surely"
+  ],
+  [
+   "es1129",
+   "la expresión",
+   "",
+   "",
+   "expression"
+  ],
+  [
+   "es1130",
+   "obviamente",
+   "",
+   "",
+   "obviously"
+  ],
+  [
+   "es1131",
+   "costar",
+   "",
+   "",
+   "to cost"
+  ],
+  [
+   "es1132",
+   "soltar",
+   "",
+   "",
+   "to let go"
+  ],
+  [
+   "es1133",
+   "jurar",
+   "",
+   "",
+   "to swear"
+  ],
+  [
+   "es1134",
+   "agradecer",
+   "",
+   "",
+   "to thank"
+  ],
+  [
+   "es1135",
+   "unir",
+   "",
+   "",
+   "to join"
+  ],
+  [
+   "es1136",
+   "acordar",
+   "",
+   "",
+   "to agree"
+  ],
+  [
+   "es1137",
+   "enfrentar",
+   "",
+   "",
+   "to face, to confront"
+  ],
+  [
+   "es1138",
+   "representar",
+   "",
+   "",
+   "to represent"
+  ],
+  [
+   "es1139",
+   "construir",
+   "",
+   "",
+   "to build"
+  ],
+  [
+   "es1140",
+   "mencionar",
+   "",
+   "",
+   "to mention"
+  ],
+  [
+   "es1141",
+   "revisar",
+   "",
+   "",
+   "to check, to review"
+  ],
+  [
+   "es1142",
+   "atrapar",
+   "",
+   "",
+   "to catch"
+  ],
+  [
+   "es1143",
+   "manejar",
+   "",
+   "",
+   "to drive, to handle"
+  ],
+  [
+   "es1144",
+   "cometer",
+   "",
+   "",
+   "to commit (a mistake)"
+  ],
+  [
+   "es1145",
+   "huir",
+   "",
+   "",
+   "to flee, to run away"
+  ],
+  [
+   "es1146",
+   "informar",
+   "",
+   "",
+   "to inform"
+  ],
+  [
+   "es1147",
+   "hallar",
+   "",
+   "",
+   "to find"
+  ],
+  [
+   "es1148",
+   "enterar",
+   "",
+   "",
+   "to inform"
+  ],
+  [
+   "es1149",
+   "sentado",
+   "",
+   "",
+   "seated"
+  ],
+  [
+   "es1150",
+   "oscuro",
+   "",
+   "",
+   "dark"
+  ],
+  [
+   "es1151",
+   "gracioso",
+   "",
+   "",
+   "funny"
+  ],
+  [
+   "es1152",
+   "responsable",
+   "",
+   "",
+   "responsible"
+  ],
+  [
+   "es1153",
+   "físico",
+   "",
+   "",
+   "physical"
+  ],
+  [
+   "es1154",
+   "amable",
+   "",
+   "",
+   "kind"
+  ],
+  [
+   "es1155",
+   "francés",
+   "",
+   "",
+   "French"
+  ],
+  [
+   "es1156",
+   "entero",
+   "",
+   "",
+   "whole"
+  ],
+  [
+   "es1157",
+   "científico",
+   "",
+   "",
+   "scientific"
+  ],
+  [
+   "es1158",
+   "falso",
+   "",
+   "",
+   "false"
+  ],
+  [
+   "es1159",
+   "dispuesto",
+   "",
+   "",
+   "willing"
+  ],
+  [
+   "es1160",
+   "directo",
+   "",
+   "",
+   "direct"
+  ],
+  [
+   "es1161",
+   "limpio",
+   "",
+   "",
+   "clean"
+  ],
+  [
+   "es1162",
+   "europeo",
+   "",
+   "",
+   "European"
+  ],
+  [
+   "es1163",
+   "inteligente",
+   "",
+   "",
+   "intelligent"
+  ],
+  [
+   "es1164",
+   "grave",
+   "",
+   "",
+   "serious"
+  ],
+  [
+   "es1165",
+   "enorme",
+   "",
+   "",
+   "enormous"
+  ],
+  [
+   "es1166",
+   "el cabo",
+   "",
+   "",
+   "end"
+  ],
+  [
+   "es1167",
+   "el corte",
+   "",
+   "",
+   "cut"
+  ],
+  [
+   "es1168",
+   "la opción",
+   "",
+   "",
+   "option"
+  ],
+  [
+   "es1169",
+   "el objeto",
+   "",
+   "",
+   "object"
+  ],
+  [
+   "es1170",
+   "la prensa",
+   "",
+   "",
+   "press"
+  ],
+  [
+   "es1171",
+   "el modelo",
+   "",
+   "",
+   "model"
+  ],
+  [
+   "es1172",
+   "la bolsa",
+   "",
+   "",
+   "bag"
+  ],
+  [
+   "es1173",
+   "el diario",
+   "",
+   "",
+   "diary"
+  ],
+  [
+   "es1174",
+   "la memoria",
+   "",
+   "",
+   "memory"
+  ],
+  [
+   "es1175",
+   "el artículo",
+   "",
+   "",
+   "article"
+  ],
+  [
+   "es1176",
+   "la presencia",
+   "",
+   "",
+   "presence"
+  ],
+  [
+   "es1177",
+   "la máquina",
+   "",
+   "",
+   "machine"
+  ],
+  [
+   "es1178",
+   "el permiso",
+   "",
+   "",
+   "permission"
+  ],
+  [
+   "es1179",
+   "la función",
+   "",
+   "",
+   "function"
+  ],
+  [
+   "es1180",
+   "el apoyo",
+   "",
+   "",
+   "support"
+  ],
+  [
+   "es1181",
+   "el estilo",
+   "",
+   "",
+   "style"
+  ],
+  [
+   "es1182",
+   "el material",
+   "",
+   "",
+   "material"
+  ],
+  [
+   "es1183",
+   "la figura",
+   "",
+   "",
+   "figure"
+  ],
+  [
+   "es1184",
+   "depender",
+   "",
+   "",
+   "to depend"
+  ],
+  [
+   "es1185",
+   "compartir",
+   "",
+   "",
+   "to share"
+  ],
+  [
+   "es1186",
+   "besar",
+   "",
+   "",
+   "to kiss"
+  ],
+  [
+   "es1187",
+   "pertenecer",
+   "",
+   "",
+   "to belong"
+  ],
+  [
+   "es1188",
+   "repetir",
+   "",
+   "",
+   "to repeat"
+  ],
+  [
+   "es1189",
+   "cubrir",
+   "",
+   "",
+   "to cover"
+  ],
+  [
+   "es1190",
+   "permanecer",
+   "",
+   "",
+   "to stay"
+  ],
+  [
+   "es1191",
+   "apartar",
+   "",
+   "",
+   "to separate"
+  ],
+  [
+   "es1192",
+   "desarrollar",
+   "",
+   "",
+   "to develop"
+  ],
+  [
+   "es1193",
+   "prestar",
+   "",
+   "",
+   "to lend"
+  ],
+  [
+   "es1194",
+   "discutir",
+   "",
+   "",
+   "to argue"
+  ],
+  [
+   "es1195",
+   "pegar",
+   "",
+   "",
+   "to stick"
+  ],
+  [
+   "es1196",
+   "defender",
+   "",
+   "",
+   "to defend"
+  ],
+  [
+   "es1197",
+   "superar",
+   "",
+   "",
+   "to overcome"
+  ],
+  [
+   "es1198",
+   "bromear",
+   "",
+   "",
+   "to joke"
+  ],
+  [
+   "es1199",
+   "encargar",
+   "",
+   "",
+   "to entrust"
+  ],
+  [
+   "es1200",
+   "declarar",
+   "",
+   "",
+   "to declare"
+  ],
+  [
+   "es1201",
+   "colocar",
+   "",
+   "",
+   "to place"
+  ],
+  [
+   "es1202",
+   "popular",
+   "",
+   "",
+   "popular"
+  ],
+  [
+   "es1203",
+   "civil",
+   "",
+   "",
+   "civil"
+  ],
+  [
+   "es1204",
+   "absoluto",
+   "",
+   "",
+   "absolute"
+  ],
+  [
+   "es1205",
+   "excelente",
+   "",
+   "",
+   "excellent"
+  ],
+  [
+   "es1206",
+   "mundial",
+   "",
+   "",
+   "worldwide"
+  ],
+  [
+   "es1207",
+   "precioso",
+   "",
+   "",
+   "beautiful"
+  ],
+  [
+   "es1208",
+   "máximo",
+   "",
+   "",
+   "maximum"
+  ],
+  [
+   "es1209",
+   "agradable",
+   "",
+   "",
+   "pleasant"
+  ],
+  [
+   "es1210",
+   "bello",
+   "",
+   "",
+   "beautiful"
+  ],
+  [
+   "es1211",
+   "guapo",
+   "",
+   "",
+   "handsome"
+  ],
+  [
+   "es1212",
+   "ocupado",
+   "",
+   "",
+   "busy"
+  ],
+  [
+   "es1213",
+   "famoso",
+   "",
+   "",
+   "famous"
+  ],
+  [
+   "es1214",
+   "roto",
+   "",
+   "",
+   "broken"
+  ],
+  [
+   "es1215",
+   "puro",
+   "",
+   "",
+   "pure"
+  ],
+  [
+   "es1216",
+   "exacto",
+   "",
+   "",
+   "exact"
+  ],
+  [
+   "es1217",
+   "inocente",
+   "",
+   "",
+   "innocent"
+  ],
+  [
+   "es1218",
+   "fantástico",
+   "",
+   "",
+   "fantastic"
+  ],
+  [
+   "es1219",
+   "el periódico",
+   "",
+   "",
+   "newspaper"
+  ],
+  [
+   "es1220",
+   "el detalle",
+   "",
+   "",
+   "detail"
+  ],
+  [
+   "es1221",
+   "el recurso",
+   "",
+   "",
+   "resource"
+  ],
+  [
+   "es1222",
+   "la red",
+   "",
+   "",
+   "network"
+  ],
+  [
+   "es1223",
+   "la presión",
+   "",
+   "",
+   "pressure"
+  ],
+  [
+   "es1224",
+   "la cultura",
+   "",
+   "",
+   "culture"
+  ],
+  [
+   "es1225",
+   "la marca",
+   "",
+   "",
+   "brand"
+  ],
+  [
+   "es1226",
+   "la tarjeta",
+   "",
+   "",
+   "card"
+  ],
+  [
+   "es1227",
+   "el elemento",
+   "",
+   "",
+   "element"
+  ],
+  [
+   "es1228",
+   "el propósito",
+   "",
+   "",
+   "purpose"
+  ],
+  [
+   "es1229",
+   "la capacidad",
+   "",
+   "",
+   "ability"
+  ],
+  [
+   "es1230",
+   "la pieza",
+   "",
+   "",
+   "piece"
+  ],
+  [
+   "es1231",
+   "el sonido",
+   "",
+   "",
+   "sound"
+  ],
+  [
+   "es1232",
+   "el pensamiento",
+   "",
+   "",
+   "thought"
+  ],
+  [
+   "es1233",
+   "la importancia",
+   "",
+   "",
+   "importance"
+  ],
+  [
+   "es1234",
+   "la compra",
+   "",
+   "",
+   "purchase"
+  ],
+  [
+   "es1235",
+   "el toque",
+   "",
+   "",
+   "touch"
+  ],
+  [
+   "es1236",
+   "el ruido",
+   "",
+   "",
+   "noise"
+  ],
+  [
+   "es1237",
+   "indicar",
+   "",
+   "",
+   "to indicate"
+  ],
+  [
+   "es1238",
+   "causar",
+   "",
+   "",
+   "to cause"
+  ],
+  [
+   "es1239",
+   "afirmar",
+   "",
+   "",
+   "to state"
+  ],
+  [
+   "es1240",
+   "iniciar",
+   "",
+   "",
+   "to begin"
+  ],
+  [
+   "es1241",
+   "retirar",
+   "",
+   "",
+   "to remove"
+  ],
+  [
+   "es1242",
+   "arruinar",
+   "",
+   "",
+   "to ruin"
+  ],
+  [
+   "es1243",
+   "pretender",
+   "",
+   "",
+   "to intend"
+  ],
+  [
+   "es1244",
+   "agarrar",
+   "",
+   "",
+   "to grab"
+  ],
+  [
+   "es1245",
+   "sobrevivir",
+   "",
+   "",
+   "to survive"
+  ],
+  [
+   "es1246",
+   "establecer",
+   "",
+   "",
+   "to establish"
+  ],
+  [
+   "es1247",
+   "lanzar",
+   "",
+   "",
+   "to throw"
+  ],
+  [
+   "es1248",
+   "ordenar",
+   "",
+   "",
+   "to order"
+  ],
+  [
+   "es1249",
+   "provocar",
+   "",
+   "",
+   "to cause"
+  ],
+  [
+   "es1250",
+   "sorprender",
+   "",
+   "",
+   "to surprise"
+  ],
+  [
+   "es1251",
+   "ocultar",
+   "",
+   "",
+   "to hide"
+  ],
+  [
+   "es1252",
+   "publicar",
+   "",
+   "",
+   "to publish"
+  ],
+  [
+   "es1253",
+   "añadir",
+   "",
+   "",
+   "to add"
+  ],
+  [
+   "es1254",
+   "cruzar",
+   "",
+   "",
+   "to cross"
+  ],
+  [
+   "es1255",
+   "seguido",
+   "",
+   "",
+   "consecutive"
+  ],
+  [
+   "es1256",
+   "exterior",
+   "",
+   "",
+   "exterior"
+  ],
+  [
+   "es1257",
+   "interno",
+   "",
+   "",
+   "internal"
+  ],
+  [
+   "es1258",
+   "sucio",
+   "",
+   "",
+   "dirty"
+  ],
+  [
+   "es1259",
+   "adecuado",
+   "",
+   "",
+   "adequate"
+  ],
+  [
+   "es1260",
+   "estupendo",
+   "",
+   "",
+   "great / stupendous"
+  ],
+  [
+   "es1261",
+   "ridículo",
+   "",
+   "",
+   "ridiculous"
+  ],
+  [
+   "es1262",
+   "ruso",
+   "",
+   "",
+   "Russian"
+  ],
+  [
+   "es1263",
+   "comercial",
+   "",
+   "",
+   "commercial"
+  ],
+  [
+   "es1264",
+   "particular",
+   "",
+   "",
+   "particular / specific"
+  ],
+  [
+   "es1265",
+   "mínimo",
+   "",
+   "",
+   "minimum"
+  ],
+  [
+   "es1266",
+   "diverso",
+   "",
+   "",
+   "diverse"
+  ],
+  [
+   "es1267",
+   "poderoso",
+   "",
+   "",
+   "powerful"
+  ],
+  [
+   "es1268",
+   "dormido",
+   "",
+   "",
+   "asleep"
+  ],
+  [
+   "es1269",
+   "la altura",
+   "",
+   "",
+   "height"
+  ],
+  [
+   "es1270",
+   "cercano",
+   "",
+   "",
+   "nearby"
+  ],
+  [
+   "es1271",
+   "legal",
+   "",
+   "",
+   "legal"
+  ],
+  [
+   "es1272",
+   "el código",
+   "",
+   "",
+   "code"
+  ],
+  [
+   "es1273",
+   "la calidad",
+   "",
+   "",
+   "quality"
+  ],
+  [
+   "es1274",
+   "el pedido",
+   "",
+   "",
+   "order"
+  ],
+  [
+   "es1275",
+   "la medicina",
+   "",
+   "",
+   "medicine"
+  ],
+  [
+   "es1276",
+   "la oferta",
+   "",
+   "",
+   "offer"
+  ],
+  [
+   "es1277",
+   "la pérdida",
+   "",
+   "",
+   "loss"
+  ],
+  [
+   "es1278",
+   "la velocidad",
+   "",
+   "",
+   "speed"
+  ],
+  [
+   "es1279",
+   "la tontería",
+   "",
+   "",
+   "nonsense / foolishness"
+  ],
+  [
+   "es1280",
+   "el límite",
+   "",
+   "",
+   "limit"
+  ],
+  [
+   "es1281",
+   "el fantasma",
+   "",
+   "",
+   "ghost"
+  ],
+  [
+   "es1282",
+   "la estructura",
+   "",
+   "",
+   "structure"
+  ],
+  [
+   "es1283",
+   "la carga",
+   "",
+   "",
+   "load"
+  ],
+  [
+   "es1284",
+   "el origen",
+   "",
+   "",
+   "origin"
+  ],
+  [
+   "es1285",
+   "la unión",
+   "",
+   "",
+   "union"
+  ],
+  [
+   "es1286",
+   "la evidencia",
+   "",
+   "",
+   "evidence"
+  ],
+  [
+   "es1287",
+   "el turno",
+   "",
+   "",
+   "turn"
+  ],
+  [
+   "es1288",
+   "la emergencia",
+   "",
+   "",
+   "emergency"
+  ],
+  [
+   "es1289",
+   "la cadena",
+   "",
+   "",
+   "chain"
+  ],
+  [
+   "es1290",
+   "acostar",
+   "",
+   "",
+   "to put to bed"
+  ],
+  [
+   "es1291",
+   "vigilar",
+   "",
+   "",
+   "to watch"
+  ],
+  [
+   "es1292",
+   "confirmar",
+   "",
+   "",
+   "to confirm"
+  ],
+  [
+   "es1293",
+   "el esfuerzo",
+   "",
+   "",
+   "effort"
+  ],
+  [
+   "es1294",
+   "equivocar",
+   "",
+   "",
+   "to make a mistake"
+  ],
+  [
+   "es1295",
+   "participar",
+   "",
+   "",
+   "to participate"
+  ],
+  [
+   "es1296",
+   "aumentar",
+   "",
+   "",
+   "to increase"
+  ],
+  [
+   "es1297",
+   "sugerir",
+   "",
+   "",
+   "to suggest"
+  ],
+  [
+   "es1298",
+   "aguantar",
+   "",
+   "",
+   "to endure"
+  ],
+  [
+   "es1299",
+   "avisar",
+   "",
+   "",
+   "to notify"
+  ],
+  [
+   "es1300",
+   "obligar",
+   "",
+   "",
+   "to force"
+  ],
+  [
+   "es1301",
+   "registrar",
+   "",
+   "",
+   "to register"
+  ],
+  [
+   "es1302",
+   "anunciar",
+   "",
+   "",
+   "to announce"
+  ],
+  [
+   "es1303",
+   "separar",
+   "",
+   "",
+   "to separate"
+  ],
+  [
+   "es1304",
+   "expresar",
+   "",
+   "",
+   "to express"
+  ],
+  [
+   "es1305",
+   "mejorar",
+   "",
+   "",
+   "to improve"
+  ],
+  [
+   "es1306",
+   "notar",
+   "",
+   "",
+   "to notice"
+  ],
+  [
+   "es1307",
+   "apuntar",
+   "",
+   "",
+   "to point"
+  ],
+  [
+   "es1308",
+   "parecido",
+   "",
+   "",
+   "similar"
+  ],
+  [
+   "es1309",
+   "original",
+   "",
+   "",
+   "original"
+  ],
+  [
+   "es1310",
+   "moral",
+   "",
+   "",
+   "moral"
+  ],
+  [
+   "es1311",
+   "la belleza",
+   "",
+   "",
+   "beauty"
+  ],
+  [
+   "es1312",
+   "histórico",
+   "",
+   "",
+   "historical"
+  ],
+  [
+   "es1313",
+   "débil",
+   "",
+   "",
+   "weak"
+  ],
+  [
+   "es1314",
+   "moderno",
+   "",
+   "",
+   "modern"
+  ],
+  [
+   "es1315",
+   "quieto",
+   "",
+   "",
+   "still"
+  ],
+  [
+   "es1316",
+   "el tamaño",
+   "",
+   "",
+   "size"
+  ],
+  [
+   "es1317",
+   "efectivo",
+   "",
+   "",
+   "effective"
+  ],
+  [
+   "es1318",
+   "cultural",
+   "",
+   "",
+   "cultural"
+  ],
+  [
+   "es1319",
+   "positivo",
+   "",
+   "",
+   "positive"
+  ],
+  [
+   "es1320",
+   "norteamericano",
+   "",
+   "",
+   "North American"
+  ],
+  [
+   "es1321",
+   "sencillo",
+   "",
+   "",
+   "simple"
+  ],
+  [
+   "es1322",
+   "atrapado",
+   "",
+   "",
+   "trapped"
+  ],
+  [
+   "es1323",
+   "el monstruo",
+   "",
+   "",
+   "monster"
+  ],
+  [
+   "es1324",
+   "el crédito",
+   "",
+   "",
+   "credit"
+  ],
+  [
+   "es1325",
+   "el vistazo",
+   "",
+   "",
+   "glance"
+  ],
+  [
+   "es1326",
+   "la tecnología",
+   "",
+   "",
+   "technology"
+  ],
+  [
+   "es1327",
+   "el mando",
+   "",
+   "",
+   "remote control"
+  ],
+  [
+   "es1328",
+   "la circunstancia",
+   "",
+   "",
+   "circumstance"
+  ],
+  [
+   "es1329",
+   "la existencia",
+   "",
+   "",
+   "existence"
+  ],
+  [
+   "es1330",
+   "la protección",
+   "",
+   "",
+   "protection"
+  ],
+  [
+   "es1331",
+   "el concepto",
+   "",
+   "",
+   "concept"
+  ],
+  [
+   "es1332",
+   "el beneficio",
+   "",
+   "",
+   "benefit"
+  ],
+  [
+   "es1333",
+   "el método",
+   "",
+   "",
+   "method"
+  ],
+  [
+   "es1334",
+   "la deuda",
+   "",
+   "",
+   "debt"
+  ],
+  [
+   "es1335",
+   "la clave",
+   "",
+   "",
+   "key"
+  ],
+  [
+   "es1336",
+   "la norma",
+   "",
+   "",
+   "rule"
+  ],
+  [
+   "es1337",
+   "la boda",
+   "",
+   "",
+   "wedding"
+  ],
+  [
+   "es1338",
+   "casado",
+   "",
+   "",
+   "married"
+  ],
+  [
+   "es1339",
+   "familiar",
+   "",
+   "",
+   "familiar"
+  ],
+  [
+   "es1340",
+   "el matrimonio",
+   "",
+   "",
+   "marriage"
+  ],
+  [
+   "es1341",
+   "asumir",
+   "",
+   "",
+   "to assume"
+  ],
+  [
+   "es1342",
+   "atreverse",
+   "",
+   "",
+   "to dare"
+  ],
+  [
+   "es1343",
+   "firmar",
+   "",
+   "",
+   "to sign"
+  ],
+  [
+   "es1344",
+   "convencer",
+   "",
+   "",
+   "to convince"
+  ],
+  [
+   "es1345",
+   "atender",
+   "",
+   "",
+   "to assist"
+  ],
+  [
+   "es1346",
+   "insistir",
+   "",
+   "",
+   "to insist"
+  ],
+  [
+   "es1347",
+   "identificar",
+   "",
+   "",
+   "to identify"
+  ],
+  [
+   "es1348",
+   "impedir",
+   "",
+   "",
+   "to prevent"
+  ],
+  [
+   "es1349",
+   "relajar",
+   "",
+   "",
+   "to relax"
+  ],
+  [
+   "es1350",
+   "colgar",
+   "",
+   "",
+   "to hang"
+  ],
+  [
+   "es1351",
+   "dedicar",
+   "",
+   "",
+   "to dedicate"
+  ],
+  [
+   "es1352",
+   "contener",
+   "",
+   "",
+   "to contain"
+  ],
+  [
+   "es1353",
+   "dudar",
+   "",
+   "",
+   "to doubt"
+  ],
+  [
+   "es1354",
+   "quemar",
+   "",
+   "",
+   "to burn"
+  ],
+  [
+   "es1355",
+   "mudar",
+   "",
+   "",
+   "to move (relocate)"
+  ],
+  [
+   "es1356",
+   "adivinar",
+   "",
+   "",
+   "to guess"
+  ],
+  [
+   "es1357",
+   "rodear",
+   "",
+   "",
+   "to surround"
+  ],
+  [
+   "es1358",
+   "planear",
+   "",
+   "",
+   "to plan"
+  ],
+  [
+   "es1359",
+   "tercero",
+   "",
+   "",
+   "third"
+  ],
+  [
+   "es1360",
+   "la mitad",
+   "",
+   "",
+   "half"
+  ],
+  [
+   "es1361",
+   "la cantidad",
+   "",
+   "",
+   "amount"
+  ],
+  [
+   "es1362",
+   "doble",
+   "",
+   "",
+   "double"
+  ],
+  [
+   "es1363",
+   "ciento",
+   "",
+   "",
+   "one hundred"
+  ],
+  [
+   "es1364",
+   "el animal",
+   "",
+   "",
+   "animal"
+  ],
+  [
+   "es1365",
+   "el ganado",
+   "",
+   "",
+   "cattle"
+  ],
+  [
+   "es1366",
+   "el cerdo",
+   "",
+   "",
+   "pig"
+  ],
+  [
+   "es1367",
+   "el mono",
+   "",
+   "",
+   "monkey"
+  ],
+  [
+   "es1368",
+   "el traje",
+   "",
+   "",
+   "suit"
+  ],
+  [
+   "es1369",
+   "el conjunto",
+   "",
+   "",
+   "outfit"
+  ],
+  [
+   "es1370",
+   "el anillo",
+   "",
+   "",
+   "ring"
+  ],
+  [
+   "es1371",
+   "vestir",
+   "",
+   "",
+   "to dress"
+  ],
+  [
+   "es1372",
+   "eliminar",
+   "",
+   "",
+   "to eliminate"
+  ],
+  [
+   "es1373",
+   "poseer",
+   "",
+   "",
+   "to own"
+  ],
+  [
+   "es1374",
+   "deshacer",
+   "",
+   "",
+   "to undo"
+  ],
+  [
+   "es1375",
+   "exigir",
+   "",
+   "",
+   "to demand"
+  ],
+  [
+   "es1376",
+   "llenar",
+   "",
+   "",
+   "to fill"
+  ],
+  [
+   "es1377",
+   "perseguir",
+   "",
+   "",
+   "to chase"
+  ],
+  [
+   "es1378",
+   "escoger",
+   "",
+   "",
+   "to choose"
+  ],
+  [
+   "es1379",
+   "solicitar",
+   "",
+   "",
+   "to request"
+  ],
+  [
+   "es1380",
+   "describir",
+   "",
+   "",
+   "to describe"
+  ],
+  [
+   "es1381",
+   "cobrar",
+   "",
+   "",
+   "to charge"
+  ],
+  [
+   "es1382",
+   "gastar",
+   "",
+   "",
+   "to spend"
+  ],
+  [
+   "es1383",
+   "inventar",
+   "",
+   "",
+   "to invent"
+  ],
+  [
+   "es1384",
+   "requerir",
+   "",
+   "",
+   "to require"
+  ],
+  [
+   "es1385",
+   "revelar",
+   "",
+   "",
+   "to reveal"
+  ],
+  [
+   "es1386",
+   "montar",
+   "",
+   "",
+   "to ride"
+  ],
+  [
+   "es1387",
+   "respetar",
+   "",
+   "",
+   "to respect"
+  ],
+  [
+   "es1388",
+   "corresponder",
+   "",
+   "",
+   "to correspond"
+  ],
+  [
+   "es1389",
+   "empujar",
+   "",
+   "",
+   "to push"
+  ],
+  [
+   "es1390",
+   "lavar",
+   "",
+   "",
+   "to wash"
+  ],
+  [
+   "es1391",
+   "confesar",
+   "",
+   "",
+   "to confess"
+  ],
+  [
+   "es1392",
+   "practicar",
+   "",
+   "",
+   "to practice"
+  ],
+  [
+   "es1393",
+   "la búsqueda",
+   "",
+   "",
+   "search"
+  ],
+  [
+   "es1394",
+   "organizar",
+   "",
+   "",
+   "to organize"
+  ],
+  [
+   "es1395",
+   "ignorar",
+   "",
+   "",
+   "to ignore"
+  ],
+  [
+   "es1396",
+   "aplicar",
+   "",
+   "",
+   "to apply"
+  ],
+  [
+   "es1397",
+   "arrancar",
+   "",
+   "",
+   "to start (engine)"
+  ],
+  [
+   "es1398",
+   "fallar",
+   "",
+   "",
+   "to fail"
+  ],
+  [
+   "es1399",
+   "conservar",
+   "",
+   "",
+   "to keep"
+  ],
+  [
+   "es1400",
+   "rogar",
+   "",
+   "",
+   "to beg"
+  ]
+ ]
+}
