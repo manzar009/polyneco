@@ -8,9 +8,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: course15-${{ github.ref }}
-  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest

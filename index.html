@@ -1889,6 +1889,12 @@ const sRaw=(row,lg)=>row[SCOL[lg]]||row[0];
 const sPlain=(row,lg)=>sRaw(row,lg).replace(/[{}]/g,'');
 const sWord=(row,lg)=>(sRaw(row,lg).match(/\{([^}]*)\}/)||[,''])[1];
 const sRom=(row,lg)=>lg==='ja'?row[2]:'';
+/* v15: prompts in the visitor's language for every pair. app/tr/<ui>.json = {english line: meaning} */
+const TRX={};
+function trLoad(u){u=u||(typeof UI==='function'?UI():'en');if(u==='en')return Promise.resolve();if(TRX[u])return TRX[u]._p||Promise.resolve();TRX[u]={};
+ return TRX[u]._p=fetch('app/tr/'+u+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{TRX[u]=j}).catch(()=>{delete TRX[u]})}
+const trUI=t=>{t=String(t||'');const u=UI();return u!=='en'&&TRX[u]&&TRX[u][t]||t};
+function sMeanUI(row,lg){const en=String(row[0]||'').replace(/[{}]/g,''),u=UI();if(u!=='en'){const x=TRX[u]&&TRX[u][en];if(x)return x}return lg==='en'?'':en}
 function sentPool(keys){return keys.flatMap(k=>(SENT[k]||[]).map((r,i)=>({k,i,r})))}
 const TIPS={
  ja:['いただきます (itadakimasu) is said before eating. It means “I humbly receive.”','すみません (sumimasen) means “excuse me” and “sorry”. Very handy in shops!','Japanese has no plurals: りんご can be one apple or ten.','でんしゃ (densha) means train. Japanese trains are famously on time.','は is read “wa” when it marks the topic: わたしは… (watashi wa…).'],
@@ -2753,7 +2759,7 @@ function unitModal(k){const u=unitOf(k),lg=L(),pr=progOf(k);
 let LS=null;
 function qTypes(sk,lg){const en=lg==='en';return {words:['wordToPic','picToWord'],listen:['listen','listenPic'],read:en?['picToWord','wordToPic']:['meaning','reverse'],quiz:en?['wordToPic','picToWord','listen','listenPic']:['wordToPic','picToWord','meaning','reverse','listen']}[sk]}
 function buildQs(k,sk,lg,words){const types=qTypes(sk,lg),pool=shuffle(words);let qs=[];
- const sents=SENT[k]?shuffle(SENT[k].map((r,i)=>i)):[];const sT=({words:['sFill'],listen:['sHear','sHear'],read:lg==='en'?['sFill','sFill']:['sFill','sMean'],quiz:['sFill','sHear']}[sk]||[]).slice(0,sents.length);
+ const sents=SENT[k]?shuffle(SENT[k].map((r,i)=>i)):[];const sT=({words:['sFill'],listen:['sHear','sHear'],read:lg==='en'&&!(TRX[UI()]&&Object.keys(TRX[UI()]).length>9)?['sFill','sFill']:['sFill','sMean'],quiz:['sFill','sHear']}[sk]||[]).slice(0,sents.length);
  const n=8;for(let i=0;i<n-sT.length;i++){const id=pool[i%pool.length],type=types[i%types.length],others=shuffle(words.filter(x=>x!==id)).slice(0,3);qs.push({id,type,opts:shuffle([id,...others])})}
  qs=shuffle(qs);sT.forEach((type,i)=>{const r=SENT[k][sents[i]];const others=shuffle(Object.values(SENT).flat().filter(x=>x!==r));
   let opts;if(type==='sFill'){const seen=new Set([sWord(r,lg)]);opts=[r];for(const o of others){const w=sWord(o,lg);if(!seen.has(w)){seen.add(w);opts.push(o)}if(opts.length===4)break}}else opts=[r,...others.slice(0,3)];
@@ -2779,11 +2785,11 @@ function renderQ(){const q=LS.qs[LS.i],lg=LS.lg;LS.sel=null;LS.answered=false;$(
   case 'listenPic':k=TR('q.listenPic');t=`<button class="spkbtn big" id="qspk">${ic('speaker')}</button>`;auto=w.word;txt=false;break;
   case 'meaning':k=TR('q.mean');t=`<span class="tw ${lgCls(lg)}">${esc(w.word)}</span>`;s=w.rom;auto=w.word;break;
   case 'reverse':k=TR('q.say',{x:langIn(lg)});t=TR('q.quoted',{x:esc(MEAN(w.id))});break;
-  case 'sFill':k=TR('q.fill');t=`<span class="${lgCls(lg)}" dir="${lg==='ar'?'rtl':'ltr'}">${blank(q.row)}</span>`;s=sPlain(q.row,GLg());if(s===sPlain(q.row,lg))s='';break;
+  case 'sFill':k=TR('q.fill');t=`<span class="${lgCls(lg)}" dir="${lg==='ar'?'rtl':'ltr'}">${blank(q.row)}</span>`;s=sMeanUI(q.row,lg);break;
   case 'sHear':k=TR('q.heard');t=`<button class="spkbtn big" id="qspk">${ic('speaker')}</button>`;auto=sPlain(q.row,lg);break;
   case 'sMean':k=TR('q.mean');t=`<span class="${lgCls(lg)}" style="font-size:30px">${esc(sPlain(q.row,lg))}</span>`;s=sRom(q.row,lg);auto=sPlain(q.row,lg);break;
  }
- const optH=(o,i)=>{let inner;if(q.row){inner=q.type==='sFill'?`<span class="${lgCls(lg)}">${esc(sWord(o,lg))}</span>`:esc(sPlain(o,GLg()))}
+ const optH=(o,i)=>{let inner;if(q.row){inner=q.type==='sFill'?`<span class="${lgCls(lg)}">${esc(sWord(o,lg))}</span>`:esc(sMeanUI(o,lg))}
   else if(!txt)inner=pic(W(o,lg).pic);else if(q.type==='meaning')inner=esc(MEAN(o));else inner=wordOpt(o,lg);
   return `<button class="opt" data-i="${i}"><span class="k">${i+1}</span>${inner}</button>`};
  $('#lbin').innerHTML=`<div class="qhead"><div class="lc2" id="lcat"></div><div class="qp"><div class="qk">${k}</div><div class="qt">${t}</div>${s?`<div class="qs">${esc(s)}</div>`:''}</div></div>
@@ -2801,7 +2807,7 @@ function pick(i){if(LS.answered)return;LS.sel=i;$$('#lbin .opt').forEach((b,j)=>
 function check(){if(LS.answered){next();return}if(LS.sel===null)return;LS.answered=true;const q=LS.qs[LS.i],lg=LS.lg,right=q.row?q.opts[LS.sel]===q.row:q.opts[LS.sel]===q.id;
  const ok=$$('#lbin .opt')[q.row?q.opts.indexOf(q.row):q.opts.indexOf(q.id)],me=$$('#lbin .opt')[LS.sel];
  $$('#lbin .opt').forEach(b=>b.classList.remove('sel'));
- const lf=$('#lf');let ans=q.row?(q.type==='sFill'?sPlain(q.row,lg):sPlain(q.row,GLg())):(W(q.id,lg).word+' · '+MEAN(q.id));
+ const lf=$('#lf');let ans=q.row?(q.type==='sFill'?sPlain(q.row,lg)+(sMeanUI(q.row,lg)?' · '+sMeanUI(q.row,lg):''):sMeanUI(q.row,lg)):(W(q.id,lg).word+' · '+MEAN(q.id));
  if(right){LS.right++;LS.combo++;LS.best=Math.max(LS.best,LS.combo);const f=10+(LS.combo>=3?5:0);LS.fish+=f;ok.classList.add('good');Sound.good();LS.cat.set(LS.combo>=3?'delighted':'happy');plusFx(ok,f);
   $('#lfi').textContent=LS.fish;const cb=$('#lcb');cb.querySelector('span:last-child').textContent=LS.combo;cb.classList.remove('pop');void cb.offsetWidth;cb.classList.add('pop');
   lf.className='lf good';lf.innerHTML=`<div class="msg"><span class="fc" id="fcat"></span><div><b>${rnd(TR('ls.praise'))}${LS.combo>=3?` ${TR('ls.row',{n:LS.combo})}`:''}</b><span class="${lgCls(lg)}">${esc(ans)}</span></div></div><button class="btn green" id="nx">${TR('ls.cont')}</button>`;
@@ -3032,7 +3038,7 @@ function applyUI(){const u=UI();
 function uiSwitch(up){const u=UI(),c=UI_LANGS.find(x=>x[0]===u);
  return `<div class="uisw ${up?'up':''}"><button class="uisw-b" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(TR('ui.label'))}: ${esc(c[1])}" title="${esc(TR('ui.label'))}">${flag(u,'r')}<span class="nm" lang="${u}">${c[1]}</span><span class="ico cr">${IC.caret()}</span></button>
   <div class="uisw-m" role="menu">${UI_LANGS.map(([k,n])=>`<button type="button" role="menuitemradio" aria-checked="${k===u}" data-ui="${k}" class="${k===u?'on':''}">${flag(k,'r')}<span class="nm" lang="${k}">${n}</span>${k===u?`<span class="ico ck">${IC.check('#D9620C')}</span>`:''}</button>`).join('')}</div></div>`}
-function setUI(k){if(!I18N[k])return;S.ui=k;save();applyUI();
+function setUI(k){if(!I18N[k])return;S.ui=k;save();applyUI();trLoad(k).then(()=>{if(typeof LS!=='undefined'&&LS)return;if(document.body.classList.contains('mode-app'))renderApp(VIEW)});
  if(document.body.classList.contains('mode-app'))renderApp(VIEW);else{const y=scrollY;isMob()?renderMobile():renderSite();scrollTo({top:y,behavior:'instant'})}}
 document.addEventListener('click',e=>{const it=e.target.closest('[data-ui]');if(it){e.preventDefault();setUI(it.dataset.ui);return}
  const b=e.target.closest('.uisw-b');document.querySelectorAll('.uisw.open').forEach(w=>{if(!b||w!==b.parentNode){w.classList.remove('open');w.querySelector('.uisw-b').setAttribute('aria-expanded','false')}});
@@ -3123,8 +3129,8 @@ const _bQ13=buildQs;buildQs=function(k,sk,lg,words){if(sk!=='grammar')return _bQ
  return qs};
 const _rQ13=renderQ;renderQ=function(){const q=LS.qs[LS.i];if(q.type!=='gCard')return _rQ13();
  const lg=LS.lg,[title,pat,note,ex]=q.g;$('#lpb').style.width=(LS.i/LS.qs.length*100)+'%';
- $('#lbin').innerHTML=`<div class="gcard13"><span class="kick">${esc(title)}</span><div class="gpat13 ${lgCls(lg)}">${esc(pat)}</div><p class="lead" style="margin:10px 0 0">${esc(note)}</p>
-  <div class="gex13">${ex.map((e,i)=>`<button class="gx" data-x="${i}">${ic('speaker')}<span><b class="${lgCls(lg)}" dir="auto">${kjHTML(e[0],lg)}</b>${lg==='ja'&&e[1]&&e[1]!==e[0]?`<small class="ja">${esc(e[1])}</small>`:''}<small>${esc(e[3])}</small></span></button>`).join('')}</div></div>`;
+ $('#lbin').innerHTML=`<div class="gcard13"><span class="kick">${esc(trUI(title))}</span><div class="gpat13 ${lgCls(lg)}">${esc(pat)}</div><p class="lead" style="margin:10px 0 0">${esc(trUI(note))}</p>
+  <div class="gex13">${ex.map((e,i)=>`<button class="gx" data-x="${i}">${ic('speaker')}<span><b class="${lgCls(lg)}" dir="auto">${kjHTML(e[0],lg)}</b>${lg==='ja'&&e[1]&&e[1]!==e[0]?`<small class="ja">${esc(e[1])}</small>`:''}<small>${esc(trUI(lg==='en'?e[0]:e[3]))}</small></span></button>`).join('')}</div></div>`;
  $$('#lbin .gx').forEach(b=>b.addEventListener('click',e=>{if(e.target.closest('[data-kj]'))return;say(ex[+b.dataset.x][0],lg)}));wireKj($('#lbin'));
  LS.answered=true;$('#lf').className='lf';$('#lf').innerHTML=`<div class="msg"><span class="hint">${esc(TR('g.try')==='g.try'?'Read the examples out loud, then try 3 quick quests.':TR('g.try'))}</span></div><button class="btn" id="nx">${TR('ls.cont')}</button>`;
  $('#nx').addEventListener('click',next);setTimeout(()=>LS&&say(ex[0][0],lg),350)};
@@ -3152,7 +3158,7 @@ function toggleDeck(id){const m=myDeck(),i=m.indexOf(id);if(i<0)m.push(id);else 
 const deckBtn=id=>`<button class="deck13 ${myDeck().includes(id)?'on':''}" data-dw="${id}" title="My deck" aria-label="My deck">${IC.cards()}<i>✓</i></button>`;
 function wireDeck(root){$$('[data-dw]',root).forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const on=toggleDeck(b.dataset.dw);$$(`[data-dw="${b.dataset.dw}"]`).forEach(x=>x.classList.toggle('on',on))}))}
 /* ---- word page ---- */
-function sentencesFor(w){const lg=L(),out=[],seen=new Set(),add=(t,k,en)=>{if(t&&!seen.has(t)){seen.add(t);out.push([t,k,en])}};
+function sentencesFor(w){const lg=L(),out=[],seen=new Set(),add=(t,k,en)=>{if(t&&!seen.has(t)){seen.add(t);out.push([t,k,trUI(lg==='en'?t:en)])}};
  if(!crsOn())return out;const C=CRS();
  if(lg==='ja'){const keys=[w.kanji,w.word].filter(Boolean);Object.values(C.sent).forEach(rs=>rs.forEach(r=>{const full=r[3]||'',kana=(r[1]||'').replace(/[{}]/g,'');if(keys.some(k=>full.includes(k)||kana.includes(k)))add(full||kana,kana,String(r[0]).replace(/[{}]/g,''))}));
   Object.values(C.grammar).forEach(gs=>gs.forEach(g=>g[3].forEach(e=>{if(keys.some(k=>e[0].includes(k)||e[1].includes(k)))add(e[0],e[1],e[3])})));return out.slice(0,6)}
@@ -3221,6 +3227,7 @@ function route(){const h=location.hash.replace(/^#\/?/,'');if(LS)closeLesson();d
  if(NAV.some(n=>n[0]===h))renderApp(h);else{if(!document.body.classList.contains('mode-site')||!$('#hero'))renderSite();}}
 addEventListener('hashchange',route);
 route();
+trLoad();
 setInterval(()=>{magnets();tilts()},700);magnets();tilts();
 
 }</script></body></html>

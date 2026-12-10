@@ -2195,6 +2195,20 @@ const sRaw=(row,lg)=>row[SCOL[lg]];
 const sPlain=(row,lg)=>sRaw(row,lg).replace(/[{}]/g,'');
 const sWord=(row,lg)=>(sRaw(row,lg).match(/\{([^}]*)\}/)||[,''])[1];
 const sRom=(row,lg)=>lg==='ja'?row[2]:'';
+/* v15: every prompt is in the language you speak, for every pair (German→Japanese, Japanese→English …).
+   The pivot is the English line of each row (for the English course it is the sentence itself).
+   app/tr/<ui>.json holds {english: meaning} for sentences, grammar cards and unit names. */
+const TRX={};
+function trLoad(u){u=u||uiL();if(u==='en')return Promise.resolve();if(TRX[u])return TRX[u]._p||Promise.resolve();TRX[u]={};
+ return TRX[u]._p=fetch((typeof TR_BASE!=='undefined'?TR_BASE:'')+'tr/'+u+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{TRX[u]=j}).catch(()=>{delete TRX[u]})}
+const trUI=s=>{s=String(s||'');const u=uiL();return u!=='en'&&TRX[u]&&TRX[u][s]||s};
+/* the meaning of a course row in the learner's language; never the target sentence itself */
+function sMeanUI(row,lg){lg=lg||L();const en=String(sRaw(row,'en')||'').replace(/[{}]/g,''),u=uiL();
+ if(u!=='en'){const x=TRX[u]&&TRX[u][en];if(x)return x}
+ return lg==='en'?'':en}
+const T15={say:{en:'How do you say “{x}”?',ja:'「{x}」は何と言う？',zh:'“{x}”怎么说？',es:'¿Cómo se dice «{x}»?',fr:'Comment dit-on « {x} » ?',de:'Wie sagt man „{x}“?',ar:'كيف تقول «{x}»؟'},
+ build:{en:'Listen, then build the sentence',ja:'聞いて、文を組み立てよう',zh:'先听，再组句',es:'Escucha y arma la frase',fr:'Écoute, puis construis la phrase',de:'Hör zu und bau den Satz',ar:'استمع ثم رتّب الجملة'}};
+const t15=(k,x)=>(T15[k][uiL()]||T15[k].en).replace('{x}',x||'');
 function sentPool(keys){return keys.flatMap(k=>(SENT[k]||[]).map((r,i)=>({k,i,r})))}
 
 /* ===== v3 books: simple A1 stories. Each token: [text, reading, meaning]; a plain string is punctuation ===== */
@@ -4035,7 +4049,7 @@ function sOpts(id,type){const lg=L(),[k]=id.split('|'),row=sRow(id);
  let pool=[...shuffle(ids(k)),...shuffle(Object.keys(SENT).filter(x=>x!==k).flatMap(ids))];
  if(type==='sFill'){const used=new Set([sWord(row,lg)]);pool=shuffle(pool).filter(x=>{const w=sWord(sRow(x),lg);if(used.has(w))return false;used.add(w);return true})}
  return shuffle([id,...pool.slice(0,3)])}
-function buildQs(words,skill,n=6,key){const types=qTypes(skill),pool=shuffle(words);let qs=[];const en=L()==='en';
+function buildQs(words,skill,n=6,key){const types=qTypes(skill),pool=shuffle(words);let qs=[];const en=L()==='en'&&!(TRX[uiL()]&&Object.keys(TRX[uiL()]).length>9);
  const sents=key&&SENT[key]?shuffle(SENT[key].map((r,i)=>key+'|'+i)):[];
  const sT=({words:['sFill'],listen:['sHear','sHear'],read:en?['sFill','sFill']:['sMean','sFill'],quiz:en?['sFill','sHear']:['sFill','sMean']}[skill]||[]).slice(0,sents.length);
  for(let i=0;i<n-sT.length;i++){const id=pool[i%pool.length];const type=types[i%types.length];const others=shuffle(words.filter(x=>x!==id)).slice(0,3);
@@ -4065,7 +4079,7 @@ function renderQ(){const q=LS.qs[LS.i];$('.lesson')&&$('.lesson').setAttribute('
   wordToPic:{tag:'New word',title:'Which picture is it?',p:`<div class="prompt">${spk}<div><span class="word">${word(w)}</span>${rom(w)}</div></div>`},
   picToWord:{tag:'Picture',title:'What is this?',p:`<div class="prompt" style="justify-content:center;padding:22px">${picHTML(w,84)}</div>`},
   meaning:{tag:'Reading',title:'What does it mean?',p:`<div class="prompt">${spk}<div><span class="word">${word(w)}</span>${rom(w)}</div></div>`},
-  reverse:{tag:'Reading',title:`How do you say “${esc(w.en)}”?`,p:`<div class="prompt" style="justify-content:center">${picHTML(w,64)}</div>`},
+  reverse:{tag:'Reading',title:`<span class="noi18n">${esc(t15('say',w.en))}</span>`,p:`<div class="prompt" style="justify-content:center">${picHTML(w,64)}</div>`},
   listen:{tag:'Listening',title:'Tap what you hear',p:`<button class="spk big" id="spk" aria-label="Play sound">${ic('speaker')}</button>`},
   listenWord:{tag:'Listening',title:'Which word did you hear?',p:`<button class="spk big" id="spk" aria-label="Play sound">${ic('speaker')}</button>`}
  }[q.type];
@@ -4085,12 +4099,12 @@ function renderS(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=
  const spk=`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`;
  const gap=esc(sRaw(row,lg)).replace(/\{[^}]*\}/,'<span class="gap" aria-label="blank"></span>');
  const P={
-  sFill:{tag:'Everyday sentence',title:'Fill the gap',p:`<div class="prompt sent"><div class="grow"><span class="${tl} sline" ${dir}>${gap}</span>${lg!=='en'?`<span class="small muted b sen">${esc(sPlain(row,'en'))}</span>`:''}</div></div>`},
+  sFill:{tag:'Everyday sentence',title:'Fill the gap',p:`<div class="prompt sent"><div class="grow"><span class="${tl} sline" ${dir}>${gap}</span>${sMeanUI(row,lg)?`<span class="small muted b sen noi18n">${esc(sMeanUI(row,lg))}</span>`:''}</div></div>`},
   sMean:{tag:'Everyday sentence',title:'What does it mean?',p:`<div class="prompt sent">${spk}<div class="grow"><span class="${tl} sline" ${dir}>${esc(full)}</span>${rm?`<span class="small muted b sen">${esc(rm)}</span>`:''}</div></div>`},
   sHear:{tag:'Listening',title:'Which sentence did you hear?',p:`<button class="spk big" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}
  }[q.type];
- const opt=(id,n)=>{const r=sRow(id),isT=q.type!=='sMean';const txt=q.type==='sFill'?sWord(r,lg):isT?sPlain(r,lg):sPlain(r,'en');
-  return `<button class="opt wordy sopt" data-id="${id}"><span class="n">${n+1}</span><span class="${isT?tl:''}" ${isT&&ar?'dir="rtl"':''}>${esc(txt)}</span></button>`};
+ const opt=(id,n)=>{const r=sRow(id),isT=q.type!=='sMean';const txt=q.type==='sFill'?sWord(r,lg):isT?sPlain(r,lg):sMeanUI(r,lg);
+  return `<button class="opt wordy sopt" data-id="${id}"><span class="n">${n+1}</span><span class="${isT?tl:''} noi18n" ${isT&&ar?'dir="rtl"':''}>${esc(txt)}</span></button>`};
  const qw=$('#qw');qw.innerHTML=`<div class="qtag">${P.tag}</div><div class="qtitle">${P.title}</div>${P.p}<div class="opts ${q.type==='sFill'?'':'col'}">${q.opts.map(opt).join('')}</div>`;
  qw.classList.remove('rise');void qw.offsetWidth;qw.classList.add('rise');
  const sp=$('#spk',qw);if(sp)sp.onclick=()=>{speak(full);sp.classList.remove('jelly');void sp.offsetWidth;sp.classList.add('jelly');LS.cat.look(0,-1)};
@@ -4099,7 +4113,7 @@ function renderS(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=
  $('#lnext').style.display='none';
 }
 function check(b){if(LS.answered)return;LS.answered=true;const q=LS.qs[LS.i],isS=q.type[0]==='s',ok=b.dataset.id===q.id;
- const w=isS?(r=>({word:sPlain(r,L()),rom:sRom(r,L()),en:sPlain(r,'en')}))(sRow(q.id)):W(q.id,L());if(isS){const g=$('.gap');if(g){g.textContent=sWord(sRow(q.id),L());g.classList.add('fill')}setTimeout(()=>speak(w.word),250)}
+ const w=isS?(r=>({word:sPlain(r,L()),rom:sRom(r,L()),en:sMeanUI(r,L())}))(sRow(q.id)):W(q.id,L());if(isS){const g=$('.gap');if(g){g.textContent=sWord(sRow(q.id),L());g.classList.add('fill')}setTimeout(()=>speak(w.word),250)}
  const say=$('#lsay');$$('.opt').forEach(x=>{if(x.dataset.id===q.id)x.classList.add('ok');else if(x!==b)x.classList.add('dim')});
  S.seen[L()]=S.seen[L()]||[];if(!isS&&!S.seen[L()].includes(q.id))S.seen[L()].push(q.id);const sk=stat(LS.skill||'quiz');sk.q++;if(ok)sk.ok++;
  if(ok){LS.right++;LS.combo++;LS.best=Math.max(LS.best,LS.combo);const f=(sunOn()?20:10)*(LS.fever?2:1);LS.fish+=f;Sound.good();
@@ -4968,7 +4982,7 @@ function renderPairs(q){LS.answered=false;setTrack();const lg=L(),ids=q.ids,mist
 function renderBuild(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=lg==='ar',ja=lg==='ja',toks=funTokens(row,lg),full=sPlain(row,lg);
  const tiles=shuffle(toks.map((t,i)=>({t,i})));let pick=[];
  const qw=$('#qw');qw.innerHTML=`<div class="qtag fun-build">Everyday sentence</div><div class="qtitle">Build the sentence</div>
-  <div class="prompt sent">${`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}<div class="grow small muted b">${esc(sPlain(row,'en'))}</div></div>
+  <div class="prompt sent">${`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}<div class="grow small muted b noi18n">${esc(sMeanUI(row,lg)||t15('build'))}</div></div>
   <div class="bline tl ${ar?'ar':''} ${ja?'ja':''}" ${ar?'dir="rtl"':''} id="bl"></div>
   <div class="btiles tl ${ar?'ar':''} ${ja?'ja':''}" ${ar?'dir="rtl"':''}>${tiles.map((x,k)=>`<button class="bt" data-k="${k}">${esc(x.t)}</button>`).join('')}</div>
   <button class="btn block mt12" id="bchk" disabled>Check</button>`;
@@ -5528,7 +5542,7 @@ function uiLangList(next){
  $$('[data-ui]',d).forEach(b=>b.onclick=()=>{S.ui=b.dataset.ui;save();$$('[data-ui]',d).forEach(x=>x.classList.toggle('on',x===b));$('#uinext',d).disabled=false;c&&c.set('love',900);Sound.tap();
   /* the screen itself switches language right away */
   $('#uisay',d).textContent='I speak…';$('#uisub',d).textContent='Pick the language for the app. You can change it later in Settings.';$('#uinext',d).textContent='Continue';i18nRefresh()});
- $('#uinext',d).onclick=()=>{if(!S.ui)return;Sound.tap();i18nRefresh();next()};
+ $('#uinext',d).onclick=()=>{if(!S.ui)return;Sound.tap();i18nRefresh();trLoad(S.ui).then(()=>{trMerge();i18nRefresh()});next()};
  i18nRefresh()}
 /* Chinese meanings for the course words (the other languages come from the course data) */
 const ZH_WORDS={water:'水',apple:'苹果',bread:'面包',fish:'鱼',tea:'茶',rice:'米饭',milk:'牛奶',coffee:'咖啡',hello:'你好',thanks:'谢谢',morning:'早上好',night:'晚安',bye:'再见',yes:'是',no:'不',sorry:'对不起',cat:'猫',dog:'狗',bird:'鸟',book:'书',house:'房子',flower:'花',car:'汽车',tree:'树',one:'一',two:'二',three:'三',four:'四',five:'五',six:'六',seven:'七',eight:'八',red:'红色',blue:'蓝色',green:'绿色',yellow:'黄色',white:'白色',black:'黑色',orange:'橙色',pink:'粉色'};
@@ -5554,7 +5568,7 @@ function uiLangScreen(next){
   <div class="opt-list uilist">${COUNTRIES.map(([c,n,own])=>`<button class="optrow ${S.country===c?'on':''}" data-cty="${c}">${cflag(c)}<div class="grow"><div>${n}</div>${own&&own!==n?`<div class="small muted noi18n">${own}</div>`:''}</div></button>`).join('')}
    <button class="optrow" id="ctyother"><span class="flag" style="display:grid;place-items:center;background:var(--o50);font-size:18px">🌍</span><div class="grow"><div>Other country</div></div></button></div></div>`,'ob');
  const c=catIn($('#uic',d),{state:'happy'});
- const done=k=>{S.ui=k;save();i18nRefresh();Sound.tap();next()};
+ const done=k=>{S.ui=k;save();i18nRefresh();trLoad(k).then(()=>{trMerge();i18nRefresh()});Sound.tap();next()};
  $$('[data-cty]',d).forEach(b=>b.onclick=()=>{const [code,name,,lg]=COUNTRIES.find(x=>x[0]===b.dataset.cty);S.country=code;save();
   $$('[data-cty]',d).forEach(x=>x.classList.toggle('on',x===b));c&&c.set('love',900);Sound.tap();
   const own=lg&&lg!=='en'?UI_LANGS.find(x=>x[0]===lg):null;
@@ -5902,8 +5916,8 @@ function grammarScreen(gi,key){const lv=jpcLv(key)||'A1',g=JPC.grammar[lv][gi],[
  const rows=(JPC.sent[key]||[]).length?JPC.sent[key]:ex.map(e=>[e[3],e[1],e[2],e[0]]);
  const d=screen(`<div class="subhead"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><h2 class="h2">Grammar</h2>${flag(L())}</div>
   <div class="scroll pad" style="padding-bottom:30px">
-   <div class="gcard"><div class="qtag">${esc(title)}</div><div class="gpat ${L()==='ja'?'ja':''} noi18n">${esc(pat)}</div><p class="small b mt8">${esc(note)}</p></div>
-   <div class="col mt12" style="gap:10px">${ex.map((e,i)=>`<div class="gex"><button class="spk" data-say="${i}" aria-label="Play">${ic('speaker')}</button><div class="grow"><div class="${L()==='ja'?'ja':L()==='ar'?'ar':''} gj noi18n">${esc(e[1])}</div>${L()==='ja'?`<div class="tiny muted b noi18n">${esc(e[2])} · ${esc(e[0])}</div>`:''}<div class="small b">${esc(e[3])}</div></div></div>`).join('')}</div>
+   <div class="gcard"><div class="qtag noi18n">${esc(trUI(title))}</div><div class="gpat ${L()==='ja'?'ja':''} noi18n">${esc(pat)}</div><p class="small b mt8 noi18n">${esc(trUI(note))}</p></div>
+   <div class="col mt12" style="gap:10px">${ex.map((e,i)=>`<div class="gex"><button class="spk" data-say="${i}" aria-label="Play">${ic('speaker')}</button><div class="grow"><div class="${L()==='ja'?'ja':L()==='ar'?'ar':''} gj noi18n">${esc(e[1])}</div>${L()==='ja'?`<div class="tiny muted b noi18n">${esc(e[2])} · ${esc(e[0])}</div>`:''}<div class="small b noi18n">${esc(trUI(L()==='en'?e[0]:e[3]))}</div></div></div>`).join('')}</div>
    <div class="catrow mt16"><div class="catbox" id="gc" style="width:96px;height:96px"></div><div class="bubble left grow">Read the three examples out loud, then try 3 quick quests.</div></div>
    <div id="gq"></div><button class="btn block mt16" id="startq">Start the quest</button></div>`,'lesson');
  const c=catIn($('#gc',d),{state:'idle'});$('#bk',d).onclick=()=>go(TAB);
@@ -5913,7 +5927,7 @@ function grammarScreen(gi,key){const lv=jpcLv(key)||'A1',g=JPC.grammar[lv][gi],[
   const qs=shuffle(rows).slice(0,3).map(r=>{const a=blankOf(sRaw(r,L()));return{r,a,opts:shuffle([a,...shuffle(pool.filter(x=>x!==a)).slice(0,3)])}});
   const box=$('#gq',d);
   const show=()=>{const q=qs[i];box.innerHTML=`<div class="qtag mt16">Quest ${i+1} / ${qs.length}</div><div class="qtitle" style="font-size:19px">Fill the gap</div>
-   <div class="gfill ${L()==='ja'?'ja':''} noi18n">${esc(sRaw(q.r,L())).replace(/\{[^}]*\}/,'<span class="gap"></span>')}</div>${L()==='en'?'':`<div class="small muted b mt8">${esc(q.r[0])}</div>`}
+   <div class="gfill ${L()==='ja'?'ja':''} noi18n">${esc(sRaw(q.r,L())).replace(/\{[^}]*\}/,'<span class="gap"></span>')}</div>${sMeanUI(q.r,L())?`<div class="small muted b mt8 noi18n">${esc(sMeanUI(q.r,L()))}</div>`:''}
    <div class="opts">${q.opts.map((o,k)=>`<button class="opt wordy ${L()==='ja'?'ja':''} noi18n" data-k="${k}"><span class="n">${k+1}</span>${esc(o)}</button>`).join('')}</div>`;
    $$('.opt',box).forEach(b=>b.onclick=()=>{if(box._done)return;box._done=true;const o=q.opts[+b.dataset.k],ok=o===q.a;$$('.opt',box).forEach(x=>{if(q.opts[+x.dataset.k]===q.a)x.classList.add('ok');else if(x!==b)x.classList.add('dim')});
     const st=stat('video');st.q++;if(ok){st.ok++;right++;Sound.good();c.set('happy',1200)}else{b.classList.add('bad');Sound.bad();c.set('nervous',1400)}
@@ -5986,7 +6000,7 @@ function wireKanji(root){$$('[data-kj]',root).forEach(b=>b.onclick=e=>{e.stopPro
 function kanjiTap(c){const k=KANJI.find(x=>x[0]===c);if(k)return kanjiSheet(k);strokeSheet(c)}
 /* sentences that use a word: lesson sentences and grammar examples of the course */
 function wordSentences(w){const lg=L(),out=[],seen=new Set();
- const add=(txt,kana,en)=>{if(!txt||seen.has(txt))return;seen.add(txt);out.push({txt,kana,en})};
+ const add=(txt,kana,en)=>{if(!txt||seen.has(txt))return;seen.add(txt);out.push({txt,kana,en:trUI(lg==='en'?txt:en)})};
  if(lg==='ja'&&typeof JPC!=='undefined'){const keys=[w.kanji,w.word].filter(Boolean);
   Object.values(JPC.sent).forEach(rows=>rows.forEach(r=>{const full=r[3]||'',kana=(r[1]||'').replace(/[{}]/g,'');if(keys.some(k=>full.includes(k)||kana.includes(k)))add(full||kana,kana,String(r[0]).replace(/[{}]/g,''))}));
   Object.values(JPC.grammar).forEach(gs=>gs.forEach(g=>g[3].forEach(e=>{if(keys.some(k=>e[0].includes(k)||e[1].includes(k)))add(e[0],e[1],e[3])})));
@@ -6020,5 +6034,9 @@ try{Object.assign(window,{wordSheet,kanjiTap,toggleDeck,decksHTML,bindDecks})}ca
 /* ===== Boot ===== */
 window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,chatReply10,c10state,c10P,CH_CTX,ai11prompt,ai11parse,ai11reply,AI11,setupFresh,OB,resultScreen,loading}};
 applyUiClass();if(S.ui&&S.ui!=='en')i18nRefresh();emoStart();{const ol=S.crsOn||[];Object.keys(COURSES).filter(l=>l!=='ja'&&!ol.includes(l)).forEach(l=>{if(S.prog&&S.prog[l])Object.keys(S.prog[l]).forEach(k=>{if(CRS_LV.includes(k.split('-')[0]))delete S.prog[l][k]});ol.push(l)});S.crsOn=ol;save()}{const jl=Object.keys(COURSES.ja.units),had=S.jpcLv||(S.v13?['A1']:[]),nw=jl.filter(l=>!had.includes(l));if(nw.length){if(S.prog&&S.prog.ja)Object.keys(S.prog.ja).forEach(k=>{if(nw.includes(k.split('-')[0]))delete S.prog.ja[k]});S.v13=1;S.jpcLv=jl;save()}}
+/* v15: meanings of course sentences in the app language; the same table names units and grammar cards on screen */
+function trMerge(){const u=uiL();if(u==='en'||!TRX[u])return;try{const d=i18nDict()[u];if(!d)return;Object.entries(TRX[u]).forEach(([en,x])=>{if(en!=='_p'&&!d[en])d[en]=x});
+ Object.values(COURSES).forEach(c=>Object.values(c.units).forEach(us=>us.forEach(n=>{const m=String(n.name).match(/^(.*) (\d+)$/);if(m&&TRX[u][m[1]]&&!d[n.name])d[n.name]=TRX[u][m[1]]+' '+m[2]})))}catch(e){}}
+trLoad().then(()=>{trMerge();try{i18nRefresh()}catch(e){}});
 if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
