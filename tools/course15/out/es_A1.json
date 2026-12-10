@@ -3611,6 +3611,126 @@
     }
    ],
    "extra": []
+  },
+  "27": {
+   "n": 28,
+   "sentences": [
+    {
+     "t": "¿Me das otra vela {bonita}, por favor?",
+     "en": "Can you give me another pretty candle, please?"
+    },
+    {
+     "t": "La fiesta está llena porque {nadie} quiere salir.",
+     "en": "The party is full because nobody wants to leave."
+    },
+    {
+     "t": "Ana intenta regresar a casa con su {novio}.",
+     "en": "Ana tries to return home with her boyfriend."
+    },
+    {
+     "t": "Quiero comprar un regalo especial para mi {novia}.",
+     "en": "I want to buy a special gift for my girlfriend."
+    },
+    {
+     "t": "Los niños juegan afuera con un {propio} balón.",
+     "en": "The children play outside with their own ball."
+    },
+    {
+     "t": "Este cocinero prepara una receta en el {mar}.",
+     "en": "This cook prepares a recipe by the sea."
+    }
+   ],
+   "extra": []
+  },
+  "28": {
+   "n": 29,
+   "sentences": [
+    {
+     "t": "Prefiero mandar un mensaje pero {nadie} responde.",
+     "en": "I prefer to send a message but nobody answers."
+    },
+    {
+     "t": "Quiero hablar contigo porque es muy {serio}.",
+     "en": "I want to talk with you because it is very serious."
+    },
+    {
+     "t": "No tengo su dirección ni su número de {oficina}.",
+     "en": "I don't have his address or his office number."
+    },
+    {
+     "t": "Ella necesita pedir ayuda para entender esta {dirección}.",
+     "en": "She needs to ask for help to understand this address."
+    },
+    {
+     "t": "Llámame más tarde porque ahora estoy {duchando}.",
+     "en": "Call me later because right now I am showering."
+    },
+    {
+     "t": "Quizá puedes conducir mi coche para ir a la {oficina}.",
+     "en": "Maybe you can drive my car to go to the office."
+    }
+   ],
+   "extra": []
+  },
+  "29": {
+   "n": 30,
+   "sentences": [
+    {
+     "t": "Estoy ayudando a mi {vecina} en este momento.",
+     "en": "I am helping my neighbor right now."
+    },
+    {
+     "t": "Mi vida en esta zona es muy {real}.",
+     "en": "My life in this area is very real."
+    },
+    {
+     "t": "Ella está nadando en el agua ahora {mismo}.",
+     "en": "She is swimming in the water right now."
+    },
+    {
+     "t": "No tengo dólares porque el banco está {cerrado}.",
+     "en": "I don't have dollars because the bank is closed."
+    },
+    {
+     "t": "Estoy trabajando con mi ordenador en la {zona}.",
+     "en": "I am working with my computer in the area."
+    },
+    {
+     "t": "Ella está usando una camiseta muy {larga}.",
+     "en": "She is wearing a very long t-shirt."
+    }
+   ],
+   "extra": []
+  },
+  "30": {
+   "n": 31,
+   "sentences": [
+    {
+     "t": "Tengo que buscar {arriba}.",
+     "en": "I have to look up."
+    },
+    {
+     "t": "Necesito mi {cámara} nueva.",
+     "en": "I need my new camera."
+    },
+    {
+     "t": "Vamos a conocer este {sitio}.",
+     "en": "We are going to know this place."
+    },
+    {
+     "t": "Quiero comprar una {camisa}.",
+     "en": "I want to buy a shirt."
+    },
+    {
+     "t": "Tenemos que {vender} el coche.",
+     "en": "We have to sell the car."
+    },
+    {
+     "t": "Hay que {escuchar} música.",
+     "en": "One has to listen to music."
+    }
+   ],
+   "extra": []
   }
  },
  "groups": [
