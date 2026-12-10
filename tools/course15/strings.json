@@ -6614,5 +6614,7112 @@
 [
 "What's … like asks for a description.",
 "g"
+],
+[
+"Yes, that's right.",
+"s"
+],
+[
+"Thank you very much.",
+"s"
+],
+[
+"No, you're welcome.",
+"s"
+],
+[
+"Hello, everyone.",
+"s"
+],
+[
+"Well then, see you tomorrow.",
+"s"
+],
+[
+"Nice to meet you.",
+"s"
+],
+[
+"Nice to meet you. I'm Mia.",
+"s"
+],
+[
+"This is my friend Ken.",
+"s"
+],
+[
+"Who is that person?",
+"s"
+],
+[
+"Yuki isn't my friend.",
+"s"
+],
+[
+"This isn't my name.",
+"s"
+],
+[
+"Introducing yourself",
+"u"
+],
+[
+"Are you a foreigner, Mia?",
+"s"
+],
+[
+"Do you understand English?",
+"s"
+],
+[
+"Which country are you from?",
+"s"
+],
+[
+"Leo, are you an international student?",
+"s"
+],
+[
+"Is this hiragana or katakana?",
+"s"
+],
+[
+"Do you speak Japanese?",
+"s"
+],
+[
+"Countries and languages",
+"u"
+],
+[
+"This is my family.",
+"s"
+],
+[
+"My older brother is a student.",
+"s"
+],
+[
+"My younger sister is a student too.",
+"s"
+],
+[
+"My father is a doctor.",
+"s"
+],
+[
+"Is she your mother, Ken?",
+"s"
+],
+[
+"I have two siblings.",
+"s"
+],
+[
+"My younger sister is seven.",
+"s"
+],
+[
+"My phone number is zero-nine-zero…",
+"s"
+],
+[
+"One apple, please.",
+"s"
+],
+[
+"There are five notebooks.",
+"s"
+],
+[
+"This is half.",
+"s"
+],
+[
+"This is my company.",
+"s"
+],
+[
+"Is that person a teacher?",
+"s"
+],
+[
+"Whose tie is that?",
+"s"
+],
+[
+"That's a police officer.",
+"s"
+],
+[
+"What's your job?",
+"s"
+],
+[
+"Jobs",
+"u"
+],
+[
+"Today is Tuesday.",
+"s"
+],
+[
+"What time is it now?",
+"s"
+],
+[
+"Is this the morning or the afternoon?",
+"s"
+],
+[
+"When is the test?",
+"s"
+],
+[
+"Where is the clock?",
+"s"
+],
+[
+"The meeting is Monday afternoon.",
+"s"
+],
+[
+"Days and times",
+"u"
+],
+[
+"I get up at seven every morning.",
+"s"
+],
+[
+"I eat breakfast.",
+"s"
+],
+[
+"I always take a shower.",
+"s"
+],
+[
+"I brush my teeth.",
+"s"
+],
+[
+"I go to bed at ten every night.",
+"s"
+],
+[
+"I'm busy today.",
+"s"
+],
+[
+"My daily routine",
+"u"
+],
+[
+"There's breakfast.",
+"s"
+],
+[
+"Are there any eggs?",
+"s"
+],
+[
+"There are vegetables in the fridge.",
+"s"
+],
+[
+"This curry is spicy.",
+"s"
+],
+[
+"What's for dinner?",
+"s"
+],
+[
+"My mother's cooking is delicious.",
+"s"
+],
+[
+"Food",
+"u"
+],
+[
+"I drink coffee.",
+"s"
+],
+[
+"Tea, please.",
+"s"
+],
+[
+"Cold water, please.",
+"s"
+],
+[
+"I drink black tea at the café.",
+"s"
+],
+[
+"I don't drink milk.",
+"s"
+],
+[
+"What would you like to drink?",
+"s"
+],
+[
+"Drinks and cafés",
+"u"
+],
+[
+"The kitchen is over there.",
+"s"
+],
+[
+"Chopsticks, please.",
+"s"
+],
+[
+"I'll open the window.",
+"s"
+],
+[
+"There's no chair.",
+"s"
+],
+[
+"I don't turn on the TV.",
+"s"
+],
+[
+"The key is on the desk.",
+"s"
+],
+[
+"I went to the bank.",
+"s"
+],
+[
+"The post office has closed.",
+"s"
+],
+[
+"The exit is that way.",
+"s"
+],
+[
+"I didn't go to the cinema yesterday.",
+"s"
+],
+[
+"I asked the way at the police box.",
+"s"
+],
+[
+"I look at the map.",
+"s"
+],
+[
+"Turn right at the next corner.",
+"s"
+],
+[
+"Is the station close?",
+"s"
+],
+[
+"I cross the bridge.",
+"s"
+],
+[
+"It's next to the bank.",
+"s"
+],
+[
+"The park is far.",
+"s"
+],
+[
+"Finding the way",
+"u"
+],
+[
+"How much is this?",
+"s"
+],
+[
+"I'm going to the department store.",
+"s"
+],
+[
+"Please show me that bag.",
+"s"
+],
+[
+"I bought a wallet.",
+"s"
+],
+[
+"This shop is cheap.",
+"s"
+],
+[
+"That's 1,000 yen in total.",
+"s"
+],
+[
+"I bought a red shirt.",
+"s"
+],
+[
+"What's your favourite colour?",
+"s"
+],
+[
+"The socks are white.",
+"s"
+],
+[
+"I put on a sweater at seven.",
+"s"
+],
+[
+"I take off my shoes.",
+"s"
+],
+[
+"I wear black trousers.",
+"s"
+],
+[
+"Clothes and colours",
+"u"
+],
+[
+"It's cold today.",
+"s"
+],
+[
+"I'll take an umbrella.",
+"s"
+],
+[
+"It'll be sunny tomorrow.",
+"s"
+],
+[
+"The wind is strong.",
+"s"
+],
+[
+"It snowed in Hokkaido.",
+"s"
+],
+[
+"What do you do in your free time?",
+"s"
+],
+[
+"I play the guitar.",
+"s"
+],
+[
+"I take photos with a camera.",
+"s"
+],
+[
+"I like movies.",
+"s"
+],
+[
+"I listen to music on my phone.",
+"s"
+],
+[
+"This book is interesting.",
+"s"
+],
+[
+"Hobbies",
+"u"
+],
+[
+"I go to the pool with a friend.",
+"s"
+],
+[
+"I run in the park every morning.",
+"s"
+],
+[
+"I swam with Ken.",
+"s"
+],
+[
+"What sport do you like?",
+"s"
+],
+[
+"I like soccer the most.",
+"s"
+],
+[
+"My brother teaches tennis.",
+"s"
+],
+[
+"Sports",
+"u"
+],
+[
+"I caught a cold.",
+"s"
+],
+[
+"The hospital is open from nine to five.",
+"s"
+],
+[
+"I take this medicine.",
+"s"
+],
+[
+"My stomach hurts.",
+"s"
+],
+[
+"I'm fine today.",
+"s"
+],
+[
+"I'm tired today.",
+"s"
+],
+[
+"This movie is boring.",
+"s"
+],
+[
+"The room next door is noisy.",
+"s"
+],
+[
+"I don't like green peppers.",
+"s"
+],
+[
+"I have so much homework, it's a pain.",
+"s"
+],
+[
+"I feel sick.",
+"s"
+],
+[
+"I have two dogs.",
+"s"
+],
+[
+"There's a bird in the garden.",
+"s"
+],
+[
+"What a pretty fish.",
+"s"
+],
+[
+"Do you have a pet?",
+"s"
+],
+[
+"Many people like animals.",
+"s"
+],
+[
+"My school isn't close.",
+"s"
+],
+[
+"The homework isn't hard.",
+"s"
+],
+[
+"I read books in the library.",
+"s"
+],
+[
+"I have a question.",
+"s"
+],
+[
+"Please lend me a dictionary.",
+"s"
+],
+[
+"There's a test tomorrow.",
+"s"
+],
+[
+"School and class",
+"u"
+],
+[
+"I like bicycles.",
+"s"
+],
+[
+"The subway is convenient.",
+"s"
+],
+[
+"I buy a ticket.",
+"s"
+],
+[
+"I get off at the next station.",
+"s"
+],
+[
+"She's good at driving.",
+"s"
+],
+[
+"What are you doing on Saturday?",
+"s"
+],
+[
+"I want a new bag.",
+"s"
+],
+[
+"Sunday is my day off.",
+"s"
+],
+[
+"Won't you come with me?",
+"s"
+],
+[
+"I have lots of homework this weekend.",
+"s"
+],
+[
+"When is your day off?",
+"s"
+],
+[
+"The weekend",
+"u"
+],
+[
+"That man is tall.",
+"s"
+],
+[
+"My little sister is cute.",
+"s"
+],
+[
+"Ken wears glasses.",
+"s"
+],
+[
+"What a young teacher.",
+"s"
+],
+[
+"What kind of person is Mia?",
+"s"
+],
+[
+"I want to meet that girl.",
+"s"
+],
+[
+"Describing people",
+"u"
+],
+[
+"This bag is heavy.",
+"s"
+],
+[
+"That's a new car.",
+"s"
+],
+[
+"That room is spacious.",
+"s"
+],
+[
+"Do you have a smaller one?",
+"s"
+],
+[
+"This smartphone is handy.",
+"s"
+],
+[
+"Let's go with the same colour.",
+"s"
+],
+[
+"I'm going to Japan next month.",
+"s"
+],
+[
+"I like autumn the best.",
+"s"
+],
+[
+"Please look at the calendar.",
+"s"
+],
+[
+"Today is the first.",
+"s"
+],
+[
+"I go to the sea every year.",
+"s"
+],
+[
+"Months and seasons",
+"u"
+],
+[
+"Today is my friend's birthday.",
+"s"
+],
+[
+"We're having a party now.",
+"s"
+],
+[
+"My brother is getting married next year.",
+"s"
+],
+[
+"Ken turned twenty.",
+"s"
+],
+[
+"I'll give a present.",
+"s"
+],
+[
+"Everyone has come early.",
+"s"
+],
+[
+"Parties and birthdays",
+"u"
+],
+[
+"Hello, this is Mia.",
+"s"
+],
+[
+"I'll call you later.",
+"s"
+],
+[
+"I'll write a letter and send it.",
+"s"
+],
+[
+"Please tell me your phone number.",
+"s"
+],
+[
+"I read the email and write a reply.",
+"s"
+],
+[
+"Did you hear the news?",
+"s"
+],
+[
+"Phone and messages",
+"u"
+],
+[
+"My town is quiet.",
+"s"
+],
+[
+"I live in an apartment.",
+"s"
+],
+[
+"May I sit here?",
+"s"
+],
+[
+"It's lively in front of the station.",
+"s"
+],
+[
+"May I come into the room?",
+"s"
+],
+[
+"This town is famous for its festival.",
+"s"
+],
+[
+"My town",
+"u"
+],
+[
+"I take a walk in the park.",
+"s"
+],
+[
+"Please don't pick the flowers.",
+"s"
+],
+[
+"Let's climb the mountain.",
+"s"
+],
+[
+"I'll bring a packed lunch.",
+"s"
+],
+[
+"Please don't swim in the river.",
+"s"
+],
+[
+"I went to the sea in the summer holidays.",
+"s"
+],
+[
+"A day out",
+"u"
+],
+[
+"This restaurant is good, so I come often.",
+"s"
+],
+[
+"One curry, please.",
+"s"
+],
+[
+"I'll ask for the menu.",
+"s"
+],
+[
+"Could I have another plate?",
+"s"
+],
+[
+"Excuse me, do you have a table?",
+"s"
+],
+[
+"It's very delicious.",
+"s"
+],
+[
+"At the restaurant",
+"u"
+],
+[
+"I'm bad at cooking.",
+"s"
+],
+[
+"I'm learning the guitar.",
+"s"
+],
+[
+"You're good at swimming.",
+"s"
+],
+[
+"This problem is easy.",
+"s"
+],
+[
+"Things I can do",
+"u"
+],
+[
+"I want new shoes.",
+"s"
+],
+[
+"This is cheaper than that.",
+"s"
+],
+[
+"Just one, please.",
+"s"
+],
+[
+"About how old is he?",
+"s"
+],
+[
+"I want a bag for about 10,000 yen.",
+"s"
+],
+[
+"Nights are colder than days.",
+"s"
+],
+[
+"What I want",
+"u"
+],
+[
+"I saw a movie yesterday.",
+"s"
+],
+[
+"Have you ever eaten sushi?",
+"s"
+],
+[
+"I climbed Mt Fuji last year.",
+"s"
+],
+[
+"I met a friend in the evening.",
+"s"
+],
+[
+"What I did",
+"u"
+],
+[
+"Shall we see a movie together tomorrow?",
+"s"
+],
+[
+"How about Saturday next week?",
+"s"
+],
+[
+"I'll practise after work.",
+"s"
+],
+[
+"Please don't forget your umbrella.",
+"s"
+],
+[
+"I want to go to Japan next year.",
+"s"
+],
+[
+"Plans and invitations",
+"u"
+],
+[
+"How is your Japanese going?",
+"s"
+],
+[
+"Are you OK?",
+"s"
+],
+[
+"It's got a little cold, hasn't it?",
+"s"
+],
+[
+"Why do you study Japanese?",
+"s"
+],
+[
+"I'm not good at it yet.",
+"s"
+],
+[
+"Really? That's amazing.",
+"s"
+],
+[
+"Little talks",
+"u"
+],
+[
+"come from",
+"w",
+"出身"
+],
+[
+"hometown",
+"w",
+"故郷"
+],
+[
+"character, personality",
+"w",
+"性格"
+],
+[
+"single, unmarried",
+"w",
+"独身"
+],
+[
+"relative(s)",
+"w",
+"親戚"
+],
+[
+"acquaintance",
+"w",
+"知合い"
+],
+[
+"surname, family name",
+"w",
+"姓"
+],
+[
+"nationality",
+"w",
+"国籍"
+],
+[
+"birth, birth-place",
+"w",
+"生まれ"
+],
+[
+"height (of body), stature",
+"w",
+"身長"
+],
+[
+"honesty, integrity",
+"w",
+"正直"
+],
+[
+"family, clan",
+"w",
+"一家"
+],
+[
+"cousin (male)",
+"w",
+"従兄弟"
+],
+[
+"oneself",
+"w",
+"自身"
+],
+[
+"birth date",
+"w",
+"生年月日"
+],
+[
+"Deciding to do",
+"g"
+],
+[
+"ことにする says you decided something yourself: 'I've decided to …'.",
+"g"
+],
+[
+"Introducing myself in detail",
+"u"
+],
+[
+"I've decided to live on my own from next year.",
+"s"
+],
+[
+"I've decided to walk thirty minutes every morning.",
+"s"
+],
+[
+"I've decided not to eat sweets anymore.",
+"s"
+],
+[
+"I'm from Osaka.",
+"s"
+],
+[
+"My hometown is near the sea.",
+"s"
+],
+[
+"In a word, my personality is cheerful.",
+"s"
+],
+[
+"I'm still single.",
+"s"
+],
+[
+"All my relatives get together at New Year.",
+"s"
+],
+[
+"To be honest, I'm not good at speaking in front of people.",
+"s"
+],
+[
+"sleep",
+"w",
+"睡眠"
+],
+[
+"to pass, to spend (time)",
+"w",
+"過ごす"
+],
+[
+"rest, break",
+"w",
+"休憩"
+],
+[
+"returning home",
+"w",
+"帰宅"
+],
+[
+"household matters; housework (same as 家の仕事 (いえのしごと))",
+"w",
+"家事"
+],
+[
+"outing, going out",
+"w",
+"外出"
+],
+[
+"living; life style",
+"w",
+"暮らし"
+],
+[
+"a habit (often a bad habit), peculiarity",
+"w",
+"癖"
+],
+[
+"make-up (cosmetic)",
+"w",
+"化粧"
+],
+[
+"midnight, dead of night",
+"w",
+"夜中"
+],
+[
+"tidying up, finishing",
+"w",
+"片付け"
+],
+[
+"to fold (clothes)",
+"w",
+"畳む"
+],
+[
+"precisely, accurately",
+"w",
+"きちんと"
+],
+[
+"sound asleep, fast asleep",
+"w",
+"ぐっすり"
+],
+[
+"to wake, to wake up",
+"w",
+"覚める"
+],
+[
+"Making an effort",
+"g"
+],
+[
+"ようにする means you try to make something a habit: 'I make sure to …'.",
+"g"
+],
+[
+"I make sure to eat vegetables every day.",
+"s"
+],
+[
+"I try not to look at my phone in the middle of the night.",
+"s"
+],
+[
+"I'll make a habit of getting up at six every morning.",
+"s"
+],
+[
+"I try to get seven hours of sleep.",
+"s"
+],
+[
+"I spend the weekend relaxing at home.",
+"s"
+],
+[
+"I usually get home around seven.",
+"s"
+],
+[
+"My husband and I split the housework half and half.",
+"s"
+],
+[
+"I slept soundly last night.",
+"s"
+],
+[
+"I fold my clothes neatly and put them away.",
+"s"
+],
+[
+"improvement, progress",
+"w",
+"進歩"
+],
+[
+"growth",
+"w",
+"成長"
+],
+[
+"success, hit",
+"w",
+"成功"
+],
+[
+"foreign, abroad",
+"w",
+"海外"
+],
+[
+"past",
+"w",
+"過去"
+],
+[
+"in the past; before",
+"w",
+"以前"
+],
+[
+"since, henceforth",
+"w",
+"以来"
+],
+[
+"studying abroad",
+"w",
+"留学"
+],
+[
+"ability; force",
+"w",
+"実力"
+],
+[
+"proceeding to the capital (Tokyo)",
+"w",
+"上京"
+],
+[
+"throughout (one's) life",
+"w",
+"一生"
+],
+[
+"(time) passes",
+"w",
+"経つ"
+],
+[
+"to be brought up, to grow (up)",
+"w",
+"育つ"
+],
+[
+"possible, practicable",
+"w",
+"可能"
+],
+[
+"new, fresh",
+"w",
+"新た"
+],
+[
+"Coming to be",
+"g"
+],
+[
+"ようになる shows a change over time: 'I've come to … / I can now …'.",
+"g"
+],
+[
+"How my life has changed",
+"u"
+],
+[
+"I can now understand the news in Japanese.",
+"s"
+],
+[
+"Lately I've started getting up early.",
+"s"
+],
+[
+"My child can now ride a bike alone.",
+"s"
+],
+[
+"Three years have passed since I came to Japan.",
+"s"
+],
+[
+"I used to dislike fish.",
+"s"
+],
+[
+"I moved to Tokyo at eighteen.",
+"s"
+],
+[
+"Working abroad was my dream.",
+"s"
+],
+[
+"My Japanese is improving little by little.",
+"s"
+],
+[
+"I grew up in the countryside.",
+"s"
+],
+[
+"musical instrument",
+"w",
+"楽器"
+],
+[
+"musical performance",
+"w",
+"演奏"
+],
+[
+"singer",
+"w",
+"歌手"
+],
+[
+"theater, playhouse",
+"w",
+"劇場"
+],
+[
+"(fine) art, the arts",
+"w",
+"芸術"
+],
+[
+"picture, painting",
+"w",
+"絵画"
+],
+[
+"painter",
+"w",
+"画家"
+],
+[
+"audience, spectator(s)",
+"w",
+"観客"
+],
+[
+"action, activity",
+"w",
+"活動"
+],
+[
+"to like, to be please",
+"w",
+"気に入る"
+],
+[
+"to get tired of, to lose interest in",
+"w",
+"飽きる"
+],
+[
+"to draw, to depict",
+"w",
+"描く"
+],
+[
+"memories, recollections",
+"w",
+"思い出"
+],
+[
+"album",
+"w",
+"アルバム"
+],
+[
+"camp",
+"w",
+"キャンプ"
+],
+[
+"Nothing but",
+"g"
+],
+[
+"ばかり means 'only, nothing but', often with a little complaint.",
+"g"
+],
+[
+"Hobbies and passions",
+"u"
+],
+[
+"My little brother does nothing but play games.",
+"s"
+],
+[
+"On my days off I do nothing but sleep.",
+"s"
+],
+[
+"Lately I've been eating nothing but sweets.",
+"s"
+],
+[
+"Can you play an instrument?",
+"s"
+],
+[
+"I went to hear a piano performance at the weekend.",
+"s"
+],
+[
+"Do you have a favourite singer?",
+"s"
+],
+[
+"I really like this picture.",
+"s"
+],
+[
+"I'm already tired of the same game.",
+"s"
+],
+[
+"We went camping as a family in the summer holidays.",
+"s"
+],
+[
+"participation",
+"w",
+"参加"
+],
+[
+"schedule",
+"w",
+"スケジュール"
+],
+[
+"postponement, adjournment",
+"w",
+"延期"
+],
+[
+"suspension, stoppage",
+"w",
+"中止"
+],
+[
+"deadline, term",
+"w",
+"期限"
+],
+[
+"start, commencement",
+"w",
+"開始"
+],
+[
+"gathering, meeting",
+"w",
+"集まり"
+],
+[
+"to invite (someone to do something with you); to tempt, to lure",
+"w",
+"誘う"
+],
+[
+"to apply for, to make an application",
+"w",
+"申し込む"
+],
+[
+"now, this time",
+"w",
+"今回"
+],
+[
+"day of the week",
+"w",
+"曜日"
+],
+[
+"time, hour",
+"w",
+"時刻"
+],
+[
+"plan, scheme",
+"w",
+"案"
+],
+[
+"date (in the sense of 'social engagement' only)",
+"w",
+"デート"
+],
+[
+"It has been decided",
+"g"
+],
+[
+"ことになる says something was decided for you, by others or by circumstances.",
+"g"
+],
+[
+"Plans that are set",
+"u"
+],
+[
+"It's been decided that I'll transfer to Osaka next month.",
+"s"
+],
+[
+"The meeting will be held on Friday.",
+"s"
+],
+[
+"We're getting married next year.",
+"s"
+],
+[
+"The game was called off because of rain.",
+"s"
+],
+[
+"We postponed the trip until next month.",
+"s"
+],
+[
+"I invited a friend out to eat.",
+"s"
+],
+[
+"I signed up for the seminar.",
+"s"
+],
+[
+"The deadline is next Monday.",
+"s"
+],
+[
+"Ten people are taking part this time.",
+"s"
+],
+[
+"rent",
+"w",
+"家賃"
+],
+[
+"resident, housing",
+"w",
+"住宅"
+],
+[
+"landlord",
+"w",
+"大家"
+],
+[
+"furniture",
+"w",
+"家具"
+],
+[
+"living room",
+"w",
+"居間"
+],
+[
+"roof",
+"w",
+"屋根"
+],
+[
+"floor",
+"w",
+"床"
+],
+[
+"hostel, dormitory",
+"w",
+"寮"
+],
+[
+"equipment, device",
+"w",
+"設備"
+],
+[
+"area, region",
+"w",
+"地域"
+],
+[
+"pleasant, agreeable",
+"w",
+"快適"
+],
+[
+"clean",
+"w",
+"清潔"
+],
+[
+"surroundings, circumference",
+"w",
+"周囲"
+],
+[
+"facing, opposite",
+"w",
+"向かい"
+],
+[
+"blanket",
+"w",
+"毛布"
+],
+[
+"In order to",
+"g"
+],
+[
+"ために gives a purpose: 'in order to …' or 'for the sake of …'.",
+"g"
+],
+[
+"Finding a place to live",
+"u"
+],
+[
+"I'm saving money for studying abroad.",
+"s"
+],
+[
+"I went to an estate agent to look for a room near the station.",
+"s"
+],
+[
+"I walk every day for my health.",
+"s"
+],
+[
+"How much is the rent for this room?",
+"s"
+],
+[
+"The landlord is very kind.",
+"s"
+],
+[
+"I bought new furniture.",
+"s"
+],
+[
+"I lived in a dorm when I was a student.",
+"s"
+],
+[
+"This room is spacious and comfortable.",
+"s"
+],
+[
+"There's a convenience store across from the station.",
+"s"
+],
+[
+"repairing, mending",
+"w",
+"修理"
+],
+[
+"noise",
+"w",
+"騒音"
+],
+[
+"a complaint",
+"w",
+"文句"
+],
+[
+"sounds",
+"w",
+"物音"
+],
+[
+"smoke, fumes",
+"w",
+"煙"
+],
+[
+"stinky, smelly",
+"w",
+"臭い"
+],
+[
+"uproar, disturbance",
+"w",
+"騒ぎ"
+],
+[
+"to cut well, to be sharp; to break (off)",
+"w",
+"切れる"
+],
+[
+"to divide, to break",
+"w",
+"割る"
+],
+[
+"to come off, to be taken off",
+"w",
+"取れる"
+],
+[
+"to damage, to impair",
+"w",
+"傷める"
+],
+[
+"to ring, to sound",
+"w",
+"鳴らす"
+],
+[
+"It seems / I hear",
+"g"
+],
+[
+"らしい passes on what you heard or infer: 'it seems that …'.",
+"g"
+],
+[
+"Trouble at home",
+"u"
+],
+[
+"It seems a new person has moved in upstairs.",
+"s"
+],
+[
+"It seems the air conditioner is broken.",
+"s"
+],
+[
+"I hear there's work on the water pipes tomorrow.",
+"s"
+],
+[
+"I'd like to get the air conditioner repaired.",
+"s"
+],
+[
+"The noise at night is terrible.",
+"s"
+],
+[
+"My neighbour complained to me.",
+"s"
+],
+[
+"The light bulb has burnt out.",
+"s"
+],
+[
+"There's a strange smell from the kitchen.",
+"s"
+],
+[
+"I broke a glass.",
+"s"
+],
+[
+"order, request",
+"w",
+"注文"
+],
+[
+"to urge (someone) to do (something), to recommend",
+"w",
+"勧める"
+],
+[
+"lunch (same as 昼ご飯 (ひるごはん))",
+"w",
+"昼食"
+],
+[
+"alcohol, sake",
+"w",
+"酒"
+],
+[
+"wine",
+"w",
+"ワイン"
+],
+[
+"soba (buckwheat noodles)",
+"w",
+"蕎麦"
+],
+[
+"thick (as of color, liquid)",
+"w",
+"濃い"
+],
+[
+"sour, acid",
+"w",
+"すっぱい"
+],
+[
+"confectionery, sweet",
+"w",
+"菓子"
+],
+[
+"to get drunk",
+"w",
+"酔う"
+],
+[
+"glass; grass",
+"w",
+"グラス"
+],
+[
+"expression of gratitude before meals",
+"w",
+"いただきます"
+],
+[
+"juice, soft drink; deuce",
+"w",
+"ジュース"
+],
+[
+"ice cream",
+"w",
+"アイスクリーム"
+],
+[
+"Not as … as",
+"g"
+],
+[
+"ほど～ない compares: 'A is not as … as B'.",
+"g"
+],
+[
+"Eating out",
+"u"
+],
+[
+"This restaurant isn't as good as the last one.",
+"s"
+],
+[
+"It's not as crowded today as yesterday.",
+"s"
+],
+[
+"Ramen in Japan wasn't as expensive as I thought.",
+"s"
+],
+[
+"I'd like to order, please.",
+"s"
+],
+[
+"I ate the dish the waiter recommended.",
+"s"
+],
+[
+"I have soba at a nearby place for lunch.",
+"s"
+],
+[
+"This soup is a bit strong.",
+"s"
+],
+[
+"I got drunk on just one glass of wine.",
+"s"
+],
+[
+"Let's order ice cream for dessert.",
+"s"
+],
+[
+"ingredients, material",
+"w",
+"材料"
+],
+[
+"nutrition, nourishment",
+"w",
+"栄養"
+],
+[
+"fresh",
+"w",
+"新鮮"
+],
+[
+"foodstuff",
+"w",
+"食品"
+],
+[
+"oil",
+"w",
+"油"
+],
+[
+"to boil",
+"w",
+"茹でる"
+],
+[
+"to steam, to poultice",
+"w",
+"蒸す"
+],
+[
+"to lift, to fry",
+"w",
+"揚げる"
+],
+[
+"to warm, to heat",
+"w",
+"温める"
+],
+[
+"to cool, to let cool",
+"w",
+"冷ます"
+],
+[
+"to peel, to skin",
+"w",
+"剥く"
+],
+[
+"to append, to sum up",
+"w",
+"加える"
+],
+[
+"pepper",
+"w",
+"胡椒"
+],
+[
+"quantity, amount",
+"w",
+"量"
+],
+[
+"container, vessel",
+"w",
+"容器"
+],
+[
+"The more … the more",
+"g"
+],
+[
+"～ば～ほど means 'the more you …, the more …'.",
+"g"
+],
+[
+"Cooking and eating well",
+"u"
+],
+[
+"The more you practise, the better you get at cooking.",
+"s"
+],
+[
+"The fresher the vegetables, the tastier they are.",
+"s"
+],
+[
+"The longer you simmer this soup, the better it tastes.",
+"s"
+],
+[
+"I'm going to buy the ingredients for curry.",
+"s"
+],
+[
+"Please eat something nutritious.",
+"s"
+],
+[
+"This fish is very fresh.",
+"s"
+],
+[
+"Boil the eggs for ten minutes.",
+"s"
+],
+[
+"Please add a little salt and pepper.",
+"s"
+],
+[
+"I heat up the rice in the microwave.",
+"s"
+],
+[
+"to pay",
+"w",
+"支払う"
+],
+[
+"price, value",
+"w",
+"価格"
+],
+[
+"tax, duty",
+"w",
+"税金"
+],
+[
+"commodity, merchandise",
+"w",
+"商品"
+],
+[
+"income, revenue",
+"w",
+"収入"
+],
+[
+"debt, loan",
+"w",
+"借金"
+],
+[
+"luxury, extravagance",
+"w",
+"贅沢"
+],
+[
+"account, finance",
+"w",
+"会計"
+],
+[
+"calculation, reckoning",
+"w",
+"計算"
+],
+[
+"ticket, certificate",
+"w",
+"券"
+],
+[
+"to give into custody, to deposit",
+"w",
+"預ける"
+],
+[
+"to receive, to get",
+"w",
+"受け取る"
+],
+[
+"to be sold",
+"w",
+"売れる"
+],
+[
+"thing, article",
+"w",
+"品"
+],
+[
+"value, worth",
+"w",
+"価値"
+],
+[
+"Considering",
+"g"
+],
+[
+"わりに means 'for, considering': the result is not what you'd expect.",
+"g"
+],
+[
+"Shopping and money",
+"u"
+],
+[
+"This shop has good products for how cheap it is.",
+"s"
+],
+[
+"The portion is small for the price.",
+"s"
+],
+[
+"He's very responsible for someone so young.",
+"s"
+],
+[
+"Taxes went up, so life is tough.",
+"s"
+],
+[
+"This product is selling well.",
+"s"
+],
+[
+"It's fine to treat yourself once in a while.",
+"s"
+],
+[
+"The bill, please.",
+"s"
+],
+[
+"I left my bags at the front desk.",
+"s"
+],
+[
+"symptoms, condition",
+"w",
+"症状"
+],
+[
+"medical examination (of a patient)",
+"w",
+"診察"
+],
+[
+"headache",
+"w",
+"頭痛"
+],
+[
+"cough",
+"w",
+"咳"
+],
+[
+"inspection, examination",
+"w",
+"検査"
+],
+[
+"surgical operation",
+"w",
+"手術"
+],
+[
+"patient",
+"w",
+"患者"
+],
+[
+"health(y)",
+"w",
+"健康"
+],
+[
+"prevention, protection against",
+"w",
+"予防"
+],
+[
+"to be effective",
+"w",
+"効く"
+],
+[
+"pain, ache",
+"w",
+"痛み"
+],
+[
+"shoulder",
+"w",
+"肩"
+],
+[
+"hip, waist",
+"w",
+"腰"
+],
+[
+"expression of sympathy, expression of concern",
+"w",
+"見舞い"
+],
+[
+"Because of (something bad)",
+"g"
+],
+[
+"せいで blames a cause for a bad result: 'because of …'.",
+"g"
+],
+[
+"Seeing a doctor",
+"u"
+],
+[
+"I took time off work because of a cold.",
+"s"
+],
+[
+"My head hurts from lack of sleep.",
+"s"
+],
+[
+"The game was cancelled because it rained.",
+"s"
+],
+[
+"What are your symptoms?",
+"s"
+],
+[
+"I haven't stopped coughing since yesterday.",
+"s"
+],
+[
+"I'm having tests at the hospital next week.",
+"s"
+],
+[
+"This medicine works really well.",
+"s"
+],
+[
+"My lower back hurts from sitting for a long time.",
+"s"
+],
+[
+"I went to visit a friend in hospital.",
+"s"
+],
+[
+"emotion(s), feeling(s)",
+"w",
+"感情"
+],
+[
+"humor, temper",
+"w",
+"機嫌"
+],
+[
+"patience, endurance",
+"w",
+"我慢"
+],
+[
+"feel disappointed, be dejected",
+"w",
+"がっかり"
+],
+[
+"getting nervous, irritation",
+"w",
+"いらいら"
+],
+[
+"envious, enviable",
+"w",
+"羨ましい"
+],
+[
+"happiness, blessing",
+"w",
+"幸せ"
+],
+[
+"being deeply moved, excitement",
+"w",
+"感動"
+],
+[
+"calm, gentle",
+"w",
+"穏やか"
+],
+[
+"obedient, docile",
+"w",
+"大人しい"
+],
+[
+"impression",
+"w",
+"印象"
+],
+[
+"smile (on one's face)",
+"w",
+"笑顔"
+],
+[
+"pride, boast",
+"w",
+"自慢"
+],
+[
+"to notice, to recognize",
+"w",
+"気付く"
+],
+[
+"terrible, dreadful",
+"w",
+"恐ろしい"
+],
+[
+"-ish, a bit like",
+"g"
+],
+[
+"っぽい means '-ish, seems like', in casual talk.",
+"g"
+],
+[
+"Feelings and moods",
+"u"
+],
+[
+"The sky feels like autumn today.",
+"s"
+],
+[
+"Be careful, that person gets angry easily.",
+"s"
+],
+[
+"I've become forgetful lately.",
+"s"
+],
+[
+"The manager is in a good mood today.",
+"s"
+],
+[
+"I was disappointed to lose the match.",
+"s"
+],
+[
+"The train isn't coming and I'm getting irritated.",
+"s"
+],
+[
+"I'm envious of my friend who can study abroad.",
+"s"
+],
+[
+"I was really moved by that film.",
+"s"
+],
+[
+"She's always smiling.",
+"s"
+],
+[
+"close friend, buddy",
+"w",
+"親友"
+],
+[
+"intimate, close (e.g.",
+"w",
+"親しい"
+],
+[
+"reliance, trust",
+"w",
+"信頼"
+],
+[
+"cooperation, collaboration",
+"w",
+"協力"
+],
+[
+"thanks, gratitude",
+"w",
+"感謝"
+],
+[
+"misunderstanding",
+"w",
+"誤解"
+],
+[
+"mutual, reciprocal",
+"w",
+"お互い"
+],
+[
+"partner; addressee; the person you are talking to",
+"w",
+"相手"
+],
+[
+"lover; sweetheart; girlfriend",
+"w",
+"恋人"
+],
+[
+"to associate with, to keep company with",
+"w",
+"付合う"
+],
+[
+"to be saved; (something) helps (v.i.)",
+"w",
+"助かる"
+],
+[
+"to rely on, to have recourse to",
+"w",
+"頼る"
+],
+[
+"to turn over, to assign",
+"w",
+"譲る"
+],
+[
+"aid, assistance",
+"w",
+"応援"
+],
+[
+"ally, supporter",
+"w",
+"味方"
+],
+[
+"I want you to",
+"g"
+],
+[
+"Vて ほしい says what you want someone else to do.",
+"g"
+],
+[
+"Friends and favours",
+"u"
+],
+[
+"I'd like you to come and pick me up at the station.",
+"s"
+],
+[
+"I wanted my friend to tell me the truth.",
+"s"
+],
+[
+"I want you to hear me out.",
+"s"
+],
+[
+"He's been my best friend since primary school.",
+"s"
+],
+[
+"You helped me out a lot.",
+"s"
+],
+[
+"I'm grateful for everyone's cooperation.",
+"s"
+],
+[
+"There was a small misunderstanding.",
+"s"
+],
+[
+"We all need help sometimes.",
+"s"
+],
+[
+"I gave up my seat to an elderly person on the train.",
+"s"
+],
+[
+"word; vocabulary",
+"w",
+"単語"
+],
+[
+"study, learning",
+"w",
+"学習"
+],
+[
+"memorization, learning by heart",
+"w",
+"暗記"
+],
+[
+"concentration, focusing the mind",
+"w",
+"集中"
+],
+[
+"improvement, advance",
+"w",
+"上達"
+],
+[
+"textbook",
+"w",
+"教科書"
+],
+[
+"language",
+"w",
+"言語"
+],
+[
+"letter (of alphabet), character",
+"w",
+"文字"
+],
+[
+"to translate",
+"w",
+"訳す"
+],
+[
+"reading",
+"w",
+"読み"
+],
+[
+"level",
+"w",
+"レベル"
+],
+[
+"miss (mistake, error",
+"w",
+"ミス"
+],
+[
+"noun",
+"w",
+"名詞"
+],
+[
+"verb",
+"w",
+"動詞"
+],
+[
+"to attempt, to test",
+"w",
+"試す"
+],
+[
+"While it is still",
+"g"
+],
+[
+"うちに means 'while (it is still) …', do it before the chance is gone.",
+"g"
+],
+[
+"Studying Japanese",
+"u"
+],
+[
+"I want to visit lots of countries while I'm young.",
+"s"
+],
+[
+"I'll write it down before I forget.",
+"s"
+],
+[
+"I want to learn lots of kanji while I'm in Japan.",
+"s"
+],
+[
+"I learn twenty words every day.",
+"s"
+],
+[
+"I can concentrate better in the library.",
+"s"
+],
+[
+"My Japanese just isn't improving.",
+"s"
+],
+[
+"Please translate this sentence into English.",
+"s"
+],
+[
+"Kanji readings are difficult.",
+"s"
+],
+[
+"Choose books that suit your level.",
+"s"
+],
+[
+"grade (i.e., on a test)",
+"w",
+"成績"
+],
+[
+"success, passing (e.g.",
+"w",
+"合格"
+],
+[
+"lateness, late coming",
+"w",
+"遅刻"
+],
+[
+"absence, non-attendance",
+"w",
+"欠席"
+],
+[
+"term (school)",
+"w",
+"学期"
+],
+[
+"(school) subject, curriculum",
+"w",
+"科目"
+],
+[
+"major subject, special study",
+"w",
+"専攻"
+],
+[
+"scholarship",
+"w",
+"奨学金"
+],
+[
+"going on to university",
+"w",
+"進学"
+],
+[
+"credit (for a course in school); unit, denomination",
+"w",
+"単位"
+],
+[
+"subject, theme",
+"w",
+"課題"
+],
+[
+"thesis, paper",
+"w",
+"論文"
+],
+[
+"blackboard",
+"w",
+"黒板"
+],
+[
+"chemistry",
+"w",
+"化学"
+],
+[
+"I should have",
+"g"
+],
+[
+"Vば よかった expresses regret: 'I should have …'.",
+"g"
+],
+[
+"School and exams",
+"u"
+],
+[
+"I should have studied more.",
+"s"
+],
+[
+"I should have brought an umbrella.",
+"s"
+],
+[
+"I wish I hadn't said that.",
+"s"
+],
+[
+"I passed the exam.",
+"s"
+],
+[
+"My grades went up this term.",
+"s"
+],
+[
+"I overslept and was late for class.",
+"s"
+],
+[
+"My major at university is economics.",
+"s"
+],
+[
+"I'm going to study abroad on a scholarship.",
+"s"
+],
+[
+"I have to hand in the assignment by next week.",
+"s"
+],
+[
+"sightseeing",
+"w",
+"観光"
+],
+[
+"lodging",
+"w",
+"宿泊"
+],
+[
+"stay, sojourn",
+"w",
+"滞在"
+],
+[
+"seat",
+"w",
+"座席"
+],
+[
+"souvenir",
+"w",
+"土産"
+],
+[
+"go by the way, via",
+"w",
+"経由"
+],
+[
+"arrival",
+"w",
+"到着"
+],
+[
+"train (ordinary)",
+"w",
+"列車"
+],
+[
+"railway; railroad",
+"w",
+"鉄道"
+],
+[
+"bus or tram stop",
+"w",
+"停留所"
+],
+[
+"inn, lodging",
+"w",
+"宿"
+],
+[
+"travel, trip",
+"w",
+"旅"
+],
+[
+"here and there",
+"w",
+"あちこち"
+],
+[
+"unfortunately",
+"w",
+"あいにく"
+],
+[
+"capital city",
+"w",
+"首都"
+],
+[
+"Just as, the way",
+"g"
+],
+[
+"とおりに means 'exactly as …': follow a plan, map or instructions.",
+"g"
+],
+[
+"Planning a trip",
+"u"
+],
+[
+"You'll be fine if you follow the map.",
+"s"
+],
+[
+"The trip went just as planned.",
+"s"
+],
+[
+"Please do it exactly as the instructions say.",
+"s"
+],
+[
+"I'm planning to go sightseeing in Kyoto.",
+"s"
+],
+[
+"I'm staying at the hotel for three nights.",
+"s"
+],
+[
+"A window seat, please.",
+"s"
+],
+[
+"I'll buy souvenirs for my family.",
+"s"
+],
+[
+"I'm going to Paris via Seoul.",
+"s"
+],
+[
+"Unfortunately, we're fully booked that day.",
+"s"
+],
+[
+"congestion (e.g., traffic)",
+"w",
+"渋滞"
+],
+[
+"collision, conflict",
+"w",
+"衝突"
+],
+[
+"to meet, to encounter (undesirable nuance)",
+"w",
+"遭う"
+],
+[
+"to lose, to part with",
+"w",
+"失う"
+],
+[
+"to rob, to deprive",
+"w",
+"奪う"
+],
+[
+"to fall down, to fall over",
+"w",
+"転ぶ"
+],
+[
+"to tear; to violate; to defeat",
+"w",
+"破る"
+],
+[
+"to trick, to cheat",
+"w",
+"騙す"
+],
+[
+"abruptly, suddenly",
+"w",
+"突然"
+],
+[
+"carelessly; inadvertently",
+"w",
+"うっかり"
+],
+[
+"unintentional, spontaneous",
+"w",
+"思わず"
+],
+[
+"surprise, astonishment",
+"w",
+"驚き"
+],
+[
+"fortune, luck",
+"w",
+"運"
+],
+[
+"good luck, fortune",
+"w",
+"幸運"
+],
+[
+"to occur, to happen",
+"w",
+"起こる"
+],
+[
+"Passive (things done to me)",
+"g"
+],
+[
+"The passive says something was done to you, often with a nuance of trouble.",
+"g"
+],
+[
+"Things that happened to me",
+"u"
+],
+[
+"Someone stepped on my foot on the train.",
+"s"
+],
+[
+"My brother ate my cake.",
+"s"
+],
+[
+"I got stuck in a terrible traffic jam on the motorway.",
+"s"
+],
+[
+"I fell on the station stairs.",
+"s"
+],
+[
+"I carelessly forgot my wallet.",
+"s"
+],
+[
+"Suddenly it started to rain.",
+"s"
+],
+[
+"Be careful not to be fooled by strange emails.",
+"s"
+],
+[
+"Today was an unlucky day.",
+"s"
+],
+[
+"temperature (weather - not used for things)",
+"w",
+"気温"
+],
+[
+"climate",
+"w",
+"気候"
+],
+[
+"humidity",
+"w",
+"湿度"
+],
+[
+"forecast, prediction",
+"w",
+"予報"
+],
+[
+"rainy season",
+"w",
+"梅雨"
+],
+[
+"storm",
+"w",
+"嵐"
+],
+[
+"thunder",
+"w",
+"雷"
+],
+[
+"fog, mist",
+"w",
+"霧"
+],
+[
+"ice, hail",
+"w",
+"氷"
+],
+[
+"to freeze, to be frozen over",
+"w",
+"凍る"
+],
+[
+"humid, sultry",
+"w",
+"蒸し暑い"
+],
+[
+"four seasons",
+"w",
+"四季"
+],
+[
+"cherry blossom, cherry tree",
+"w",
+"桜"
+],
+[
+"sun",
+"w",
+"太陽"
+],
+[
+"to pile up",
+"w",
+"積もる"
+],
+[
+"Looks like",
+"g"
+],
+[
+"みたい means 'looks like, seems', casual for ようだ.",
+"g"
+],
+[
+"Weather and seasons",
+"u"
+],
+[
+"Looks like it's raining outside.",
+"s"
+],
+[
+"It's as hot as summer today.",
+"s"
+],
+[
+"It looks like it'll snow tomorrow.",
+"s"
+],
+[
+"Today's temperature is 35 degrees.",
+"s"
+],
+[
+"According to the forecast, it'll be sunny tomorrow.",
+"s"
+],
+[
+"In the rainy season it rains every day.",
+"s"
+],
+[
+"Japanese summers are hot and humid.",
+"s"
+],
+[
+"Japan has four seasons.",
+"s"
+],
+[
+"Thirty centimetres of snow piled up.",
+"s"
+],
+[
+"nature, spontaneous",
+"w",
+"自然"
+],
+[
+"environment, circumstance",
+"w",
+"環境"
+],
+[
+"plant, vegetation",
+"w",
+"植物"
+],
+[
+"living thing, creature",
+"w",
+"生き物"
+],
+[
+"resources",
+"w",
+"資源"
+],
+[
+"desert",
+"w",
+"砂漠"
+],
+[
+"bank, coast",
+"w",
+"岸"
+],
+[
+"hill, height",
+"w",
+"丘"
+],
+[
+"rock",
+"w",
+"岩"
+],
+[
+"spring, fountain",
+"w",
+"泉"
+],
+[
+"sprout",
+"w",
+"芽"
+],
+[
+"produce (e.g., agricultural)",
+"w",
+"作物"
+],
+[
+"harvest, crop",
+"w",
+"収穫"
+],
+[
+"to shine, to glitter",
+"w",
+"輝く"
+],
+[
+"universe, cosmos",
+"w",
+"宇宙"
+],
+[
+"Depending on",
+"g"
+],
+[
+"によって means 'depending on …' or 'by means of …'.",
+"g"
+],
+[
+"Nature around us",
+"u"
+],
+[
+"The language differs from region to region.",
+"s"
+],
+[
+"The mountains change colour with the seasons.",
+"s"
+],
+[
+"Ways of thinking vary from person to person.",
+"s"
+],
+[
+"This town has a lot of nature.",
+"s"
+],
+[
+"What can we do to protect the environment?",
+"s"
+],
+[
+"All kinds of creatures live in the river.",
+"s"
+],
+[
+"In spring, the trees start to bud.",
+"s"
+],
+[
+"Autumn is the season for harvesting rice.",
+"s"
+],
+[
+"Stars are shining in the night sky.",
+"s"
+],
+[
+"event, affair",
+"w",
+"事件"
+],
+[
+"fact, truth",
+"w",
+"事実"
+],
+[
+"article, news story",
+"w",
+"記事"
+],
+[
+"reporter",
+"w",
+"記者"
+],
+[
+"government, administration",
+"w",
+"政府"
+],
+[
+"Prime Minister",
+"w",
+"首相"
+],
+[
+"national, people",
+"w",
+"国民"
+],
+[
+"result, consequence",
+"w",
+"結果"
+],
+[
+"today, present-day",
+"w",
+"現代"
+],
+[
+"society, the world",
+"w",
+"世の中"
+],
+[
+"rumor, gossip",
+"w",
+"噂"
+],
+[
+"interview",
+"w",
+"インタビュー"
+],
+[
+"prediction, estimation",
+"w",
+"予測"
+],
+[
+"present condition, status quo",
+"w",
+"現状"
+],
+[
+"general, average",
+"w",
+"一般"
+],
+[
+"According to … I hear",
+"g"
+],
+[
+"によると…そうだ reports information from a source.",
+"g"
+],
+[
+"Reading the news",
+"u"
+],
+[
+"According to the paper, prices are going up again.",
+"s"
+],
+[
+"According to the news, a typhoon is coming.",
+"s"
+],
+[
+"According to the teacher, there's no test tomorrow.",
+"s"
+],
+[
+"Apparently something happened near the station.",
+"s"
+],
+[
+"Did you read that article?",
+"s"
+],
+[
+"The election results are out.",
+"s"
+],
+[
+"That's just a rumour.",
+"s"
+],
+[
+"A reporter interviewed the company president.",
+"s"
+],
+[
+"The world keeps changing fast.",
+"s"
+],
+[
+"documents, official papers",
+"w",
+"書類"
+],
+[
+"duty, responsibility",
+"w",
+"責任"
+],
+[
+"work, operation",
+"w",
+"作業"
+],
+[
+"factory, plant",
+"w",
+"工場"
+],
+[
+"manufactured goods, finished goods",
+"w",
+"製品"
+],
+[
+"control, management (e.g.",
+"w",
+"管理"
+],
+[
+"management, administration",
+"w",
+"経営"
+],
+[
+"junior members of a group",
+"w",
+"後輩"
+],
+[
+"hardship; suffering",
+"w",
+"苦労"
+],
+[
+"trouble, attention",
+"w",
+"面倒"
+],
+[
+"industry, business",
+"w",
+"企業"
+],
+[
+"branch store (office)",
+"w",
+"支店"
+],
+[
+"machine, machinery",
+"w",
+"機械"
+],
+[
+"printing",
+"w",
+"印刷"
+],
+[
+"Making / letting someone",
+"g"
+],
+[
+"The causative says you make or let someone do something.",
+"g"
+],
+[
+"My job",
+"u"
+],
+[
+"The manager had the new employee copy the documents.",
+"s"
+],
+[
+"The mother makes her child eat vegetables.",
+"s"
+],
+[
+"Let's let our junior try that job.",
+"s"
+],
+[
+"Please have these documents done by tomorrow.",
+"s"
+],
+[
+"I'm the person responsible for this project.",
+"s"
+],
+[
+"They're making a new product at the factory.",
+"s"
+],
+[
+"I'm teaching the job to a junior colleague.",
+"s"
+],
+[
+"This work takes time.",
+"s"
+],
+[
+"It was hard when I first started the company.",
+"s"
+],
+[
+"permission, approval",
+"w",
+"許可"
+],
+[
+"affirmation, confirmation",
+"w",
+"確認"
+],
+[
+"presentation, submission",
+"w",
+"提出"
+],
+[
+"request, demand",
+"w",
+"要求"
+],
+[
+"to refuse, to decline",
+"w",
+"断る"
+],
+[
+"to permit, to allow",
+"w",
+"許す"
+],
+[
+"entry, filling in of forms",
+"w",
+"記入"
+],
+[
+"meeting, assembly",
+"w",
+"会合"
+],
+[
+"recognition, approval",
+"w",
+"承認"
+],
+[
+"to order, to command",
+"w",
+"命じる"
+],
+[
+"Please let me",
+"g"
+],
+[
+"Vさせてください politely asks to be allowed to do something.",
+"g"
+],
+[
+"Asking at work",
+"u"
+],
+[
+"Please let me take tomorrow off.",
+"s"
+],
+[
+"Could you let me do that job?",
+"s"
+],
+[
+"Please let me think about it a little.",
+"s"
+],
+[
+"Let's get permission before taking photos.",
+"s"
+],
+[
+"Please let me check once more.",
+"s"
+],
+[
+"Please hand in the report by Friday.",
+"s"
+],
+[
+"I was asked to do overtime, but I said no.",
+"s"
+],
+[
+"Please fill in your name here.",
+"s"
+],
+[
+"We need the section chief's approval.",
+"s"
+],
+[
+"finding employment",
+"w",
+"就職"
+],
+[
+"salary, wages",
+"w",
+"給料"
+],
+[
+"occupation, business",
+"w",
+"職業"
+],
+[
+"employment",
+"w",
+"職"
+],
+[
+"unemployment",
+"w",
+"失業"
+],
+[
+"contract, compact",
+"w",
+"契約"
+],
+[
+"talent, ability",
+"w",
+"才能"
+],
+[
+"license, permit",
+"w",
+"免許"
+],
+[
+"candidacy",
+"w",
+"候補"
+],
+[
+"to request, to ask for; to seek",
+"w",
+"求める"
+],
+[
+"payment, allowance",
+"w",
+"支給"
+],
+[
+"Respect language",
+"g"
+],
+[
+"Honorific verbs raise the other person's actions: used for customers and superiors.",
+"g"
+],
+[
+"Job hunting",
+"u"
+],
+[
+"What time will the president arrive?",
+"s"
+],
+[
+"The teacher said so.",
+"s"
+],
+[
+"Have you seen this document?",
+"s"
+],
+[
+"I want to get a job at an IT company next year.",
+"s"
+],
+[
+"I have an interview tomorrow.",
+"s"
+],
+[
+"Salaries are paid on the 25th of every month.",
+"s"
+],
+[
+"Do you have a driving licence?",
+"s"
+],
+[
+"I'm working on a one-year contract.",
+"s"
+],
+[
+"What kind of job are you interested in?",
+"s"
+],
+[
+"(name) card; business card",
+"w",
+"名刺"
+],
+[
+"a little; short (time) (formal for 少し (すこし))",
+"w",
+"少々"
+],
+[
+"bow",
+"w",
+"お辞儀"
+],
+[
+"welcome, reception",
+"w",
+"歓迎"
+],
+[
+"expression of gratitude; bow",
+"w",
+"礼"
+],
+[
+"apology, excuse",
+"w",
+"申し訳"
+],
+[
+"person of higher status; one's senior",
+"w",
+"目上"
+],
+[
+"official, formal",
+"w",
+"正式"
+],
+[
+"welcome",
+"w",
+"いらっしゃい"
+],
+[
+"meet ~, see ~",
+"w",
+"お目に掛かる"
+],
+[
+"respect, honor",
+"w",
+"敬意"
+],
+[
+"Humble language",
+"g"
+],
+[
+"Humble verbs lower your own actions to show respect to the listener.",
+"g"
+],
+[
+"Humble talk at work",
+"u"
+],
+[
+"I'll come at three tomorrow.",
+"s"
+],
+[
+"My name is Yamada.",
+"s"
+],
+[
+"I'll prepare the materials.",
+"s"
+],
+[
+"Here is my business card.",
+"s"
+],
+[
+"I'm terribly sorry.",
+"s"
+],
+[
+"We use polite language with people of higher status.",
+"s"
+],
+[
+"It's a pleasure to meet you.",
+"s"
+],
+[
+"We welcome our new staff.",
+"s"
+],
+[
+"fire fighting, fire department",
+"w",
+"消防"
+],
+[
+"relief, aid",
+"w",
+"救助"
+],
+[
+"to rescue from, to help out of",
+"w",
+"救う"
+],
+[
+"urgent, pressing",
+"w",
+"至急"
+],
+[
+"to become confused、to panic",
+"w",
+"慌てる"
+],
+[
+"to be drowned, to indulge in",
+"w",
+"溺れる"
+],
+[
+"conflagration, fire",
+"w",
+"火災"
+],
+[
+"robbery, burglary",
+"w",
+"強盗"
+],
+[
+"failure of electricity",
+"w",
+"停電"
+],
+[
+"care, precaution",
+"w",
+"用心"
+],
+[
+"to prepare, to furnish",
+"w",
+"備える"
+],
+[
+"to avoid (physical contact); to ward off, to avert",
+"w",
+"避ける"
+],
+[
+"to be arrested; to be caught",
+"w",
+"捕まる"
+],
+[
+"to jump out, to rush out",
+"w",
+"飛び出す"
+],
+[
+"by some chance, if by any chance",
+"w",
+"万一"
+],
+[
+"I almost",
+"g"
+],
+[
+"Vる ところだった means something almost happened, but didn't.",
+"g"
+],
+[
+"Close calls and emergencies",
+"u"
+],
+[
+"I overslept and almost missed my flight.",
+"s"
+],
+[
+"I was almost hit by a car.",
+"s"
+],
+[
+"I nearly forgot an important appointment.",
+"s"
+],
+[
+"In case of fire, please call the fire department.",
+"s"
+],
+[
+"Please send an ambulance right away.",
+"s"
+],
+[
+"Don't panic, speak slowly.",
+"s"
+],
+[
+"There was a power cut last night.",
+"s"
+],
+[
+"I keep water in stock in case of an earthquake.",
+"s"
+],
+[
+"A child ran out into the road.",
+"s"
+],
+[
+"prohibition, ban",
+"w",
+"禁止"
+],
+[
+"No Smoking",
+"w",
+"禁煙"
+],
+[
+"parking (e.g., car)",
+"w",
+"駐車"
+],
+[
+"trouble, bother",
+"w",
+"迷惑"
+],
+[
+"common sense",
+"w",
+"常識"
+],
+[
+"manners",
+"w",
+"行儀"
+],
+[
+"manners, courtesy",
+"w",
+"礼儀"
+],
+[
+"manners, etiquette",
+"w",
+"作法"
+],
+[
+"to protect; to abide (by the rules)",
+"w",
+"守る"
+],
+[
+"to abide (by the rules), to obey",
+"w",
+"従う"
+],
+[
+"violation (of law), infringement",
+"w",
+"違反"
+],
+[
+"queue, line",
+"w",
+"列"
+],
+[
+"traffic lights, signal",
+"w",
+"信号"
+],
+[
+"tradition, convention",
+"w",
+"伝統"
+],
+[
+"attitude, manner",
+"w",
+"態度"
+],
+[
+"It's the rule that",
+"g"
+],
+[
+"ことになっている describes a rule or custom that is already fixed.",
+"g"
+],
+[
+"Rules and manners",
+"u"
+],
+[
+"In this dorm we're supposed to be quiet after ten.",
+"s"
+],
+[
+"In Japan you take off your shoes when you enter a house.",
+"s"
+],
+[
+"Rubbish has to be put out by eight in the morning.",
+"s"
+],
+[
+"No parking here.",
+"s"
+],
+[
+"Talking loudly on the train bothers people.",
+"s"
+],
+[
+"It's important to be on time.",
+"s"
+],
+[
+"Everyone is waiting in line.",
+"s"
+],
+[
+"You mustn't cross on a red light.",
+"s"
+],
+[
+"That's common sense in Japan.",
+"s"
+],
+[
+"carrying something; mobile telephone",
+"w",
+"携帯"
+],
+[
+"function, faculty",
+"w",
+"機能"
+],
+[
+"operation, management",
+"w",
+"操作"
+],
+[
+"correspondence, communications",
+"w",
+"通信"
+],
+[
+"to be connected to, to be related to",
+"w",
+"繋がる"
+],
+[
+"to tie, to fasten",
+"w",
+"繋ぐ"
+],
+[
+"switch",
+"w",
+"スイッチ"
+],
+[
+"automatic, self-motion",
+"w",
+"自動"
+],
+[
+"electron; electronic",
+"w",
+"電子"
+],
+[
+"card, curd",
+"w",
+"カード"
+],
+[
+"memorandum, note",
+"w",
+"メモ"
+],
+[
+"code; cord; chord",
+"w",
+"コード"
+],
+[
+"to use, to make use of",
+"w",
+"用いる"
+],
+[
+"Leaving as it is",
+"g"
+],
+[
+"Vた まま means something stays in that state: 'with … still on/open'.",
+"g"
+],
+[
+"Phones and technology",
+"u"
+],
+[
+"I fell asleep with the TV on.",
+"s"
+],
+[
+"Don't go out with the window open.",
+"s"
+],
+[
+"Please come in with your shoes on.",
+"s"
+],
+[
+"My phone battery is about to run out.",
+"s"
+],
+[
+"I can't connect to the Wi-Fi.",
+"s"
+],
+[
+"This app is easy to use.",
+"s"
+],
+[
+"The new smartphone has lots of features.",
+"s"
+],
+[
+"Please turn on the power switch.",
+"s"
+],
+[
+"The door closes automatically.",
+"s"
+],
+[
+"to congratulate, to celebrate",
+"w",
+"祝う"
+],
+[
+"celebration, festival",
+"w",
+"祝い"
+],
+[
+"to present, to give to",
+"w",
+"贈る"
+],
+[
+"Congratulations!, an auspicious occasion!",
+"w",
+"おめでとう"
+],
+[
+"commemoration, memory",
+"w",
+"記念"
+],
+[
+"decoration",
+"w",
+"飾り"
+],
+[
+"engagement, betrothal",
+"w",
+"婚約"
+],
+[
+"birth",
+"w",
+"誕生"
+],
+[
+"bundle, package",
+"w",
+"包み"
+],
+[
+"to suit (a person), to match (clothing)",
+"w",
+"似合う"
+],
+[
+"Christmas",
+"w",
+"クリスマス"
+],
+[
+"dress",
+"w",
+"ドレス"
+],
+[
+"year end,",
+"w",
+"暮れ"
+],
+[
+"seeing one off",
+"w",
+"見送り"
+],
+[
+"Telling someone to",
+"g"
+],
+[
+"ように言う reports a request or instruction: 'tell someone to …'.",
+"g"
+],
+[
+"Celebrations and gifts",
+"u"
+],
+[
+"My mother told me to come home early.",
+"s"
+],
+[
+"The teacher told the students not to be late.",
+"s"
+],
+[
+"Please tell Mr Tanaka to call me.",
+"s"
+],
+[
+"Happy birthday!",
+"s"
+],
+[
+"We all celebrated our friend's wedding.",
+"s"
+],
+[
+"I gave my mother flowers on Mother's Day.",
+"s"
+],
+[
+"The two of them got engaged.",
+"s"
+],
+[
+"Let's take a photo to remember graduation.",
+"s"
+],
+[
+"That dress really suits you.",
+"s"
+],
+[
+"approval, agreement",
+"w",
+"賛成"
+],
+[
+"argument, discussion",
+"w",
+"議論"
+],
+[
+"conclusion",
+"w",
+"結論"
+],
+[
+"settlement, solution",
+"w",
+"解決"
+],
+[
+"obvious, clear",
+"w",
+"明らか"
+],
+[
+"(one's) impressions, (one's) thoughts",
+"w",
+"感想"
+],
+[
+"thinking, thought",
+"w",
+"考え"
+],
+[
+"agreement; conformity",
+"w",
+"一致"
+],
+[
+"to express, to show",
+"w",
+"表す"
+],
+[
+"to doubt, to distrust",
+"w",
+"疑う"
+],
+[
+"effect, result",
+"w",
+"効果"
+],
+[
+"after all, eventually",
+"w",
+"結局"
+],
+[
+"(not) always, (not) necessarily",
+"w",
+"必ずしも"
+],
+[
+"No wonder, that's why",
+"g"
+],
+[
+"わけだ draws a natural conclusion: 'so that's why …'.",
+"g"
+],
+[
+"Sharing opinions",
+"u"
+],
+[
+"She practises every day, so no wonder she's good.",
+"s"
+],
+[
+"You lived there ten years? That's why you know it so well.",
+"s"
+],
+[
+"The window is open. No wonder it's cold.",
+"s"
+],
+[
+"I agree with that opinion.",
+"s"
+],
+[
+"Let's discuss it and decide together.",
+"s"
+],
+[
+"We haven't reached a conclusion yet.",
+"s"
+],
+[
+"Please tell me what you thought of the film.",
+"s"
+],
+[
+"In the end, we decided not to go on the trip.",
+"s"
+],
+[
+"Expensive things aren't always good.",
+"s"
+],
+[
+"mark, objective",
+"w",
+"目標"
+],
+[
+"hope, wish",
+"w",
+"希望"
+],
+[
+"expectation, anticipation",
+"w",
+"期待"
+],
+[
+"great effort, exertion",
+"w",
+"努力"
+],
+[
+"implementation, materialization",
+"w",
+"実現"
+],
+[
+"future (life tense)",
+"w",
+"未来"
+],
+[
+"determination, resolution",
+"w",
+"決心"
+],
+[
+"to give up, to abandon",
+"w",
+"諦める"
+],
+[
+"from now on, hereafter",
+"w",
+"今後"
+],
+[
+"chance, opportunity",
+"w",
+"チャンス"
+],
+[
+"ideal",
+"w",
+"理想"
+],
+[
+"purpose, goal",
+"w",
+"目的"
+],
+[
+"I'm thinking of",
+"g"
+],
+[
+"V-よう と思っている says what you are planning or thinking of doing.",
+"g"
+],
+[
+"Hopes for the future",
+"u"
+],
+[
+"I'm thinking of going to graduate school in Japan next year.",
+"s"
+],
+[
+"I'm planning to get my driving licence over the summer holidays.",
+"s"
+],
+[
+"This year I'm really going to quit smoking.",
+"s"
+],
+[
+"My dream is to have my own shop.",
+"s"
+],
+[
+"My goal this year is to pass N2.",
+"s"
+],
+[
+"If you work hard, your dream will come true.",
+"s"
+],
+[
+"Please don't give up until the end.",
+"s"
+],
+[
+"I look forward to working with you from now on.",
+"s"
+],
+[
+"This is a big chance.",
+"s"
+],
+[
+"facial expression",
+"w",
+"表情"
+],
+[
+"judgment, decision",
+"w",
+"判断"
+],
+[
+"good will, favor",
+"w",
+"好意"
+],
+[
+"obedient, meek",
+"w",
+"素直"
+],
+[
+"outward appearance",
+"w",
+"外見"
+],
+[
+"first, foremost",
+"w",
+"第一"
+],
+[
+"looks, appearance",
+"w",
+"見た目"
+],
+[
+"look in one's eyes",
+"w",
+"目つき"
+],
+[
+"It's not that",
+"g"
+],
+[
+"わけではない softly denies: 'it's not (necessarily) that …'.",
+"g"
+],
+[
+"First impressions",
+"u"
+],
+[
+"It's not that I dislike cooking; I just don't have time.",
+"s"
+],
+[
+"Not every tall person is good at sports.",
+"s"
+],
+[
+"I'm not angry. I'm just a little tired.",
+"s"
+],
+[
+"First impressions are very important.",
+"s"
+],
+[
+"You shouldn't judge people by appearance alone.",
+"s"
+],
+[
+"His attitude seemed a little cold.",
+"s"
+],
+[
+"She's a very expressive person.",
+"s"
+],
+[
+"At first I wrongly thought he was scary.",
+"s"
+],
+[
+"He's much kinder than he looks.",
+"s"
+],
+[
+"tendency, trend",
+"w",
+"傾向"
+],
+[
+"strong point, merit; advantage",
+"w",
+"長所"
+],
+[
+"defect, weak point; disadvantage",
+"w",
+"短所"
+],
+[
+"methodical, punctual",
+"w",
+"几帳面"
+],
+[
+"to be idle, to neglect",
+"w",
+"怠ける"
+],
+[
+"stubbornness, obstinacy",
+"w",
+"頑固"
+],
+[
+"careful, prudent",
+"w",
+"慎重"
+],
+[
+"faults, defect",
+"w",
+"欠点"
+],
+[
+"rough, careless",
+"w",
+"大雑把"
+],
+[
+"Tend to",
+"g"
+],
+[
+"がち means something tends to happen, usually something not good.",
+"g"
+],
+[
+"Personality and habits",
+"u"
+],
+[
+"In winter we tend to get too little exercise.",
+"s"
+],
+[
+"When I'm busy, my meals tend to be irregular.",
+"s"
+],
+[
+"He was a student who was often late.",
+"s"
+],
+[
+"Tell me your strengths and weaknesses.",
+"s"
+],
+[
+"Young people tend not to read books.",
+"s"
+],
+[
+"Writing a diary before bed is my habit.",
+"s"
+],
+[
+"My father is stubborn and won't listen to others.",
+"s"
+],
+[
+"She's meticulous, and her desk is always tidy.",
+"s"
+],
+[
+"My weak point is that I'm slow to decide.",
+"s"
+],
+[
+"temptation, allurement",
+"w",
+"誘惑"
+],
+[
+"reaction, response",
+"w",
+"反応"
+],
+[
+"excitement, stimulation",
+"w",
+"興奮"
+],
+[
+"tear",
+"w",
+"涙"
+],
+[
+"crush, crazy",
+"w",
+"夢中"
+],
+[
+"stimulus, impetus",
+"w",
+"刺激"
+],
+[
+"impulse, urge",
+"w",
+"衝動"
+],
+[
+"unintentionally, just",
+"w",
+"つい"
+],
+[
+"curiosity",
+"w",
+"好奇心"
+],
+[
+"Can't help doing",
+"g"
+],
+[
+"ずにはいられない means you can't stop yourself from doing something.",
+"g"
+],
+[
+"Can't help it",
+"u"
+],
+[
+"When I heard that story, I couldn't help laughing.",
+"s"
+],
+[
+"When I see someone in trouble, I can't help helping.",
+"s"
+],
+[
+"I saw a delicious-looking cake and just had to buy it.",
+"s"
+],
+[
+"I had a sudden urge to eat ramen in the middle of the night.",
+"s"
+],
+[
+"I couldn't resist the temptation of the sale.",
+"s"
+],
+[
+"I was so moved I cried in spite of myself.",
+"s"
+],
+[
+"Everyone was excited at the end of the match.",
+"s"
+],
+[
+"I got so absorbed in the game I lost track of time.",
+"s"
+],
+[
+"I always end up eating too many sweets.",
+"s"
+],
+[
+"famous product, special product",
+"w",
+"名物"
+],
+[
+"condiment, seasoning",
+"w",
+"調味料"
+],
+[
+"homeland",
+"w",
+"郷土"
+],
+[
+"local",
+"w",
+"地元"
+],
+[
+"to taste, to savor",
+"w",
+"味わう"
+],
+[
+"aroma, fragrance",
+"w",
+"香り"
+],
+[
+"specialty, special product",
+"w",
+"特産"
+],
+[
+"ingredients",
+"w",
+"食材"
+],
+[
+"fermentation",
+"w",
+"発酵"
+],
+[
+"in season",
+"w",
+"旬"
+],
+[
+"Japanese food",
+"w",
+"和食"
+],
+[
+"Not only … but also",
+"g"
+],
+[
+"だけでなく adds a second point: 'not only … but also …'.",
+"g"
+],
+[
+"Food culture",
+"u"
+],
+[
+"This restaurant has not only good food but a nice atmosphere too.",
+"s"
+],
+[
+"Natto is not only good for you but also cheap.",
+"s"
+],
+[
+"It's popular not only with Japanese people but with foreigners too.",
+"s"
+],
+[
+"Hiroshima's famous dish is okonomiyaki.",
+"s"
+],
+[
+"I cook with local vegetables.",
+"s"
+],
+[
+"Miso and soy sauce are fermented foods.",
+"s"
+],
+[
+"Let's eat fish that's in season now.",
+"s"
+],
+[
+"Japanese cuisine is an Intangible Cultural Heritage.",
+"s"
+],
+[
+"Please take your time and savour it.",
+"s"
+],
+[
+"inhabitants, residents",
+"w",
+"住民"
+],
+[
+"housing complex",
+"w",
+"団地"
+],
+[
+"exchange; alternating current",
+"w",
+"交流"
+],
+[
+"event, function",
+"w",
+"行事"
+],
+[
+"socialization; friendship; association",
+"w",
+"付き合い"
+],
+[
+"neighbourhood",
+"w",
+"町内"
+],
+[
+"residents' association",
+"w",
+"自治会"
+],
+[
+"community notice board",
+"w",
+"回覧板"
+],
+[
+"For, from the view of",
+"g"
+],
+[
+"にとって gives the point of view: 'for me, for children …'.",
+"g"
+],
+[
+"Neighbours and community",
+"u"
+],
+[
+"For children, parks are important places to play.",
+"s"
+],
+[
+"For me, family matters most.",
+"s"
+],
+[
+"This slope is hard going for elderly people.",
+"s"
+],
+[
+"I get on well with my neighbours.",
+"s"
+],
+[
+"There's a summer festival in our neighbourhood every year.",
+"s"
+],
+[
+"Local residents got together to clean up.",
+"s"
+],
+[
+"Please pass the community notice on to next door.",
+"s"
+],
+[
+"An exchange event with foreign residents was held.",
+"s"
+],
+[
+"Let's say hello when we meet in the morning.",
+"s"
+],
+[
+"city",
+"w",
+"都会"
+],
+[
+"commuting to work",
+"w",
+"通勤"
+],
+[
+"depopulation",
+"w",
+"過疎"
+],
+[
+"(commodity/consumer) prices",
+"w",
+"物価"
+],
+[
+"full house, no vacancy",
+"w",
+"満員"
+],
+[
+"migration, immigration",
+"w",
+"移住"
+],
+[
+"carefree, at leisure",
+"w",
+"のんびり"
+],
+[
+"Compared with",
+"g"
+],
+[
+"に比べて compares two things: 'compared with …'.",
+"g"
+],
+[
+"City life and country life",
+"u"
+],
+[
+"Compared with the city, rent is cheaper in the countryside.",
+"s"
+],
+[
+"The population has dropped compared with last year.",
+"s"
+],
+[
+"Compared with Tokyo, people in Osaka talk a lot.",
+"s"
+],
+[
+"I commute every day on packed trains.",
+"s"
+],
+[
+"In the future I want to live a relaxed life in the countryside.",
+"s"
+],
+[
+"This village is losing its population.",
+"s"
+],
+[
+"Life is inconvenient without a car.",
+"s"
+],
+[
+"More people are moving from Tokyo to the regions.",
+"s"
+],
+[
+"There's always a lot of stimulation in the city.",
+"s"
+],
+[
+"fatigue, weariness",
+"w",
+"疲労"
+],
+[
+"mind, soul",
+"w",
+"精神"
+],
+[
+"overwork, strain",
+"w",
+"過労"
+],
+[
+"stress",
+"w",
+"ストレス"
+],
+[
+"insufficiency, shortage",
+"w",
+"不足"
+],
+[
+"physical condition",
+"w",
+"体調"
+],
+[
+"letting off, relieving",
+"w",
+"発散"
+],
+[
+"Perhaps because",
+"g"
+],
+[
+"せいか gives a possible cause you are not sure about.",
+"g"
+],
+[
+"Health and stress",
+"u"
+],
+[
+"Maybe because I stayed up late, my head feels heavy.",
+"s"
+],
+[
+"Perhaps it's my age, but I just can't shake off tiredness.",
+"s"
+],
+[
+"Maybe it's the bad weather, but I've got no energy.",
+"s"
+],
+[
+"I haven't been feeling well lately.",
+"s"
+],
+[
+"Lack of sleep is bad for you.",
+"s"
+],
+[
+"How do you relieve work stress?",
+"s"
+],
+[
+"Please get some proper rest at the weekend.",
+"s"
+],
+[
+"It seems fatigue is building up.",
+"s"
+],
+[
+"Has your cold got better?",
+"s"
+],
+[
+"vacation, holiday",
+"w",
+"休暇"
+],
+[
+"service, duty",
+"w",
+"勤務"
+],
+[
+"childcare, nursing",
+"w",
+"育児"
+],
+[
+"compatibility, coexistence",
+"w",
+"両立"
+],
+[
+"flexible",
+"w",
+"柔軟"
+],
+[
+"burden; load",
+"w",
+"負担"
+],
+[
+"efficiency",
+"w",
+"効率"
+],
+[
+"overtime work",
+"w",
+"残業"
+],
+[
+"paid (leave)",
+"w",
+"有給"
+],
+[
+"at home, working from home",
+"w",
+"在宅"
+],
+[
+"way of working",
+"w",
+"働き方"
+],
+[
+"More and more",
+"g"
+],
+[
+"一方だ means a trend keeps going one way, often a bad one.",
+"g"
+],
+[
+"Work-life balance",
+"u"
+],
+[
+"My workload just keeps growing.",
+"s"
+],
+[
+"Prices keep on rising.",
+"s"
+],
+[
+"The town's population keeps shrinking.",
+"s"
+],
+[
+"I'm worn out from working overtime every night.",
+"s"
+],
+[
+"I'm taking paid leave next month.",
+"s"
+],
+[
+"I work from home two days a week.",
+"s"
+],
+[
+"Balancing work and childcare is hard.",
+"s"
+],
+[
+"More companies are rethinking how people work.",
+"s"
+],
+[
+"I want to work more efficiently.",
+"s"
+],
+[
+"qualifications, requirements",
+"w",
+"資格"
+],
+[
+"workplace",
+"w",
+"職場"
+],
+[
+"retirement (from office)",
+"w",
+"退職"
+],
+[
+"challenge, defiance",
+"w",
+"挑戦"
+],
+[
+"decision, determination",
+"w",
+"決意"
+],
+[
+"anxiety, uneasiness",
+"w",
+"不安"
+],
+[
+"field, sphere",
+"w",
+"分野"
+],
+[
+"changing jobs",
+"w",
+"転職"
+],
+[
+"turning point",
+"w",
+"転機"
+],
+[
+"Taking it as a chance",
+"g"
+],
+[
+"をきっかけに names the event that started something new.",
+"g"
+],
+[
+"Changing careers",
+"u"
+],
+[
+"Studying abroad got me interested in international relations.",
+"s"
+],
+[
+"I quit smoking when my child was born.",
+"s"
+],
+[
+"A certain book led me into a career in cooking.",
+"s"
+],
+[
+"I changed jobs at thirty.",
+"s"
+],
+[
+"I want to get a qualification that helps at work.",
+"s"
+],
+[
+"Have you got used to your new workplace yet?",
+"s"
+],
+[
+"I had the chance to work abroad.",
+"s"
+],
+[
+"I want to try working in the IT field.",
+"s"
+],
+[
+"I'm a bit anxious, but I'm looking forward to it.",
+"s"
+],
+[
+"materials, data",
+"w",
+"資料"
+],
+[
+"business",
+"w",
+"用件"
+],
+[
+"regulation, adjustment",
+"w",
+"調整"
+],
+[
+"sorry to trouble",
+"w",
+"恐縮"
+],
+[
+"reply",
+"w",
+"返信"
+],
+[
+"subject line",
+"w",
+"件名"
+],
+[
+"attachment",
+"w",
+"添付"
+],
+[
+"Regarding",
+"g"
+],
+[
+"に関して means 'regarding, about', in formal writing.",
+"g"
+],
+[
+"Business emails",
+"u"
+],
+[
+"I'm writing regarding next month's meeting.",
+"s"
+],
+[
+"I have a question about this matter.",
+"s"
+],
+[
+"I'll send the materials on the new product.",
+"s"
+],
+[
+"I've attached the materials.",
+"s"
+],
+[
+"I look forward to your reply.",
+"s"
+],
+[
+"Don't forget the email subject line.",
+"s"
+],
+[
+"Please let me arrange the meeting schedule.",
+"s"
+],
+[
+"Please check this urgently.",
+"s"
+],
+[
+"I'm sorry to trouble you when you're busy.",
+"s"
+],
+[
+"proposal, proposition",
+"w",
+"提案"
+],
+[
+"negotiation",
+"w",
+"交渉"
+],
+[
+"estimate, budget",
+"w",
+"予算"
+],
+[
+"topic of discussion, agenda",
+"w",
+"議題"
+],
+[
+"conditions, terms",
+"w",
+"条件"
+],
+[
+"compromise, giving in",
+"w",
+"妥協"
+],
+[
+"agreement, consent",
+"w",
+"合意"
+],
+[
+"consent, assent",
+"w",
+"納得"
+],
+[
+"consideration, examination",
+"w",
+"検討"
+],
+[
+"objective, plan",
+"w",
+"方針"
+],
+[
+"Have no choice but",
+"g"
+],
+[
+"ざるを得ない means you have no choice but to do it.",
+"g"
+],
+[
+"Meetings and negotiations",
+"u"
+],
+[
+"With no budget, we have no choice but to cancel the plan.",
+"s"
+],
+[
+"If it's the president's order, we have to obey.",
+"s"
+],
+[
+"The rain is so bad we have no choice but to delay departure.",
+"s"
+],
+[
+"I have a new proposal.",
+"s"
+],
+[
+"We negotiated about the price.",
+"s"
+],
+[
+"This year's budget is smaller than last year's.",
+"s"
+],
+[
+"Both sides compromised and reached an agreement.",
+"s"
+],
+[
+"I can't accept that explanation.",
+"s"
+],
+[
+"We'll consider it positively.",
+"s"
+],
+[
+"condition, state",
+"w",
+"景気"
+],
+[
+"salary",
+"w",
+"給与"
+],
+[
+"tax",
+"w",
+"税"
+],
+[
+"consumption, expenditure",
+"w",
+"消費"
+],
+[
+"(bank) savings",
+"w",
+"貯金"
+],
+[
+"household economy, family finances",
+"w",
+"家計"
+],
+[
+"deficit, go in the red",
+"w",
+"赤字"
+],
+[
+"economizing, saving",
+"w",
+"節約"
+],
+[
+"price rise",
+"w",
+"値上げ"
+],
+[
+"weak yen",
+"w",
+"円安"
+],
+[
+"Along with",
+"g"
+],
+[
+"に伴って means one change comes together with another.",
+"g"
+],
+[
+"Economy and prices",
+"u"
+],
+[
+"With the weaker yen, imported goods became more expensive.",
+"s"
+],
+[
+"As the population grew, housing became scarce.",
+"s"
+],
+[
+"Along with the economic recovery, wages went up too.",
+"s"
+],
+[
+"Prices go up every year.",
+"s"
+],
+[
+"The economy is gradually improving.",
+"s"
+],
+[
+"The electricity bill went up.",
+"s"
+],
+[
+"I save a little every month.",
+"s"
+],
+[
+"Our household budget is in the red this month.",
+"s"
+],
+[
+"Let's save money by eating out less.",
+"s"
+],
+[
+"nursing",
+"w",
+"介護"
+],
+[
+"generation",
+"w",
+"世代"
+],
+[
+"life span",
+"w",
+"寿命"
+],
+[
+"establishment, facility",
+"w",
+"施設"
+],
+[
+"old age",
+"w",
+"高齢"
+],
+[
+"pension",
+"w",
+"年金"
+],
+[
+"falling birth rate",
+"w",
+"少子化"
+],
+[
+"support",
+"w",
+"支援"
+],
+[
+"young people",
+"w",
+"若者"
+],
+[
+"old age, retirement",
+"w",
+"老後"
+],
+[
+"workers, hands",
+"w",
+"人手"
+],
+[
+"As … goes on",
+"g"
+],
+[
+"につれて means as one thing changes, another changes too.",
+"g"
+],
+[
+"An ageing society",
+"u"
+],
+[
+"As I get older, my stamina has dropped.",
+"s"
+],
+[
+"As time passed, the sadness faded.",
+"s"
+],
+[
+"As my Japanese improved, I made more friends.",
+"s"
+],
+[
+"Japan's population is ageing.",
+"s"
+],
+[
+"My mother takes care of my grandmother.",
+"s"
+],
+[
+"The falling birth rate is a big problem.",
+"s"
+],
+[
+"The average Japanese life expectancy is long.",
+"s"
+],
+[
+"I'm saving money for my old age.",
+"s"
+],
+[
+"Care work is short of staff.",
+"s"
+],
+[
+"pollution, contamination",
+"w",
+"汚染"
+],
+[
+"cut, reduction",
+"w",
+"削減"
+],
+[
+"care, protection",
+"w",
+"保護"
+],
+[
+"disposal, abandon",
+"w",
+"廃棄"
+],
+[
+"continuation, endurance",
+"w",
+"持続"
+],
+[
+"global warming",
+"w",
+"温暖化"
+],
+[
+"reuse",
+"w",
+"再利用"
+],
+[
+"emission",
+"w",
+"排出"
+],
+[
+"harmful",
+"w",
+"有害"
+],
+[
+"energy saving",
+"w",
+"省エネ"
+],
+[
+"Unless",
+"g"
+],
+[
+"ないことには means 'unless you …, (nothing happens)'.",
+"g"
+],
+[
+"Environmental issues",
+"u"
+],
+[
+"Unless each of us acts, the environment won't get better.",
+"s"
+],
+[
+"You can't tell if it's good until you actually try it.",
+"s"
+],
+[
+"We can't start the meeting unless the president comes.",
+"s"
+],
+[
+"Ocean pollution has become a problem.",
+"s"
+],
+[
+"We must stop global warming.",
+"s"
+],
+[
+"Let's reuse plastic bottles.",
+"s"
+],
+[
+"We need to cut carbon dioxide emissions.",
+"s"
+],
+[
+"I'm involved in protecting forest animals.",
+"s"
+],
+[
+"I replaced my air conditioner with an energy-saving one.",
+"s"
+],
+[
+"invention",
+"w",
+"発明"
+],
+[
+"artificial, man made",
+"w",
+"人工"
+],
+[
+"development, exploitation",
+"w",
+"開発"
+],
+[
+"lab work; experiment",
+"w",
+"実験"
+],
+[
+"intelligence, brains",
+"w",
+"知能"
+],
+[
+"development, growth",
+"w",
+"発展"
+],
+[
+"diffusion, spread",
+"w",
+"普及"
+],
+[
+"Together with",
+"g"
+],
+[
+"とともに means 'together with' or 'at the same time as'.",
+"g"
+],
+[
+"Science and technology",
+"u"
+],
+[
+"Life has become more convenient along with technological progress.",
+"s"
+],
+[
+"I welcomed the new year together with my family.",
+"s"
+],
+[
+"As you age, your way of thinking changes too.",
+"s"
+],
+[
+"AI research is moving forward.",
+"s"
+],
+[
+"Artificial intelligence can even translate.",
+"s"
+],
+[
+"Developing new medicines takes time.",
+"s"
+],
+[
+"The telephone was a great invention.",
+"s"
+],
+[
+"Smartphones spread in no time.",
+"s"
+],
+[
+"Japanese robot technology is famous.",
+"s"
+],
+[
+"coverage, report",
+"w",
+"報道"
+],
+[
+"information, (military) intelligence",
+"w",
+"情報"
+],
+[
+"basis, foundation",
+"w",
+"根拠"
+],
+[
+"data",
+"w",
+"データ"
+],
+[
+"survey; investigation",
+"w",
+"調査"
+],
+[
+"scattering, diffusion",
+"w",
+"拡散"
+],
+[
+"sending out, posting",
+"w",
+"発信"
+],
+[
+"fake",
+"w",
+"偽"
+],
+[
+"viewers",
+"w",
+"視聴者"
+],
+[
+"Based on",
+"g"
+],
+[
+"に基づいて means 'based on (facts, data, rules)'.",
+"g"
+],
+[
+"Media and information",
+"u"
+],
+[
+"This article is based on survey results.",
+"s"
+],
+[
+"We decide based on the law.",
+"s"
+],
+[
+"It's a film based on a true story.",
+"s"
+],
+[
+"Is that report true?",
+"s"
+],
+[
+"Information online isn't always reliable.",
+"s"
+],
+[
+"What's your favourite TV programme?",
+"s"
+],
+[
+"There's no basis for that story.",
+"s"
+],
+[
+"False information spread on social media.",
+"s"
+],
+[
+"Please show me the latest data.",
+"s"
+],
+[
+"culture, education",
+"w",
+"教養"
+],
+[
+"duty, obligation",
+"w",
+"義務"
+],
+[
+"scholarship, knowledge",
+"w",
+"学力"
+],
+[
+"taking an examination",
+"w",
+"受験"
+],
+[
+"after-school (cram) school",
+"w",
+"塾"
+],
+[
+"system, institution",
+"w",
+"制度"
+],
+[
+"individuality, personality",
+"w",
+"個性"
+],
+[
+"to extend, to stretch",
+"w",
+"伸ばす"
+],
+[
+"teacher",
+"w",
+"教師"
+],
+[
+"べきだ says what someone should do, a strong opinion.",
+"g"
+],
+[
+"Education",
+"u"
+],
+[
+"Adults should protect children's safety.",
+"s"
+],
+[
+"You should have all kinds of experiences while you're young.",
+"s"
+],
+[
+"You shouldn't speak ill of others.",
+"s"
+],
+[
+"In Japan, education is compulsory up to junior high.",
+"s"
+],
+[
+"Many children go to cram school after class.",
+"s"
+],
+[
+"I'm busy every day studying for entrance exams.",
+"s"
+],
+[
+"I want to value each child's individuality.",
+"s"
+],
+[
+"Education that develops strengths is important.",
+"s"
+],
+[
+"My mother is a primary school teacher.",
+"s"
+],
+[
+"industrial arts",
+"w",
+"工芸"
+],
+[
+"artisan, craftsman",
+"w",
+"職人"
+],
+[
+"to inherit, to succeed",
+"w",
+"受け継ぐ"
+],
+[
+"area, locality",
+"w",
+"地方"
+],
+[
+"peculiarity, uniqueness",
+"w",
+"独特"
+],
+[
+"festival",
+"w",
+"祭り"
+],
+[
+"Only found in",
+"g"
+],
+[
+"ならではの praises something only that place or person has.",
+"g"
+],
+[
+"Culture and traditions",
+"u"
+],
+[
+"This is a sweet you can only get in Kyoto.",
+"s"
+],
+[
+"I got recommendations only a local could give.",
+"s"
+],
+[
+"It has a warmth only handmade things have.",
+"s"
+],
+[
+"There are festivals all over the country in summer.",
+"s"
+],
+[
+"I'll introduce New Year events.",
+"s"
+],
+[
+"My grandfather is a traditional craftsman.",
+"s"
+],
+[
+"I wore a kimono to the coming-of-age ceremony.",
+"s"
+],
+[
+"This craft has been passed down from parent to child.",
+"s"
+],
+[
+"Okinawa has its own unique culture.",
+"s"
+],
+[
+"spa, hot spring",
+"w",
+"温泉"
+],
+[
+"famous place",
+"w",
+"名所"
+],
+[
+"day trip",
+"w",
+"日帰り"
+],
+[
+"confusion, congestion",
+"w",
+"混雑"
+],
+[
+"While you're at it",
+"g"
+],
+[
+"ついでに means doing something extra while doing something else.",
+"g"
+],
+[
+"Travel experiences",
+"u"
+],
+[
+"While I was in Osaka, I stopped by Kyoto too.",
+"s"
+],
+[
+"I bought some bread while I was out for a walk.",
+"s"
+],
+[
+"I met a friend while I was on a business trip.",
+"s"
+],
+[
+"I went to a hot spring in Hakone.",
+"s"
+],
+[
+"I went round Kyoto's famous sights.",
+"s"
+],
+[
+"Shall we go on a day trip?",
+"s"
+],
+[
+"The food at the inn was amazing.",
+"s"
+],
+[
+"The view from the top of the mountain was wonderful.",
+"s"
+],
+[
+"Everywhere is crowded during the long weekend.",
+"s"
+],
+[
+"stage (theater)",
+"w",
+"舞台"
+],
+[
+"public performance",
+"w",
+"公演"
+],
+[
+"appreciation",
+"w",
+"鑑賞"
+],
+[
+"work, opus",
+"w",
+"作品"
+],
+[
+"supervision, control",
+"w",
+"監督"
+],
+[
+"public entertainment, performing arts",
+"w",
+"芸能"
+],
+[
+"actor, actress",
+"w",
+"俳優"
+],
+[
+"acting, performance",
+"w",
+"演技"
+],
+[
+"fame, reputation",
+"w",
+"評判"
+],
+[
+"masterpiece, best work",
+"w",
+"傑作"
+],
+[
+"criticism, review",
+"w",
+"批評"
+],
+[
+"Not only … even",
+"g"
+],
+[
+"ばかりか stresses that something goes even further than expected.",
+"g"
+],
+[
+"Art and entertainment",
+"u"
+],
+[
+"That singer is good not only at singing but at dancing too.",
+"s"
+],
+[
+"He not only made the film but starred in it himself.",
+"s"
+],
+[
+"This book is popular not only with children but with adults too.",
+"s"
+],
+[
+"I looked at paintings at the art museum at the weekend.",
+"s"
+],
+[
+"Her acting was truly wonderful.",
+"s"
+],
+[
+"Have you seen that director's new film?",
+"s"
+],
+[
+"This film has good reviews.",
+"s"
+],
+[
+"There's a musical being performed in Tokyo.",
+"s"
+],
+[
+"This is his best work.",
+"s"
+],
+[
+"player selected for a team (usually athletic)",
+"w",
+"選手"
+],
+[
+"overall victory, championship",
+"w",
+"優勝"
+],
+[
+"record, minutes",
+"w",
+"記録"
+],
+[
+"regrettable, mortifying",
+"w",
+"悔しい"
+],
+[
+"Precisely because",
+"g"
+],
+[
+"からこそ stresses the reason: 'precisely because …'.",
+"g"
+],
+[
+"Sports and challenges",
+"u"
+],
+[
+"It's precisely because we practised every day that we won.",
+"s"
+],
+[
+"It's because I care that I'm strict with you.",
+"s"
+],
+[
+"There are things I learned precisely because I failed.",
+"s"
+],
+[
+"A Japanese national team athlete won gold.",
+"s"
+],
+[
+"The team won the tournament.",
+"s"
+],
+[
+"She broke the world record.",
+"s"
+],
+[
+"I'm really frustrated that we lost.",
+"s"
+],
+[
+"Next year I want to try a full marathon.",
+"s"
+],
+[
+"Let's all cheer on the players.",
+"s"
+],
+[
+"reconciliation, make peace with",
+"w",
+"仲直り"
+],
+[
+"to betray, to turn traitor",
+"w",
+"裏切る"
+],
+[
+"to condemn, to blame",
+"w",
+"責める"
+],
+[
+"calm, coolness",
+"w",
+"冷静"
+],
+[
+"quarrel, fight",
+"w",
+"喧嘩"
+],
+[
+"apology",
+"w",
+"謝罪"
+],
+[
+"Although",
+"g"
+],
+[
+"ものの means 'although …', the result is not what was expected.",
+"g"
+],
+[
+"Relationships and conflict",
+"u"
+],
+[
+"I apologised, but I still haven't been forgiven.",
+"s"
+],
+[
+"I promised, but I don't know if I can go.",
+"s"
+],
+[
+"I understand it in my head, but I just can't do it.",
+"s"
+],
+[
+"I fought with a friend over something small.",
+"s"
+],
+[
+"I finally made up with him.",
+"s"
+],
+[
+"Trust once lost is hard to win back.",
+"s"
+],
+[
+"It's better to apologise honestly.",
+"s"
+],
+[
+"Please don't blame yourself.",
+"s"
+],
+[
+"Let's talk calmly without getting angry.",
+"s"
+],
+[
+"advice, suggestion",
+"w",
+"助言"
+],
+[
+"favor, obligation",
+"w",
+"恩"
+],
+[
+"to follow another's example",
+"w",
+"見習う"
+],
+[
+"to bear in mind, try to",
+"w",
+"心がける"
+],
+[
+"to behave",
+"w",
+"振る舞う"
+],
+[
+"That's how it should be",
+"g"
+],
+[
+"ものだ states what is natural or what people should do.",
+"g"
+],
+[
+"Giving advice",
+"u"
+],
+[
+"When someone does something for you, you should thank them.",
+"s"
+],
+[
+"Everyone makes mistakes when they're young.",
+"s"
+],
+[
+"Time does fly.",
+"s"
+],
+[
+"I followed my senior's advice.",
+"s"
+],
+[
+"Please don't hold back.",
+"s"
+],
+[
+"I'll never forget what I owe my teacher.",
+"s"
+],
+[
+"Sorry I'm late, my apologies.",
+"s"
+],
+[
+"I try to keep smiling every day.",
+"s"
+],
+[
+"I want to learn from how my senior works.",
+"s"
+],
+[
+"very young, childish",
+"w",
+"幼い"
+],
+[
+"dear, desired",
+"w",
+"懐かしい"
+],
+[
+"home town, birthplace",
+"w",
+"故郷"
+],
+[
+"at that time, in those days (same as そのころ)",
+"w",
+"当時"
+],
+[
+"memory, recollection",
+"w",
+"記憶"
+],
+[
+"boys, juveniles",
+"w",
+"少年"
+],
+[
+"I used to",
+"g"
+],
+[
+"Vた ものだ remembers something you often did in the past.",
+"g"
+],
+[
+"Memories",
+"u"
+],
+[
+"When I was a child, I often swam in the river.",
+"s"
+],
+[
+"In my student days I'd talk with friends until morning.",
+"s"
+],
+[
+"I used to play in this park every day.",
+"s"
+],
+[
+"This song makes me feel nostalgic.",
+"s"
+],
+[
+"I don't remember much from when I was little.",
+"s"
+],
+[
+"I went back to my hometown for the first time in ages.",
+"s"
+],
+[
+"Back then there were no smartphones yet.",
+"s"
+],
+[
+"I kept memories of the trip in photos.",
+"s"
+],
+[
+"I clearly remember that time.",
+"s"
+],
+[
+"interruption, suspension",
+"w",
+"中断"
+],
+[
+"leave as is, leave alone",
+"w",
+"放置"
+],
+[
+"putting off, postponing",
+"w",
+"後回し"
+],
+[
+"deadline, closing",
+"w",
+"締め切り"
+],
+[
+"to be finished",
+"w",
+"済ませる"
+],
+[
+"complete, completion; perfection",
+"w",
+"完成"
+],
+[
+"time, labor",
+"w",
+"手間"
+],
+[
+"unfinished",
+"w",
+"未完成"
+],
+[
+"Half-done",
+"g"
+],
+[
+"かけ means something is started but not finished.",
+"g"
+],
+[
+"Unfinished things",
+"u"
+],
+[
+"There's a half-read book on the desk.",
+"s"
+],
+[
+"Don't throw away the half-eaten bread.",
+"s"
+],
+[
+"He started to say something, then stopped.",
+"s"
+],
+[
+"Please don't stop the work halfway.",
+"s"
+],
+[
+"The match was interrupted by rain.",
+"s"
+],
+[
+"You shouldn't keep putting off tedious tasks.",
+"s"
+],
+[
+"There are only three days left until the deadline.",
+"s"
+],
+[
+"Finish your homework first, then play.",
+"s"
+],
+[
+"The painting is finally finished.",
+"s"
+],
+[
+"exception",
+"w",
+"例外"
+],
+[
+"criticism",
+"w",
+"批判"
+],
+[
+"prejudice, narrow view",
+"w",
+"偏見"
+],
+[
+"diversity, variety",
+"w",
+"多様"
+],
+[
+"standpoint, position",
+"w",
+"立場"
+],
+[
+"opinion, point of view",
+"w",
+"視点"
+],
+[
+"assumption",
+"w",
+"思い込み"
+],
+[
+"Not necessarily",
+"g"
+],
+[
+"とは限らない means 'it's not always true that …'.",
+"g"
+],
+[
+"Thinking critically",
+"u"
+],
+[
+"Expensive things aren't necessarily good.",
+"s"
+],
+[
+"Not all Japanese people like sushi.",
+"s"
+],
+[
+"Graduating from a famous university doesn't guarantee success.",
+"s"
+],
+[
+"There are exceptions to everything.",
+"s"
+],
+[
+"You shouldn't look at people with prejudice.",
+"s"
+],
+[
+"Let's try thinking from the other person's position.",
+"s"
+],
+[
+"From a different viewpoint, the answer changes.",
+"s"
+],
+[
+"That's just your assumption.",
+"s"
+],
+[
+"The government's plan was strongly criticised.",
+"s"
+],
+[
+"guess, conjecture",
+"w",
+"推測"
+],
+[
+"evidence, proof",
+"w",
+"証拠"
+],
+[
+"offender, criminal",
+"w",
+"犯人"
+],
+[
+"riddle, puzzle",
+"w",
+"謎"
+],
+[
+"truth, real situation",
+"w",
+"真相"
+],
+[
+"to ascertain, to make sure",
+"w",
+"確かめる"
+],
+[
+"suspicious, dubious",
+"w",
+"怪しい"
+],
+[
+"clue",
+"w",
+"手がかり"
+],
+[
+"witnessing",
+"w",
+"目撃"
+],
+[
+"Must be",
+"g"
+],
+[
+"に違いない is a strong guess: 'it must be …'.",
+"g"
+],
+[
+"Drawing conclusions",
+"u"
+],
+[
+"The light is on, so he must be at home.",
+"s"
+],
+[
+"There's always a queue, so it must be good.",
+"s"
+],
+[
+"This must be someone's prank.",
+"s"
+],
+[
+"This is just a guess.",
+"s"
+],
+[
+"Without evidence, we can't say anything.",
+"s"
+],
+[
+"The police are still looking for the culprit.",
+"s"
+],
+[
+"There's a suspicious person in front of the station.",
+"s"
+],
+[
+"The truth of the case is still unknown.",
+"s"
+],
+[
+"Please check it with your own eyes.",
+"s"
+],
+[
+"opening of a meeting",
+"w",
+"開会"
+],
+[
+"procedure, (legal) process",
+"w",
+"手続き"
+],
+[
+"application, request",
+"w",
+"申請"
+],
+[
+"representative, delegation",
+"w",
+"代表"
+],
+[
+"to state, to express",
+"w",
+"述べる"
+],
+[
+"holding a meeting, open an exhibition",
+"w",
+"開催"
+],
+[
+"closure",
+"w",
+"閉会"
+],
+[
+"guest of honour",
+"w",
+"来賓"
+],
+[
+"congratulatory speech",
+"w",
+"祝辞"
+],
+[
+"On the occasion of",
+"g"
+],
+[
+"に際して means 'on the occasion of', in formal speech.",
+"g"
+],
+[
+"Formal occasions",
+"u"
+],
+[
+"On the occasion of graduation, I thank the teachers.",
+"s"
+],
+[
+"You need ID when you join.",
+"s"
+],
+[
+"Please read the explanation carefully when signing the contract.",
+"s"
+],
+[
+"We will now begin the opening ceremony.",
+"s"
+],
+[
+"The president gave a speech.",
+"s"
+],
+[
+"I applied for a visa.",
+"s"
+],
+[
+"I did the paperwork for my move at the city hall.",
+"s"
+],
+[
+"An international conference will be held in Tokyo next year.",
+"s"
+],
+[
+"I'm speaking as the student representative.",
+"s"
+],
+[
+"completion, conclusion",
+"w",
+"完了"
+],
+[
+"arrangement, search (by police)",
+"w",
+"手配"
+],
+[
+"(in) charge",
+"w",
+"担当"
+],
+[
+"dealing with",
+"w",
+"対応"
+],
+[
+"report, information",
+"w",
+"報告"
+],
+[
+"comprehension, consent",
+"w",
+"了解"
+],
+[
+"processing, treatment",
+"w",
+"処理"
+],
+[
+"to reach",
+"w",
+"届く"
+],
+[
+"at once, immediately",
+"w",
+"早速"
+],
+[
+"As soon as",
+"g"
+],
+[
+"次第 means 'as soon as …', used in polite business talk.",
+"g"
+],
+[
+"Getting things done",
+"u"
+],
+[
+"I'll contact you as soon as I know the result.",
+"s"
+],
+[
+"We'll leave as soon as we're ready.",
+"s"
+],
+[
+"We'll send it as soon as the item arrives.",
+"s"
+],
+[
+"I'm in charge of this matter.",
+"s"
+],
+[
+"Could you arrange the hotel?",
+"s"
+],
+[
+"The work is complete.",
+"s"
+],
+[
+"I handle customer enquiries.",
+"s"
+],
+[
+"I'll look into it right away.",
+"s"
+],
+[
+"I reported the meeting results to the manager.",
+"s"
+],
+[
+"achievement",
+"w",
+"達成"
+],
+[
+"gradation, grade",
+"w",
+"段階"
+],
+[
+"to tackle, to engage in a bout",
+"w",
+"取り組む"
+],
+[
+"rise, improvement",
+"w",
+"向上"
+],
+[
+"will, desire",
+"w",
+"意欲"
+],
+[
+"the real thing, performance",
+"w",
+"本番"
+],
+[
+"Toward",
+"g"
+],
+[
+"に向けて means 'toward (a goal or event)'.",
+"g"
+],
+[
+"Looking ahead",
+"u"
+],
+[
+"I'm studying every day for the exam.",
+"s"
+],
+[
+"I keep training toward the Olympics.",
+"s"
+],
+[
+"We're getting ready for the new shop's opening.",
+"s"
+],
+[
+"I achieved this year's goal.",
+"s"
+],
+[
+"One week to go until the real thing.",
+"s"
+],
+[
+"I'm tackling a new challenge.",
+"s"
+],
+[
+"The plan is still at the first stage.",
+"s"
+],
+[
+"I want to raise my Japanese level.",
+"s"
+],
+[
+"He's very motivated about his work.",
+"s"
 ]
 ]

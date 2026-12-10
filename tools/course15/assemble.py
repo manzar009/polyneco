@@ -5,6 +5,7 @@ H=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.join(H,'..','..')
 sys.path.insert(0,H)
 from courses_io import read_app,write_app,read_site,write_site
 from romaji import romaji
+from jroma import jroma,segs,k2h,PUN
 SCOL={'en':0,'ja':1,'es':3,'fr':4,'de':5,'ar':6}
 UI=['ja','zh','es','fr','de','ar']
 BC=['idle','happy','confused','sleepy','love','playful']
@@ -28,11 +29,11 @@ def wmeans(en,ctx,lg,given=None):
 def jrow_a(s):  # A1/A2 Japanese: kana line with the gap is the main line
     t=s.get('t','');k=s.get('kanji','');en=s.get('en','')
     if not(gap1(t) and en):return None
-    return [en,t,romaji(plain(t)),plain(k) or plain(t)]
+    return [en,t,jroma(plain(t),plain(k) or plain(t)),plain(k) or plain(t)]
 def jrow_b(s):  # B1+: kanji line with the gap is the main line
     j=s.get('ja','');k=s.get('kana','');en=s.get('en','')
     if not(gap1(j) and k and en):return None
-    return [en,j,romaji(plain(k)),plain(j)]
+    return [en,j,jroma(plain(k),plain(j)),plain(j)]
 def row(lg,s):
     t=s.get('t','');en=t if lg=='en' else s.get('en','')
     if not(gap1(t) and en):return None
@@ -133,3 +134,9 @@ print(f'strings: {len(old)} before, {len(add)} new')
 json.dump(voice,open('/tmp/w/voice_new.json','w'),ensure_ascii=False)
 if '--write' in sys.argv:
     write_app(os.path.join(ROOT,'app','index.html'),NEW);write_site(os.path.join(ROOT,'index.html'),NEW);print('written')
+    vf=os.path.join(ROOT,'tools','voice','voice_texts.json');vt=json.load(open(vf,encoding='utf-8'));n=0
+    for lg,lines in voice.items():
+        have=set(vt.setdefault(lg,[]))
+        for x in lines:
+            if x and x not in have:vt[lg].append(x);have.add(x);n+=1
+    json.dump(vt,open(vf,'w',encoding='utf-8'),ensure_ascii=False,indent=0);print('voice lines added:',n)
