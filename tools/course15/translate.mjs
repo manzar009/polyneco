@@ -13,9 +13,15 @@ const NAME = { ja: "Japanese", zh: "Simplified Chinese", es: "Spanish", fr: "Fre
 const list = JSON.parse(fs.readFileSync(path.join(here, "strings.json"), "utf8"));
 const outDir = path.join(root, "app", "tr");
 fs.mkdirSync(outDir, { recursive: true });
-const TR = Object.fromEntries(UI.map((u) => { const f = path.join(outDir, u + ".json"); return [u, fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}]; }));
-const save = () => UI.forEach((u) => fs.writeFileSync(path.join(outDir, u + ".json"), JSON.stringify(TR[u])));
-const todo = list.filter(([en]) => UI.some((u) => !TR[u][en]));
+// TASK_ARGS "k/n": this lane does every n-th string from k and keeps its results in tools/course15/trpart/<k>/ (merged later)
+const [K, N] = (process.env.TASK_ARGS || "0/1").split("/").map(Number);
+const partDir = N > 1 ? path.join(here, "trpart", String(K)) : outDir;
+fs.mkdirSync(partDir, { recursive: true });
+const load = (d, u) => { const f = path.join(d, u + ".json"); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}; };
+const TR = Object.fromEntries(UI.map((u) => [u, { ...load(outDir, u), ...load(partDir, u) }]));
+const MINE = Object.fromEntries(UI.map((u) => [u, load(partDir, u)]));
+const save = () => UI.forEach((u) => fs.writeFileSync(path.join(partDir, u + ".json"), JSON.stringify(N > 1 ? MINE[u] : TR[u])));
+const todo = list.filter(([en], i) => i % N === K && UI.some((u) => !TR[u][en]));
 console.log(`${todo.length} of ${list.length} strings still need meanings`);
 const BATCH = Number(process.env.BATCH || 40);
 const deadline = Date.now() + Number(process.env.MINUTES || 80) * 60000;
@@ -40,7 +46,7 @@ for (let i = 0; i < todo.length; i += BATCH) {
   if (!res) { console.log("stopping: out of time or no answer; the next run carries on"); break; }
   for (const o of Array.isArray(res) ? res : []) {
     const row = batch[o && o.i]; if (!row) continue;
-    for (const u of UI) if (typeof o[u] === "string" && o[u].trim()) TR[u][row[0]] = o[u].trim();
+    for (const u of UI) if (typeof o[u] === "string" && o[u].trim()) { TR[u][row[0]] = o[u].trim(); MINE[u][row[0]] = o[u].trim(); }
   }
   save(); n += batch.length; checkpoint();
   console.log(`  ${Math.min(i + BATCH, todo.length)} / ${todo.length}`);
