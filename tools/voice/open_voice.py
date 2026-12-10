@@ -1,4 +1,5 @@
 # Polyneco v15: free open-source voice clips for lines that have no Gemini Kore clip yet.
+# Runs on GitHub (see .github/workflows/open-voice.yml).
 # Kokoro-82M (Apache-2.0) for Japanese, English, Spanish and French; Piper (MIT) for German and Arabic.
 # Reads tools/voice/voice_texts.json ({lang: ["key||spoken" or "text"]}), skips lines with a Kore clip in app/audio/<lang>.json,
 # writes app/audio/open/<lang>/<hash>.mp3 and the list app/audio/open/<lang>.json. Safe to stop and run again.
