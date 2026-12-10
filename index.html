@@ -3026,10 +3026,10 @@ function TR(k,o){let v=I18N[UI()][k];if(v==null)v=I18N.en[k];if(v==null)return k
 /* the language used for meanings and translations: the site language when the course has it, else English */
 const GLg=()=>{const u=UI();return LIDX[u]!=null&&u!==L()?u:'en'};
 function MEAN(id,inUI){const u=UI();if(u==='zh'&&ZHW[id])return ZHW[id];return W(id,inUI&&LIDX[u]!=null?u:GLg()).word}
-const langIn=k=>{const n=LANGS[k].name;return ['fr','es'].includes(UI())?n.toLowerCase():n};
+const langIn=k=>{const t=TR('lang.'+k),n=t&&t!=='lang.'+k?t:LANGS[k].name;return ['fr','es'].includes(UI())?n.toLowerCase():n};
 const typeLangs=()=>['ja','es','fr','de','en','ar'].filter(l=>l!==UI()).slice(0,4);
 function applyUI(){const u=UI();
- LEVELS.forEach(l=>l.name=TR('lv.'+l.id));Object.entries(UNITS).forEach(([lv,us])=>us.forEach((x,i)=>x.name=TR(`u.${lv}-${i}`)));
+ LEVELS.forEach(l=>l.name=TR('lv.'+l.id));Object.entries(UNITS).forEach(([lv,us])=>(us||[]).forEach((x,i)=>{if(x._en!=null||(x.words||[]).some(w=>/^(j|es|fr|de|ar|en)\d+$/.test(w))){if(x._en==null)x._en=x.name;x.name=typeof trUI==='function'?trUI(x._en):x._en}else x.name=TR(`u.${lv}-${i}`)}));
  LEAGUES.forEach((l,i)=>{l.name=TR('lg.'+i);l.short=TR('lgs.'+i)});STAMPS.forEach(s=>{s[2]=TR('st.'+s[0]);s[3]=TR('sd.'+s[0])});
  Object.keys(COATNAME).forEach(k=>COATNAME[k]=TR('coat.'+k));Object.keys(LANGS).forEach(k=>LANGS[k].name=TR('lang.'+k));
  LSK.forEach(s=>s.name=TR('sk.'+s.id));NAV.forEach(n=>n[1]=TR('hub.'+n[0]));Object.keys(LINES).forEach(k=>LINES[k]=TR('line.'+k));
@@ -3038,7 +3038,7 @@ function applyUI(){const u=UI();
 function uiSwitch(up){const u=UI(),c=UI_LANGS.find(x=>x[0]===u);
  return `<div class="uisw ${up?'up':''}"><button class="uisw-b" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(TR('ui.label'))}: ${esc(c[1])}" title="${esc(TR('ui.label'))}">${flag(u,'r')}<span class="nm" lang="${u}">${c[1]}</span><span class="ico cr">${IC.caret()}</span></button>
   <div class="uisw-m" role="menu">${UI_LANGS.map(([k,n])=>`<button type="button" role="menuitemradio" aria-checked="${k===u}" data-ui="${k}" class="${k===u?'on':''}">${flag(k,'r')}<span class="nm" lang="${k}">${n}</span>${k===u?`<span class="ico ck">${IC.check('#D9620C')}</span>`:''}</button>`).join('')}</div></div>`}
-function setUI(k){if(!I18N[k])return;S.ui=k;save();applyUI();trLoad(k).then(()=>{if(typeof LS!=='undefined'&&LS)return;if(document.body.classList.contains('mode-app'))renderApp(VIEW)});
+function setUI(k){if(!I18N[k])return;S.ui=k;save();applyUI();trLoad(k).then(()=>{applyUI();if(typeof LS!=='undefined'&&LS)return;if(document.body.classList.contains('mode-app'))renderApp(VIEW)});
  if(document.body.classList.contains('mode-app'))renderApp(VIEW);else{const y=scrollY;isMob()?renderMobile():renderSite();scrollTo({top:y,behavior:'instant'})}}
 document.addEventListener('click',e=>{const it=e.target.closest('[data-ui]');if(it){e.preventDefault();setUI(it.dataset.ui);return}
  const b=e.target.closest('.uisw-b');document.querySelectorAll('.uisw.open').forEach(w=>{if(!b||w!==b.parentNode){w.classList.remove('open');w.querySelector('.uisw-b').setAttribute('aria-expanded','false')}});
@@ -3227,7 +3227,9 @@ function route(){const h=location.hash.replace(/^#\/?/,'');if(LS)closeLesson();d
  if(NAV.some(n=>n[0]===h))renderApp(h);else{if(!document.body.classList.contains('mode-site')||!$('#hero'))renderSite();}}
 addEventListener('hashchange',route);
 route();
-trLoad();
+/* v15: course unit names, grammar cards and sentence meanings in the visitor's language */
+[['ja','文法'],['zh','语法'],['es','Gramática'],['fr','Grammaire'],['de','Grammatik'],['ar','القواعد']].forEach(([k,v])=>{if(I18N[k]&&!I18N[k]['sk.grammar'])I18N[k]['sk.grammar']=v});
+trLoad().then(()=>{try{applyUI();if(document.body.classList.contains('mode-app'))renderApp(VIEW)}catch(e){}});
 setInterval(()=>{magnets();tilts()},700);magnets();tilts();
 
 }</script></body></html>
