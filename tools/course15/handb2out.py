@@ -21,6 +21,8 @@ for line in open(os.path.join(H,'ja','hand',lv+'.txt'),encoding='utf-8'):
             if w in LEX:out[cur]['words'].append(list(LEX[w]))
             else:miss.append(w)
         continue
+    if tag=='X':
+        j,k,en=rest.split('|');out[cur]['extra'].append({'ja':j,'kana':k,'en':en});continue
     j,k,en=rest.split('|')
     if not(ok(j) and ok(k)):print('BAD',cur,line);bad+=1;continue
     out[cur]['examples' if tag=='E' else 'sentences'].append({'ja':j,'kana':k,'en':en})
