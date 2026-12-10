@@ -3161,6 +3161,456 @@
     }
    ],
    "extra": []
+  },
+  "12": {
+   "n": 13,
+   "sentences": [
+    {
+     "t": "Perdón, ¿dónde está el {parque}?",
+     "en": "Excuse me, where is the park?"
+    },
+    {
+     "t": "Lo siento, el {coche} está muy lejos.",
+     "en": "I'm sorry, the car is very far."
+    },
+    {
+     "t": "Mira a la izquierda, hay un {colegio}.",
+     "en": "Look to the left, there is a school."
+    },
+    {
+     "t": "¿Está cerca el {libro}?",
+     "en": "Is the book nearby?"
+    },
+    {
+     "t": "A la derecha hay un {arroz} bueno.",
+     "en": "To the right there is good rice."
+    },
+    {
+     "t": "Tengo sueño mientras miro el {pelo}.",
+     "en": "I am sleepy while I look at the hair."
+    }
+   ],
+   "extra": []
+  },
+  "13": {
+   "n": 14,
+   "sentences": [
+    {
+     "t": "Voy a comprar una {patata} por favor.",
+     "en": "I am going to buy a potato please."
+    },
+    {
+     "t": "¿Vas a pagar con {dinero}?",
+     "en": "Are you going to pay with money?"
+    },
+    {
+     "t": "El precio es igual para cada {lista}.",
+     "en": "The price is equal for each list."
+    },
+    {
+     "t": "Va a estudiar en el {bar}.",
+     "en": "He is going to study in the bar."
+    },
+    {
+     "t": "Gracias por la ayuda, de nada.",
+     "en": "Thanks for the help, you're welcome."
+    },
+    {
+     "t": "Tengo mi {secreto} aquí.",
+     "en": "I have my secret here."
+    }
+   ],
+   "extra": []
+  },
+  "14": {
+   "n": 15,
+   "sentences": [
+    {
+     "t": "Mi coche es rojo y negro.",
+     "en": "My car is red and black."
+    },
+    {
+     "t": "¿Tu camisa es blanca?",
+     "en": "Is your shirt white?"
+    },
+    {
+     "t": "Su vestido es azul y amarillo.",
+     "en": "His dress is blue and yellow."
+    },
+    {
+     "t": "Hay un tomate verde en la tienda.",
+     "en": "There is a green tomato in the store."
+    },
+    {
+     "t": "Mi boca está contenta.",
+     "en": "My mouth is happy."
+    },
+    {
+     "t": "Su universidad es muy grande.",
+     "en": "His university is very big."
+    }
+   ],
+   "extra": []
+  },
+  "15": {
+   "n": 16,
+   "sentences": [
+    {
+     "t": "Hace {frío} porque estamos juntos.",
+     "en": "It is cold because we are together."
+    },
+    {
+     "t": "¿Cuál es el nivel en este {momento}?",
+     "en": "Which is the level at this moment?"
+    },
+    {
+     "t": "Ese mercado es {genial} para comprar.",
+     "en": "That market is great for buying."
+    },
+    {
+     "t": "No quiero bajar porque estoy {cansado}.",
+     "en": "I do not want to go down because I am tired."
+    },
+    {
+     "t": "Esa fresa es para dar al {director}.",
+     "en": "That strawberry is to give to the director."
+    },
+    {
+     "t": "Quiero aprender más sobre el {aire} libre.",
+     "en": "I want to learn more about the open air."
+    }
+   ],
+   "extra": []
+  },
+  "16": {
+   "n": 17,
+   "sentences": [
+    {
+     "t": "Tengo tiempo libre para ir al {campo}.",
+     "en": "I have free time to go to the countryside."
+    },
+    {
+     "t": "Me gusta leer un libro en la {escuela}.",
+     "en": "I like to read a book at school."
+    },
+    {
+     "t": "Ana es muy feliz en su {empresa}.",
+     "en": "Ana is very happy in her company."
+    },
+    {
+     "t": "Quiero ofrecer un plátano a los {demás}.",
+     "en": "I want to offer a banana to the others."
+    },
+    {
+     "t": "¿Cuál es la manera de cerrar el {banco}?",
+     "en": "Which is the way to close the bank?"
+    },
+    {
+     "t": "Creo que este tema es muy {social}.",
+     "en": "I believe this theme is very social."
+    }
+   ],
+   "extra": []
+  },
+  "17": {
+   "n": 18,
+   "sentences": [
+    {
+     "t": "Son las dos y voy al {hospital}.",
+     "en": "It is two o'clock and I am going to the hospital."
+    },
+    {
+     "t": "Es la una y quiero escribir un {recuerdo}.",
+     "en": "It is one o'clock and I want to write a memory."
+    },
+    {
+     "t": "El cielo está caliente en este {momento}.",
+     "en": "The sky is hot at this moment."
+    },
+    {
+     "t": "No sé dónde está el {agente}.",
+     "en": "I do not know where the agent is."
+    },
+    {
+     "t": "Quiero andar rápido porque el {tiempo} es corto.",
+     "en": "I want to walk fast because time is short."
+    },
+    {
+     "t": "Confío en ti y eso me {basta}.",
+     "en": "I trust you and that is enough for me."
+    }
+   ],
+   "extra": []
+  },
+  "18": {
+   "n": 19,
+   "sentences": [
+    {
+     "t": "El {enfermo} descansa en la cama.",
+     "en": "The sick person rests in bed."
+    },
+    {
+     "t": "Tengo dolor entre la {tierra} y el cielo.",
+     "en": "I have pain between the earth and the sky."
+    },
+    {
+     "t": "¿Puede levantar la {razón}?",
+     "en": "Can you lift the reason?"
+    },
+    {
+     "t": "Me gusta leer a {mediodía}.",
+     "en": "I like to read at noon."
+    },
+    {
+     "t": "El compañero es casi {difícil}.",
+     "en": "The companion is almost difficult."
+    },
+    {
+     "t": "Me gusta ver este {pueblo}.",
+     "en": "I like to see this town."
+    }
+   ],
+   "extra": []
+  },
+  "19": {
+   "n": 20,
+   "sentences": [
+    {
+     "t": "Quiero correr por la {calle}.",
+     "en": "I want to run down the street."
+    },
+    {
+     "t": "Puedo pagar la {cuenta}.",
+     "en": "I can pay the bill."
+    },
+    {
+     "t": "El muchacho está muy {contento}.",
+     "en": "The boy is very happy."
+    },
+    {
+     "t": "Quiero imaginar un {negocio}.",
+     "en": "I want to imagine a business."
+    },
+    {
+     "t": "Puedo ver el {partido}.",
+     "en": "I can see the match."
+    },
+    {
+     "t": "El vestido es muy {barato}.",
+     "en": "The dress is very cheap."
+    }
+   ],
+   "extra": []
+  },
+  "20": {
+   "n": 21,
+   "sentences": [
+    {
+     "t": "Duermo con mi {gato}.",
+     "en": "I sleep with my cat."
+    },
+    {
+     "t": "El caballo corre hacia la {ciudad}.",
+     "en": "The horse runs towards the city."
+    },
+    {
+     "t": "Empiezo a comprar un {pez}.",
+     "en": "I begin to buy a fish."
+    },
+    {
+     "t": "Pido comida aquí.",
+     "en": "I ask for food here."
+    },
+    {
+     "t": "El pájaro vuela hasta el {otoño}.",
+     "en": "The bird flies until autumn."
+    },
+    {
+     "t": "El rey gana el {juego}.",
+     "en": "The king wins the game."
+    }
+   ],
+   "extra": []
+  },
+  "21": {
+   "n": 22,
+   "sentences": [
+    {
+     "t": "El {doctor} estudia mucho en la escuela.",
+     "en": "The doctor studies a lot at school."
+    },
+    {
+     "t": "¿Dónde está el {estudiante} nuevo?",
+     "en": "Where is the new student?"
+    },
+    {
+     "t": "En primavera hay {nubes} blancas.",
+     "en": "In spring there are white clouds."
+    },
+    {
+     "t": "Me {siento} en la silla de la clase.",
+     "en": "I sit down in the classroom chair."
+    },
+    {
+     "t": "El profesor explica la {acción} hoy.",
+     "en": "The teacher explains the action today."
+    },
+    {
+     "t": "Tenemos {vacaciones} en el país.",
+     "en": "We have vacation in the country."
+    }
+   ],
+   "extra": []
+  },
+  "22": {
+   "n": 23,
+   "sentences": [
+    {
+     "t": "Voy a {pagar} el autobús ahora.",
+     "en": "I am going to pay for the bus now."
+    },
+    {
+     "t": "¿Tienes el {móvil} en el coche?",
+     "en": "Do you have the mobile in the car?"
+    },
+    {
+     "t": "El tren llega a la {estación}.",
+     "en": "The train arrives at the station."
+    },
+    {
+     "t": "Vamos a {sacar} los billetes de tren.",
+     "en": "We are going to take out the train tickets."
+    },
+    {
+     "t": "El {viaje} en bicicleta es divertido.",
+     "en": "The trip by bicycle is fun."
+    },
+    {
+     "t": "Voy a {arreglar} la puerta.",
+     "en": "I am going to fix the door."
+    }
+   ],
+   "extra": []
+  },
+  "23": {
+   "n": 24,
+   "sentences": [
+    {
+     "t": "El {domingo} vamos a la montaña.",
+     "en": "On Sunday we go to the mountain."
+    },
+    {
+     "t": "Mis amigos quieren {bailar} este fin de semana.",
+     "en": "My friends want to dance this weekend."
+    },
+    {
+     "t": "El libro está {encima} de la mesa.",
+     "en": "The book is on top of the table."
+    },
+    {
+     "t": "Vamos a {abrir} la tienda.",
+     "en": "We are going to open the shop."
+    },
+    {
+     "t": "El {equipo} descansa en casa.",
+     "en": "The team rests at home."
+    },
+    {
+     "t": "Tengo {ropa} nueva para salir.",
+     "en": "I have new clothes to go out."
+    }
+   ],
+   "extra": []
+  },
+  "24": {
+   "n": 25,
+   "sentences": [
+    {
+     "t": "El {hombre} es muy alto.",
+     "en": "The man is very tall."
+    },
+    {
+     "t": "La {mujer} joven es simpática.",
+     "en": "The young woman is kind."
+    },
+    {
+     "t": "Nuestro {chico} tiene el pelo negro.",
+     "en": "Our boy has black hair."
+    },
+    {
+     "t": "Ella es una {persona} muy amable.",
+     "en": "She is a very kind person."
+    },
+    {
+     "t": "El {niño} lleva una {bufanda} roja.",
+     "en": "The boy is wearing a red scarf."
+    },
+    {
+     "t": "¿Es español ese {viejo}?",
+     "en": "Is that old man Spanish?"
+    }
+   ],
+   "extra": []
+  },
+  "25": {
+   "n": 26,
+   "sentences": [
+    {
+     "t": "Esta {chaqueta} nueva es bonita.",
+     "en": "This new jacket is pretty."
+    },
+    {
+     "t": "Mi coche viejo es muy malo.",
+     "en": "My old car is very bad."
+    },
+    {
+     "t": "El {miércoles} tengo mi música favorita.",
+     "en": "On Wednesdays I have my favorite music."
+    },
+    {
+     "t": "La enfermera es muy buena.",
+     "en": "The nurse is very good."
+    },
+    {
+     "t": "Esa casa grande es muy vieja.",
+     "en": "That big house is very old."
+    },
+    {
+     "t": "El {frío} es muy fuerte hoy.",
+     "en": "The cold is very strong today."
+    }
+   ],
+   "extra": []
+  },
+  "26": {
+   "n": 27,
+   "sentences": [
+    {
+     "t": "En invierno hace mucho {frío}.",
+     "en": "In winter it is very cold."
+    },
+    {
+     "t": "El {martes} llueve mucho aquí.",
+     "en": "On Tuesday it rains a lot here."
+    },
+    {
+     "t": "Lleva un {abrigo} corto hoy.",
+     "en": "He is wearing a short coat today."
+    },
+    {
+     "t": "El camarero busca la película.",
+     "en": "The waiter is looking for the movie."
+    },
+    {
+     "t": "El río es muy largo.",
+     "en": "The river is very long."
+    },
+    {
+     "t": "En verano hace mucho calor.",
+     "en": "In summer it is very hot."
+    }
+   ],
+   "extra": []
   }
  },
  "groups": [
