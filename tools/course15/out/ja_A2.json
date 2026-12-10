@@ -2673,741 +2673,1822 @@
    21
   ]
  },
- "units": {},
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "しゅうまつ、ともだちと {ピアノ}の コンサートに いった。",
+     "kanji": "週末、友達と {ピアノ}の コンサートに 行った。",
+     "en": "At the weekend I went to a piano concert with a friend."
+    },
+    {
+     "t": "かえりに ほんやに {よった}。",
+     "kanji": "帰りに 本屋に {寄った}。",
+     "en": "On the way back I stopped by a bookshop."
+    },
+    {
+     "t": "どようびは {とっきゅう}で きょうとへ いった。",
+     "kanji": "土曜日は {特急}で 京都へ 行った。",
+     "en": "On Saturday I went to Kyoto by limited express."
+    },
+    {
+     "t": "とうきょうえきで でんしゃを {のりかえた}。",
+     "kanji": "東京駅で 電車を {乗り換えた}。",
+     "en": "I changed trains at Tokyo Station."
+    },
+    {
+     "t": "{かえり}の でんしゃは とても こんで いた。",
+     "kanji": "{帰り}の 電車は とても 込んで いた。",
+     "en": "The train home was really crowded."
+    },
+    {
+     "t": "にちようびは あねを {くうこう}まで おくった。",
+     "kanji": "日曜日は 姉を {空港}まで 送った。",
+     "en": "On Sunday I took my sister to the airport."
+    }
+   ],
+   "extra": []
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "むかしの ことは あまり おぼえて {いない}。",
+     "kanji": "昔の ことは あまり 覚えて {いない}。",
+     "en": "I don't really remember the old days."
+    },
+    {
+     "t": "{そふ}は つりが すきでした。",
+     "kanji": "{祖父}は 釣りが 好きでした。",
+     "en": "My grandfather liked fishing."
+    },
+    {
+     "t": "{むかし}の しゃしんを みると、いろいろ おもいだす。",
+     "kanji": "{昔}の 写真を 見ると、いろいろ 思い出す。",
+     "en": "When I look at old photos, lots of memories come back."
+    },
+    {
+     "t": "いもうとは よく {にんぎょう}で あそんで いた。",
+     "kanji": "妹は よく {人形}で 遊んで いた。",
+     "en": "My little sister often played with dolls."
+    },
+    {
+     "t": "おとうとは {あかちゃん}の とき、よく ないて いた。",
+     "kanji": "弟は {赤ちゃん}の 時、よく 泣いて いた。",
+     "en": "My little brother cried a lot when he was a baby."
+    },
+    {
+     "t": "{そぼ}の いえは いなかに ある。",
+     "kanji": "{祖母}の 家は 田舎に ある。",
+     "en": "My grandmother's house is in the countryside."
+    }
+   ],
+   "extra": []
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "きのう {ひさしぶり}に たなかさんに あった。",
+     "kanji": "昨日 {久しぶり}に 田中さんに 会った。",
+     "en": "Yesterday I saw Tanaka-san for the first time in ages."
+    },
+    {
+     "t": "{かのじょ}は いつも やさしい。",
+     "kanji": "{彼女}は いつも 優しい。",
+     "en": "She's always kind."
+    },
+    {
+     "t": "ともだちに あたらしい ルームメイトを {しょうかい}した。",
+     "kanji": "友達に 新しい ルームメイトを {紹介}した。",
+     "en": "I introduced my new roommate to my friend."
+    },
+    {
+     "t": "えきまで ともだちを {むかえに} いった。",
+     "kanji": "駅まで 友達を {迎えに} 行った。",
+     "en": "I went to the station to pick up my friend."
+    },
+    {
+     "t": "{ぼく}は ケンと おなじ クラスだった。",
+     "kanji": "{僕}は ケンと 同じ クラスだった。",
+     "en": "I was in the same class as Ken."
+    },
+    {
+     "t": "{みんな}で カラオケに いった。",
+     "kanji": "{皆}で カラオケに 行った。",
+     "en": "We all went to karaoke."
+    }
+   ],
+   "extra": [
+    {
+     "w": "けんか",
+     "tr": "けんか",
+     "kanji": "",
+     "en": "quarrel, fight"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "らいげつ おおさかに {ひっこす}と おもいます。",
+     "kanji": "来月 大阪に {引っ越す}と 思います。",
+     "en": "I think I'll move to Osaka next month."
+    },
+    {
+     "t": "へやの {すみ}に ほんだなが あります。",
+     "kanji": "部屋の {隅}に 本棚が あります。",
+     "en": "There's a bookshelf in the corner of the room."
+    },
+    {
+     "t": "にほんでは よる {ふとん}で ねる ひとが おおい。",
+     "kanji": "日本では 夜 {布団}で 寝る 人が 多い。",
+     "en": "In Japan, many people sleep on a futon at night."
+    },
+    {
+     "t": "あたらしい {カーテン}を かいました。",
+     "kanji": "新しい {カーテン}を 買いました。",
+     "en": "I bought new curtains."
+    },
+    {
+     "t": "さむいから {だんぼう}を つけましょう。",
+     "kanji": "寒いから {暖房}を つけましょう。",
+     "en": "It's cold, so let's turn on the heating."
+    },
+    {
+     "t": "きのう いえに いったけど、{るす}だった。",
+     "kanji": "昨日 家に 行ったけど、{留守}だった。",
+     "en": "I went to the house yesterday, but nobody was home."
+    }
+   ],
+   "extra": [
+    {
+     "w": "家具",
+     "tr": "かぐ",
+     "kanji": "家具",
+     "en": "furniture"
+    }
+   ]
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "ははが {かたづけて}と いいました。",
+     "kanji": "母が {片付けて}と 言いました。",
+     "en": "My mother told me to tidy up."
+    },
+    {
+     "t": "まいあさ {ごみ}を だします。",
+     "kanji": "毎朝 {ごみ}を 出します。",
+     "en": "I take out the rubbish every morning."
+    },
+    {
+     "t": "せんたくものが もう {かわきました}。",
+     "kanji": "洗濯物が もう {乾きました}。",
+     "en": "The laundry is already dry."
+    },
+    {
+     "t": "ふとんを {おしいれ}に いれて ください。",
+     "kanji": "布団を {押し入れ}に 入れて ください。",
+     "en": "Please put the futon in the closet."
+    },
+    {
+     "t": "しゅうまつは ちちの そうじを {てつだいます}。",
+     "kanji": "週末は 父の 掃除を {手伝います}。",
+     "en": "At weekends I help my dad clean."
+    },
+    {
+     "t": "いぬの {せわ}は わたしの しごとです。",
+     "kanji": "犬の {世話}は 私の 仕事です。",
+     "en": "Looking after the dog is my job."
+    }
+   ],
+   "extra": []
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "こんばん {ステーキ}を やく つもりです。",
+     "kanji": "今晩 {ステーキ}を 焼く つもりです。",
+     "en": "I'm planning to grill steak tonight."
+    },
+    {
+     "t": "まず おゆを {わかして} ください。",
+     "kanji": "まず お湯を {沸かして} ください。",
+     "en": "First, please boil some water."
+    },
+    {
+     "t": "にほんの {こめ}は おいしいと おもいます。",
+     "kanji": "日本の {米}は おいしいと 思います。",
+     "en": "I think Japanese rice is delicious."
+    },
+    {
+     "t": "はは は きゅうりを {つけます}。",
+     "kanji": "母は きゅうりを {漬けます}。",
+     "en": "My mother pickles cucumbers."
+    },
+    {
+     "t": "{みそ}しるの つくりかたを ならいたいです。",
+     "kanji": "{味噌}汁の 作り方を 習いたいです。",
+     "en": "I want to learn how to make miso soup."
+    },
+    {
+     "t": "いもうとの たんじょうびに {ケーキ}を やく つもりです。",
+     "kanji": "妹の 誕生日に {ケーキ}を 焼く つもりです。",
+     "en": "I plan to bake a cake for my sister's birthday."
+    }
+   ],
+   "extra": []
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "こんど いっしょに {しょくじ}しようと おもって います。",
+     "kanji": "今度 一緒に {食事}しようと 思って います。",
+     "en": "I'm thinking of having a meal together sometime."
+    },
+    {
+     "t": "この コーヒーは ちょっと {にがい}です。",
+     "kanji": "この コーヒーは ちょっと {苦い}です。",
+     "en": "This coffee is a bit bitter."
+    },
+    {
+     "t": "まどの そばの {せき}が いいです。",
+     "kanji": "窓の そばの {席}が いいです。",
+     "en": "A seat by the window would be good."
+    },
+    {
+     "t": "きょうは {アルコール}は のまない つもりです。",
+     "kanji": "今日は {アルコール}は 飲まない つもりです。",
+     "en": "I don't plan to drink alcohol today."
+    },
+    {
+     "t": "レストランを {よやく}しようと おもって います。",
+     "kanji": "レストランを {予約}しようと 思って います。",
+     "en": "I'm thinking of booking a restaurant."
+    },
+    {
+     "t": "きのうは せんぱいに {ごちそう}に なりました。",
+     "kanji": "昨日は 先輩に {ごちそう}に なりました。",
+     "en": "Yesterday my senior treated me to a meal."
+    }
+   ],
+   "extra": [
+    {
+     "w": "注文",
+     "tr": "ちゅうもん",
+     "kanji": "注文",
+     "en": "order (food)"
+    }
+   ]
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "カードで {はらわなければ} なりません。",
+     "kanji": "カードで {払わなければ} なりません。",
+     "en": "I have to pay by card."
+    },
+    {
+     "t": "すみません、くつの {うりば}は どこですか。",
+     "kanji": "すみません、靴の {売り場}は どこですか。",
+     "en": "Excuse me, where's the shoe department?"
+    },
+    {
+     "t": "{ねだん}を くらべてから かいます。",
+     "kanji": "{値段}を 比べてから 買います。",
+     "en": "I buy after comparing prices."
+    },
+    {
+     "t": "プレゼントなので、{つつんで} ください。",
+     "kanji": "プレゼントなので、{包んで} ください。",
+     "en": "It's a present, so please wrap it."
+    },
+    {
+     "t": "{おつり}を わすれないで ください。",
+     "kanji": "{おつり}を 忘れないで ください。",
+     "en": "Don't forget your change."
+    },
+    {
+     "t": "いろが たくさん あって、{えらぶ}のが たいへんです。",
+     "kanji": "色が たくさん あって、{選ぶ}のが 大変です。",
+     "en": "There are so many colours, it's hard to choose."
+    }
+   ],
+   "extra": [
+    {
+     "w": "スーパー",
+     "tr": "スーパー",
+     "kanji": "",
+     "en": "supermarket"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "この シャツは {もめん}で、やわらかいです。",
+     "kanji": "この シャツは {木綿}で、柔らかいです。",
+     "en": "This shirt is cotton and soft."
+    },
+    {
+     "t": "くつを ぬがなくても {いいです}よ。",
+     "kanji": "靴を 脱がなくても {いいです}よ。",
+     "en": "You don't have to take off your shoes."
+    },
+    {
+     "t": "その ぼうし、よく {にあいます}ね。",
+     "kanji": "その 帽子、よく {似合います}ね。",
+     "en": "That hat really suits you."
+    },
+    {
+     "t": "せいじんしきで {きもの}を きました。",
+     "kanji": "成人式で {着物}を 着ました。",
+     "en": "I wore a kimono at the coming-of-age ceremony."
+    },
+    {
+     "t": "この ズボンは {サイズ}が あいません。",
+     "kanji": "この ズボンは {サイズ}が 合いません。",
+     "en": "These trousers aren't my size."
+    },
+    {
+     "t": "ちちは さいきん {ひげ}を のばして います。",
+     "kanji": "父は 最近 {ひげ}を 伸ばして います。",
+     "en": "My dad has been growing a beard lately."
+    }
+   ],
+   "extra": [
+    {
+     "w": "似合う",
+     "tr": "にあう",
+     "kanji": "似合う",
+     "en": "to suit, look good on"
+    },
+    {
+     "w": "サイズ",
+     "tr": "サイズ",
+     "kanji": "",
+     "en": "size"
+    },
+    {
+     "w": "地味",
+     "tr": "じみ",
+     "kanji": "地味",
+     "en": "plain, sober"
+    },
+    {
+     "w": "派手",
+     "tr": "はで",
+     "kanji": "派手",
+     "en": "flashy, showy"
+    }
+   ]
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "きょうは {ぐあい}が わるいです。",
+     "kanji": "今日は {具合}が 悪いです。",
+     "en": "I'm not feeling well today."
+    },
+    {
+     "t": "はやく {なおる}と いいですね。",
+     "kanji": "早く {治る}と いいですね。",
+     "en": "I hope you get better soon."
+    },
+    {
+     "t": "ともだちの {おみまい}に いきました。",
+     "kanji": "友達の {お見舞い}に 行きました。",
+     "en": "I went to visit my sick friend."
+    },
+    {
+     "t": "この くすりを のむと {ねむく} なります。",
+     "kanji": "この 薬を 飲むと {眠く} なります。",
+     "en": "This medicine makes you sleepy."
+    },
+    {
+     "t": "{むり}を しないで ください。",
+     "kanji": "{無理}を しないで ください。",
+     "en": "Please don't overdo it."
+    },
+    {
+     "t": "そふは らいしゅう {たいいん}する ことが できます。",
+     "kanji": "祖父は 来週 {退院}する ことが できます。",
+     "en": "My grandfather can leave hospital next week."
+    }
+   ],
+   "extra": [
+    {
+     "w": "怪我",
+     "tr": "けが",
+     "kanji": "怪我",
+     "en": "injury"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "やすみの ひは {すいえい}を したり はしったり します。",
+     "kanji": "休みの 日は {水泳}を したり 走ったり します。",
+     "en": "On my days off I do things like swimming and running."
+    },
+    {
+     "t": "まいにち {うんどう}して、ごキロ やせました。",
+     "kanji": "毎日 {運動}して、五キロ 痩せました。",
+     "en": "I exercised every day and lost five kilos."
+    },
+    {
+     "t": "きのうの {しあい}は かちました。",
+     "kanji": "昨日の {試合}は 勝ちました。",
+     "en": "We won yesterday's match."
+    },
+    {
+     "t": "さいきん すこし {ふとりました}。",
+     "kanji": "最近 少し {太りました}。",
+     "en": "I've put on a bit of weight lately."
+    },
+    {
+     "t": "ちちは うみで さかなを {つる}のが すきです。",
+     "kanji": "父は 海で 魚を {釣る}のが 好きです。",
+     "en": "My dad likes fishing in the sea."
+    },
+    {
+     "t": "しゅうまつは {テニス}を したり、えいがを みたり します。",
+     "kanji": "週末は {テニス}を したり、映画を 見たり します。",
+     "en": "At weekends I play tennis, watch films and so on."
+    }
+   ],
+   "extra": []
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "{さらいしゅう} ほっかいどうへ いきます。",
+     "kanji": "{再来週} 北海道へ 行きます。",
+     "en": "I'm going to Hokkaido the week after next."
+    },
+    {
+     "t": "けしきを みながら {おべんとう}を たべました。",
+     "kanji": "景色を 見ながら {お弁当}を 食べました。",
+     "en": "We ate our packed lunch while looking at the view."
+    },
+    {
+     "t": "きょうとで おてらを {けんぶつ}しました。",
+     "kanji": "京都で お寺を {見物}しました。",
+     "en": "I went sightseeing at temples in Kyoto."
+    },
+    {
+     "t": "ともだちに {おみやげ}を かいました。",
+     "kanji": "友達に {お土産}を 買いました。",
+     "en": "I bought souvenirs for my friends."
+    },
+    {
+     "t": "{みずうみ}の まわりを あるきながら はなしました。",
+     "kanji": "{湖}の 周りを 歩きながら 話しました。",
+     "en": "We talked while walking around the lake."
+    },
+    {
+     "t": "むかしの せんせいを {たずねました}。",
+     "kanji": "昔の 先生を {訪ねました}。",
+     "en": "I visited my old teacher."
+    }
+   ],
+   "extra": []
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "ホテルに ついたら {うけつけ}に いって ください。",
+     "kanji": "ホテルに 着いたら {受付}に 行って ください。",
+     "en": "When you get to the hotel, please go to reception."
+    },
+    {
+     "t": "こんやは えきの ちかくに {とまります}。",
+     "kanji": "今夜は 駅の 近くに {泊まります}。",
+     "en": "Tonight I'm staying near the station."
+    },
+    {
+     "t": "へやに {わすれもの}を しました。",
+     "kanji": "部屋に {忘れ物}を しました。",
+     "en": "I left something behind in the room."
+    },
+    {
+     "t": "{ちょうしょく}は なんじからですか。",
+     "kanji": "{朝食}は 何時からですか。",
+     "en": "What time does breakfast start?"
+    },
+    {
+     "t": "したくが できたら、{にもつ}を フロントに あずけましょう。",
+     "kanji": "支度が できたら、{荷物}を フロントに 預けましょう。",
+     "en": "When we're ready, let's leave our bags at the front desk."
+    },
+    {
+     "t": "へやが みずうみの ほうじゃなくて {ざんねん}でした。",
+     "kanji": "部屋が 湖の 方じゃなくて {残念}でした。",
+     "en": "It was a shame the room didn't face the lake."
+    }
+   ],
+   "extra": [
+    {
+     "w": "フロント",
+     "tr": "フロント",
+     "kanji": "",
+     "en": "front desk"
+    },
+    {
+     "w": "朝食",
+     "tr": "ちょうしょく",
+     "kanji": "朝食",
+     "en": "breakfast"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "いそげば、でんしゃに {まにあいます}。",
+     "kanji": "急げば、電車に {間に合います}。",
+     "en": "If you hurry, you'll make the train."
+    },
+    {
+     "t": "ひこうきは じゅうじに {しゅっぱつ}します。",
+     "kanji": "飛行機は 十時に {出発}します。",
+     "en": "The plane departs at ten."
+    },
+    {
+     "t": "あさの でんしゃは いつも {こんで} います。",
+     "kanji": "朝の 電車は いつも {込んで} います。",
+     "en": "Morning trains are always crowded."
+    },
+    {
+     "t": "バスが {こしょう}して、おくれました。",
+     "kanji": "バスが {故障}して、遅れました。",
+     "en": "The bus broke down and I was late."
+    },
+    {
+     "t": "{とちゅう}で ガソリンを いれましょう。",
+     "kanji": "{途中}で ガソリンを 入れましょう。",
+     "en": "Let's get petrol on the way."
+    },
+    {
+     "t": "{なるべく} はやく きて ください。",
+     "kanji": "{なるべく} 早く 来て ください。",
+     "en": "Please come as soon as you can."
+    }
+   ],
+   "extra": []
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "この {とおり}を まっすぐ いくと、えきが あります。",
+     "kanji": "この {通り}を まっすぐ 行くと、駅が あります。",
+     "en": "If you go straight along this street, you'll find the station."
+    },
+    {
+     "t": "ゆうびんきょくを {さがして} います。",
+     "kanji": "郵便局を {探して} います。",
+     "en": "I'm looking for the post office."
+    },
+    {
+     "t": "しんごうを {わたる}と、みぎに ぎんこうが あります。",
+     "kanji": "信号を {渡る}と、右に 銀行が あります。",
+     "en": "Cross at the lights and the bank is on the right."
+    },
+    {
+     "t": "みちが わからないので、{あんない}して くれませんか。",
+     "kanji": "道が 分からないので、{案内}して くれませんか。",
+     "en": "I don't know the way. Could you show me?"
+    },
+    {
+     "t": "つぎの {かど}を ひだりに まがって ください。",
+     "kanji": "次の {角}を 左に 曲がって ください。",
+     "en": "Please turn left at the next corner."
+    },
+    {
+     "t": "みちを まちがえて、えきに {もどりました}。",
+     "kanji": "道を 間違えて、駅に {戻りました}。",
+     "en": "I took the wrong way and went back to the station."
+    }
+   ],
+   "extra": [
+    {
+     "w": "真っ直ぐ",
+     "tr": "まっすぐ",
+     "kanji": "真っ直ぐ",
+     "en": "straight ahead"
+    },
+    {
+     "w": "信号",
+     "tr": "しんごう",
+     "kanji": "信号",
+     "en": "traffic light"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "あめが ふっても、{たいふう}でも、がっこうに いきます。",
+     "kanji": "雨が 降っても、{台風}でも、学校に 行きます。",
+     "en": "I go to school even in rain or a typhoon."
+    },
+    {
+     "t": "あきに なると、{は}が あかく なります。",
+     "kanji": "秋に なると、{葉}が 赤く なります。",
+     "en": "In autumn the leaves turn red."
+    },
+    {
+     "t": "かさが なくて、{ぬれて} しまった。",
+     "kanji": "傘が なくて、{濡れて} しまった。",
+     "en": "I had no umbrella and got soaked."
+    },
+    {
+     "t": "にわに はなを {うえました}。",
+     "kanji": "庭に 花を {植えました}。",
+     "en": "I planted flowers in the garden."
+    },
+    {
+     "t": "いちばん すきな {きせつ}は はるです。",
+     "kanji": "一番 好きな {季節}は 春です。",
+     "en": "My favourite season is spring."
+    },
+    {
+     "t": "よるは {ひえる}ので、コートを きて ください。",
+     "kanji": "夜は {冷える}ので、コートを 着て ください。",
+     "en": "It gets cold at night, so wear a coat."
+    }
+   ],
+   "extra": []
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "きょうは {かいぎ}が おおくて、いそがしそうです。",
+     "kanji": "今日は {会議}が 多くて、忙しそうです。",
+     "en": "You look busy with all the meetings today."
+    },
+    {
+     "t": "{ひるやすみ}は いちじかんです。",
+     "kanji": "{昼休み}は 一時間です。",
+     "en": "Lunch break is an hour."
+    },
+    {
+     "t": "ははは スーパーで {パート}を して います。",
+     "kanji": "母は スーパーで {パート}を して います。",
+     "en": "My mother works part-time at a supermarket."
+    },
+    {
+     "t": "{ぶちょう}は きょう いらいらして いるようです。",
+     "kanji": "{部長}は 今日 いらいらして いるようです。",
+     "en": "The manager seems irritated today."
+    },
+    {
+     "t": "あたらしい しごと、{がんばって} ください。",
+     "kanji": "新しい 仕事、{頑張って} ください。",
+     "en": "Good luck with your new job."
+    },
+    {
+     "t": "{じむしょ}は えきの まえに あります。",
+     "kanji": "{事務所}は 駅の 前に あります。",
+     "en": "The office is in front of the station."
+    }
+   ],
+   "extra": [
+    {
+     "w": "パート",
+     "tr": "パート",
+     "kanji": "",
+     "en": "part-time job"
+    },
+    {
+     "w": "給料",
+     "tr": "きゅうりょう",
+     "kanji": "給料",
+     "en": "salary"
+    },
+    {
+     "w": "残業",
+     "tr": "ざんぎょう",
+     "kanji": "残業",
+     "en": "overtime work"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "らいげつ {しけん}を うける そうです。",
+     "kanji": "来月 {試験}を 受ける そうです。",
+     "en": "I hear she's taking an exam next month."
+    },
+    {
+     "t": "まいにち じゅくに {かよって} います。",
+     "kanji": "毎日 塾に {通って} います。",
+     "en": "I go to cram school every day."
+    },
+    {
+     "t": "にほんごの べんきょうを {つづけて} います。",
+     "kanji": "日本語の 勉強を {続けて} います。",
+     "en": "I'm keeping up my Japanese studies."
+    },
+    {
+     "t": "{はつおん}は むずかしいですが、もう なれました。",
+     "kanji": "{発音}は 難しいですが、もう 慣れました。",
+     "en": "Pronunciation is hard, but I'm used to it now."
+    },
+    {
+     "t": "ねる まえに きょうの {ふくしゅう}を します。",
+     "kanji": "寝る 前に 今日の {復習}を します。",
+     "en": "I review today's lesson before bed."
+    },
+    {
+     "t": "わからない ことばは {じしょ}で しらべます。",
+     "kanji": "分からない 言葉は {辞書}で 調べます。",
+     "en": "I look up words I don't know in the dictionary."
+    }
+   ],
+   "extra": []
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "だれか {メール}を おくった みたいです。",
+     "kanji": "誰か {メール}を 送った みたいです。",
+     "en": "It seems someone sent an email."
+    },
+    {
+     "t": "インターネットで みちを {しらべました}。",
+     "kanji": "インターネットで 道を {調べました}。",
+     "en": "I looked up the way on the internet."
+    },
+    {
+     "t": "スマホの {でんち}が もう ない ようです。",
+     "kanji": "スマホの {電池}が もう ない ようです。",
+     "en": "It looks like my phone battery's about dead."
+    },
+    {
+     "t": "{パソコン}の がめんが くらいです。",
+     "kanji": "{パソコン}の 画面が 暗いです。",
+     "en": "The computer screen is dark."
+    },
+    {
+     "t": "でんわ {ばんごう}を おしえて ください。",
+     "kanji": "電話 {番号}を 教えて ください。",
+     "en": "Please tell me your phone number."
+    },
+    {
+     "t": "ファイルを {ほぞん}するのを わすれた みたい。",
+     "kanji": "ファイルを {保存}するのを 忘れた みたい。",
+     "en": "Looks like I forgot to save the file."
+    }
+   ],
+   "extra": [
+    {
+     "w": "保存",
+     "tr": "ほぞん",
+     "kanji": "保存",
+     "en": "saving (a file)"
+    },
+    {
+     "w": "ファイル",
+     "tr": "ファイル",
+     "kanji": "",
+     "en": "file"
+    },
+    {
+     "w": "電池",
+     "tr": "でんち",
+     "kanji": "電池",
+     "en": "battery"
+    },
+    {
+     "w": "画面",
+     "tr": "がめん",
+     "kanji": "画面",
+     "en": "screen"
+    },
+    {
+     "w": "メール",
+     "tr": "メール",
+     "kanji": "",
+     "en": "email"
+    },
+    {
+     "w": "インターネット",
+     "tr": "インターネット",
+     "kanji": "",
+     "en": "internet"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "らいしゅう あたらしい えいがが はじまるかも {しれません}。",
+     "kanji": "来週 新しい 映画が 始まるかも {しれません}。",
+     "en": "A new film might be starting next week."
+    },
+    {
+     "t": "おとうとは {まんが}を あつめて います。",
+     "kanji": "弟は {漫画}を 集めて います。",
+     "en": "My younger brother collects manga."
+    },
+    {
+     "t": "この {しょうせつ}は さいごが かなしいです。",
+     "kanji": "この {小説}は 最後が 悲しいです。",
+     "en": "This novel has a sad ending."
+    },
+    {
+     "t": "すきな テレビ {ばんぐみ}は なんですか。",
+     "kanji": "好きな テレビ {番組}は 何ですか。",
+     "en": "What's your favourite TV programme?"
+    },
+    {
+     "t": "コンサートが とても {たのしみ}です。",
+     "kanji": "コンサートが とても {楽しみ}です。",
+     "en": "I'm really looking forward to the concert."
+    },
+    {
+     "t": "あの {かしゅ}は にほんで ゆうめいです。",
+     "kanji": "あの {歌手}は 日本で 有名です。",
+     "en": "That singer is famous in Japan."
+    }
+   ],
+   "extra": [
+    {
+     "w": "感動",
+     "tr": "かんどう",
+     "kanji": "感動",
+     "en": "being moved"
+    },
+    {
+     "w": "主人公",
+     "tr": "しゅじんこう",
+     "kanji": "主人公",
+     "en": "main character"
+    },
+    {
+     "w": "歌手",
+     "tr": "かしゅ",
+     "kanji": "歌手",
+     "en": "singer"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "はなびを みに いって、さいふを {おとして} しまった。",
+     "kanji": "花火を 見に 行って、財布を {落として} しまった。",
+     "en": "I went to see the fireworks and lost my wallet."
+    },
+    {
+     "t": "おしょうがつには {じんじゃ}に いきます。",
+     "kanji": "お正月には {神社}に 行きます。",
+     "en": "At New Year we go to a shrine."
+    },
+    {
+     "t": "はるには こうえんで {はなみ}を します。",
+     "kanji": "春には 公園で {花見}を します。",
+     "en": "In spring we have cherry-blossom viewing in the park."
+    },
+    {
+     "t": "なつまつりで {ゆかた}を きました。",
+     "kanji": "夏祭りで {浴衣}を 着ました。",
+     "en": "I wore a yukata at the summer festival."
+    },
+    {
+     "t": "げんかんに はなを {かざりました}。",
+     "kanji": "玄関に 花を {飾りました}。",
+     "en": "I decorated the entrance with flowers."
+    },
+    {
+     "t": "でんしゃに かさを {わすれちゃった}。",
+     "kanji": "電車に 傘を {忘れちゃった}。",
+     "en": "I left my umbrella on the train."
+    }
+   ],
+   "extra": [
+    {
+     "w": "浴衣",
+     "tr": "ゆかた",
+     "kanji": "浴衣",
+     "en": "summer kimono"
+    },
+    {
+     "w": "花火",
+     "tr": "はなび",
+     "kanji": "花火",
+     "en": "fireworks"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "りょこうの まえに ホテルを {よやく}して おきます。",
+     "kanji": "旅行の 前に ホテルを {予約}して おきます。",
+     "en": "I'll book the hotel before the trip."
+    },
+    {
+     "t": "{こんど}の にちようび、あいて いますか。",
+     "kanji": "{今度}の 日曜日、空いて いますか。",
+     "en": "Are you free this coming Sunday?"
+    },
+    {
+     "t": "{そろそろ} かえりましょう。",
+     "kanji": "{そろそろ} 帰りましょう。",
+     "en": "Shall we get going soon?"
+    },
+    {
+     "t": "メールの {へんじ}を まって います。",
+     "kanji": "メールの {返事}を 待って います。",
+     "en": "I'm waiting for a reply to my email."
+    },
+    {
+     "t": "りょこうの ひが やっと {きまりました}。",
+     "kanji": "旅行の 日が やっと {決まりました}。",
+     "en": "The date of the trip has finally been decided."
+    },
+    {
+     "t": "あしたの {つごう}は どうですか。",
+     "kanji": "明日の {都合}は どうですか。",
+     "en": "How does tomorrow suit you?"
+    }
+   ],
+   "extra": []
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "この くつを はいて {みても} いいですか。",
+     "kanji": "この 靴を 履いて {みても} いいですか。",
+     "en": "May I try these shoes on?"
+    },
+    {
+     "t": "{りょうほう} たべて みたけど、こっちの ほうが おいしい。",
+     "kanji": "{両方} 食べて みたけど、こっちの 方が おいしい。",
+     "en": "I tried both, and this one is tastier."
+    },
+    {
+     "t": "あにと わたしは かおが {にて} います。",
+     "kanji": "兄と 私は 顔が {似て} います。",
+     "en": "My brother and I look alike."
+    },
+    {
+     "t": "おかねが {たりない}ので、やすい ほうに します。",
+     "kanji": "お金が {足りない}ので、安い 方に します。",
+     "en": "I don't have enough money, so I'll go for the cheaper one."
+    },
+    {
+     "t": "とうきょうは ひとが どんどん {ふえて} います。",
+     "kanji": "東京は 人が どんどん {増えて} います。",
+     "en": "Tokyo's population keeps growing."
+    },
+    {
+     "t": "にほんで {もっとも} たかい やまは ふじさんです。",
+     "kanji": "日本で {最も} 高い 山は 富士山です。",
+     "en": "The highest mountain in Japan is Mount Fuji."
+    }
+   ],
+   "extra": []
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "ともだちが にもつを もって {くれました}。",
+     "kanji": "友達が 荷物を 持って {くれました}。",
+     "en": "My friend carried my bags for me."
+    },
+    {
+     "t": "がっこうの {きそく}は きびしいです。",
+     "kanji": "学校の {規則}は 厳しいです。",
+     "en": "The school rules are strict."
+    },
+    {
+     "t": "ここで たばこを すうのは {きんし}です。",
+     "kanji": "ここで たばこを 吸うのは {禁止}です。",
+     "en": "Smoking is not allowed here."
+    },
+    {
+     "t": "くるまに {ちゅうい}して ください。",
+     "kanji": "車に {注意}して ください。",
+     "en": "Please watch out for cars."
+    },
+    {
+     "t": "{もし} わからなかったら、おしえて あげます。",
+     "kanji": "{もし} 分からなかったら、教えて あげます。",
+     "en": "If you don't understand, I'll teach you."
+    },
+    {
+     "t": "やくそくは {まもらなければ} なりません。",
+     "kanji": "約束は {守らなければ} なりません。",
+     "en": "You have to keep your promises."
+    }
+   ],
+   "extra": [
+    {
+     "w": "禁止",
+     "tr": "きんし",
+     "kanji": "禁止",
+     "en": "prohibition"
+    },
+    {
+     "w": "守る",
+     "tr": "まもる",
+     "kanji": "守る",
+     "en": "to keep, protect"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "この ペンは {かきやすい}です。",
+     "kanji": "この ペンは {書きやすい}です。",
+     "en": "This pen is easy to write with."
+    },
+    {
+     "t": "さらを おとして、{われて} しまった。",
+     "kanji": "皿を 落として、{割れて} しまった。",
+     "en": "I dropped a plate and it broke."
+    },
+    {
+     "t": "なくした かぎが やっと {みつかりました}。",
+     "kanji": "無くした 鍵が やっと {見つかりました}。",
+     "en": "I finally found the key I'd lost."
+    },
+    {
+     "t": "みちが こおって いて、{すべり}やすいです。",
+     "kanji": "道が 凍って いて、{滑り}やすいです。",
+     "en": "The road is icy and easy to slip on."
+    },
+    {
+     "t": "じぶんで パソコンを {なおしました}。",
+     "kanji": "自分で パソコンを {直しました}。",
+     "en": "I fixed the computer myself."
+    },
+    {
+     "t": "{しかた}が ないから、あした また きます。",
+     "kanji": "{仕方}が ないから、明日 また 来ます。",
+     "en": "It can't be helped, so I'll come again tomorrow."
+    }
+   ],
+   "extra": [
+    {
+     "w": "落とす",
+     "tr": "おとす",
+     "kanji": "落とす",
+     "en": "to drop, lose"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "きのうは {のみすぎ}ました。",
+     "kanji": "昨日は {飲みすぎ}ました。",
+     "en": "I drank too much yesterday."
+    },
+    {
+     "t": "けっかを きいて {あんしん}しました。",
+     "kanji": "結果を 聞いて {安心}しました。",
+     "en": "I was relieved to hear the result."
+    },
+    {
+     "t": "ははに {そうだん}して から きめます。",
+     "kanji": "母に {相談}して から 決めます。",
+     "en": "I'll decide after talking it over with my mother."
+    },
+    {
+     "t": "みんなの まえで ころんで、{はずかしかった}です。",
+     "kanji": "皆の 前で 転んで、{恥ずかしかった}です。",
+     "en": "I fell over in front of everyone, and it was embarrassing."
+    },
+    {
+     "t": "ひとりで くらすのは ちょっと {さびしい}です。",
+     "kanji": "一人で 暮らすのは ちょっと {寂しい}です。",
+     "en": "Living alone is a bit lonely."
+    },
+    {
+     "t": "あなたの {いけん}を きかせて ください。",
+     "kanji": "あなたの {意見}を 聞かせて ください。",
+     "en": "Please let me hear your opinion."
+    }
+   ],
+   "extra": []
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "ごみを ひろうと {やくそく}したのに、だれも こなかった。",
+     "kanji": "ごみを 拾うと {約束}したのに、誰も 来なかった。",
+     "en": "Everyone promised to pick up litter, but nobody came."
+    },
+    {
+     "t": "とかいの {くうき}は きたないです。",
+     "kanji": "都会の {空気}は 汚いです。",
+     "en": "The air in cities is dirty."
+    },
+    {
+     "t": "しぜんを {たいせつ}に しましょう。",
+     "kanji": "自然を {大切}に しましょう。",
+     "en": "Let's take care of nature."
+    },
+    {
+     "t": "ペットボトルを ちゃんと {わけて} すてましょう。",
+     "kanji": "ペットボトルを ちゃんと {分けて} 捨てましょう。",
+     "en": "Let's sort plastic bottles properly when we throw them away."
+    },
+    {
+     "t": "うみが {よごれて} いて、およげなかった。",
+     "kanji": "海が {汚れて} いて、泳げなかった。",
+     "en": "The sea was polluted, so we couldn't swim."
+    },
+    {
+     "t": "{せかい}には いろいろな もんだいが あります。",
+     "kanji": "{世界}には いろいろな 問題が あります。",
+     "en": "There are all kinds of problems in the world."
+    }
+   ],
+   "extra": [
+    {
+     "w": "環境",
+     "tr": "かんきょう",
+     "kanji": "環境",
+     "en": "environment"
+    },
+    {
+     "w": "資源",
+     "tr": "しげん",
+     "kanji": "資源",
+     "en": "resources"
+    },
+    {
+     "w": "自然",
+     "tr": "しぜん",
+     "kanji": "自然",
+     "en": "nature"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "{いなか}は しずかなので、すきです。",
+     "kanji": "{田舎}は 静かなので、好きです。",
+     "en": "I like the countryside because it's quiet."
+    },
+    {
+     "t": "この まちは {じんこう}が すくないです。",
+     "kanji": "この 町は {人口}が 少ないです。",
+     "en": "This town has a small population."
+    },
+    {
+     "t": "こうがいは {こうつう}が ふべんです。",
+     "kanji": "郊外は {交通}が 不便です。",
+     "en": "Transport is inconvenient in the suburbs."
+    },
+    {
+     "t": "まちが すっかり {かわりました}ね。",
+     "kanji": "町が すっかり {変わりました}ね。",
+     "en": "The town has completely changed, hasn't it?"
+    },
+    {
+     "t": "とうきょうの {せいかつ}は たのしいですが、つかれます。",
+     "kanji": "東京の {生活}は 楽しいですが、疲れます。",
+     "en": "Life in Tokyo is fun but tiring."
+    },
+    {
+     "t": "しゅうまつは {じゆう}な じかんが おおいので、いなかに いきます。",
+     "kanji": "週末は {自由}な 時間が 多いので、田舎に 行きます。",
+     "en": "I have plenty of free time at weekends, so I go to the countryside."
+    }
+   ],
+   "extra": []
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "こどもの {とき}、いしゃに なりたかった。",
+     "kanji": "子供の {時}、医者に なりたかった。",
+     "en": "When I was a child, I wanted to be a doctor."
+    },
+    {
+     "t": "{しょうらい}は がいこくで はたらきたいです。",
+     "kanji": "{将来}は 外国で 働きたいです。",
+     "en": "In the future I want to work abroad."
+    },
+    {
+     "t": "れきしに {きょうみ}が あります。",
+     "kanji": "歴史に {興味}が あります。",
+     "en": "I'm interested in history."
+    },
+    {
+     "t": "らいねん にほんに {りゅうがく}する つもりです。",
+     "kanji": "来年 日本に {留学}する つもりです。",
+     "en": "I plan to study in Japan next year."
+    },
+    {
+     "t": "あなたなら {きっと} できますよ。",
+     "kanji": "あなたなら {きっと} できますよ。",
+     "en": "You can definitely do it."
+    },
+    {
+     "t": "{これから}も がんばります。",
+     "kanji": "{これから}も 頑張ります。",
+     "en": "I'll keep doing my best from now on."
+    }
+   ],
+   "extra": [
+    {
+     "w": "留学",
+     "tr": "りゅうがく",
+     "kanji": "留学",
+     "en": "studying abroad"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "さいふを {ぬすまれました}。",
+     "kanji": "財布を {盗まれました}。",
+     "en": "My wallet was stolen."
+    },
+    {
+     "t": "{まず} けいさつに でんわしました。",
+     "kanji": "{まず} 警察に 電話しました。",
+     "en": "First, I called the police."
+    },
+    {
+     "t": "{さいしょ}は だれも しんじて くれなかった。",
+     "kanji": "{最初}は 誰も 信じて くれなかった。",
+     "en": "At first nobody believed me."
+    },
+    {
+     "t": "けいさつが {どろぼう}を つかまえました。",
+     "kanji": "警察が {泥棒}を 捕まえました。",
+     "en": "The police caught the thief."
+    },
+    {
+     "t": "せんせいに {しかられました}。",
+     "kanji": "先生に {叱られました}。",
+     "en": "I was told off by the teacher."
+    },
+    {
+     "t": "{とうとう} さいふが もどって きました。",
+     "kanji": "{とうとう} 財布が 戻って きました。",
+     "en": "In the end, my wallet came back."
+    }
+   ],
+   "extra": []
+  },
+  "30": {
+   "sentences": [
+    {
+     "t": "ははは わたしに ピアノを {ならわせました}。",
+     "kanji": "母は 私に ピアノを {習わせました}。",
+     "en": "My mother made me take piano lessons."
+    },
+    {
+     "t": "{さいきん} あねが けっこんしました。",
+     "kanji": "{最近} 姉が 結婚しました。",
+     "en": "My older sister recently got married."
+    },
+    {
+     "t": "{このあいだ} ひさしぶりに そふに あいました。",
+     "kanji": "{この間} 久しぶりに 祖父に 会いました。",
+     "en": "The other day I saw my grandfather for the first time in a while."
+    },
+    {
+     "t": "うれしい ニュースを {しらせます}。",
+     "kanji": "嬉しい ニュースを {知らせます}。",
+     "en": "Let me share some happy news."
+    },
+    {
+     "t": "きょねん、そぼが {なくなりました}。",
+     "kanji": "去年、祖母が {亡くなりました}。",
+     "en": "My grandmother passed away last year."
+    },
+    {
+     "t": "{とくに} かわった ことは ありません。",
+     "kanji": "{特に} 変わった ことは ありません。",
+     "en": "Nothing much has changed."
+    }
+   ],
+   "extra": []
+  },
+  "31": {
+   "sentences": [
+    {
+     "t": "やっと {はし}を じょうずに つかえるように なりました。",
+     "kanji": "やっと {箸}を 上手に 使えるように なりました。",
+     "en": "At last I can use chopsticks well."
+    },
+    {
+     "t": "にほんでは {おじぎ}を して あいさつします。",
+     "kanji": "日本では {お辞儀}を して 挨拶します。",
+     "en": "In Japan people bow when they greet each other."
+    },
+    {
+     "t": "おくれて {しつれい}しました。",
+     "kanji": "遅れて {失礼}しました。",
+     "en": "Sorry for being late."
+    },
+    {
+     "t": "ちゃんと {あやまった} ほうが いいですよ。",
+     "kanji": "ちゃんと {謝った} 方が いいですよ。",
+     "en": "You'd better apologise properly."
+    },
+    {
+     "t": "でんしゃの なかで でんわするのは {めいわく}です。",
+     "kanji": "電車の 中で 電話するのは {迷惑}です。",
+     "en": "Talking on the phone on the train bothers people."
+    },
+    {
+     "t": "てがみで {おれい}を いいました。",
+     "kanji": "手紙で {お礼}を 言いました。",
+     "en": "I said thank you in a letter."
+    }
+   ],
+   "extra": [
+    {
+     "w": "お辞儀",
+     "tr": "おじぎ",
+     "kanji": "お辞儀",
+     "en": "bow"
+    },
+    {
+     "w": "迷惑",
+     "tr": "めいわく",
+     "kanji": "迷惑",
+     "en": "trouble, nuisance"
+    },
+    {
+     "w": "気をつける",
+     "tr": "きをつける",
+     "kanji": "気をつける",
+     "en": "to be careful"
+    }
+   ]
+  },
+  "32": {
+   "sentences": [
+    {
+     "t": "{おかけ}ください。",
+     "kanji": "{おかけ}ください。",
+     "en": "Please take a seat."
+    },
+    {
+     "t": "にほんで いろいろな {けいけん}を しました。",
+     "kanji": "日本で いろいろな {経験}を しました。",
+     "en": "I had all kinds of experiences in Japan."
+    },
+    {
+     "t": "みんな とても {しんせつ}でした。",
+     "kanji": "皆 とても {親切}でした。",
+     "en": "Everyone was very kind."
+    },
+    {
+     "t": "{しばらく} にほんに いませんでした。",
+     "kanji": "{しばらく} 日本に いませんでした。",
+     "en": "I wasn't in Japan for a while."
+    },
+    {
+     "t": "りゅうがくの {おもいで}は わすれません。",
+     "kanji": "留学の {思い出}は 忘れません。",
+     "en": "I'll never forget my memories of studying abroad."
+    },
+    {
+     "t": "にほんごは {なかなか} じょうずに なりませんでしたが、たのしかったです。",
+     "kanji": "日本語は {中々} 上手に なりませんでしたが、楽しかったです。",
+     "en": "My Japanese was slow to improve, but it was fun."
+    }
+   ],
+   "extra": [
+    {
+     "w": "思い出",
+     "tr": "おもいで",
+     "kanji": "思い出",
+     "en": "memory"
+    }
+   ]
+  }
+ },
  "groups": [
   [
-   "j839",
-   "j840",
-   "j841",
+   "j851",
+   "j854",
+   "j850",
+   "j861",
+   "j846",
+   "j855",
+   "j853",
+   "j859",
+   "j856",
    "j842",
    "j843",
-   "j844",
-   "j845",
-   "j846",
-   "j847",
-   "j848",
-   "j849",
-   "j850",
-   "j851",
-   "j852",
-   "j853",
-   "j854",
-   "j855",
-   "j856",
-   "j857",
-   "j858",
-   "j859",
-   "j860",
-   "j861",
-   "j862"
+   "j839"
   ],
   [
    "j752",
-   "j755",
    "j756",
    "j758",
-   "j759",
    "j786",
    "j1105",
    "j1107",
-   "j1273",
-   "j1254",
-   "j1235",
-   "j1215",
-   "j1074",
-   "j1051",
-   "j1026",
-   "j1000",
-   "j973",
-   "j945",
-   "j916",
-   "j887"
+   "j924",
+   "j1290",
+   "j914",
+   "j1214",
+   "j1095",
+   "j896"
   ],
   [
    "j721",
    "j723",
-   "j727",
-   "j730",
-   "j731",
-   "j733",
-   "j735",
    "j739",
-   "j742",
    "j745",
-   "j746",
+   "j731",
    "j747",
-   "j753",
-   "j754",
-   "j757",
    "j773",
-   "j1094",
-   "j1097",
-   "j1125",
-   "j1149",
+   "j1354",
    "j1162",
-   "j1165",
    "j1167",
-   "j1354"
+   "j730"
   ],
   [
-   "j762",
-   "j779",
-   "j811",
-   "j815",
-   "j816",
-   "j818",
    "j819",
-   "j820",
-   "j824",
-   "j826",
-   "j1079",
-   "j1096",
-   "j1119",
-   "j1134",
-   "j1144",
-   "j1156",
-   "j1161",
-   "j1172",
-   "j1182",
-   "j1188",
-   "j1323",
-   "j1334",
+   "j818",
+   "j816",
    "j1338",
-   "j1378"
+   "j1378",
+   "j1188",
+   "j1334",
+   "j1323",
+   "j1182",
+   "j820",
+   "j824"
   ],
   [
-   "j724",
-   "j797",
-   "j1104",
    "j1132",
+   "j797",
    "j1183",
-   "j805",
+   "j902",
+   "j1104",
+   "j666",
+   "j668",
    "j1298",
-   "j1288",
-   "j1272",
-   "j1253",
-   "j1234",
-   "j1214",
+   "j907",
    "j1073",
-   "j1050",
-   "j1025",
-   "j999",
-   "j972",
-   "j944",
-   "j915",
-   "j886"
+   "j1229",
+   "j805"
   ],
   [
    "j807",
-   "j808",
-   "j809",
-   "j1099",
    "j1118",
-   "j1143",
-   "j1297",
-   "j1287",
-   "j1271",
-   "j1252",
-   "j1233",
-   "j1213",
-   "j1072",
-   "j1049",
-   "j1024",
-   "j998",
-   "j971",
-   "j943",
-   "j914",
-   "j885"
-  ],
-  [
-   "j732",
-   "j743",
-   "j803",
-   "j810",
-   "j812",
-   "j1326",
-   "j1296",
-   "j1286",
-   "j1270",
-   "j1251",
-   "j1232",
-   "j1212",
    "j1071",
-   "j1048",
+   "j1143",
+   "j1099",
+   "j1276",
+   "j808",
+   "j1287",
+   "j809",
+   "j1252",
+   "j1253",
+   "j1264"
+  ],
+  [
+   "j810",
+   "j732",
+   "j803",
+   "j1326",
+   "j1212",
+   "j812",
+   "j1284",
+   "j1327",
+   "j964",
    "j1023",
-   "j997",
-   "j970",
-   "j942",
-   "j913",
-   "j884"
+   "j459"
   ],
   [
-   "j738",
-   "j776",
-   "j796",
-   "j814",
-   "j835",
-   "j1080",
-   "j1101",
-   "j1142",
-   "j1190",
    "j1333",
-   "j1345",
-   "j787",
+   "j1142",
+   "j835",
+   "j1101",
    "j1070",
-   "j1047",
-   "j1022",
-   "j996",
-   "j969",
-   "j941",
-   "j912",
-   "j883"
+   "j1080",
+   "j814",
+   "j787",
+   "j738",
+   "j1213",
+   "j776"
   ],
   [
-   "j813",
-   "j1136",
    "j1163",
-   "j1164",
-   "j1178",
-   "j1197",
-   "j1331",
    "j1342",
-   "j1346",
-   "j1353",
-   "j1375",
+   "j1178",
    "j1379",
-   "j1380",
-   "j1046",
-   "j1021",
-   "j995",
-   "j968",
-   "j940",
-   "j911",
-   "j882"
+   "j1197",
+   "j1353",
+   "j1346",
+   "j1136"
   ],
   [
-   "j728",
-   "j741",
-   "j748",
-   "j750",
    "j772",
-   "j825",
-   "j1344",
+   "j728",
    "j1366",
-   "j1269",
-   "j1250",
-   "j1231",
-   "j1211",
-   "j1069",
-   "j1045",
-   "j1020",
-   "j994",
-   "j967",
-   "j939",
-   "j910",
-   "j881"
+   "j825",
+   "j741",
+   "j750",
+   "j1003",
+   "j1239",
+   "j463",
+   "j1344",
+   "j1211"
   ],
   [
-   "j740",
-   "j765",
-   "j806",
-   "j1087",
-   "j1112",
-   "j1137",
-   "j1155",
    "j1174",
    "j1357",
    "j1370",
+   "j1155",
+   "j740",
+   "j1087",
+   "j1137",
+   "j765",
+   "j910",
    "j1373",
-   "j1210",
-   "j1068",
-   "j1044",
-   "j1019",
-   "j993",
-   "j966",
-   "j938",
-   "j909",
-   "j880"
+   "j806",
+   "j1112"
   ],
   [
-   "j766",
-   "j791",
-   "j1160",
-   "j1184",
-   "j1329",
-   "j1352",
-   "j1359",
    "j1368",
-   "j1268",
-   "j1249",
-   "j1230",
-   "j1209",
-   "j1067",
-   "j1043",
-   "j1018",
-   "j992",
-   "j965",
-   "j937",
-   "j908",
-   "j879"
+   "j1160",
+   "j995",
+   "j1352",
+   "j1251",
+   "j884",
+   "j882",
+   "j1359",
+   "j1329",
+   "j791",
+   "j360",
+   "j419"
   ],
   [
    "j788",
    "j834",
    "j1321",
-   "j1327",
-   "j1311",
    "j1305",
+   "j340",
+   "j322",
+   "j687",
    "j1295",
-   "j1285",
-   "j1267",
-   "j1248",
-   "j1229",
    "j1208",
-   "j1066",
-   "j1042",
-   "j1017",
-   "j991",
-   "j964",
-   "j936",
-   "j907",
-   "j878"
+   "j1042"
   ],
   [
    "j800",
-   "j828",
-   "j1103",
-   "j1124",
    "j1157",
    "j1159",
-   "j1170",
-   "j1173",
-   "j1195",
    "j1343",
    "j1365",
-   "j1377",
-   "j1065",
-   "j1041",
-   "j1016",
    "j990",
-   "j963",
-   "j935",
-   "j906",
-   "j877"
+   "j890",
+   "j1103",
+   "j1170",
+   "j1173",
+   "j1377",
+   "j1041"
   ],
   [
    "j749",
-   "j817",
-   "j821",
    "j1106",
-   "j1127",
    "j1128",
-   "j1362",
-   "j1284",
+   "j821",
+   "j817",
    "j1266",
-   "j1247",
-   "j1228",
-   "j1207",
-   "j1064",
-   "j1040",
-   "j1015",
-   "j989",
-   "j962",
-   "j934",
-   "j905",
-   "j876"
+   "j290",
+   "j297",
+   "j306",
+   "j420"
   ],
   [
-   "j719",
-   "j760",
-   "j774",
-   "j781",
    "j784",
-   "j1090",
-   "j1150",
-   "j1154",
    "j1192",
-   "j1198",
    "j1356",
    "j1363",
-   "j1385",
-   "j1039",
-   "j1014",
    "j988",
-   "j961",
-   "j933",
-   "j904",
-   "j875"
+   "j987",
+   "j1150",
+   "j1090",
+   "j1154",
+   "j1198",
+   "j870",
+   "j500"
   ],
   [
-   "j725",
+   "j764",
    "j734",
    "j736",
-   "j764",
-   "j783",
-   "j790",
    "j794",
-   "j831",
-   "j1265",
-   "j1246",
-   "j1227",
-   "j1206",
-   "j1063",
-   "j1038",
-   "j1013",
-   "j987",
-   "j960",
-   "j932",
-   "j903",
-   "j874"
+   "j983",
+   "j966",
+   "j952",
+   "j955",
+   "j175"
   ],
   [
    "j768",
-   "j830",
-   "j832",
-   "j833",
-   "j838",
    "j1083",
-   "j1093",
-   "j1110",
+   "j926",
    "j1114",
    "j1131",
-   "j1146",
-   "j1185",
-   "j1360",
+   "j1110",
    "j1371",
-   "j1012",
-   "j986",
-   "j959",
-   "j931",
-   "j902",
-   "j873"
+   "j944",
+   "j918",
+   "j919",
+   "j925",
+   "j357"
   ],
   [
-   "j836",
    "j1089",
-   "j1319",
-   "j1384",
-   "j1310",
-   "j1304",
-   "j1294",
-   "j1283",
-   "j1264",
-   "j1245",
-   "j1226",
-   "j1205",
-   "j1062",
-   "j1037",
-   "j1011",
-   "j985",
-   "j958",
-   "j930",
-   "j901",
-   "j872"
+   "j965",
+   "j1124",
+   "j133",
+   "j1319"
   ],
   [
    "j829",
-   "j1139",
+   "j1203",
    "j1376",
    "j1383",
-   "j1309",
-   "j1303",
-   "j1293",
+   "j1139",
    "j1282",
-   "j1263",
-   "j1244",
-   "j1225",
-   "j1204",
-   "j1061",
-   "j1036",
-   "j1010",
-   "j984",
-   "j957",
-   "j929",
-   "j900",
-   "j871"
+   "j556",
+   "j561",
+   "j1332"
   ],
   [
    "j780",
    "j1081",
    "j1325",
+   "j1382",
+   "j1364",
+   "j993",
    "j1340",
    "j1361",
-   "j1364",
-   "j1382",
-   "j1281",
    "j1262",
-   "j1243",
-   "j1224",
-   "j1203",
-   "j1060",
-   "j1035",
-   "j1009",
-   "j983",
-   "j956",
-   "j928",
-   "j899",
-   "j870"
+   "j435"
   ],
   [
-   "j726",
    "j761",
    "j789",
    "j793",
-   "j799",
    "j837",
    "j1088",
-   "j1186",
-   "j1322",
+   "j726",
    "j1337",
-   "j1223",
-   "j1202",
-   "j1059",
-   "j1034",
-   "j1008",
-   "j982",
-   "j955",
-   "j927",
-   "j898",
-   "j869"
+   "j1186",
+   "j1280",
+   "j957",
+   "j1221",
+   "j1258"
   ],
   [
-   "j729",
-   "j751",
+   "j777",
    "j769",
    "j771",
-   "j777",
-   "j778",
    "j1085",
    "j1100",
-   "j1108",
-   "j1111",
-   "j1123",
-   "j1141",
-   "j1158",
-   "j1187",
-   "j1324",
    "j1330",
-   "j1349",
-   "j926",
-   "j897",
-   "j868"
+   "j605",
+   "j636",
+   "j1129",
+   "j1187",
+   "j1360"
   ],
   [
-   "j763",
    "j1181",
-   "j1189",
    "j1191",
+   "j1189",
    "j1193",
-   "j1194",
    "j1367",
-   "j1280",
-   "j1261",
-   "j1242",
-   "j1222",
-   "j1201",
-   "j1058",
+   "j1194",
+   "j624",
    "j1033",
-   "j1007",
-   "j981",
-   "j954",
-   "j925",
-   "j896",
-   "j867"
+   "j587",
+   "j590"
   ],
   [
-   "j744",
-   "j782",
-   "j823",
-   "j1082",
+   "j1351",
    "j1084",
-   "j1086",
-   "j1091",
-   "j1120",
-   "j1122",
-   "j1126",
-   "j1138",
-   "j1140",
-   "j1147",
    "j1148",
+   "j610",
+   "j744",
+   "j1122",
    "j1151",
+   "j1140",
    "j1348",
    "j1350",
-   "j1351",
-   "j1381",
-   "j804"
+   "j594"
   ],
   [
-   "j720",
-   "j795",
-   "j1095",
    "j1098",
-   "j1116",
    "j1133",
-   "j1145",
-   "j1152",
-   "j1168",
-   "j1171",
    "j1176",
-   "j1179",
    "j1336",
-   "j1355",
+   "j1171",
    "j1369",
-   "j1372",
-   "j953",
-   "j924",
-   "j895",
-   "j866"
+   "j1218",
+   "j908",
+   "j899",
+   "j1216",
+   "j1116",
+   "j795"
   ],
   [
    "j1386",
-   "j1318",
-   "j1317",
-   "j1314",
-   "j1308",
-   "j1302",
+   "j1274",
+   "j1222",
+   "j672",
    "j1292",
-   "j1279",
-   "j1260",
-   "j1241",
-   "j1221",
-   "j1200",
-   "j1057",
-   "j1032",
-   "j1006",
-   "j980",
-   "j952",
-   "j923",
-   "j894",
-   "j865"
+   "j1308"
   ],
   [
-   "j737",
-   "j822",
-   "j827",
-   "j1117",
-   "j1129",
-   "j1153",
-   "j1169",
-   "j1175",
-   "j1177",
+   "j1320",
    "j1180",
    "j1196",
-   "j1320",
-   "j1347",
    "j1374",
-   "j722",
-   "j979",
-   "j951",
-   "j922",
-   "j893",
-   "j864"
+   "j1347",
+   "j822",
+   "j827",
+   "j1169",
+   "j737",
+   "j1275",
+   "j547"
   ],
   [
-   "j802",
    "j1339",
-   "j1316",
-   "j1313",
-   "j1307",
-   "j1301",
-   "j1291",
    "j1278",
-   "j1259",
-   "j1240",
-   "j1220",
-   "j1199",
+   "j863",
    "j1056",
-   "j1031",
-   "j1005",
-   "j978",
-   "j950",
-   "j921",
-   "j892",
-   "j863"
+   "j802",
+   "j287",
+   "j11",
+   "j25",
+   "j1259",
+   "j1031"
   ],
   [
-   "j770",
    "j775",
-   "j1102",
-   "j1121",
-   "j1130",
+   "j770",
    "j767",
    "j785",
-   "j1277",
-   "j1258",
-   "j1239",
-   "j1219",
-   "j1078",
-   "j1055",
    "j1030",
-   "j1004",
-   "j977",
-   "j949",
-   "j920",
-   "j891"
+   "j1078",
+   "j986",
+   "j748",
+   "j1063",
+   "j1115",
+   "j1075",
+   "j1219"
   ],
   [
    "j792",
-   "j801",
+   "j798",
    "j1092",
    "j1109",
-   "j798",
-   "j1300",
-   "j1290",
-   "j1276",
+   "j71",
    "j1257",
-   "j1238",
-   "j1218",
-   "j1077",
    "j1054",
-   "j1029",
-   "j1003",
-   "j976",
+   "j1238",
    "j948",
-   "j919",
-   "j890"
+   "j568"
   ],
   [
-   "j1113",
-   "j1115",
-   "j1135",
-   "j1166",
-   "j1328",
-   "j1335",
    "j1341",
-   "j1275",
-   "j1256",
-   "j1237",
-   "j1217",
-   "j1076",
-   "j1053",
-   "j1028",
-   "j1002",
-   "j975",
-   "j947",
-   "j918",
-   "j889"
+   "j1166",
+   "j1113",
+   "j1135",
+   "j1250",
+   "j1281",
+   "j992",
+   "j1210",
+   "j266"
   ],
   [
-   "j1332",
    "j1358",
-   "j1315",
-   "j1312",
-   "j1306",
-   "j1299",
    "j1289",
-   "j1274",
-   "j1255",
    "j1236",
-   "j1216",
-   "j1075",
-   "j1052",
-   "j1027",
    "j1001",
-   "j974",
-   "j946",
+   "j888",
    "j917",
-   "j888"
+   "j1306",
+   "j1312",
+   "j1052"
   ]
  ]
 }

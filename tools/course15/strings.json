@@ -13721,5 +13721,1035 @@
 [
 "He's very motivated about his work.",
 "s"
+],
+[
+"At the weekend I went to a piano concert with a friend.",
+"s"
+],
+[
+"On the way back I stopped by a bookshop.",
+"s"
+],
+[
+"On Saturday I went to Kyoto by limited express.",
+"s"
+],
+[
+"I changed trains at Tokyo Station.",
+"s"
+],
+[
+"The train home was really crowded.",
+"s"
+],
+[
+"On Sunday I took my sister to the airport.",
+"s"
+],
+[
+"Last weekend",
+"u"
+],
+[
+"I don't really remember the old days.",
+"s"
+],
+[
+"My grandfather liked fishing.",
+"s"
+],
+[
+"When I look at old photos, lots of memories come back.",
+"s"
+],
+[
+"My little sister often played with dolls.",
+"s"
+],
+[
+"My little brother cried a lot when he was a baby.",
+"s"
+],
+[
+"My grandmother's house is in the countryside.",
+"s"
+],
+[
+"When I was a child",
+"u"
+],
+[
+"Yesterday I saw Tanaka-san for the first time in ages.",
+"s"
+],
+[
+"She's always kind.",
+"s"
+],
+[
+"I introduced my new roommate to my friend.",
+"s"
+],
+[
+"I went to the station to pick up my friend.",
+"s"
+],
+[
+"I was in the same class as Ken.",
+"s"
+],
+[
+"We all went to karaoke.",
+"s"
+],
+[
+"Friends",
+"u"
+],
+[
+"I think I'll move to Osaka next month.",
+"s"
+],
+[
+"There's a bookshelf in the corner of the room.",
+"s"
+],
+[
+"In Japan, many people sleep on a futon at night.",
+"s"
+],
+[
+"I bought new curtains.",
+"s"
+],
+[
+"It's cold, so let's turn on the heating.",
+"s"
+],
+[
+"I went to the house yesterday, but nobody was home.",
+"s"
+],
+[
+"Home and furniture",
+"u"
+],
+[
+"My mother told me to tidy up.",
+"s"
+],
+[
+"I take out the rubbish every morning.",
+"s"
+],
+[
+"The laundry is already dry.",
+"s"
+],
+[
+"Please put the futon in the closet.",
+"s"
+],
+[
+"At weekends I help my dad clean.",
+"s"
+],
+[
+"Looking after the dog is my job.",
+"s"
+],
+[
+"Housework",
+"u"
+],
+[
+"I'm planning to grill steak tonight.",
+"s"
+],
+[
+"First, please boil some water.",
+"s"
+],
+[
+"I think Japanese rice is delicious.",
+"s"
+],
+[
+"My mother pickles cucumbers.",
+"s"
+],
+[
+"I want to learn how to make miso soup.",
+"s"
+],
+[
+"I plan to bake a cake for my sister's birthday.",
+"s"
+],
+[
+"Cooking",
+"u"
+],
+[
+"order (food)",
+"w",
+"注文"
+],
+[
+"I'm thinking of having a meal together sometime.",
+"s"
+],
+[
+"This coffee is a bit bitter.",
+"s"
+],
+[
+"A seat by the window would be good.",
+"s"
+],
+[
+"I don't plan to drink alcohol today.",
+"s"
+],
+[
+"I'm thinking of booking a restaurant.",
+"s"
+],
+[
+"Yesterday my senior treated me to a meal.",
+"s"
+],
+[
+"supermarket",
+"w",
+"スーパー"
+],
+[
+"I have to pay by card.",
+"s"
+],
+[
+"Excuse me, where's the shoe department?",
+"s"
+],
+[
+"I buy after comparing prices.",
+"s"
+],
+[
+"It's a present, so please wrap it.",
+"s"
+],
+[
+"Don't forget your change.",
+"s"
+],
+[
+"There are so many colours, it's hard to choose.",
+"s"
+],
+[
+"Shopping and prices",
+"u"
+],
+[
+"to suit, look good on",
+"w",
+"似合う"
+],
+[
+"size",
+"w",
+"サイズ"
+],
+[
+"plain, sober",
+"w",
+"地味"
+],
+[
+"flashy, showy",
+"w",
+"派手"
+],
+[
+"This shirt is cotton and soft.",
+"s"
+],
+[
+"You don't have to take off your shoes.",
+"s"
+],
+[
+"That hat really suits you.",
+"s"
+],
+[
+"I wore a kimono at the coming-of-age ceremony.",
+"s"
+],
+[
+"These trousers aren't my size.",
+"s"
+],
+[
+"My dad has been growing a beard lately.",
+"s"
+],
+[
+"Clothes and fashion",
+"u"
+],
+[
+"injury",
+"w",
+"怪我"
+],
+[
+"I'm not feeling well today.",
+"s"
+],
+[
+"I hope you get better soon.",
+"s"
+],
+[
+"I went to visit my sick friend.",
+"s"
+],
+[
+"This medicine makes you sleepy.",
+"s"
+],
+[
+"Please don't overdo it.",
+"s"
+],
+[
+"My grandfather can leave hospital next week.",
+"s"
+],
+[
+"At the doctor's",
+"u"
+],
+[
+"On my days off I do things like swimming and running.",
+"s"
+],
+[
+"I exercised every day and lost five kilos.",
+"s"
+],
+[
+"We won yesterday's match.",
+"s"
+],
+[
+"I've put on a bit of weight lately.",
+"s"
+],
+[
+"My dad likes fishing in the sea.",
+"s"
+],
+[
+"At weekends I play tennis, watch films and so on.",
+"s"
+],
+[
+"Keeping fit",
+"u"
+],
+[
+"I'm going to Hokkaido the week after next.",
+"s"
+],
+[
+"We ate our packed lunch while looking at the view.",
+"s"
+],
+[
+"I went sightseeing at temples in Kyoto.",
+"s"
+],
+[
+"I bought souvenirs for my friends.",
+"s"
+],
+[
+"We talked while walking around the lake.",
+"s"
+],
+[
+"I visited my old teacher.",
+"s"
+],
+[
+"Holidays",
+"u"
+],
+[
+"front desk",
+"w",
+"フロント"
+],
+[
+"breakfast",
+"w",
+"朝食"
+],
+[
+"When you get to the hotel, please go to reception.",
+"s"
+],
+[
+"Tonight I'm staying near the station.",
+"s"
+],
+[
+"I left something behind in the room.",
+"s"
+],
+[
+"What time does breakfast start?",
+"s"
+],
+[
+"When we're ready, let's leave our bags at the front desk.",
+"s"
+],
+[
+"It was a shame the room didn't face the lake.",
+"s"
+],
+[
+"At the hotel",
+"u"
+],
+[
+"If you hurry, you'll make the train.",
+"s"
+],
+[
+"The plane departs at ten.",
+"s"
+],
+[
+"Morning trains are always crowded.",
+"s"
+],
+[
+"The bus broke down and I was late.",
+"s"
+],
+[
+"Let's get petrol on the way.",
+"s"
+],
+[
+"Please come as soon as you can.",
+"s"
+],
+[
+"Trains, buses and planes",
+"u"
+],
+[
+"straight ahead",
+"w",
+"真っ直ぐ"
+],
+[
+"traffic light",
+"w",
+"信号"
+],
+[
+"If you go straight along this street, you'll find the station.",
+"s"
+],
+[
+"I'm looking for the post office.",
+"s"
+],
+[
+"Cross at the lights and the bank is on the right.",
+"s"
+],
+[
+"I don't know the way. Could you show me?",
+"s"
+],
+[
+"Please turn left at the next corner.",
+"s"
+],
+[
+"I took the wrong way and went back to the station.",
+"s"
+],
+[
+"I go to school even in rain or a typhoon.",
+"s"
+],
+[
+"In autumn the leaves turn red.",
+"s"
+],
+[
+"I had no umbrella and got soaked.",
+"s"
+],
+[
+"I planted flowers in the garden.",
+"s"
+],
+[
+"My favourite season is spring.",
+"s"
+],
+[
+"It gets cold at night, so wear a coat.",
+"s"
+],
+[
+"part-time job",
+"w",
+"パート"
+],
+[
+"You look busy with all the meetings today.",
+"s"
+],
+[
+"Lunch break is an hour.",
+"s"
+],
+[
+"My mother works part-time at a supermarket.",
+"s"
+],
+[
+"The manager seems irritated today.",
+"s"
+],
+[
+"Good luck with your new job.",
+"s"
+],
+[
+"The office is in front of the station.",
+"s"
+],
+[
+"I hear she's taking an exam next month.",
+"s"
+],
+[
+"I go to cram school every day.",
+"s"
+],
+[
+"I'm keeping up my Japanese studies.",
+"s"
+],
+[
+"Pronunciation is hard, but I'm used to it now.",
+"s"
+],
+[
+"I review today's lesson before bed.",
+"s"
+],
+[
+"I look up words I don't know in the dictionary.",
+"s"
+],
+[
+"Studying",
+"u"
+],
+[
+"saving (a file)",
+"w",
+"保存"
+],
+[
+"file",
+"w",
+"ファイル"
+],
+[
+"battery",
+"w",
+"電池"
+],
+[
+"screen",
+"w",
+"画面"
+],
+[
+"email",
+"w",
+"メール"
+],
+[
+"internet",
+"w",
+"インターネット"
+],
+[
+"It seems someone sent an email.",
+"s"
+],
+[
+"I looked up the way on the internet.",
+"s"
+],
+[
+"It looks like my phone battery's about dead.",
+"s"
+],
+[
+"The computer screen is dark.",
+"s"
+],
+[
+"Looks like I forgot to save the file.",
+"s"
+],
+[
+"Phones and computers",
+"u"
+],
+[
+"being moved",
+"w",
+"感動"
+],
+[
+"main character",
+"w",
+"主人公"
+],
+[
+"A new film might be starting next week.",
+"s"
+],
+[
+"My younger brother collects manga.",
+"s"
+],
+[
+"This novel has a sad ending.",
+"s"
+],
+[
+"I'm really looking forward to the concert.",
+"s"
+],
+[
+"That singer is famous in Japan.",
+"s"
+],
+[
+"Films, music and books",
+"u"
+],
+[
+"summer kimono",
+"w",
+"浴衣"
+],
+[
+"fireworks",
+"w",
+"花火"
+],
+[
+"I went to see the fireworks and lost my wallet.",
+"s"
+],
+[
+"At New Year we go to a shrine.",
+"s"
+],
+[
+"In spring we have cherry-blossom viewing in the park.",
+"s"
+],
+[
+"I wore a yukata at the summer festival.",
+"s"
+],
+[
+"I decorated the entrance with flowers.",
+"s"
+],
+[
+"Festivals",
+"u"
+],
+[
+"I'll book the hotel before the trip.",
+"s"
+],
+[
+"Are you free this coming Sunday?",
+"s"
+],
+[
+"Shall we get going soon?",
+"s"
+],
+[
+"I'm waiting for a reply to my email.",
+"s"
+],
+[
+"The date of the trip has finally been decided.",
+"s"
+],
+[
+"How does tomorrow suit you?",
+"s"
+],
+[
+"May I try these shoes on?",
+"s"
+],
+[
+"I tried both, and this one is tastier.",
+"s"
+],
+[
+"My brother and I look alike.",
+"s"
+],
+[
+"I don't have enough money, so I'll go for the cheaper one.",
+"s"
+],
+[
+"Tokyo's population keeps growing.",
+"s"
+],
+[
+"The highest mountain in Japan is Mount Fuji.",
+"s"
+],
+[
+"Comparing things",
+"u"
+],
+[
+"prohibition",
+"w",
+"禁止"
+],
+[
+"to keep, protect",
+"w",
+"守る"
+],
+[
+"My friend carried my bags for me.",
+"s"
+],
+[
+"The school rules are strict.",
+"s"
+],
+[
+"Smoking is not allowed here.",
+"s"
+],
+[
+"Please watch out for cars.",
+"s"
+],
+[
+"If you don't understand, I'll teach you.",
+"s"
+],
+[
+"You have to keep your promises.",
+"s"
+],
+[
+"Rules and advice",
+"u"
+],
+[
+"to drop, lose",
+"w",
+"落とす"
+],
+[
+"I dropped a plate and it broke.",
+"s"
+],
+[
+"I finally found the key I'd lost.",
+"s"
+],
+[
+"The road is icy and easy to slip on.",
+"s"
+],
+[
+"I fixed the computer myself.",
+"s"
+],
+[
+"It can't be helped, so I'll come again tomorrow.",
+"s"
+],
+[
+"Problems",
+"u"
+],
+[
+"I was relieved to hear the result.",
+"s"
+],
+[
+"I'll decide after talking it over with my mother.",
+"s"
+],
+[
+"I fell over in front of everyone, and it was embarrassing.",
+"s"
+],
+[
+"Living alone is a bit lonely.",
+"s"
+],
+[
+"Please let me hear your opinion.",
+"s"
+],
+[
+"Feelings and opinions",
+"u"
+],
+[
+"environment",
+"w",
+"環境"
+],
+[
+"nature",
+"w",
+"自然"
+],
+[
+"Everyone promised to pick up litter, but nobody came.",
+"s"
+],
+[
+"The air in cities is dirty.",
+"s"
+],
+[
+"Let's take care of nature.",
+"s"
+],
+[
+"Let's sort plastic bottles properly when we throw them away.",
+"s"
+],
+[
+"The sea was polluted, so we couldn't swim.",
+"s"
+],
+[
+"There are all kinds of problems in the world.",
+"s"
+],
+[
+"Our planet",
+"u"
+],
+[
+"I like the countryside because it's quiet.",
+"s"
+],
+[
+"This town has a small population.",
+"s"
+],
+[
+"Transport is inconvenient in the suburbs.",
+"s"
+],
+[
+"The town has completely changed, hasn't it?",
+"s"
+],
+[
+"Life in Tokyo is fun but tiring.",
+"s"
+],
+[
+"I have plenty of free time at weekends, so I go to the countryside.",
+"s"
+],
+[
+"City and countryside",
+"u"
+],
+[
+"When I was a child, I wanted to be a doctor.",
+"s"
+],
+[
+"In the future I want to work abroad.",
+"s"
+],
+[
+"I'm interested in history.",
+"s"
+],
+[
+"I plan to study in Japan next year.",
+"s"
+],
+[
+"You can definitely do it.",
+"s"
+],
+[
+"I'll keep doing my best from now on.",
+"s"
+],
+[
+"Dreams and plans",
+"u"
+],
+[
+"My wallet was stolen.",
+"s"
+],
+[
+"First, I called the police.",
+"s"
+],
+[
+"At first nobody believed me.",
+"s"
+],
+[
+"The police caught the thief.",
+"s"
+],
+[
+"I was told off by the teacher.",
+"s"
+],
+[
+"In the end, my wallet came back.",
+"s"
+],
+[
+"Telling a story",
+"u"
+],
+[
+"My mother made me take piano lessons.",
+"s"
+],
+[
+"My older sister recently got married.",
+"s"
+],
+[
+"The other day I saw my grandfather for the first time in a while.",
+"s"
+],
+[
+"Let me share some happy news.",
+"s"
+],
+[
+"My grandmother passed away last year.",
+"s"
+],
+[
+"Nothing much has changed.",
+"s"
+],
+[
+"Personal news",
+"u"
+],
+[
+"trouble, nuisance",
+"w",
+"迷惑"
+],
+[
+"to be careful",
+"w",
+"気をつける"
+],
+[
+"At last I can use chopsticks well.",
+"s"
+],
+[
+"In Japan people bow when they greet each other.",
+"s"
+],
+[
+"Sorry for being late.",
+"s"
+],
+[
+"You'd better apologise properly.",
+"s"
+],
+[
+"Talking on the phone on the train bothers people.",
+"s"
+],
+[
+"I said thank you in a letter.",
+"s"
+],
+[
+"Customs and manners",
+"u"
+],
+[
+"memory",
+"w",
+"思い出"
+],
+[
+"I had all kinds of experiences in Japan.",
+"s"
+],
+[
+"Everyone was very kind.",
+"s"
+],
+[
+"I wasn't in Japan for a while.",
+"s"
+],
+[
+"I'll never forget my memories of studying abroad.",
+"s"
+],
+[
+"My Japanese was slow to improve, but it was fun.",
+"s"
+],
+[
+"Looking back",
+"u"
 ]
 ]
