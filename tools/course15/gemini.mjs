@@ -53,3 +53,16 @@ export async function askHard(prompt, opts, deadline) {
   }
   return null;
 }
+// save work to the branch every few minutes, so a cut-off run never loses what it made
+import { execSync } from "node:child_process";
+let lastPush = Date.now();
+export function checkpoint(force = false) {
+  if (!process.env.GITHUB_ACTIONS) return;
+  if (!force && Date.now() - lastPush < 8 * 60000) return;
+  lastPush = Date.now();
+  try {
+    const br = process.env.GITHUB_REF_NAME;
+    execSync(`git config user.name polyneco-course-bot && git config user.email actions@users.noreply.github.com && git add -A tools/course15 && (ls app/tr >/dev/null 2>&1 && git add -A app/tr || true) && (git diff --cached --quiet || git commit -qm "Course v15 tools: progress") && git pull --rebase -q origin ${br} && git push -q origin HEAD:${br}`, { stdio: "inherit", shell: "/bin/bash" });
+    console.log("  (saved to the branch)");
+  } catch (e) { console.log("  could not save yet: " + e.message.slice(0, 120)); }
+}

@@ -2,7 +2,7 @@
 // TASK_ARGS: level (B1 or B2). Writes ja/out/<lv>_assign.json {word|reading: unit number}
 import fs from "node:fs";
 import path from "node:path";
-import { askHard, sleep } from "./gemini.mjs";
+import { askHard, sleep, checkpoint } from "./gemini.mjs";
 const here = path.dirname(new URL(import.meta.url).pathname);
 const LV = (process.env.TASK_ARGS || "B1").trim();
 const SRC = { B1: "n3.csv", B2: "n2.csv" }[LV];
@@ -34,7 +34,7 @@ ${b.map((r, k) => `${k}. ${r[0]} (${r[1]}) = ${r[2]}`).join("\n")}`;
   const res = await askHard(p, { temperature: 0.1 }, deadline);
   if (!res) { console.log("stopping for now"); break; }
   for (const o of res) { const r = b[o && o.i]; if (r) done[key(r)] = Number(o.u) || 0; }
-  fs.writeFileSync(OUT, JSON.stringify(done));
+  fs.writeFileSync(OUT, JSON.stringify(done)); checkpoint();
   console.log(`  ${Object.keys(done).length} / ${words.length}`);
   await sleep(3000);
 }

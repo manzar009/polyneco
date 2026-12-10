@@ -5,7 +5,7 @@
 // Safe to stop and run again: what is done is kept.
 import fs from "node:fs";
 import path from "node:path";
-import { askHard, sleep } from "./gemini.mjs";
+import { askHard, sleep, checkpoint } from "./gemini.mjs";
 const here = path.dirname(new URL(import.meta.url).pathname);
 const root = path.join(here, "..", "..");
 const UI = ["ja", "zh", "es", "fr", "de", "ar"];
@@ -42,7 +42,7 @@ for (let i = 0; i < todo.length; i += BATCH) {
     const row = batch[o && o.i]; if (!row) continue;
     for (const u of UI) if (typeof o[u] === "string" && o[u].trim()) TR[u][row[0]] = o[u].trim();
   }
-  save(); n += batch.length;
+  save(); n += batch.length; checkpoint();
   console.log(`  ${Math.min(i + BATCH, todo.length)} / ${todo.length}`);
   await sleep(Number(process.env.GAP_MS || 4000));
 }

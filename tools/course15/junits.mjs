@@ -2,7 +2,7 @@
 // TASK_ARGS: level. Reads ja/syllabus.json and ja/out/<lv>_assign.json. Writes ja/out/<lv>_units.json {unitIndex: {...}}
 import fs from "node:fs";
 import path from "node:path";
-import { askHard, sleep } from "./gemini.mjs";
+import { askHard, sleep, checkpoint } from "./gemini.mjs";
 const here = path.dirname(new URL(import.meta.url).pathname);
 const LV = (process.env.TASK_ARGS || "B1").trim();
 const N = LV === "B1" ? "N3" : "N2";
@@ -42,7 +42,7 @@ Use names like ユキ, ケン, ミア, 田中さん. Avoid anything violent, sex
   if (!res) { console.log("stopping for now"); break; }
   res.words = (res.words || []).map((i) => cands[i]).filter(Boolean).map((k) => [k, mean[k] || ""]);
   done[u] = res;
-  fs.writeFileSync(OUT, JSON.stringify(done, null, 1));
+  fs.writeFileSync(OUT, JSON.stringify(done, null, 1)); checkpoint();
   console.log(`  ${LV} unit ${u + 1}: ${res.words.length} words, ${(res.sentences || []).length} sentences`);
   await sleep(3000);
 }
