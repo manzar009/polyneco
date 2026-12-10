@@ -2572,7 +2572,7 @@ function sweepRings(root,dur=1.1){if(!root)return;
 const SILENT_MP3='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//OEwAAAAAAAAAAAAEluZm8AAAAPAAAABQAAAqAAbW1tbW1tbW1tbW1tbW1tbW1tbZKSkpKSkpKSkpKSkpKSkpKSkpKStra2tra2tra2tra2tra2tra2trbb29vb29vb29vb29vb29vb29vb2///////////////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQEUAAAAAAAAAKgvT9A1gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//NExAAAAANIAAAAAExBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExFMAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKYAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
 const vkey=t=>String(t).normalize('NFC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'');
 const CLIP_LANGS=['ja','en','es','fr','de','ar'],CLIPS={},CLIPLOAD={};
-function loadClips(lg){if(!CLIP_LANGS.includes(lg))return Promise.resolve(null);if(CLIPS[lg])return Promise.resolve(CLIPS[lg]);
+function loadClips(lg){if(!CLIP_LANGS.includes(lg))return Promise.resolve(null);loadOpen(lg);if(CLIPS[lg])return Promise.resolve(CLIPS[lg]);
  return CLIPLOAD[lg]||(CLIPLOAD[lg]=fetch(`audio/${lg}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>CLIPS[lg]=j||{}).catch(()=>{delete CLIPLOAD[lg];return null}))}
 const AUD=(()=>{try{const a=new Audio();a.preload='auto';return a}catch(e){return null}})();
 let SPK=0,AUD_OK=false;
@@ -2602,7 +2602,11 @@ const ttsText=t=>String(t).replace(/[!！¡~～♪★☆•·←→「」『』]
 let NOVOICE_TOLD={};
 function noVoice(lg){if(NOVOICE_TOLD[lg])return;NOVOICE_TOLD[lg]=1;try{toast(`${ic('speaker')} This device has no ${LANGS[lg]?LANGS[lg].name:''} voice yet. Add one in your phone settings.`,3200)}catch(e){}}
 function stopVoice(){SPK++;try{AUD&&AUD.pause()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
-function clipFor(text,lg){const m=CLIPS[lg];return m?m[vkey(text)]:null}
+/* v15: lines without a Kore clip yet use a free open-source voice made ahead of time (audio/open/<lang>/<hash>.mp3) */
+const OPENV={},OPENL={};
+const vhash=t=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(vkey(t))){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,'0')};
+function loadOpen(lg){return OPENL[lg]||(OPENL[lg]=fetch('audio/open/'+lg+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>{OPENV[lg]=new Set(a||[])}).catch(()=>{delete OPENL[lg]}))}
+function clipFor(text,lg){const m=CLIPS[lg],c=m&&m[vkey(text)];if(c)return c;const o=OPENV[lg];if(!o)return null;const h=vhash(text);return o.has(h)?'audio/open/'+lg+'/'+h+'.mp3':null}
 /* plays one text; resolves true when it finished, false when it was stopped or could not play */
 function sayOne(text,code,tok){return new Promise(res=>{const lg=(code||'').slice(0,2).toLowerCase();const c=clipFor(text,lg);
  if(c&&AUD){let done=false;const fin=ok=>{if(done)return;done=true;AUD.onended=AUD.onerror=null;res(ok)};

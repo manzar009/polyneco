@@ -2422,13 +2422,18 @@ const nextUnit=()=>allUnits().find(k=>unitPct(k)<1)||allUnits()[0];
 const LSK=[{id:'words',name:'Words',icon:'words',bg:'#FFF1E5'},{id:'listen',name:'Listening',icon:'ear',bg:'#E9F6FF'},{id:'read',name:'Reading',icon:'eye',bg:'#F1ECFF'},{id:'quiz',name:'Quiz',icon:'quiz',bg:'#FFF7DC'}];
 
 const CLIPS2={},CLOAD={};
-function clips(lg){if(!CLIP_LANGS.includes(lg))return Promise.resolve(null);if(CLIPS2[lg])return Promise.resolve(CLIPS2[lg]);
+/* v15: free open-source voice for lines without a Kore clip yet (app/audio/open/<lang>/<hash>.mp3) */
+const OPENV={},OPENL={};
+const vhash=t=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(vkey(t))){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,'0')};
+function loadOpen(lg){return OPENL[lg]||(OPENL[lg]=fetch('app/audio/open/'+lg+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>{OPENV[lg]=new Set(a||[])}).catch(()=>{delete OPENL[lg]}))}
+function openClip(text,lg){const o=OPENV[lg];if(!o)return null;const h=vhash(text);return o.has(h)?'app/audio/open/'+lg+'/'+h+'.mp3':null}
+function clips(lg){if(!CLIP_LANGS.includes(lg))return Promise.resolve(null);loadOpen(lg);if(CLIPS2[lg])return Promise.resolve(CLIPS2[lg]);
  return CLOAD[lg]||(CLOAD[lg]=fetch(`audio/${lg}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>CLIPS2[lg]=j||{}).catch(()=>{delete CLOAD[lg];return null}))}
 const AUD=new Audio();let VOICES=[];const lv=()=>{try{VOICES=speechSynthesis.getVoices()||[]}catch(e){}};lv();try{speechSynthesis.onvoiceschanged=lv}catch(e){}
 function tts(text,lg){try{const code=LANGS[lg].code,base=lg;if(!VOICES.length)lv();const c=VOICES.filter(v=>(v.lang||'').toLowerCase().replace('_','-').startsWith(base));
  const v=c.find(v=>/premium|natural|neural|enhanced|google/i.test(v.name))||c[0];const u=new SpeechSynthesisUtterance(String(text).replace(/[{}~]/g,''));u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=lg==='ja'?.92:.9;u.pitch=1.06;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 async function say(text,lg=L()){if(!S.sound)return;try{speechSynthesis.cancel();AUD.pause()}catch(e){}
- const m=await Promise.race([clips(lg),new Promise(r=>setTimeout(()=>r(null),700))]);const c=m&&m[vkey(text)];
+ const m=await Promise.race([clips(lg),new Promise(r=>setTimeout(()=>r(null),700))]);const c=m&&m[vkey(text)]||openClip(text,lg);
  if(c){try{AUD.src=c;AUD.currentTime=0;await AUD.play();return}catch(e){}}
  tts(text,lg)}
 clips(L());
