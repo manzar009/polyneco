@@ -1,0 +1,248 @@
+## 1
+W: hello=a word used to greet someone; hi=a friendly way to say hello; goodbye=a word used when leaving someone; bye=a short way to say goodbye; good morning=a greeting before noon; good evening=a greeting after dark; good night=what you say before sleeping; thank you=words to show you are grateful; please=a polite word when you ask for something; sorry=a word to say you feel bad about something; excuse me=a polite way to get attention; see you later=goodbye, until another time
+{Hello}, Tom! How are you?
+{Good morning}, Mrs Brown.
+{Thank you} very much! — You're welcome.
+A cup of tea, {please}.
+{Excuse me}, where is the station?
+Bye, {see you later}!
+## 2
+W: name=what you are called; I am=I + be; you are=you + be; he is=he + be; she is=she + be; student=a person who studies; nice to meet you=what you say when you meet someone new; from=showing where someone started; my=belonging to me; your=belonging to you; also=too, as well; teacher=a person who teaches
+My {name} is Sam.
+{I am} a student.
+{She is} a teacher.
+{Nice to meet you}, Emma.
+Where are you {from}?
+I'm a student {too}.
+## 3
+W: country=a nation with its own government; language=the words people use to talk; city=a big town; English=the language of England; Spanish=the language of Spain; Japanese=the language of Japan; speak=to say words; a little=not much; England=a country in the UK; an=a, before a vowel sound; the=used for a particular thing; capital=the main city of a country
+London is {the} capital of England.
+I speak {a little} Japanese.
+It's {an} old city.
+What {country} are you from?
+English is a useful {language}.
+Do you {speak} Spanish?
+## 4
+W: family=parents, children and relatives; father=dad; mother=mum; brother=a boy with the same parents as you; sister=a girl with the same parents as you; son=a male child; daughter=a female child; grandfather=your parent's father; grandmother=your parent's mother; parents=your mother and father; children=more than one child; married=having a husband or wife
+This is my {family}.
+I have two {brothers}.
+My {grandmother} is eighty.
+They have three {children}.
+My {parents} live in Leeds.
+My sister is {married}.
+## 5
+W: one=the number 1; two=the number 2; three=the number 3; five=the number 5; ten=the number 10; twenty=the number 20; thirty=the number 30; year=twelve months; old=having lived a long time; number=a word or sign for an amount; have got=to have; age=how old someone is
+I'm twenty years {old}.
+How {old} are you?
+I've {got} two sisters.
+What's your phone {number}?
+She has {three} cats.
+My dad is {fifty}.
+## 6
+W: job=the work you do for money; doctor=a person who treats ill people; nurse=a person who cares for ill people; engineer=a person who designs machines or buildings; waiter=a person who serves food in a restaurant; office=a room where people work at desks; hospital=a place where ill people get treatment; shop=a place where you buy things; company=a business; work=to do a job; busy=having a lot to do; friendly=kind and pleasant
+My mother is a {doctor}.
+He {works} in a hospital.
+My office is very {busy}.
+She's a {friendly} nurse.
+He has a new {job}.
+I work for a big {company}.
+## 7
+W: today=this day; tomorrow=the day after today; yesterday=the day before today; Monday=the first day of the working week; Friday=the last day of the working week; Saturday=the first day of the weekend; Sunday=the last day of the weekend; week=seven days; time=hours and minutes; there is=used to say something exists; there are=used to say things exist; day=twenty-four hours
+{Today} is Monday.
+{There is} a market on Saturday.
+{There are} seven days in a week.
+I'm free {tomorrow}.
+The shop is closed on {Sunday}.
+What {time} is it?
+## 8
+W: get up=to get out of bed; breakfast=the first meal of the day; shower=washing under running water; early=before the usual time; late=after the usual time; always=every time; never=not ever; morning=the early part of the day; evening=the end of the day; don't=do not; doesn't=does not; sleep=to rest with your eyes closed
+I {get up} at seven.
+I {don't} drink coffee.
+She {doesn't} work on Fridays.
+I {always} have breakfast.
+I go to bed {late}.
+I have a {shower} in the morning.
+## 9
+W: food=what people eat; bread=food made from flour and baked; rice=small white grains you cook; chicken=meat from a hen; fish=an animal that lives in water; meat=food from animals; egg=what a hen lays; cheese=food made from milk; fruit=sweet food from plants, like apples; vegetables=plants you eat, like carrots; do you=used to ask questions; what=used to ask about things
+{What} do you eat for lunch?
+{Do you} like fish?
+I don't eat {meat}.
+Is there any {bread}?
+I eat {fruit} every day.
+She loves {cheese}.
+## 10
+W: coffee=a hot brown drink; tea=a hot drink made with leaves; water=a clear drink; milk=a white drink from cows; juice=a drink made from fruit; glass=a cup made of glass; cup=a small container for hot drinks; drink=to take liquid into your mouth; café=a small place for drinks and snacks; usually=most of the time; every day=each day; sugar=something sweet you add to drinks
+I {drink} coffee every morning.
+She {usually} has tea.
+A {glass} of water, please.
+Do you take {sugar}?
+We meet at the {café} on Fridays.
+He drinks orange {juice} every day.
+## 11
+W: house=a building where people live; flat=a home on one floor of a building; kitchen=the room where you cook; bedroom=the room where you sleep; bathroom=the room with a bath or shower; living room=the room where you relax; table=furniture with a flat top; chair=a seat for one person; bed=furniture for sleeping; window=an opening with glass in a wall; door=what you open to go in; right now=at this moment
+I'm {cooking} in the kitchen right now.
+She's {sleeping} in the bedroom.
+We live in a small {flat}.
+The {living room} is big.
+Can you close the {window}?
+They're watching TV in the {living room} now.
+## 12
+W: bank=a place for money; pharmacy=a shop that sells medicine; supermarket=a big food shop; park=a green public space; street=a road in a town; square=an open area in a town; station=where trains stop; museum=a building with old or interesting things; cinema=a place to watch films; can=to be able to; can't=cannot; near=not far
+You {can} buy medicine at the pharmacy.
+I {can't} find the station.
+Is there a {bank} near here?
+The {supermarket} is open late.
+Let's go to the {cinema}.
+The {museum} is in the square.
+## 13
+W: left=the opposite of right; right=the opposite of left; straight on=forward, without turning; far=a long way; here=in this place; there=in that place; map=a picture of an area; corner=where two streets meet; want=to wish for; would like=a polite way to say want; way=a route; turn=to change direction
+I {want} a map.
+I'd {like} to go to the museum.
+Turn {left} at the corner.
+Go {straight on}.
+Is it {far}?
+Excuse me, which {way} is the station?
+## 14
+W: buy=to get something with money; price=how much something costs; expensive=costing a lot; cheap=not costing much; money=what you use to pay; card=a plastic card for paying; bag=something you carry things in; market=a place with stalls selling things; pay=to give money for something; your=belonging to you; his=belonging to him; her=belonging to her
+Is this {your} bag?
+That's {his} car.
+It's too {expensive}.
+Can I pay by {card}?
+I {buy} vegetables at the market.
+What's the {price} of this?
+## 15
+W: clothes=things you wear; shirt=a top with buttons; T-shirt=a simple top; trousers=clothes for your legs; skirt=clothes that hang from the waist; dress=one piece of clothing for women; shoes=things you wear on your feet; coat=a warm jacket; red=the colour of blood; blue=the colour of the sky; this=the thing here; those=the things over there
+{This} shirt is blue.
+{Those} shoes are nice.
+I need a new {coat}.
+Her {dress} is red.
+These {trousers} are too long.
+I like your {T-shirt}.
+## 16
+W: weather=how hot, cold, wet or dry it is; sun=the bright light in the sky; rain=water falling from clouds; wind=moving air; cloud=a white or grey shape in the sky; snow=frozen rain; umbrella=what you hold over you in the rain; hot=very warm; cold=not warm; sunny=with lots of sun; degrees=a unit of temperature; windy=with lots of wind
+What's the {weather} like?
+It's twenty {degrees}.
+It's {sunny} today.
+Take your {umbrella}.
+It's very {windy}.
+There's {snow} on the mountains.
+## 17
+W: read=to look at words and understand them; book=pages with writing, bound together; music=sounds that people play or sing; film=a story you watch; dance=to move to music; sing=to make music with your voice; cook=to make food; paint=to make a picture with colours; free time=time when you're not working; guitar=a musical instrument with strings; o'clock=used to say the exact hour; half past=thirty minutes after the hour
+The film starts at eight {o'clock}.
+It's {half past} three.
+In my {free time} I read.
+I play the {guitar}.
+She loves to {dance}.
+This {book} is great.
+## 18
+W: football=a game with a ball and two teams; sport=a game or physical activity; play=to take part in a game; run=to move fast on your feet; swim=to move through water; team=a group that plays together; match=a game between two teams; pool=a place to swim; bike=a bicycle; win=to be the best in a game; like=to enjoy; love=to like very much
+I {like} football.
+She {loves} swimming.
+We {play} tennis on Sundays.
+Our {team} won the match.
+I go to the {pool} on Wednesdays.
+I ride my {bike} to school.
+## 19
+W: body=all of a person; head=the top part of your body; hand=the part at the end of your arm; foot=the part at the end of your leg; eye=what you see with; arm=the part between shoulder and hand; leg=the part you walk on; ill=not well; medicine=something that makes you better; in=inside; on=on top of; under=below
+The medicine is {in} the bag.
+My keys are {on} the table.
+The cat is {under} the bed.
+I'm {ill} today.
+My {head} hurts.
+Wash your {hands}.
+## 20
+W: happy=feeling good; sad=feeling unhappy; tired=needing rest; angry=very cross; nervous=worried before something; calm=not worried; bored=not interested; worried=thinking about problems; in=used with months and years; on=used with days; at=used with times; feel=to have an emotion
+I was born {in} May.
+My birthday is {on} Friday.
+The class starts {at} nine.
+I {feel} happy today.
+Why are you {sad}?
+She's {nervous} before the exam.
+## 21
+W: animal=a living creature; dog=a pet that barks; cat=a pet that says meow; bird=an animal with feathers that flies; horse=a big animal people ride; cow=a farm animal that gives milk; farm=land where food and animals are raised; pet=an animal you keep at home; going to=used for plans; feed=to give food to; zoo=a place where you can see wild animals; rabbit=a small animal with long ears
+I'm {going to} visit the zoo.
+We're going to {feed} the ducks.
+Do you have a {pet}?
+My {dog} is called Max.
+There are cows on the {farm}.
+The {birds} sing in the morning.
+## 22
+W: school=a place where children learn; class=a group of students; exam=a test; homework=school work you do at home; notebook=a book for writing notes; pen=something you write with; board=what a teacher writes on; learn=to get knowledge; must=to have to; have to=to need to; question=something you ask; answer=a reply
+You {must} be quiet in class.
+I {have to} do my homework.
+I have an {exam} tomorrow.
+Do you have a {pen}?
+The teacher writes on the {board}.
+Can I ask a {question}?
+## 23
+W: bus=a big vehicle for many passengers; train=a vehicle that runs on rails; car=a vehicle with four wheels; taxi=a car you pay to ride in; plane=a vehicle that flies; ticket=a paper that lets you travel; stop=a place where a bus stops; on foot=walking; very=to a high degree; a lot=much; airport=where planes take off; drive=to control a car
+I go to work by {bus}.
+The train is {very} fast.
+I walk {a lot}.
+Where can I buy a {ticket}?
+I go to school {on foot}.
+We're taking a {taxi} to the airport.
+## 24
+W: weekend=Saturday and Sunday; rest=to relax; friend=a person you like and know well; visit=to go to see someone; beach=sandy land next to the sea; countryside=land away from towns; mountain=a very high hill; trip=a short journey; and=used to join words; but=used to show a difference; because=used to give a reason; together=with each other
+At the {weekend} I visit my grandparents.
+I stay at home {because} I'm tired.
+I like the beach, {but} I love the mountains.
+We go on a {trip} every summer.
+I {rest} on Sundays.
+We cook {together}.
+## 25
+W: tall=high, not short; short=not tall; young=not old; good-looking=attractive; kind=nice to others; hair=what grows on your head; blond=yellow hair; glasses=what you wear to see better; sit down=to take a seat; come in=to enter; listen=to pay attention to sound; look=to use your eyes
+{Sit down}, please.
+{Come in}!
+{Listen} to me.
+My brother is very {tall}.
+She has long {hair}.
+My grandfather wears {glasses}.
+## 26
+W: big=large; small=little; new=not old; easy=not difficult; difficult=hard to do; long=not short; fast=quick; slow=not fast; heavy=weighing a lot; light=not heavy; comfortable=pleasant to sit or be in; rainy=with lots of rain
+It's {rainy} today.
+This exercise is {easy}.
+My bag is very {heavy}.
+The sofa is {comfortable}.
+My car is {new}.
+The bus is {slow}.
+## 27
+W: month=about four weeks; January=the first month; May=the fifth month; July=the seventh month; December=the last month; spring=the season after winter; summer=the hottest season; autumn=the season after summer; winter=the coldest season; season=one of four parts of the year; could you=a polite way to ask; may I=a polite way to ask for permission
+{Could you} help me, please?
+{May I} open the window?
+My birthday is in {July}.
+My favourite {season} is spring.
+It's very cold in {winter}.
+We go on holiday in {summer}.
+## 28
+W: party=a social event; birthday=the day you were born; present=a gift; cake=a sweet baked food; candle=wax that burns to give light; invite=to ask someone to come; celebrate=to do something special for an event; guest=a person you invite; how much=used to ask about amounts or prices; how many=used to ask about numbers; balloon=a rubber bag filled with air; congratulations=what you say when someone does well
+{How many} guests are coming?
+{How much} is the cake?
+Happy {birthday}, Anna!
+This {present} is for you.
+I'd like to {invite} you to my party.
+{Congratulations} on your new job!
+## 29
+W: phone=a device for talking to people far away; message=a short piece of writing you send; call=to phone someone; write=to put words on paper or screen; answer=to reply; computer=a machine for working with information; email=a message sent by computer; internet=a worldwide computer network; was=past of is; were=past of are; yesterday=the day before today; online=connected to the internet
+I {was} at home yesterday.
+They {were} at the party.
+I'll {call} you tonight.
+I sent you a {message}.
+My {computer} is slow.
+Are you {online}?
+## 30
+W: town=a place smaller than a city; centre=the middle; church=a building for Christian worship; bridge=a structure over a river; river=water that flows across land; building=a structure with walls and a roof; noise=a loud sound; neighbour=a person who lives near you; him=object form of he; her=object form of she; them=object form of they; us=object form of we
+I know {him} from school.
+Can you help {us}?
+I see {them} every day.
+There's a lot of {noise} in the centre.
+My {neighbour} is very kind.
+There's an old {bridge} over the river.
+## 31
+W: day out=a trip for one day; castle=a big old building with strong walls; picnic=a meal you eat outside; ticket office=where you buy tickets; souvenir=something you buy to remember a place; fun=enjoyable; come from=to be born in or live in; where=in what place; photo=a picture from a camera; queue=a line of people waiting; start=to begin; finish=to end
+Where do you {come from}?
+I come {from} Scotland.
+We're having a {picnic} in the park.
+We visited an old {castle}.
+It was a really {fun} day!
+I bought a {souvenir} for my mum.

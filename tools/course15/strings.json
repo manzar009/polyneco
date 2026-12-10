@@ -23249,5 +23249,2779 @@
 [
 "After that we laughed a lot.",
 "s"
+],
+[
+"a friendly way to say hello",
+"w",
+"hi"
+],
+[
+"a greeting before noon",
+"w",
+"good morning"
+],
+[
+"a greeting after dark",
+"w",
+"good evening"
+],
+[
+"what you say before sleeping",
+"w",
+"good night"
+],
+[
+"words to show you are grateful",
+"w",
+"thank you"
+],
+[
+"a polite way to get attention",
+"w",
+"excuse me"
+],
+[
+"goodbye, until another time",
+"w",
+"see you later"
+],
+[
+"Hello, Tom! How are you?",
+"s"
+],
+[
+"Good morning, Mrs Brown.",
+"s"
+],
+[
+"Excuse me, where is the station?",
+"s"
+],
+[
+"Bye, see you later!",
+"s"
+],
+[
+"I + be",
+"w",
+"I am"
+],
+[
+"you + be",
+"w",
+"you are"
+],
+[
+"he + be",
+"w",
+"he is"
+],
+[
+"she + be",
+"w",
+"she is"
+],
+[
+"a person who studies",
+"w",
+"student"
+],
+[
+"what you say when you meet someone new",
+"w",
+"nice to meet you"
+],
+[
+"My name is Sam.",
+"s"
+],
+[
+"I am a student.",
+"s"
+],
+[
+"She is a teacher.",
+"s"
+],
+[
+"Nice to meet you, Emma.",
+"s"
+],
+[
+"the words people use to talk",
+"w",
+"language"
+],
+[
+"the language of Spain",
+"w",
+"Spanish"
+],
+[
+"the language of Japan",
+"w",
+"Japanese"
+],
+[
+"a country in the UK",
+"w",
+"England"
+],
+[
+"the main city of a country",
+"w",
+"capital"
+],
+[
+"London is the capital of England.",
+"s"
+],
+[
+"I speak a little Japanese.",
+"s"
+],
+[
+"It's an old city.",
+"s"
+],
+[
+"What country are you from?",
+"s"
+],
+[
+"English is a useful language.",
+"s"
+],
+[
+"your mother and father",
+"w",
+"parents"
+],
+[
+"more than one child",
+"w",
+"children"
+],
+[
+"I have two brothers.",
+"s"
+],
+[
+"They have three children.",
+"s"
+],
+[
+"My parents live in Leeds.",
+"s"
+],
+[
+"My sister is married.",
+"s"
+],
+[
+"to have",
+"w",
+"have got"
+],
+[
+"I've got two sisters.",
+"s"
+],
+[
+"She has three cats.",
+"s"
+],
+[
+"My dad is fifty.",
+"s"
+],
+[
+"a person who designs machines or buildings",
+"w",
+"engineer"
+],
+[
+"kind and pleasant",
+"w",
+"friendly"
+],
+[
+"My office is very busy.",
+"s"
+],
+[
+"She's a friendly nurse.",
+"s"
+],
+[
+"He has a new job.",
+"s"
+],
+[
+"I work for a big company.",
+"s"
+],
+[
+"used to say something exists",
+"w",
+"there is"
+],
+[
+"used to say things exist",
+"w",
+"there are"
+],
+[
+"There is a market on Saturday.",
+"s"
+],
+[
+"I'm free tomorrow.",
+"s"
+],
+[
+"The shop is closed on Sunday.",
+"s"
+],
+[
+"to get out of bed",
+"w",
+"get up"
+],
+[
+"washing under running water",
+"w",
+"shower"
+],
+[
+"do not",
+"w",
+"don't"
+],
+[
+"does not",
+"w",
+"doesn't"
+],
+[
+"She doesn't work on Fridays.",
+"s"
+],
+[
+"I always have breakfast.",
+"s"
+],
+[
+"I have a shower in the morning.",
+"s"
+],
+[
+"plants you eat, like carrots",
+"w",
+"vegetables"
+],
+[
+"used to ask questions",
+"w",
+"do you"
+],
+[
+"What do you eat for lunch?",
+"s"
+],
+[
+"Do you like fish?",
+"s"
+],
+[
+"I eat fruit every day.",
+"s"
+],
+[
+"She loves cheese.",
+"s"
+],
+[
+"a cup made of glass",
+"w",
+"glass"
+],
+[
+"a small container for hot drinks",
+"w",
+"cup"
+],
+[
+"most of the time",
+"w",
+"usually"
+],
+[
+"each day",
+"w",
+"every day"
+],
+[
+"I drink coffee every morning.",
+"s"
+],
+[
+"She usually has tea.",
+"s"
+],
+[
+"Do you take sugar?",
+"s"
+],
+[
+"We meet at the café on Fridays.",
+"s"
+],
+[
+"He drinks orange juice every day.",
+"s"
+],
+[
+"the room where you relax",
+"w",
+"living room"
+],
+[
+"at this moment",
+"w",
+"right now"
+],
+[
+"I'm cooking in the kitchen right now.",
+"s"
+],
+[
+"She's sleeping in the bedroom.",
+"s"
+],
+[
+"We live in a small flat.",
+"s"
+],
+[
+"The living room is big.",
+"s"
+],
+[
+"Can you close the window?",
+"s"
+],
+[
+"They're watching TV in the living room now.",
+"s"
+],
+[
+"a shop that sells medicine",
+"w",
+"pharmacy"
+],
+[
+"an open area in a town",
+"w",
+"square"
+],
+[
+"a building with old or interesting things",
+"w",
+"museum"
+],
+[
+"a place to watch films",
+"w",
+"cinema"
+],
+[
+"cannot",
+"w",
+"can't"
+],
+[
+"You can buy medicine at the pharmacy.",
+"s"
+],
+[
+"I can't find the station.",
+"s"
+],
+[
+"Is there a bank near here?",
+"s"
+],
+[
+"The supermarket is open late.",
+"s"
+],
+[
+"Let's go to the cinema.",
+"s"
+],
+[
+"The museum is in the square.",
+"s"
+],
+[
+"forward, without turning",
+"w",
+"straight on"
+],
+[
+"a picture of an area",
+"w",
+"map"
+],
+[
+"where two streets meet",
+"w",
+"corner"
+],
+[
+"a polite way to say want",
+"w",
+"would like"
+],
+[
+"I want a map.",
+"s"
+],
+[
+"I'd like to go to the museum.",
+"s"
+],
+[
+"Turn left at the corner.",
+"s"
+],
+[
+"Excuse me, which way is the station?",
+"s"
+],
+[
+"how much something costs",
+"w",
+"price"
+],
+[
+"Is this your bag?",
+"s"
+],
+[
+"That's his car.",
+"s"
+],
+[
+"I buy vegetables at the market.",
+"s"
+],
+[
+"What's the price of this?",
+"s"
+],
+[
+"a simple top",
+"w",
+"T-shirt"
+],
+[
+"things you wear on your feet",
+"w",
+"shoes"
+],
+[
+"This shirt is blue.",
+"s"
+],
+[
+"Those shoes are nice.",
+"s"
+],
+[
+"I need a new coat.",
+"s"
+],
+[
+"These trousers are too long.",
+"s"
+],
+[
+"I like your T-shirt.",
+"s"
+],
+[
+"how hot, cold, wet or dry it is",
+"w",
+"weather"
+],
+[
+"what you hold over you in the rain",
+"w",
+"umbrella"
+],
+[
+"with lots of sun",
+"w",
+"sunny"
+],
+[
+"a unit of temperature",
+"w",
+"degrees"
+],
+[
+"with lots of wind",
+"w",
+"windy"
+],
+[
+"There's snow on the mountains.",
+"s"
+],
+[
+"to make a picture with colours",
+"w",
+"paint"
+],
+[
+"time when you're not working",
+"w",
+"free time"
+],
+[
+"a musical instrument with strings",
+"w",
+"guitar"
+],
+[
+"thirty minutes after the hour",
+"w",
+"half past"
+],
+[
+"It's half past three.",
+"s"
+],
+[
+"She loves to dance.",
+"s"
+],
+[
+"This book is great.",
+"s"
+],
+[
+"a game with a ball and two teams",
+"w",
+"football"
+],
+[
+"a game or physical activity",
+"w",
+"sport"
+],
+[
+"a game between two teams",
+"w",
+"match"
+],
+[
+"a place to swim",
+"w",
+"pool"
+],
+[
+"She loves swimming.",
+"s"
+],
+[
+"We play tennis on Sundays.",
+"s"
+],
+[
+"Our team won the match.",
+"s"
+],
+[
+"I ride my bike to school.",
+"s"
+],
+[
+"something that makes you better",
+"w",
+"medicine"
+],
+[
+"The medicine is in the bag.",
+"s"
+],
+[
+"My keys are on the table.",
+"s"
+],
+[
+"The cat is under the bed.",
+"s"
+],
+[
+"worried before something",
+"w",
+"nervous"
+],
+[
+"not interested",
+"w",
+"bored"
+],
+[
+"I was born in May.",
+"s"
+],
+[
+"My birthday is on Friday.",
+"s"
+],
+[
+"I feel happy today.",
+"s"
+],
+[
+"She's nervous before the exam.",
+"s"
+],
+[
+"a living creature",
+"w",
+"animal"
+],
+[
+"land where food and animals are raised",
+"w",
+"farm"
+],
+[
+"an animal you keep at home",
+"w",
+"pet"
+],
+[
+"to give food to",
+"w",
+"feed"
+],
+[
+"a place where you can see wild animals",
+"w",
+"zoo"
+],
+[
+"a small animal with long ears",
+"w",
+"rabbit"
+],
+[
+"I'm going to visit the zoo.",
+"s"
+],
+[
+"We're going to feed the ducks.",
+"s"
+],
+[
+"a test",
+"w",
+"exam"
+],
+[
+"school work you do at home",
+"w",
+"homework"
+],
+[
+"a book for writing notes",
+"w",
+"notebook"
+],
+[
+"something you write with",
+"w",
+"pen"
+],
+[
+"what a teacher writes on",
+"w",
+"board"
+],
+[
+"to need to",
+"w",
+"have to"
+],
+[
+"You must be quiet in class.",
+"s"
+],
+[
+"I have to do my homework.",
+"s"
+],
+[
+"Can I ask a question?",
+"s"
+],
+[
+"a car you pay to ride in",
+"w",
+"taxi"
+],
+[
+"a vehicle that flies",
+"w",
+"plane"
+],
+[
+"walking",
+"w",
+"on foot"
+],
+[
+"I walk a lot.",
+"s"
+],
+[
+"Where can I buy a ticket?",
+"s"
+],
+[
+"I go to school on foot.",
+"s"
+],
+[
+"We're taking a taxi to the airport.",
+"s"
+],
+[
+"Saturday and Sunday",
+"w",
+"weekend"
+],
+[
+"land away from towns",
+"w",
+"countryside"
+],
+[
+"At the weekend I visit my grandparents.",
+"s"
+],
+[
+"I stay at home because I'm tired.",
+"s"
+],
+[
+"I like the beach, but I love the mountains.",
+"s"
+],
+[
+"We go on a trip every summer.",
+"s"
+],
+[
+"I rest on Sundays.",
+"s"
+],
+[
+"We cook together.",
+"s"
+],
+[
+"high, not short",
+"w",
+"tall"
+],
+[
+"attractive",
+"w",
+"good-looking"
+],
+[
+"yellow hair",
+"w",
+"blond"
+],
+[
+"what you wear to see better",
+"w",
+"glasses"
+],
+[
+"to take a seat",
+"w",
+"sit down"
+],
+[
+"to enter",
+"w",
+"come in"
+],
+[
+"Come in!",
+"s"
+],
+[
+"Listen to me.",
+"s"
+],
+[
+"not fast",
+"w",
+"slow"
+],
+[
+"weighing a lot",
+"w",
+"heavy"
+],
+[
+"pleasant to sit or be in",
+"w",
+"comfortable"
+],
+[
+"with lots of rain",
+"w",
+"rainy"
+],
+[
+"It's rainy today.",
+"s"
+],
+[
+"My bag is very heavy.",
+"s"
+],
+[
+"The bus is slow.",
+"s"
+],
+[
+"the first month",
+"w",
+"January"
+],
+[
+"the seventh month",
+"w",
+"July"
+],
+[
+"the last month",
+"w",
+"December"
+],
+[
+"one of four parts of the year",
+"w",
+"season"
+],
+[
+"a polite way to ask",
+"w",
+"could you"
+],
+[
+"a polite way to ask for permission",
+"w",
+"may I"
+],
+[
+"Could you help me, please?",
+"s"
+],
+[
+"May I open the window?",
+"s"
+],
+[
+"It's very cold in winter.",
+"s"
+],
+[
+"We go on holiday in summer.",
+"s"
+],
+[
+"to ask someone to come",
+"w",
+"invite"
+],
+[
+"to do something special for an event",
+"w",
+"celebrate"
+],
+[
+"a person you invite",
+"w",
+"guest"
+],
+[
+"used to ask about amounts or prices",
+"w",
+"how much"
+],
+[
+"used to ask about numbers",
+"w",
+"how many"
+],
+[
+"a rubber bag filled with air",
+"w",
+"balloon"
+],
+[
+"what you say when someone does well",
+"w",
+"congratulations"
+],
+[
+"How many guests are coming?",
+"s"
+],
+[
+"How much is the cake?",
+"s"
+],
+[
+"Happy birthday, Anna!",
+"s"
+],
+[
+"I'd like to invite you to my party.",
+"s"
+],
+[
+"Congratulations on your new job!",
+"s"
+],
+[
+"a message sent by computer",
+"w",
+"email"
+],
+[
+"a worldwide computer network",
+"w",
+"internet"
+],
+[
+"past of is",
+"w",
+"was"
+],
+[
+"past of are",
+"w",
+"were"
+],
+[
+"connected to the internet",
+"w",
+"online"
+],
+[
+"I was at home yesterday.",
+"s"
+],
+[
+"They were at the party.",
+"s"
+],
+[
+"My computer is slow.",
+"s"
+],
+[
+"Are you online?",
+"s"
+],
+[
+"the middle",
+"w",
+"centre"
+],
+[
+"a building for Christian worship",
+"w",
+"church"
+],
+[
+"a structure over a river",
+"w",
+"bridge"
+],
+[
+"a loud sound",
+"w",
+"noise"
+],
+[
+"object form of he",
+"w",
+"him"
+],
+[
+"I know him from school.",
+"s"
+],
+[
+"Can you help us?",
+"s"
+],
+[
+"I see them every day.",
+"s"
+],
+[
+"There's a lot of noise in the centre.",
+"s"
+],
+[
+"a trip for one day",
+"w",
+"day out"
+],
+[
+"a big old building with strong walls",
+"w",
+"castle"
+],
+[
+"a meal you eat outside",
+"w",
+"picnic"
+],
+[
+"where you buy tickets",
+"w",
+"ticket office"
+],
+[
+"something you buy to remember a place",
+"w",
+"souvenir"
+],
+[
+"to be born in or live in",
+"w",
+"come from"
+],
+[
+"a line of people waiting",
+"w",
+"queue"
+],
+[
+"Where do you come from?",
+"s"
+],
+[
+"I come from Scotland.",
+"s"
+],
+[
+"We visited an old castle.",
+"s"
+],
+[
+"It was a really fun day!",
+"s"
+],
+[
+"I bought a souvenir for my mum.",
+"s"
+],
+[
+"the weekend before this one",
+"w",
+"last weekend"
+],
+[
+"past of visit",
+"w",
+"visited"
+],
+[
+"past of watch",
+"w",
+"watched"
+],
+[
+"past of play",
+"w",
+"played"
+],
+[
+"past of stay",
+"w",
+"stayed"
+],
+[
+"past of cook",
+"w",
+"cooked"
+],
+[
+"past of clean",
+"w",
+"cleaned"
+],
+[
+"past of relax",
+"w",
+"relaxed"
+],
+[
+"not interesting",
+"w",
+"boring"
+],
+[
+"a live music show",
+"w",
+"concert"
+],
+[
+"to make neat",
+"w",
+"tidy"
+],
+[
+"I watched a film on Saturday.",
+"s"
+],
+[
+"We visited my aunt last weekend.",
+"s"
+],
+[
+"I stayed at home on Sunday.",
+"s"
+],
+[
+"She cooked dinner for us.",
+"s"
+],
+[
+"The concert was amazing.",
+"s"
+],
+[
+"the time when you were a child",
+"w",
+"childhood"
+],
+[
+"came into the world",
+"w",
+"was born"
+],
+[
+"past of grow up",
+"w",
+"grew up"
+],
+[
+"past of go",
+"w",
+"went"
+],
+[
+"past of have",
+"w",
+"had"
+],
+[
+"past of come",
+"w",
+"came"
+],
+[
+"past of see",
+"w",
+"saw"
+],
+[
+"a thing children play with",
+"w",
+"toy"
+],
+[
+"school for young children",
+"w",
+"primary school"
+],
+[
+"behaving badly",
+"w",
+"naughty"
+],
+[
+"We went to the beach every summer.",
+"s"
+],
+[
+"I had a red bike.",
+"s"
+],
+[
+"My favourite toy was a teddy bear.",
+"s"
+],
+[
+"I don't remember my first school.",
+"s"
+],
+[
+"your closest friend",
+"w",
+"best friend"
+],
+[
+"past of meet",
+"w",
+"met"
+],
+[
+"did not",
+"w",
+"didn't"
+],
+[
+"past of do",
+"w",
+"did"
+],
+[
+"to disagree angrily",
+"w",
+"argue"
+],
+[
+"to stay in contact",
+"w",
+"keep in touch"
+],
+[
+"to stop being friends",
+"w",
+"fall out"
+],
+[
+"to have a good relationship",
+"w",
+"get on"
+],
+[
+"Did you see Anna yesterday?",
+"s"
+],
+[
+"I met my best friend at school.",
+"s"
+],
+[
+"We always laugh together.",
+"s"
+],
+[
+"We get on really well.",
+"s"
+],
+[
+"Let's keep in touch.",
+"s"
+],
+[
+"tables, chairs, beds and so on",
+"w",
+"furniture"
+],
+[
+"a cupboard for clothes",
+"w",
+"wardrobe"
+],
+[
+"a flat board for things",
+"w",
+"shelf"
+],
+[
+"a light you can move",
+"w",
+"lamp"
+],
+[
+"a soft floor covering",
+"w",
+"carpet"
+],
+[
+"glass you see yourself in",
+"w",
+"mirror"
+],
+[
+"a cold box for food",
+"w",
+"fridge"
+],
+[
+"money you pay to live somewhere",
+"w",
+"rent"
+],
+[
+"a platform outside a window",
+"w",
+"balcony"
+],
+[
+"was in the middle of reading",
+"w",
+"was reading"
+],
+[
+"They were watching TV when I arrived.",
+"s"
+],
+[
+"The rent is very high.",
+"s"
+],
+[
+"We're going to move next month.",
+"s"
+],
+[
+"work you do to keep a house clean",
+"w",
+"housework"
+],
+[
+"washing plates and cups",
+"w",
+"washing-up"
+],
+[
+"clothes that need washing",
+"w",
+"laundry"
+],
+[
+"to clean with a vacuum cleaner",
+"w",
+"vacuum"
+],
+[
+"to make clothes smooth",
+"w",
+"iron"
+],
+[
+"things you throw away",
+"w",
+"rubbish"
+],
+[
+"covered in dust",
+"w",
+"dusty"
+],
+[
+"finished up to now",
+"w",
+"have done"
+],
+[
+"present perfect of clean",
+"w",
+"has cleaned"
+],
+[
+"neat",
+"w",
+"tidy"
+],
+[
+"small jobs at home",
+"w",
+"chores"
+],
+[
+"I have done the washing-up.",
+"s"
+],
+[
+"She has cleaned the kitchen.",
+"s"
+],
+[
+"My room is never tidy.",
+"s"
+],
+[
+"I hate doing chores.",
+"s"
+],
+[
+"to cut into small pieces",
+"w",
+"chop"
+],
+[
+"to cook in hot oil",
+"w",
+"fry"
+],
+[
+"to cook in hot water",
+"w",
+"boil"
+],
+[
+"a box for baking",
+"w",
+"oven"
+],
+[
+"a flat pot for cooking",
+"w",
+"pan"
+],
+[
+"a liquid used in cooking",
+"w",
+"oil"
+],
+[
+"a vegetable that makes you cry",
+"w",
+"onion"
+],
+[
+"Have you ever made bread?",
+"s"
+],
+[
+"I've never cooked fish.",
+"s"
+],
+[
+"I've already chopped the onions.",
+"s"
+],
+[
+"This is my grandma's recipe.",
+"s"
+],
+[
+"a list of food in a restaurant",
+"w",
+"menu"
+],
+[
+"a type of food",
+"w",
+"dish"
+],
+[
+"sweet food after a meal",
+"w",
+"dessert"
+],
+[
+"extra money for the waiter",
+"w",
+"tip"
+],
+[
+"tasting very good",
+"w",
+"delicious"
+],
+[
+"a small first course",
+"w",
+"starter"
+],
+[
+"I've worked here since 2020.",
+"s"
+],
+[
+"We've waited for twenty minutes.",
+"s"
+],
+[
+"Could we see the menu, please?",
+"s"
+],
+[
+"Can we have the bill, please?",
+"s"
+],
+[
+"This soup is delicious.",
+"s"
+],
+[
+"a time when prices are lower",
+"w",
+"sale"
+],
+[
+"money off the price",
+"w",
+"discount"
+],
+[
+"a paper that proves you paid",
+"w",
+"receipt"
+],
+[
+"where you try on clothes",
+"w",
+"fitting room"
+],
+[
+"money in coins and notes",
+"w",
+"cash"
+],
+[
+"a building with many shops",
+"w",
+"shopping centre"
+],
+[
+"less expensive",
+"w",
+"cheaper"
+],
+[
+"costing more",
+"w",
+"more expensive"
+],
+[
+"This coat is cheaper than that one.",
+"s"
+],
+[
+"These shoes are more expensive online.",
+"s"
+],
+[
+"There's a big sale this week.",
+"s"
+],
+[
+"I want to return this shirt.",
+"s"
+],
+[
+"I spent too much money.",
+"s"
+],
+[
+"popular styles of clothes",
+"w",
+"fashion"
+],
+[
+"a way of dressing",
+"w",
+"style"
+],
+[
+"how big something is",
+"w",
+"size"
+],
+[
+"to put on clothes to see if they fit",
+"w",
+"try on"
+],
+[
+"to look good on someone",
+"w",
+"suit"
+],
+[
+"not tight",
+"w",
+"loose"
+],
+[
+"fitting closely",
+"w",
+"tight"
+],
+[
+"shoes that cover your ankles",
+"w",
+"boots"
+],
+[
+"better than all others",
+"w",
+"the best"
+],
+[
+"This is the best shop in town.",
+"s"
+],
+[
+"That's the most expensive dress here.",
+"s"
+],
+[
+"Can I try on these jeans?",
+"s"
+],
+[
+"That colour really suits you.",
+"s"
+],
+[
+"a time to see someone",
+"w",
+"appointment"
+],
+[
+"a doctor's note for medicine",
+"w",
+"prescription"
+],
+[
+"something to make you better",
+"w",
+"medicine"
+],
+[
+"a high temperature",
+"w",
+"fever"
+],
+[
+"a noisy breath from your throat",
+"w",
+"cough"
+],
+[
+"an illness like a bad cold",
+"w",
+"flu"
+],
+[
+"well, not ill",
+"w",
+"healthy"
+],
+[
+"equally",
+"w",
+"as … as"
+],
+[
+"to recover",
+"w",
+"get better"
+],
+[
+"a small piece of medicine",
+"w",
+"pill"
+],
+[
+"a shop selling medicine",
+"w",
+"pharmacy"
+],
+[
+"I'm not as tired as yesterday.",
+"s"
+],
+[
+"I have an appointment at ten.",
+"s"
+],
+[
+"I've got a cough.",
+"s"
+],
+[
+"You need to rest.",
+"s"
+],
+[
+"physical activity",
+"w",
+"exercise"
+],
+[
+"a place to exercise",
+"w",
+"gym"
+],
+[
+"to run slowly",
+"w",
+"jog"
+],
+[
+"how heavy you are",
+"w",
+"weight"
+],
+[
+"part of your body that helps you move",
+"w",
+"muscle"
+],
+[
+"healthy and strong",
+"w",
+"fit"
+],
+[
+"exercises for body and mind",
+"w",
+"yoga"
+],
+[
+"to make your body long",
+"w",
+"stretch"
+],
+[
+"water from your skin when hot",
+"w",
+"sweat"
+],
+[
+"I will start running tomorrow.",
+"s"
+],
+[
+"I want to get fit.",
+"s"
+],
+[
+"She does yoga every morning.",
+"s"
+],
+[
+"Always stretch before you run.",
+"s"
+],
+[
+"I'll jog in the park later.",
+"s"
+],
+[
+"a person visiting a place",
+"w",
+"tourist"
+],
+[
+"something to remember a trip",
+"w",
+"souvenir"
+],
+[
+"land with water all around",
+"w",
+"island"
+],
+[
+"in another country",
+"w",
+"abroad"
+],
+[
+"land next to the sea",
+"w",
+"coast"
+],
+[
+"to put things in a bag",
+"w",
+"pack"
+],
+[
+"should not",
+"w",
+"shouldn't"
+],
+[
+"You should book early.",
+"s"
+],
+[
+"You shouldn't forget your passport.",
+"s"
+],
+[
+"Have you packed your suitcase?",
+"s"
+],
+[
+"We're going abroad this summer.",
+"s"
+],
+[
+"a room for two people",
+"w",
+"double room"
+],
+[
+"the desk at the front of a hotel",
+"w",
+"reception"
+],
+[
+"a reservation",
+"w",
+"booking"
+],
+[
+"a machine that carries people up and down",
+"w",
+"lift"
+],
+[
+"a cloth for drying",
+"w",
+"towel"
+],
+[
+"to say you are unhappy about something",
+"w",
+"complain"
+],
+[
+"what you can see from a place",
+"w",
+"view"
+],
+[
+"want, politely",
+"w",
+"would like"
+],
+[
+"a machine that makes air cool",
+"w",
+"air conditioning"
+],
+[
+"I would like a double room, please.",
+"s"
+],
+[
+"Would you like breakfast?",
+"s"
+],
+[
+"I have a booking for two nights.",
+"s"
+],
+[
+"where you get on a train",
+"w",
+"platform"
+],
+[
+"when something is late",
+"w",
+"delay"
+],
+[
+"a list of times",
+"w",
+"timetable"
+],
+[
+"a ticket there and back",
+"w",
+"return ticket"
+],
+[
+"bags for travel",
+"w",
+"luggage"
+],
+[
+"leaving",
+"w",
+"departure"
+],
+[
+"coming",
+"w",
+"arrival"
+],
+[
+"Are there any seats left?",
+"s"
+],
+[
+"I need some help with my luggage.",
+"s"
+],
+[
+"The train leaves from platform two.",
+"s"
+],
+[
+"There's a delay of twenty minutes.",
+"s"
+],
+[
+"A return ticket to York, please.",
+"s"
+],
+[
+"red, yellow and green lights",
+"w",
+"traffic lights"
+],
+[
+"a circle where roads meet",
+"w",
+"roundabout"
+],
+[
+"to not know where you are",
+"w",
+"get lost"
+],
+[
+"much or many",
+"w",
+"a lot of"
+],
+[
+"where two roads cross",
+"w",
+"crossroads"
+],
+[
+"the path next to a road",
+"w",
+"pavement"
+],
+[
+"There isn't much traffic today.",
+"s"
+],
+[
+"There are many shops on this street.",
+"s"
+],
+[
+"There are a lot of tourists here.",
+"s"
+],
+[
+"Cross the road at the crossroads.",
+"s"
+],
+[
+"plants, animals and landscapes",
+"w",
+"nature"
+],
+[
+"a large area of trees",
+"w",
+"forest"
+],
+[
+"a large area of water",
+"w",
+"lake"
+],
+[
+"the colourful part of a plant",
+"w",
+"flower"
+],
+[
+"very bad weather",
+"w",
+"storm"
+],
+[
+"the space above the earth",
+"w",
+"sky"
+],
+[
+"thick cloud near the ground",
+"w",
+"fog"
+],
+[
+"not anywhere",
+"w",
+"nowhere"
+],
+[
+"Nobody was in the forest.",
+"s"
+],
+[
+"There's nothing to do here.",
+"s"
+],
+[
+"I've got nowhere to go.",
+"s"
+],
+[
+"We walked by the lake.",
+"s"
+],
+[
+"There was a big storm last night.",
+"s"
+],
+[
+"You can see the stars tonight.",
+"s"
+],
+[
+"a written work agreement",
+"w",
+"contract"
+],
+[
+"money you earn each month",
+"w",
+"salary"
+],
+[
+"a meeting for a job",
+"w",
+"interview"
+],
+[
+"a person you work with",
+"w",
+"colleague"
+],
+[
+"a planned piece of work",
+"w",
+"project"
+],
+[
+"a person who buys something",
+"w",
+"customer"
+],
+[
+"to stop working",
+"w",
+"retire"
+],
+[
+"She's the colleague who helped me.",
+"s"
+],
+[
+"This is the project which I told you about.",
+"s"
+],
+[
+"My dad will retire next year.",
+"s"
+],
+[
+"something you study",
+"w",
+"subject"
+],
+[
+"to not pass",
+"w",
+"fail"
+],
+[
+"a place with books to borrow",
+"w",
+"library"
+],
+[
+"short written points",
+"w",
+"notes"
+],
+[
+"a university qualification",
+"w",
+"degree"
+],
+[
+"part of a school year",
+"w",
+"term"
+],
+[
+"to study again before an exam",
+"w",
+"revise"
+],
+[
+"If you revise, you'll pass.",
+"s"
+],
+[
+"If it rains, I'll stay at home.",
+"s"
+],
+[
+"She got a good mark.",
+"s"
+],
+[
+"the front of a phone or computer",
+"w",
+"screen"
+],
+[
+"secret word for logging in",
+"w",
+"password"
+],
+[
+"a program on a phone",
+"w",
+"app"
+],
+[
+"to copy from the internet",
+"w",
+"download"
+],
+[
+"what you use to charge a phone",
+"w",
+"charger"
+],
+[
+"what stores power",
+"w",
+"battery"
+],
+[
+"websites for sharing",
+"w",
+"social media"
+],
+[
+"a saved document",
+"w",
+"file"
+],
+[
+"to remove",
+"w",
+"delete"
+],
+[
+"did regularly in the past",
+"w",
+"used to"
+],
+[
+"did not do in the past",
+"w",
+"didn't use to"
+],
+[
+"I used to have a big old computer.",
+"s"
+],
+[
+"I didn't use to have a smartphone.",
+"s"
+],
+[
+"I forgot my password.",
+"s"
+],
+[
+"My battery is dead.",
+"s"
+],
+[
+"Don't delete that photo!",
+"s"
+],
+[
+"a long story book",
+"w",
+"novel"
+],
+[
+"a writer",
+"w",
+"author"
+],
+[
+"a music group",
+"w",
+"band"
+],
+[
+"a person in films or plays",
+"w",
+"actor"
+],
+[
+"a set of TV episodes",
+"w",
+"series"
+],
+[
+"one part of a series",
+"w",
+"episode"
+],
+[
+"where people perform",
+"w",
+"stage"
+],
+[
+"a building for concerts",
+"w",
+"concert hall"
+],
+[
+"I'm going to the cinema tonight.",
+"s"
+],
+[
+"We're meeting at the concert hall.",
+"s"
+],
+[
+"She walked into the room.",
+"s"
+],
+[
+"Who's your favourite actor?",
+"s"
+],
+[
+"I watch one episode every night.",
+"s"
+],
+[
+"a hard white thing in your mouth",
+"w",
+"tooth"
+],
+[
+"the inside of your neck",
+"w",
+"throat"
+],
+[
+"pain in your head",
+"w",
+"headache"
+],
+[
+"the middle of your leg",
+"w",
+"knee"
+],
+[
+"where your arm joins your body",
+"w",
+"shoulder"
+],
+[
+"what you hear with",
+"w",
+"ear"
+],
+[
+"pain in your stomach",
+"w",
+"stomachache"
+],
+[
+"painful",
+"w",
+"sore"
+],
+[
+"I've got a headache.",
+"s"
+],
+[
+"I have toothache.",
+"s"
+],
+[
+"what you think",
+"w",
+"opinion"
+],
+[
+"to have a different opinion",
+"w",
+"disagree"
+],
+[
+"I'm certain",
+"w",
+"I'm sure"
+],
+[
+"feeling something unexpected",
+"w",
+"surprised"
+],
+[
+"wanting what someone else has",
+"w",
+"jealous"
+],
+[
+"In my opinion, it's a great idea.",
+"s"
+],
+[
+"a person who works in a shop",
+"w",
+"shop assistant"
+],
+[
+"the glass at the front of a shop",
+"w",
+"shop window"
+],
+[
+"a company name",
+"w",
+"brand"
+],
+[
+"to cover a gift in paper",
+"w",
+"wrap"
+],
+[
+"I'll buy it",
+"w",
+"I'll take it"
+],
+[
+"what's the price",
+"w",
+"how much is it"
+],
+[
+"a present",
+"w",
+"gift"
+],
+[
+"a paper that shows you paid",
+"w",
+"receipt"
+],
+[
+"a lower price for a short time",
+"w",
+"special offer"
+],
+[
+"Could you wrap it? It's a gift.",
+"s"
+],
+[
+"Here's your change.",
+"s"
+],
+[
+"a sign of illness",
+"w",
+"symptom"
+],
+[
+"feeling that things are spinning",
+"w",
+"dizzy"
+],
+[
+"a bad reaction to something",
+"w",
+"allergy"
+],
+[
+"how hot your body is",
+"w",
+"temperature"
+],
+[
+"to look at carefully",
+"w",
+"examine"
+],
+[
+"the force of blood in your body",
+"w",
+"blood pressure"
+],
+[
+"a dangerous situation",
+"w",
+"emergency"
+],
+[
+"medicine given with a needle",
+"w",
+"injection"
+],
+[
+"present perfect of have",
+"w",
+"I've had"
+],
+[
+"hospital emergency department",
+"w",
+"A&E"
+],
+[
+"I've got a cold.",
+"s"
+],
+[
+"I have an allergy to nuts.",
+"s"
+],
+[
+"The doctor will examine you.",
+"s"
+],
+[
+"where someone lives",
+"w",
+"address"
+],
+[
+"the way to go",
+"w",
+"direction"
+],
+[
+"facing",
+"w",
+"opposite"
+],
+[
+"in the last part of",
+"w",
+"at the end of"
+],
+[
+"beside",
+"w",
+"next to"
+],
+[
+"The bank is opposite the post office.",
+"s"
+],
+[
+"Go along this road.",
+"s"
+],
+[
+"The café is between the bank and the shop.",
+"s"
+],
+[
+"Walk past the church.",
+"s"
+],
+[
+"to keep money",
+"w",
+"save money"
+],
+[
+"something you want to achieve",
+"w",
+"goal"
+],
+[
+"to do again to get better",
+"w",
+"practise"
+],
+[
+"why you do something",
+"w",
+"purpose"
+],
+[
+"to take and give back later",
+"w",
+"borrow"
+],
+[
+"I'm learning English to get a better job.",
+"s"
+],
+[
+"This bag is for my laptop.",
+"s"
+],
+[
+"I work hard to save money.",
+"s"
+],
+[
+"I want to improve my speaking.",
+"s"
+],
+[
+"What's your goal for this year?",
+"s"
+],
+[
+"Can I borrow your pen?",
+"s"
+],
+[
+"the natural world around us",
+"w",
+"environment"
+],
+[
+"dirty air, water or land",
+"w",
+"pollution"
+],
+[
+"a light material made from oil",
+"w",
+"plastic"
+],
+[
+"power for machines",
+"w",
+"energy"
+],
+[
+"a world like the Earth",
+"w",
+"planet"
+],
+[
+"to use again",
+"w",
+"recycle"
+],
+[
+"usual weather in a place",
+"w",
+"climate"
+],
+[
+"to use badly",
+"w",
+"waste"
+],
+[
+"There's too much plastic in the sea.",
+"s"
+],
+[
+"We don't have enough trees in the city.",
+"s"
+],
+[
+"We must protect the planet.",
+"s"
+],
+[
+"Please recycle your bottles.",
+"s"
+],
+[
+"Don't waste water.",
+"s"
+],
+[
+"land with fields and farms",
+"w",
+"countryside"
+],
+[
+"areas outside the city centre",
+"w",
+"suburbs"
+],
+[
+"cars on the road",
+"w",
+"traffic"
+],
+[
+"clean air",
+"w",
+"fresh air"
+],
+[
+"a person who works on a farm",
+"w",
+"farmer"
+],
+[
+"an area of grass or crops",
+"w",
+"field"
+],
+[
+"full of energy",
+"w",
+"lively"
+],
+[
+"to take care of",
+"w",
+"look after"
+],
+[
+"to rise from bed",
+"w",
+"get up"
+],
+[
+"My grandparents look after the farm.",
+"s"
+],
+[
+"In the city, people get up early.",
+"s"
+],
+[
+"The countryside is very quiet.",
+"s"
+],
+[
+"City life is exciting.",
+"s"
+],
+[
+"what you want to achieve",
+"w",
+"goal"
+],
+[
+"at some time in the future",
+"w",
+"one day"
+],
+[
+"to succeed in doing",
+"w",
+"achieve"
+],
+[
+"to open a company",
+"w",
+"start a business"
+],
+[
+"your work life",
+"w",
+"career"
+],
+[
+"feeling not interested",
+"w",
+"bored"
+],
+[
+"very happy about something",
+"w",
+"excited"
+],
+[
+"This film is boring.",
+"s"
+],
+[
+"I'm so excited about my trip!",
+"s"
+],
+[
+"One day, I'll start my own business.",
+"s"
+],
+[
+"the main good character",
+"w",
+"hero"
+],
+[
+"the first part",
+"w",
+"beginning"
+],
+[
+"how someone or something is",
+"w",
+"what … like"
+],
+[
+"to have the same appearance as",
+"w",
+"look like"
+],
+[
+"What's your new teacher like?",
+"s"
+],
+[
+"Who do you look like, your mum or your dad?",
+"s"
+],
+[
+"Suddenly, the lights went out.",
+"s"
+],
+[
+"First, we were scared.",
+"s"
 ]
 ]
