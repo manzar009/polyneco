@@ -1,0 +1,6618 @@
+[
+[
+"I'm Yuki.",
+"s"
+],
+[
+"Ken is a student.",
+"s"
+],
+[
+"This is Mochi, the cat.",
+"s"
+],
+[
+"I'm not a teacher.",
+"s"
+],
+[
+"Today isn't Sunday.",
+"s"
+],
+[
+"That's not my umbrella.",
+"s"
+],
+[
+"Are you a student?",
+"s"
+],
+[
+"What is this?",
+"s"
+],
+[
+"Where's the toilet?",
+"s"
+],
+[
+"I'm a student too.",
+"s"
+],
+[
+"Mia likes coffee too.",
+"s"
+],
+[
+"Is it raining tomorrow too?",
+"s"
+],
+[
+"My mother is a doctor.",
+"s"
+],
+[
+"Whose bag is this?",
+"s"
+],
+[
+"Japanese tea is good.",
+"s"
+],
+[
+"This is my car.",
+"s"
+],
+[
+"What kind of book is that?",
+"s"
+],
+[
+"Is that the station over there?",
+"s"
+],
+[
+"This is my room.",
+"s"
+],
+[
+"The cat is over there.",
+"s"
+],
+[
+"Sorry, that's my seat.",
+"s"
+],
+[
+"There's a book on the desk.",
+"s"
+],
+[
+"Is there a convenience store nearby?",
+"s"
+],
+[
+"I have a test today.",
+"s"
+],
+[
+"There are two cats at home.",
+"s"
+],
+[
+"Do you have brothers or sisters?",
+"s"
+],
+[
+"There are lots of kids in the park.",
+"s"
+],
+[
+"I eat bread every morning.",
+"s"
+],
+[
+"Mia goes to bed at nine.",
+"s"
+],
+[
+"On weekends I read.",
+"s"
+],
+[
+"I don't drink alcohol.",
+"s"
+],
+[
+"I don't work on Sundays.",
+"s"
+],
+[
+"Ken doesn't eat breakfast.",
+"s"
+],
+[
+"I met a friend yesterday.",
+"s"
+],
+[
+"I didn't eat anything last night.",
+"s"
+],
+[
+"I went to Kyoto last week.",
+"s"
+],
+[
+"I drink water.",
+"s"
+],
+[
+"I study Japanese every day.",
+"s"
+],
+[
+"Mia took a photo.",
+"s"
+],
+[
+"I'm going to school tomorrow.",
+"s"
+],
+[
+"What time are you going home?",
+"s"
+],
+[
+"I came to Japan in the summer holidays.",
+"s"
+],
+[
+"I get up at seven.",
+"s"
+],
+[
+"There's a test on Monday.",
+"s"
+],
+[
+"I moved in March.",
+"s"
+],
+[
+"I study at the library.",
+"s"
+],
+[
+"Where do you eat lunch?",
+"s"
+],
+[
+"I waited for my friend at the station.",
+"s"
+],
+[
+"I go to work by bus.",
+"s"
+],
+[
+"I eat with chopsticks.",
+"s"
+],
+[
+"Let's talk in Japanese.",
+"s"
+],
+[
+"I'm going shopping with my mom.",
+"s"
+],
+[
+"I bought bread and milk.",
+"s"
+],
+[
+"Who did you see the movie with?",
+"s"
+],
+[
+"I work from nine to five.",
+"s"
+],
+[
+"It's ten minutes from home to the station.",
+"s"
+],
+[
+"When does the summer holiday start?",
+"s"
+],
+[
+"This ramen is delicious.",
+"s"
+],
+[
+"It's really cold today.",
+"s"
+],
+[
+"I bought a new bag.",
+"s"
+],
+[
+"This is a quiet town.",
+"s"
+],
+[
+"Ken is really kind.",
+"s"
+],
+[
+"What a pretty flower.",
+"s"
+],
+[
+"This watch isn't expensive.",
+"s"
+],
+[
+"The test wasn't hard.",
+"s"
+],
+[
+"My room isn't tidy.",
+"s"
+],
+[
+"I love cats.",
+"s"
+],
+[
+"Ken is good at cooking.",
+"s"
+],
+[
+"I'm bad at singing.",
+"s"
+],
+[
+"I want a new phone.",
+"s"
+],
+[
+"What do you want for your birthday?",
+"s"
+],
+[
+"I don't want anything right now.",
+"s"
+],
+[
+"I want to eat sushi.",
+"s"
+],
+[
+"I want to go to Hokkaido someday.",
+"s"
+],
+[
+"I don't want to go anywhere today.",
+"s"
+],
+[
+"Let's go home together.",
+"s"
+],
+[
+"Want to see a movie on Saturday?",
+"s"
+],
+[
+"Shall we take a short break?",
+"s"
+],
+[
+"Please wait a moment.",
+"s"
+],
+[
+"Please write your name here.",
+"s"
+],
+[
+"Please say it once more.",
+"s"
+],
+[
+"I'm making dinner right now.",
+"s"
+],
+[
+"It's raining outside.",
+"s"
+],
+[
+"The cat is sleeping on the sofa.",
+"s"
+],
+[
+"I get up and take a shower.",
+"s"
+],
+[
+"We met at the station and went together.",
+"s"
+],
+[
+"Let's wash our hands and eat.",
+"s"
+],
+[
+"Can I take photos here?",
+"s"
+],
+[
+"Mind if I open the window?",
+"s"
+],
+[
+"Sure, go ahead and use it.",
+"s"
+],
+[
+"Please don't smoke here.",
+"s"
+],
+[
+"Please don't worry.",
+"s"
+],
+[
+"Please don't give the cat chocolate.",
+"s"
+],
+[
+"It's hot, so I'll open the window.",
+"s"
+],
+[
+"I'm free, so come over.",
+"s"
+],
+[
+"I'm sleepy, so I'm going to bed.",
+"s"
+],
+[
+"This place is pricey, but it's good.",
+"s"
+],
+[
+"I want to go. But I don't have time.",
+"s"
+],
+[
+"Japanese is hard, but fun.",
+"s"
+],
+[
+"Tokyo is bigger than Osaka.",
+"s"
+],
+[
+"Which do you like better, cats or dogs?",
+"s"
+],
+[
+"I like cats better.",
+"s"
+],
+[
+"Have you ever made sushi?",
+"s"
+],
+[
+"I've climbed Mt. Fuji.",
+"s"
+],
+[
+"I've never seen snow yet.",
+"s"
+],
+[
+"I brush my teeth before bed.",
+"s"
+],
+[
+"I go to the gym after work.",
+"s"
+],
+[
+"Let's go for a walk after we eat.",
+"s"
+],
+[
+"It's gotten colder and colder.",
+"s"
+],
+[
+"My daughter turns ten next month.",
+"s"
+],
+[
+"I want to get good at Japanese.",
+"s"
+],
+[
+"What are you doing tomorrow?",
+"s"
+],
+[
+"I'm popping to the convenience store.",
+"s"
+],
+[
+"Who made this cake?",
+"s"
+],
+[
+"I'm not going to school today.",
+"s"
+],
+[
+"Cats don't eat green peppers.",
+"s"
+],
+[
+"What, you're still not getting up?",
+"s"
+],
+[
+"I saw a really good movie yesterday.",
+"s"
+],
+[
+"Did you do the homework already?",
+"s"
+],
+[
+"Sorry, I fell asleep.",
+"s"
+],
+[
+"I think it'll rain tomorrow.",
+"s"
+],
+[
+"I think this place is a bit pricey.",
+"s"
+],
+[
+"I think Ken has already gone home.",
+"s"
+],
+[
+"Mom told me to come home early.",
+"s"
+],
+[
+"Mia said she'd be a little late.",
+"s"
+],
+[
+"The teacher said there's a test tomorrow.",
+"s"
+],
+[
+"I plan to go to Okinawa in summer.",
+"s"
+],
+[
+"I'm going to quit smoking this year.",
+"s"
+],
+[
+"I don't plan to see anyone today.",
+"s"
+],
+[
+"I'm thinking of getting a cat.",
+"s"
+],
+[
+"I'm thinking of tidying my room this weekend.",
+"s"
+],
+[
+"I'm thinking of working in Japan next year.",
+"s"
+],
+[
+"I have to get up at six tomorrow.",
+"s"
+],
+[
+"I've got to go.",
+"s"
+],
+[
+"I must take the medicine every day.",
+"s"
+],
+[
+"You don't need to take off your shoes.",
+"s"
+],
+[
+"You don't have to come tomorrow.",
+"s"
+],
+[
+"You don't have to eat it all.",
+"s"
+],
+[
+"I can play the piano.",
+"s"
+],
+[
+"I want to be able to make phone calls in Japanese.",
+"s"
+],
+[
+"I can't eat spicy food.",
+"s"
+],
+[
+"On days off I sleep, read, that kind of thing.",
+"s"
+],
+[
+"At the party we sang and danced and so on.",
+"s"
+],
+[
+"The weather keeps going good and bad.",
+"s"
+],
+[
+"I study while listening to music.",
+"s"
+],
+[
+"Don't look at your phone while walking.",
+"s"
+],
+[
+"Let's talk over coffee.",
+"s"
+],
+[
+"Call me when you get to the station.",
+"s"
+],
+[
+"If I had money, I'd travel.",
+"s"
+],
+[
+"If it rains, let's watch a movie at home.",
+"s"
+],
+[
+"If you sleep early, you'll feel better.",
+"s"
+],
+[
+"I'll buy it if it's cheap.",
+"s"
+],
+[
+"What should I do?",
+"s"
+],
+[
+"When spring comes, the cherry trees bloom.",
+"s"
+],
+[
+"Press this button and the door opens.",
+"s"
+],
+[
+"The cat comes when you call its name.",
+"s"
+],
+[
+"I'll go even if it rains.",
+"s"
+],
+[
+"No matter how much I eat, I don't gain weight.",
+"s"
+],
+[
+"I want it even if it's expensive.",
+"s"
+],
+[
+"This bread looks delicious!",
+"s"
+],
+[
+"Looks like it's going to rain.",
+"s"
+],
+[
+"Ken, you look sleepy.",
+"s"
+],
+[
+"I heard that shop is closing next month.",
+"s"
+],
+[
+"They say it'll snow tomorrow.",
+"s"
+],
+[
+"I heard Mia moved.",
+"s"
+],
+[
+"Seems like someone's here.",
+"s"
+],
+[
+"I seem to have caught a cold.",
+"s"
+],
+[
+"It was a day like a dream.",
+"s"
+],
+[
+"It might snow tonight.",
+"s"
+],
+[
+"I might be a little late.",
+"s"
+],
+[
+"That might be Ken's umbrella.",
+"s"
+],
+[
+"I left my umbrella on the train.",
+"s"
+],
+[
+"Oops, I ate the whole cake.",
+"s"
+],
+[
+"I've already finished my homework.",
+"s"
+],
+[
+"I'll book the hotel in advance.",
+"s"
+],
+[
+"Put the beer in the fridge for later, OK?",
+"s"
+],
+[
+"Please write your name down beforehand.",
+"s"
+],
+[
+"Can I try these shoes on?",
+"s"
+],
+[
+"I'd like to try wearing a kimono once.",
+"s"
+],
+[
+"Have a taste!",
+"s"
+],
+[
+"I helped my little sister with her homework.",
+"s"
+],
+[
+"Ken gave me a ride to the station.",
+"s"
+],
+[
+"I had a friend take my photo.",
+"s"
+],
+[
+"This pen is easy to write with.",
+"s"
+],
+[
+"The teacher's handwriting is hard to read.",
+"s"
+],
+[
+"This town is easy to live in.",
+"s"
+],
+[
+"I drank too much yesterday.",
+"s"
+],
+[
+"This shirt is too big.",
+"s"
+],
+[
+"Don't overwork, OK?",
+"s"
+],
+[
+"Even though we promised, he didn't come.",
+"s"
+],
+[
+"It's Sunday, and I still have to work.",
+"s"
+],
+[
+"And I made it specially…",
+"s"
+],
+[
+"I have a fever, so I'll take today off.",
+"s"
+],
+[
+"The roads were jammed, so I was late.",
+"s"
+],
+[
+"It's quiet, so I sleep well.",
+"s"
+],
+[
+"When I was a kid, we had a dog.",
+"s"
+],
+[
+"What do you do when you're free?",
+"s"
+],
+[
+"I bought a camera when I was going to Japan.",
+"s"
+],
+[
+"I got bitten on the hand by the cat.",
+"s"
+],
+[
+"I was praised by my teacher.",
+"s"
+],
+[
+"I got caught in the rain and got soaked.",
+"s"
+],
+[
+"My mom made me eat vegetables.",
+"s"
+],
+[
+"Let me think about it a bit.",
+"s"
+],
+[
+"I let the kids play in the park.",
+"s"
+],
+[
+"I can finally ride a bike.",
+"s"
+],
+[
+"I've started running every morning.",
+"s"
+],
+[
+"I can read hiragana now.",
+"s"
+],
+[
+"Welcome. How many people?",
+"s"
+],
+[
+"Please wait here.",
+"s"
+],
+[
+"The president is in a meeting right now.",
+"s"
+],
+[
+"I am …",
+"g"
+],
+[
+"です makes a polite sentence: 'is / am / are'.",
+"g"
+],
+[
+"Not …",
+"g"
+],
+[
+"じゃないです is the polite 'is not'.",
+"g"
+],
+[
+"Questions with か",
+"g"
+],
+[
+"Add か at the end and a sentence becomes a question.",
+"g"
+],
+[
+"Too, also",
+"g"
+],
+[
+"も replaces は and means 'too'.",
+"g"
+],
+[
+"My, your: の",
+"g"
+],
+[
+"の links two nouns: わたしの ほん = my book.",
+"g"
+],
+[
+"This, that, that over there",
+"g"
+],
+[
+"これ is near me, それ is near you, あれ is far from both of us.",
+"g"
+],
+[
+"Here, there, over there",
+"g"
+],
+[
+"Places work like これ・それ・あれ.",
+"g"
+],
+[
+"There is (things)",
+"g"
+],
+[
+"あります is for things and plants.",
+"g"
+],
+[
+"There is (people, animals)",
+"g"
+],
+[
+"います is for people and animals.",
+"g"
+],
+[
+"Doing things politely",
+"g"
+],
+[
+"The ます form is the polite way to say what you do.",
+"g"
+],
+[
+"Not doing",
+"g"
+],
+[
+"ません is the polite 'don't'.",
+"g"
+],
+[
+"Did, didn't",
+"g"
+],
+[
+"ました is the past. ませんでした is 'didn't'.",
+"g"
+],
+[
+"The object: を",
+"g"
+],
+[
+"を marks the thing you do something to.",
+"g"
+],
+[
+"Going to a place: へ・に",
+"g"
+],
+[
+"へ and に show where you're going.",
+"g"
+],
+[
+"Time: に",
+"g"
+],
+[
+"Clock times and days take に: 七時に, 月曜日に.",
+"g"
+],
+[
+"Where it happens: で",
+"g"
+],
+[
+"で marks the place where an action happens.",
+"g"
+],
+[
+"How you go: で",
+"g"
+],
+[
+"で also means 'by' or 'with'.",
+"g"
+],
+[
+"With someone: と",
+"g"
+],
+[
+"と means 'with' a person, and 'and' between nouns.",
+"g"
+],
+[
+"From … to …",
+"g"
+],
+[
+"から is 'from', まで is 'until / as far as'.",
+"g"
+],
+[
+"Describing: い words",
+"g"
+],
+[
+"い words go right before nouns and before です.",
+"g"
+],
+[
+"Describing: な words",
+"g"
+],
+[
+"な words take な before a noun.",
+"g"
+],
+[
+"Not … (describing)",
+"g"
+],
+[
+"い words: 高い → 高くないです. な words: しずか → しずかじゃないです.",
+"g"
+],
+[
+"Likes and skills",
+"g"
+],
+[
+"好き is 'like', 上手 is 'good at'. The thing takes が.",
+"g"
+],
+[
+"I want (a thing)",
+"g"
+],
+[
+"ほしい is for things you want.",
+"g"
+],
+[
+"I want to …",
+"g"
+],
+[
+"Take the ます stem and add たい: 食べます → 食べたい.",
+"g"
+],
+[
+"Let's …",
+"g"
+],
+[
+"ましょう is 'let's'. ませんか is a polite invitation.",
+"g"
+],
+[
+"Please do …",
+"g"
+],
+[
+"The て form plus ください asks someone to do something.",
+"g"
+],
+[
+"Doing it right now",
+"g"
+],
+[
+"ています is 'is doing' (now).",
+"g"
+],
+[
+"And then …",
+"g"
+],
+[
+"て form joins actions in order.",
+"g"
+],
+[
+"Is it OK to …?",
+"g"
+],
+[
+"Asking for permission.",
+"g"
+],
+[
+"Please don't …",
+"g"
+],
+[
+"ないで ください is a polite 'please don't'.",
+"g"
+],
+[
+"Because …",
+"g"
+],
+[
+"から after a reason means 'because / so'.",
+"g"
+],
+[
+"But …",
+"g"
+],
+[
+"が in the middle, or でも at the start, means 'but'.",
+"g"
+],
+[
+"Comparing",
+"g"
+],
+[
+"より means 'than'.",
+"g"
+],
+[
+"Have you ever …?",
+"g"
+],
+[
+"Talking about experiences.",
+"g"
+],
+[
+"Before and after",
+"g"
+],
+[
+"まえに is 'before', あとで is 'after'.",
+"g"
+],
+[
+"Becoming",
+"g"
+],
+[
+"なります means 'become'.",
+"g"
+],
+[
+"Casual talk: plain form",
+"g"
+],
+[
+"With friends, drop ます and use the dictionary form.",
+"g"
+],
+[
+"Casual 'don't'",
+"g"
+],
+[
+"The ない form is casual 'don't'.",
+"g"
+],
+[
+"Casual past",
+"g"
+],
+[
+"The た form is the casual past.",
+"g"
+],
+[
+"I think …",
+"g"
+],
+[
+"と 思います softens what you say.",
+"g"
+],
+[
+"He said …",
+"g"
+],
+[
+"と 言いました reports what someone said.",
+"g"
+],
+[
+"I plan to …",
+"g"
+],
+[
+"つもり is a firm plan.",
+"g"
+],
+[
+"I'm thinking of …",
+"g"
+],
+[
+"The 'let's' form plus と 思って います: a plan you're considering.",
+"g"
+],
+[
+"Must",
+"g"
+],
+[
+"なければ なりません is 'must'. With friends: なきゃ.",
+"g"
+],
+[
+"Don't have to",
+"g"
+],
+[
+"なくても いい means 'no need to'.",
+"g"
+],
+[
+"Can",
+"g"
+],
+[
+"ことが できます, or the short form: 食べられる, 話せる.",
+"g"
+],
+[
+"Things like … and …",
+"g"
+],
+[
+"たり … たり lists a few things you do.",
+"g"
+],
+[
+"While …",
+"g"
+],
+[
+"ながら: doing two things at once.",
+"g"
+],
+[
+"If, when: たら",
+"g"
+],
+[
+"たら is 'if' or 'once'.",
+"g"
+],
+[
+"If: ば",
+"g"
+],
+[
+"ば is a neutral 'if'.",
+"g"
+],
+[
+"Whenever: と",
+"g"
+],
+[
+"と for things that always happen.",
+"g"
+],
+[
+"Even if",
+"g"
+],
+[
+"ても means 'even if'.",
+"g"
+],
+[
+"Looks like (from what you see)",
+"g"
+],
+[
+"Adjective stem + そう: it looks …",
+"g"
+],
+[
+"I heard that …",
+"g"
+],
+[
+"Full sentence + そうです: 'I heard'.",
+"g"
+],
+[
+"Seems like",
+"g"
+],
+[
+"みたい (casual) and よう (polite) mean 'seems'.",
+"g"
+],
+[
+"Might",
+"g"
+],
+[
+"かもしれません: maybe, might.",
+"g"
+],
+[
+"Oops, ended up …",
+"g"
+],
+[
+"てしまう: done completely, often by accident.",
+"g"
+],
+[
+"Do it in advance",
+"g"
+],
+[
+"ておく: get something ready ahead of time.",
+"g"
+],
+[
+"Try doing",
+"g"
+],
+[
+"てみる: give it a try.",
+"g"
+],
+[
+"Doing favors",
+"g"
+],
+[
+"あげる: I do it for you. くれる: you do it for me. もらう: I get it done.",
+"g"
+],
+[
+"Easy to, hard to",
+"g"
+],
+[
+"やすい is easy to, にくい is hard to.",
+"g"
+],
+[
+"Too much",
+"g"
+],
+[
+"すぎる: too much.",
+"g"
+],
+[
+"Even though",
+"g"
+],
+[
+"のに: even though (with a hint of complaint).",
+"g"
+],
+[
+"Because (softer)",
+"g"
+],
+[
+"ので is a softer, politer 'because'.",
+"g"
+],
+[
+"When …",
+"g"
+],
+[
+"時 means 'when'.",
+"g"
+],
+[
+"Passive",
+"g"
+],
+[
+"受け身: something is done to you.",
+"g"
+],
+[
+"Make, let",
+"g"
+],
+[
+"使役: make or let someone do something.",
+"g"
+],
+[
+"Came to be able to",
+"g"
+],
+[
+"ようになる: a change over time.",
+"g"
+],
+[
+"Polite talk",
+"g"
+],
+[
+"Shop and office Japanese: extra polite verbs.",
+"g"
+],
+[
+"Hello!",
+"u"
+],
+[
+"People around me",
+"u"
+],
+[
+"Asking things",
+"u"
+],
+[
+"My family",
+"u"
+],
+[
+"Numbers and counting",
+"u"
+],
+[
+"Days and time",
+"u"
+],
+[
+"Food and drinks",
+"u"
+],
+[
+"Around town",
+"u"
+],
+[
+"Things around me",
+"u"
+],
+[
+"Getting around",
+"u"
+],
+[
+"Colors",
+"u"
+],
+[
+"Clothes",
+"u"
+],
+[
+"Body and health",
+"u"
+],
+[
+"Weather and nature",
+"u"
+],
+[
+"Big and small",
+"u"
+],
+[
+"Feelings",
+"u"
+],
+[
+"Free time",
+"u"
+],
+[
+"Action words",
+"u"
+],
+[
+"Everyday words",
+"u"
+],
+[
+"School and study",
+"u"
+],
+[
+"Work and society",
+"u"
+],
+[
+"Big moments",
+"u"
+],
+[
+"Polite Japanese",
+"u"
+],
+[
+"Little linking words",
+"u"
+],
+[
+"Hi! How's it going?",
+"s"
+],
+[
+"Good morning, Mrs García.",
+"s"
+],
+[
+"I'm off. See you later!",
+"s"
+],
+[
+"I have to study tonight.",
+"s"
+],
+[
+"Do you have to work tomorrow?",
+"s"
+],
+[
+"We need to buy bread.",
+"s"
+],
+[
+"I'm Lucía, and you?",
+"s"
+],
+[
+"My cat is very lazy.",
+"s"
+],
+[
+"Are you from Mexico?",
+"s"
+],
+[
+"The coffee is cold.",
+"s"
+],
+[
+"I'd like an apple, please.",
+"s"
+],
+[
+"Pablo's house is small.",
+"s"
+],
+[
+"The kids are playing in the park.",
+"s"
+],
+[
+"I have two cats and a dog.",
+"s"
+],
+[
+"The flowers are for you.",
+"s"
+],
+[
+"I have a red car.",
+"s"
+],
+[
+"It's a really pretty city.",
+"s"
+],
+[
+"My new shoes are comfortable.",
+"s"
+],
+[
+"Where's the bathroom?",
+"s"
+],
+[
+"I'm a bit tired today.",
+"s"
+],
+[
+"How are you?",
+"s"
+],
+[
+"There's a cat in the window.",
+"s"
+],
+[
+"Is there any milk in the fridge?",
+"s"
+],
+[
+"There's nobody home.",
+"s"
+],
+[
+"What do you want to drink?",
+"s"
+],
+[
+"How much is this bread?",
+"s"
+],
+[
+"Where do you live?",
+"s"
+],
+[
+"I don't speak French.",
+"s"
+],
+[
+"My brother doesn't eat meat.",
+"s"
+],
+[
+"I'm not working today.",
+"s"
+],
+[
+"I speak a little Spanish.",
+"s"
+],
+[
+"Do you work on Saturdays?",
+"s"
+],
+[
+"Ana listens to music on the bus.",
+"s"
+],
+[
+"I eat with my family on Sundays.",
+"s"
+],
+[
+"My grandma reads the paper every morning.",
+"s"
+],
+[
+"I'm twenty.",
+"s"
+],
+[
+"My cat has green eyes.",
+"s"
+],
+[
+"I'm really hungry.",
+"s"
+],
+[
+"Are you cold? Take my jacket.",
+"s"
+],
+[
+"The baby is sleepy.",
+"s"
+],
+[
+"I'm going to the supermarket.",
+"s"
+],
+[
+"Where are you going?",
+"s"
+],
+[
+"The kids go to school by bike.",
+"s"
+],
+[
+"My mother is a teacher.",
+"s"
+],
+[
+"Is that your dog?",
+"s"
+],
+[
+"Marta is looking for her keys.",
+"s"
+],
+[
+"This book is really good.",
+"s"
+],
+[
+"How much is that T-shirt?",
+"s"
+],
+[
+"Tonight we're going to the cinema.",
+"s"
+],
+[
+"That's three euros.",
+"s"
+],
+[
+"I have one brother and two sisters.",
+"s"
+],
+[
+"My grandpa is eighty.",
+"s"
+],
+[
+"What time is it?",
+"s"
+],
+[
+"It's half past eight.",
+"s"
+],
+[
+"Class starts at nine.",
+"s"
+],
+[
+"I like chocolate.",
+"s"
+],
+[
+"Do you like cats?",
+"s"
+],
+[
+"My dad doesn't like dancing.",
+"s"
+],
+[
+"I'd like a coffee with milk.",
+"s"
+],
+[
+"Can I come in?",
+"s"
+],
+[
+"I can't sleep.",
+"s"
+],
+[
+"On Sundays I sleep in.",
+"s"
+],
+[
+"What time does the film start?",
+"s"
+],
+[
+"I always order the same pizza.",
+"s"
+],
+[
+"What time do you go to bed?",
+"s"
+],
+[
+"My brother showers at night.",
+"s"
+],
+[
+"Tomorrow I'm going to call my mom.",
+"s"
+],
+[
+"What are you going to do on Saturday?",
+"s"
+],
+[
+"It's going to rain this afternoon.",
+"s"
+],
+[
+"The cat is under the table.",
+"s"
+],
+[
+"The keys are on the sofa.",
+"s"
+],
+[
+"I live next to the park.",
+"s"
+],
+[
+"The soup is very hot.",
+"s"
+],
+[
+"You work a lot.",
+"s"
+],
+[
+"There are a lot of people here.",
+"s"
+],
+[
+"On Monday I have a doctor's appointment.",
+"s"
+],
+[
+"On Fridays we have pizza for dinner.",
+"s"
+],
+[
+"My birthday is in July.",
+"s"
+],
+[
+"It's really hot today.",
+"s"
+],
+[
+"It snows in the mountains in winter.",
+"s"
+],
+[
+"Is it raining? I'll bring an umbrella.",
+"s"
+],
+[
+"Could I have a tea, please?",
+"s"
+],
+[
+"Thanks, that's very kind.",
+"s"
+],
+[
+"Sorry, can you help me?",
+"s"
+],
+[
+"I want to go, but I'm tired.",
+"s"
+],
+[
+"I'm not going out because it's raining.",
+"s"
+],
+[
+"I speak Spanish and English.",
+"s"
+],
+[
+"I'm eating, I'll call you later.",
+"s"
+],
+[
+"What are you doing?",
+"s"
+],
+[
+"The cat is sleeping on my bed.",
+"s"
+],
+[
+"The film is boring.",
+"s"
+],
+[
+"Pedro is bored today.",
+"s"
+],
+[
+"The soup tastes great.",
+"s"
+],
+[
+"Shall we meet up on Friday?",
+"s"
+],
+[
+"Do you fancy an ice cream?",
+"s"
+],
+[
+"Sorry, I've already made plans with Sara.",
+"s"
+],
+[
+"Yesterday I had paella with my aunt and uncle.",
+"s"
+],
+[
+"Did you talk to Marta?",
+"s"
+],
+[
+"The train left late.",
+"s"
+],
+[
+"Last summer I went to Seville.",
+"s"
+],
+[
+"How did the exam go?",
+"s"
+],
+[
+"We went to the cinema on Saturday.",
+"s"
+],
+[
+"I couldn't sleep last night.",
+"s"
+],
+[
+"What did you do at the weekend?",
+"s"
+],
+[
+"I had to work on Sunday.",
+"s"
+],
+[
+"As a kid I used to play in the street.",
+"s"
+],
+[
+"My grandma lived in the countryside.",
+"s"
+],
+[
+"I used to have long hair.",
+"s"
+],
+[
+"I was in the shower when the phone rang.",
+"s"
+],
+[
+"It was raining when we left home.",
+"s"
+],
+[
+"It was late and there was nobody around.",
+"s"
+],
+[
+"Have you tried gazpacho?",
+"s"
+],
+[
+"I've worked a lot today.",
+"s"
+],
+[
+"We haven't finished yet.",
+"s"
+],
+[
+"Have you seen my glasses?",
+"s"
+],
+[
+"I've already done my homework.",
+"s"
+],
+[
+"Who told you that?",
+"s"
+],
+[
+"Madrid is bigger than Toledo.",
+"s"
+],
+[
+"My cat is as fat as yours.",
+"s"
+],
+[
+"The train is cheaper than the plane.",
+"s"
+],
+[
+"It's the cheapest restaurant in the area.",
+"s"
+],
+[
+"My grandma makes the best tortilla.",
+"s"
+],
+[
+"It was the worst day of the week.",
+"s"
+],
+[
+"The bread? I'll buy it.",
+"s"
+],
+[
+"I can't find my scarf. Have you seen it?",
+"s"
+],
+[
+"The keys… where did I leave them?",
+"s"
+],
+[
+"I write to my grandma every week.",
+"s"
+],
+[
+"Did you give them the present?",
+"s"
+],
+[
+"It's Ana's book. I'll give it back to her tomorrow.",
+"s"
+],
+[
+"Look, a rainbow!",
+"s"
+],
+[
+"Come here, Mochi.",
+"s"
+],
+[
+"Close the window, please.",
+"s"
+],
+[
+"Don't touch that, it's hot.",
+"s"
+],
+[
+"Don't eat so fast.",
+"s"
+],
+[
+"Don't worry.",
+"s"
+],
+[
+"This present is for you.",
+"s"
+],
+[
+"Thanks for everything.",
+"s"
+],
+[
+"We walked around the centre.",
+"s"
+],
+[
+"I arrived a week ago.",
+"s"
+],
+[
+"I've lived here for three years.",
+"s"
+],
+[
+"How long have you been studying Spanish?",
+"s"
+],
+[
+"It'll rain all day tomorrow.",
+"s"
+],
+[
+"I'll call you when I arrive.",
+"s"
+],
+[
+"One day I'll live by the beach.",
+"s"
+],
+[
+"I'd like to book a table.",
+"s"
+],
+[
+"Could you speak more slowly?",
+"s"
+],
+[
+"If I were you, I'd go to the doctor.",
+"s"
+],
+[
+"You should sleep more.",
+"s"
+],
+[
+"You have to arrive before eight.",
+"s"
+],
+[
+"You shouldn't eat so much sugar.",
+"s"
+],
+[
+"Have you eaten already?",
+"s"
+],
+[
+"I still don't know what to do.",
+"s"
+],
+[
+"Do you still live with your parents?",
+"s"
+],
+[
+"Is anyone home?",
+"s"
+],
+[
+"I don't know anyone here.",
+"s"
+],
+[
+"Do you want something to drink?",
+"s"
+],
+[
+"I have a headache.",
+"s"
+],
+[
+"My feet hurt.",
+"s"
+],
+[
+"I love your jacket.",
+"s"
+],
+[
+"I think it's going to rain.",
+"s"
+],
+[
+"It seems a bit expensive to me.",
+"s"
+],
+[
+"I don't think he'll come.",
+"s"
+],
+[
+"Hopefully it'll be sunny tomorrow.",
+"s"
+],
+[
+"I hope you like it.",
+"s"
+],
+[
+"I hope you're well.",
+"s"
+],
+[
+"When you arrive, send me a message.",
+"s"
+],
+[
+"I'll help you when I finish.",
+"s"
+],
+[
+"When I grow up, I want to be a pilot.",
+"s"
+],
+[
+"Do you have this shirt in another size?",
+"s"
+],
+[
+"Can I try it on?",
+"s"
+],
+[
+"Perfect, I'll take it.",
+"s"
+],
+[
+"I've had a fever since yesterday.",
+"s"
+],
+[
+"My throat hurts.",
+"s"
+],
+[
+"Take this pill twice a day.",
+"s"
+],
+[
+"Go straight on, then turn left.",
+"s"
+],
+[
+"The bank is on the right.",
+"s"
+],
+[
+"Cross the square and you're there.",
+"s"
+],
+[
+"He's the guy who lives upstairs.",
+"s"
+],
+[
+"This is the house where I was born.",
+"s"
+],
+[
+"The book you lent me is great.",
+"s"
+],
+[
+"Hello and goodbye",
+"g"
+],
+[
+"Hola is for anyone. Buenos días until lunch, buenas tardes until dark.",
+"g"
+],
+[
+"I am: ser",
+"g"
+],
+[
+"Ser says who or what someone is: name, job, where they're from.",
+"g"
+],
+[
+"A, the: masculine and feminine",
+"g"
+],
+[
+"Every noun is masculine or feminine. Most -o words take el, most -a words take la.",
+"g"
+],
+[
+"Plurals",
+"g"
+],
+[
+"Add -s after a vowel, -es after a consonant.",
+"g"
+],
+[
+"Describing words agree",
+"g"
+],
+[
+"Describing words come after the noun and match it.",
+"g"
+],
+[
+"Where and how: estar",
+"g"
+],
+[
+"Estar is for where something is and how someone feels right now.",
+"g"
+],
+[
+"There is: hay",
+"g"
+],
+[
+"Hay means there is or there are. It never changes.",
+"g"
+],
+[
+"Questions",
+"g"
+],
+[
+"Question words carry an accent. Spanish opens questions with ¿.",
+"g"
+],
+[
+"Saying no",
+"g"
+],
+[
+"Put no right before the verb.",
+"g"
+],
+[
+"-ar verbs",
+"g"
+],
+[
+"Most verbs end in -ar. Drop -ar and add the ending.",
+"g"
+],
+[
+"-er and -ir verbs",
+"g"
+],
+[
+"-er and -ir verbs share most endings.",
+"g"
+],
+[
+"Having: tener",
+"g"
+],
+[
+"Tener is for things you have, and for your age.",
+"g"
+],
+[
+"Hungry, cold, sleepy",
+"g"
+],
+[
+"Spanish says I have hunger, I have cold.",
+"g"
+],
+[
+"Going: ir a",
+"g"
+],
+[
+"Ir a + place: going somewhere.",
+"g"
+],
+[
+"My, your, his",
+"g"
+],
+[
+"Mi and tu add -s for more than one thing.",
+"g"
+],
+[
+"This and that",
+"g"
+],
+[
+"Este is close to me, ese is close to you.",
+"g"
+],
+[
+"Numbers and prices",
+"g"
+],
+[
+"Uno becomes un before a masculine noun.",
+"g"
+],
+[
+"Telling the time",
+"g"
+],
+[
+"Es la una, then son las for every other hour.",
+"g"
+],
+[
+"I like",
+"g"
+],
+[
+"Gusta for one thing, gustan for more than one.",
+"g"
+],
+[
+"Want and can",
+"g"
+],
+[
+"Querer and poder change e to ie and o to ue.",
+"g"
+],
+[
+"Stem changes",
+"g"
+],
+[
+"Some verbs change their stem in I, you and he/she forms.",
+"g"
+],
+[
+"Daily routine",
+"g"
+],
+[
+"Some verbs come with me, te, se: things you do to yourself.",
+"g"
+],
+[
+"Going to",
+"g"
+],
+[
+"Ir a + a verb: what you're going to do.",
+"g"
+],
+[
+"Where things are",
+"g"
+],
+[
+"De + el becomes del.",
+"g"
+],
+[
+"Very, a lot",
+"g"
+],
+[
+"Muy goes with describing words, mucho with nouns and verbs.",
+"g"
+],
+[
+"Days and dates",
+"g"
+],
+[
+"El lunes is one Monday, los lunes is every Monday.",
+"g"
+],
+[
+"Weather",
+"g"
+],
+[
+"Hace for heat and cold, llueve and nieva for rain and snow.",
+"g"
+],
+[
+"Asking nicely",
+"g"
+],
+[
+"¿Me das…? or ¿Me pones…? is the everyday way to ask in a café.",
+"g"
+],
+[
+"And, but, because",
+"g"
+],
+[
+"Y becomes e before an i sound.",
+"g"
+],
+[
+"Right now",
+"g"
+],
+[
+"Estar + -ando/-iendo: what's happening this moment.",
+"g"
+],
+[
+"Have to",
+"g"
+],
+[
+"Tener que + verb is have to.",
+"g"
+],
+[
+"Ser or estar?",
+"g"
+],
+[
+"Ser is what something is like; estar is how it is right now.",
+"g"
+],
+[
+"Past: what happened",
+"g"
+],
+[
+"The pretérito tells finished events.",
+"g"
+],
+[
+"Past of ir and ser",
+"g"
+],
+[
+"Ir and ser share the same past forms.",
+"g"
+],
+[
+"Irregular past",
+"g"
+],
+[
+"Some common verbs have their own past stem and no accent.",
+"g"
+],
+[
+"Used to",
+"g"
+],
+[
+"The imperfecto is for habits and background in the past.",
+"g"
+],
+[
+"Two pasts together",
+"g"
+],
+[
+"Imperfecto sets the scene, pretérito is what happened.",
+"g"
+],
+[
+"Have done",
+"g"
+],
+[
+"Haber + -ado/-ido: things done up to now.",
+"g"
+],
+[
+"Irregular -ado forms",
+"g"
+],
+[
+"A few verbs have their own form after haber.",
+"g"
+],
+[
+"Más que, menos que, tan como.",
+"g"
+],
+[
+"The best, the most",
+"g"
+],
+[
+"Bueno and malo become mejor and peor.",
+"g"
+],
+[
+"Him, her, it",
+"g"
+],
+[
+"These go before the verb.",
+"g"
+],
+[
+"To him, to her",
+"g"
+],
+[
+"Le for to him or her. Le + lo becomes se lo.",
+"g"
+],
+[
+"Telling someone to do it",
+"g"
+],
+[
+"The tú command looks like the he/she form.",
+"g"
+],
+[
+"Don't!",
+"g"
+],
+[
+"For no + command, swap the vowel: -ar to -es, -er to -as.",
+"g"
+],
+[
+"For and by",
+"g"
+],
+[
+"Para is the goal; por is the reason, the route or the exchange.",
+"g"
+],
+[
+"It's been … since",
+"g"
+],
+[
+"Hace dos años: two years ago.",
+"g"
+],
+[
+"Will",
+"g"
+],
+[
+"The future: add the ending to the whole verb.",
+"g"
+],
+[
+"Would",
+"g"
+],
+[
+"The conditional makes things polite.",
+"g"
+],
+[
+"Should",
+"g"
+],
+[
+"Debería is advice; hay que is what everyone has to do.",
+"g"
+],
+[
+"Already, still, not yet",
+"g"
+],
+[
+"Ya is already; todavía no is not yet.",
+"g"
+],
+[
+"Someone, nobody",
+"g"
+],
+[
+"Spanish uses double negatives: no veo nada.",
+"g"
+],
+[
+"Feelings: it hurts, it worries me",
+"g"
+],
+[
+"These work like gustar.",
+"g"
+],
+[
+"Opinions",
+"g"
+],
+[
+"Creo que + what you think.",
+"g"
+],
+[
+"Wishes",
+"g"
+],
+[
+"After espero que and ojalá the verb changes mood.",
+"g"
+],
+[
+"When I…, after I…",
+"g"
+],
+[
+"For the future, cuando takes the subjunctive.",
+"g"
+],
+[
+"Shopping",
+"g"
+],
+[
+"Me lo llevo: I'll take it.",
+"g"
+],
+[
+"At the doctor",
+"g"
+],
+[
+"Desde + when it started.",
+"g"
+],
+[
+"Directions",
+"g"
+],
+[
+"Sigue, gira, cruza: everyday direction words.",
+"g"
+],
+[
+"Which, who, that",
+"g"
+],
+[
+"Que joins two ideas: the man that…",
+"g"
+],
+[
+"Making plans",
+"g"
+],
+[
+"Quedar is to meet up. ¿Te apetece? is do you fancy?",
+"g"
+],
+[
+"Hello and bye",
+"u"
+],
+[
+"People",
+"u"
+],
+[
+"Family",
+"u"
+],
+[
+"Numbers",
+"u"
+],
+[
+"At home",
+"u"
+],
+[
+"Animals",
+"u"
+],
+[
+"Time and days",
+"u"
+],
+[
+"Doing things",
+"u"
+],
+[
+"Describing things",
+"u"
+],
+[
+"Work",
+"u"
+],
+[
+"Nature and weather",
+"u"
+],
+[
+"Everyday things",
+"u"
+],
+[
+"Little words",
+"u"
+],
+[
+"Good morning, madam!",
+"s"
+],
+[
+"Hi Léo, how's it going?",
+"s"
+],
+[
+"Good night and goodbye!",
+"s"
+],
+[
+"I'm from Japan.",
+"s"
+],
+[
+"Where are you from?",
+"s"
+],
+[
+"She's from Montreal.",
+"s"
+],
+[
+"I'm Camille.",
+"s"
+],
+[
+"Are you French?",
+"s"
+],
+[
+"Julie's house is small.",
+"s"
+],
+[
+"The water is very cold.",
+"s"
+],
+[
+"I walk to school.",
+"s"
+],
+[
+"The hotel is near the station.",
+"s"
+],
+[
+"The children are playing in the park.",
+"s"
+],
+[
+"I have friends in Lyon.",
+"s"
+],
+[
+"The cats are sleeping on the bed.",
+"s"
+],
+[
+"I have a little dog.",
+"s"
+],
+[
+"How old are you?",
+"s"
+],
+[
+"She has two sisters.",
+"s"
+],
+[
+"It's a really pretty town.",
+"s"
+],
+[
+"My shoes are new.",
+"s"
+],
+[
+"Is there milk in the fridge?",
+"s"
+],
+[
+"I don't speak German.",
+"s"
+],
+[
+"He doesn't like cheese.",
+"s"
+],
+[
+"We aren't tired.",
+"s"
+],
+[
+"Are you coming tonight?",
+"s"
+],
+[
+"Where is the station?",
+"s"
+],
+[
+"Who is that boy?",
+"s"
+],
+[
+"I speak a little French.",
+"s"
+],
+[
+"We live in Paris.",
+"s"
+],
+[
+"Do you like tea?",
+"s"
+],
+[
+"I'm going to the market.",
+"s"
+],
+[
+"Are you doing well?",
+"s"
+],
+[
+"They're going to the beach tomorrow.",
+"s"
+],
+[
+"I'm going to eat a pizza.",
+"s"
+],
+[
+"We're going to visit the museum.",
+"s"
+],
+[
+"This is my brother, Hugo.",
+"s"
+],
+[
+"Where are my keys?",
+"s"
+],
+[
+"This cake is delicious.",
+"s"
+],
+[
+"This dress is too expensive.",
+"s"
+],
+[
+"These flowers are for you.",
+"s"
+],
+[
+"There are three apples on the table.",
+"s"
+],
+[
+"My grandfather is eighty.",
+"s"
+],
+[
+"It's eight o'clock.",
+"s"
+],
+[
+"The film starts at half past nine.",
+"s"
+],
+[
+"I like cats.",
+"s"
+],
+[
+"Do you like chocolate?",
+"s"
+],
+[
+"I don't like the rain.",
+"s"
+],
+[
+"I want a coffee, please.",
+"s"
+],
+[
+"Can you help me?",
+"s"
+],
+[
+"Can we come in?",
+"s"
+],
+[
+"The weather is nice today.",
+"s"
+],
+[
+"We go cycling on Sundays.",
+"s"
+],
+[
+"I'd like some bread.",
+"s"
+],
+[
+"Do you want some soup?",
+"s"
+],
+[
+"He drinks water.",
+"s"
+],
+[
+"What's your name?",
+"s"
+],
+[
+"She goes to bed early.",
+"s"
+],
+[
+"My book is in my bag.",
+"s"
+],
+[
+"I'll wait for you in front of the cinema.",
+"s"
+],
+[
+"It's very hot.",
+"s"
+],
+[
+"I really like this song.",
+"s"
+],
+[
+"Today is Monday.",
+"s"
+],
+[
+"My birthday is May tenth.",
+"s"
+],
+[
+"On Saturdays I sleep late.",
+"s"
+],
+[
+"It's cold this morning.",
+"s"
+],
+[
+"Take your umbrella, it's raining.",
+"s"
+],
+[
+"In winter it snows in the mountains.",
+"s"
+],
+[
+"I'd like a tea, please.",
+"s"
+],
+[
+"A table for two, please.",
+"s"
+],
+[
+"Thank you very much!",
+"s"
+],
+[
+"I have a cat and a dog.",
+"s"
+],
+[
+"It's small, but it's pretty.",
+"s"
+],
+[
+"I'm staying here because it's raining.",
+"s"
+],
+[
+"I finish at five.",
+"s"
+],
+[
+"Are you taking the bus?",
+"s"
+],
+[
+"We're waiting for the train.",
+"s"
+],
+[
+"I have to leave now.",
+"s"
+],
+[
+"You have to do your homework.",
+"s"
+],
+[
+"Yesterday I ate a crêpe.",
+"s"
+],
+[
+"Have you finished your homework?",
+"s"
+],
+[
+"We watched a film.",
+"s"
+],
+[
+"He sings while taking a shower.",
+"s"
+],
+[
+"Don't talk while eating!",
+"s"
+],
+[
+"I learned English by watching films.",
+"s"
+],
+[
+"I went to Nice last summer.",
+"s"
+],
+[
+"She left very early.",
+"s"
+],
+[
+"They arrived at noon.",
+"s"
+],
+[
+"I made a cake for you.",
+"s"
+],
+[
+"Have you seen my phone?",
+"s"
+],
+[
+"We took the night train.",
+"s"
+],
+[
+"I didn't sleep last night.",
+"s"
+],
+[
+"He didn't come to the party.",
+"s"
+],
+[
+"We didn't buy anything.",
+"s"
+],
+[
+"When I was little, I had a cat.",
+"s"
+],
+[
+"It was very hot that day.",
+"s"
+],
+[
+"We used to go to the beach every summer.",
+"s"
+],
+[
+"I was sleeping when the phone rang.",
+"s"
+],
+[
+"It was raining, so we stayed home.",
+"s"
+],
+[
+"She was reading when her brother came in.",
+"s"
+],
+[
+"I've just got home.",
+"s"
+],
+[
+"The bus has just left.",
+"s"
+],
+[
+"We've just finished the meal.",
+"s"
+],
+[
+"Paris is bigger than Lyon.",
+"s"
+],
+[
+"This book is better than the film.",
+"s"
+],
+[
+"I'm as tired as you.",
+"s"
+],
+[
+"It's the most beautiful town in the country.",
+"s"
+],
+[
+"Marie is the best in the class.",
+"s"
+],
+[
+"It's the coldest day of the year.",
+"s"
+],
+[
+"This film? I've already seen it.",
+"s"
+],
+[
+"Your keys? I have them on me.",
+"s"
+],
+[
+"Your sister, I'm seeing her tomorrow.",
+"s"
+],
+[
+"I'm giving him a present.",
+"s"
+],
+[
+"Did you call them?",
+"s"
+],
+[
+"She's telling me a story.",
+"s"
+],
+[
+"The market? I'm going there tomorrow.",
+"s"
+],
+[
+"Coffee? Yes, I'd like some.",
+"s"
+],
+[
+"Children? They have three.",
+"s"
+],
+[
+"Come here, please!",
+"s"
+],
+[
+"Close the door, please.",
+"s"
+],
+[
+"Don't touch, it's hot!",
+"s"
+],
+[
+"Tomorrow the weather will be nice.",
+"s"
+],
+[
+"I'll call you this evening.",
+"s"
+],
+[
+"We'll be there at eight.",
+"s"
+],
+[
+"I'd like to visit Japan.",
+"s"
+],
+[
+"Could you help me?",
+"s"
+],
+[
+"If I were you, I'd take the train.",
+"s"
+],
+[
+"You should get some sleep.",
+"s"
+],
+[
+"You should try this restaurant.",
+"s"
+],
+[
+"We should leave now.",
+"s"
+],
+[
+"He hasn't arrived yet.",
+"s"
+],
+[
+"She's still sleeping.",
+"s"
+],
+[
+"Bonjour for anyone during the day, salut with friends, bonsoir in the evening.",
+"g"
+],
+[
+"I am: être",
+"g"
+],
+[
+"Être says who or what someone is.",
+"g"
+],
+[
+"Every noun is masculine or feminine. Learn the word with its le or la.",
+"g"
+],
+[
+"Before a vowel: l'",
+"g"
+],
+[
+"Le and la become l' before a vowel or a silent h.",
+"g"
+],
+[
+"Les and des are the plural of le, la, un, une. Most nouns add a silent -s.",
+"g"
+],
+[
+"I have: avoir",
+"g"
+],
+[
+"Avoir means to have. French also uses it for age: j'ai dix ans.",
+"g"
+],
+[
+"Add -e for feminine and -s for plural. Most come after the noun.",
+"g"
+],
+[
+"There is: il y a",
+"g"
+],
+[
+"Il y a means there is or there are. It never changes.",
+"g"
+],
+[
+"Saying no: ne … pas",
+"g"
+],
+[
+"Ne goes before the verb and pas after it.",
+"g"
+],
+[
+"Asking questions",
+"g"
+],
+[
+"Raise your voice at the end, or start with est-ce que.",
+"g"
+],
+[
+"-er verbs",
+"g"
+],
+[
+"Most verbs end in -er and follow one pattern.",
+"g"
+],
+[
+"Going: aller",
+"g"
+],
+[
+"Aller means to go. À + le becomes au.",
+"g"
+],
+[
+"Soon: aller + verb",
+"g"
+],
+[
+"Aller + a verb talks about what is going to happen.",
+"g"
+],
+[
+"My, your: possessives",
+"g"
+],
+[
+"Mon, ma and mes match the thing you have, not the person.",
+"g"
+],
+[
+"This, these",
+"g"
+],
+[
+"Ce for masculine, cette for feminine, ces for plural.",
+"g"
+],
+[
+"Numbers and age",
+"g"
+],
+[
+"Use avoir for age: J'ai vingt ans.",
+"g"
+],
+[
+"Il est trois heures. Et demie means half past.",
+"g"
+],
+[
+"Likes: aimer",
+"g"
+],
+[
+"Aimer + le/la talks about things in general.",
+"g"
+],
+[
+"Vouloir and pouvoir are followed by a verb in its basic form.",
+"g"
+],
+[
+"Doing: faire",
+"g"
+],
+[
+"Faire means to do or make, and it talks about weather and sports.",
+"g"
+],
+[
+"Some: du, de la",
+"g"
+],
+[
+"Use du, de la or de l' for an amount of something.",
+"g"
+],
+[
+"Every day: reflexive verbs",
+"g"
+],
+[
+"Me, te, se mean you do it to yourself.",
+"g"
+],
+[
+"Little words for place.",
+"g"
+],
+[
+"Very and a lot",
+"g"
+],
+[
+"Très goes with describing words, beaucoup with verbs and nouns.",
+"g"
+],
+[
+"Days and months are written with a small letter.",
+"g"
+],
+[
+"The weather",
+"g"
+],
+[
+"Il fait for most weather, il pleut for rain, il neige for snow.",
+"g"
+],
+[
+"Je voudrais is the polite way to ask for something.",
+"g"
+],
+[
+"Little words that join ideas.",
+"g"
+],
+[
+"-ir and -re verbs",
+"g"
+],
+[
+"Two more verb families with their own endings.",
+"g"
+],
+[
+"Must: il faut, devoir",
+"g"
+],
+[
+"Il faut and devoir say what is necessary.",
+"g"
+],
+[
+"Where from: venir de",
+"g"
+],
+[
+"Venir de says where someone is from.",
+"g"
+],
+[
+"Past: passé composé with avoir",
+"g"
+],
+[
+"Avoir + past participle tells a finished event.",
+"g"
+],
+[
+"Past with être",
+"g"
+],
+[
+"Verbs of movement use être, and the participle agrees.",
+"g"
+],
+[
+"Irregular past participles",
+"g"
+],
+[
+"Some common verbs have their own participle.",
+"g"
+],
+[
+"Not in the past",
+"g"
+],
+[
+"Ne … pas goes around avoir or être.",
+"g"
+],
+[
+"How things were: imparfait",
+"g"
+],
+[
+"The imparfait describes the scene and habits in the past.",
+"g"
+],
+[
+"The two pasts together",
+"g"
+],
+[
+"Imparfait for the scene, passé composé for what happened.",
+"g"
+],
+[
+"Just did: venir de",
+"g"
+],
+[
+"Venir de + verb means something has just happened.",
+"g"
+],
+[
+"Plus, moins and aussi compare two things. Bon becomes meilleur.",
+"g"
+],
+[
+"The most",
+"g"
+],
+[
+"Le plus and la plus say the most.",
+"g"
+],
+[
+"It, them: le, la, les",
+"g"
+],
+[
+"Le, la and les replace a thing or person and go before the verb.",
+"g"
+],
+[
+"To him, to her: lui, leur",
+"g"
+],
+[
+"Lui and leur mean to him, to her, to them.",
+"g"
+],
+[
+"Y and en",
+"g"
+],
+[
+"Y replaces a place. En replaces an amount.",
+"g"
+],
+[
+"Telling people what to do",
+"g"
+],
+[
+"The imperative has no subject word.",
+"g"
+],
+[
+"The future",
+"g"
+],
+[
+"The future adds -ai, -as, -a … to the verb.",
+"g"
+],
+[
+"Would: conditionnel",
+"g"
+],
+[
+"The conditional is polite and talks about wishes.",
+"g"
+],
+[
+"Should: devoir in the conditional",
+"g"
+],
+[
+"Tu devrais gives friendly advice.",
+"g"
+],
+[
+"Déjà is already. Pas encore is not yet.",
+"g"
+],
+[
+"Nobody, nothing, never",
+"g"
+],
+[
+"These replace pas after ne.",
+"g"
+],
+[
+"I can't see anyone.",
+"s"
+],
+[
+"He doesn't eat anything in the morning.",
+"s"
+],
+[
+"We've never been to Rome.",
+"s"
+],
+[
+"Since and for: depuis, il y a",
+"g"
+],
+[
+"Depuis is for something still going on; il y a means ago.",
+"g"
+],
+[
+"I've been learning French for a year.",
+"s"
+],
+[
+"I arrived three days ago.",
+"s"
+],
+[
+"He has lived here since 2020.",
+"s"
+],
+[
+"Who, which: qui, que",
+"g"
+],
+[
+"Qui is the subject, que is the object.",
+"g"
+],
+[
+"That's the friend who lives in Lille.",
+"s"
+],
+[
+"The book I'm reading is great.",
+"s"
+],
+[
+"The girl who's singing is my cousin.",
+"s"
+],
+[
+"Where: où as a link",
+"g"
+],
+[
+"Où links a place or a time to a sentence.",
+"g"
+],
+[
+"It's the town where I was born.",
+"s"
+],
+[
+"The day he left, it was raining.",
+"s"
+],
+[
+"I know a café where the food is good.",
+"s"
+],
+[
+"It hurts: avoir mal",
+"g"
+],
+[
+"Avoir mal à + part of the body.",
+"g"
+],
+[
+"Do you have a stomach ache?",
+"s"
+],
+[
+"She has toothache.",
+"s"
+],
+[
+"Giving opinions",
+"g"
+],
+[
+"Je pense que and je trouve que give your opinion.",
+"g"
+],
+[
+"I think it's a good idea.",
+"s"
+],
+[
+"In my opinion, he's right.",
+"s"
+],
+[
+"I find this film a bit long.",
+"s"
+],
+[
+"If: si + present",
+"g"
+],
+[
+"Si + present, then present or future.",
+"g"
+],
+[
+"If you want, we can go out.",
+"s"
+],
+[
+"If it rains, I'll stay home.",
+"s"
+],
+[
+"If you're hungry, eat an apple.",
+"s"
+],
+[
+"In the shop",
+"g"
+],
+[
+"Useful words for buying things.",
+"g"
+],
+[
+"How much is this jumper?",
+"s"
+],
+[
+"I'll take both, thanks.",
+"s"
+],
+[
+"Do you take cards?",
+"s"
+],
+[
+"Telling the doctor how you feel.",
+"g"
+],
+[
+"I cough a lot at night.",
+"s"
+],
+[
+"Take this medicine three times a day.",
+"s"
+],
+[
+"Asking the way",
+"g"
+],
+[
+"Directions in the street.",
+"g"
+],
+[
+"Go straight on, then left.",
+"s"
+],
+[
+"The pharmacy is on the right.",
+"s"
+],
+[
+"Is it far from here?",
+"s"
+],
+[
+"Something good: quelque chose de …",
+"g"
+],
+[
+"Quelque chose de + describing word.",
+"g"
+],
+[
+"I want something hot.",
+"s"
+],
+[
+"Did you do anything interesting?",
+"s"
+],
+[
+"There's nothing new.",
+"s"
+],
+[
+"Wishes and feelings: j'espère que",
+"g"
+],
+[
+"J'espère que is followed by an ordinary verb form.",
+"g"
+],
+[
+"I hope the weather will be nice tomorrow.",
+"s"
+],
+[
+"We hope to see you again soon.",
+"s"
+],
+[
+"While doing: en + -ant",
+"g"
+],
+[
+"En + -ant says two things happen at once.",
+"g"
+],
+[
+"Hi, how's it going?",
+"s"
+],
+[
+"Good morning, Mrs Weber!",
+"s"
+],
+[
+"See you tomorrow, bye!",
+"s"
+],
+[
+"I like the dress.",
+"s"
+],
+[
+"I'm Lena.",
+"s"
+],
+[
+"Are you from Berlin?",
+"s"
+],
+[
+"My dog is very lazy.",
+"s"
+],
+[
+"The cat is sleeping.",
+"s"
+],
+[
+"The house is very old.",
+"s"
+],
+[
+"That's a good idea.",
+"s"
+],
+[
+"We have a small car.",
+"s"
+],
+[
+"I have two cats.",
+"s"
+],
+[
+"The apples are very sweet.",
+"s"
+],
+[
+"I have a brother.",
+"s"
+],
+[
+"Are you hungry?",
+"s"
+],
+[
+"It's her birthday today.",
+"s"
+],
+[
+"I live in Hamburg.",
+"s"
+],
+[
+"You play the guitar really well.",
+"s"
+],
+[
+"We learn German every day.",
+"s"
+],
+[
+"Today I'm going to the cinema.",
+"s"
+],
+[
+"She doesn't work on Monday.",
+"s"
+],
+[
+"Tomorrow we're going to Vienna.",
+"s"
+],
+[
+"What are you doing today?",
+"s"
+],
+[
+"Are you coming along?",
+"s"
+],
+[
+"I don't have a car.",
+"s"
+],
+[
+"That isn't my phone.",
+"s"
+],
+[
+"We don't have time today.",
+"s"
+],
+[
+"The weather is lovely.",
+"s"
+],
+[
+"My room is very small.",
+"s"
+],
+[
+"The soup is too hot.",
+"s"
+],
+[
+"I can see the bus.",
+"s"
+],
+[
+"He's buying a cake.",
+"s"
+],
+[
+"Do you have the key?",
+"s"
+],
+[
+"This is my brother Jonas.",
+"s"
+],
+[
+"Where's your bag?",
+"s"
+],
+[
+"Her mother is a doctor.",
+"s"
+],
+[
+"I'm twenty years old.",
+"s"
+],
+[
+"I like reading.",
+"s"
+],
+[
+"He doesn't like eating fish.",
+"s"
+],
+[
+"We want to go to the cinema.",
+"s"
+],
+[
+"I have to go now.",
+"s"
+],
+[
+"The train arrives at ten.",
+"s"
+],
+[
+"Will you call me tomorrow?",
+"s"
+],
+[
+"You're driving too fast!",
+"s"
+],
+[
+"He reads every evening.",
+"s"
+],
+[
+"Do you like eating pizza?",
+"s"
+],
+[
+"The book is on the bed.",
+"s"
+],
+[
+"I'll wait in front of the cinema.",
+"s"
+],
+[
+"We're going to Italy.",
+"s"
+],
+[
+"I'm going to the doctor.",
+"s"
+],
+[
+"Are you coming to the cinema?",
+"s"
+],
+[
+"On Saturdays I sleep in.",
+"s"
+],
+[
+"My birthday is in May.",
+"s"
+],
+[
+"It's been raining all day.",
+"s"
+],
+[
+"It's very cold today.",
+"s"
+],
+[
+"I'd like a water, please.",
+"s"
+],
+[
+"It's small, but cosy.",
+"s"
+],
+[
+"Would you like tea or coffee?",
+"s"
+],
+[
+"I work a lot.",
+"s"
+],
+[
+"The shoes are too expensive.",
+"s"
+],
+[
+"She's from Switzerland.",
+"s"
+],
+[
+"There's a good café here.",
+"s"
+],
+[
+"Is there any milk left?",
+"s"
+],
+[
+"There's no supermarket here.",
+"s"
+],
+[
+"Please take a seat.",
+"s"
+],
+[
+"Please be quiet!",
+"s"
+],
+[
+"Yesterday I played football.",
+"s"
+],
+[
+"Have you eaten yet?",
+"s"
+],
+[
+"I'm looking forward to the weekend.",
+"s"
+],
+[
+"We were happy about the present.",
+"s"
+],
+[
+"I'm annoyed about the rain.",
+"s"
+],
+[
+"I went to Berlin.",
+"s"
+],
+[
+"She got up at six.",
+"s"
+],
+[
+"We stayed at home.",
+"s"
+],
+[
+"I wrote you a card.",
+"s"
+],
+[
+"He drank too much coffee.",
+"s"
+],
+[
+"Have you read the book?",
+"s"
+],
+[
+"Yesterday I was very tired.",
+"s"
+],
+[
+"We were very lucky.",
+"s"
+],
+[
+"Have you ever been to Paris?",
+"s"
+],
+[
+"I couldn't sleep.",
+"s"
+],
+[
+"We had to wait a long time.",
+"s"
+],
+[
+"She wanted to become a doctor.",
+"s"
+],
+[
+"I'm staying home because I'm ill.",
+"s"
+],
+[
+"He's learning German because he works in Vienna.",
+"s"
+],
+[
+"We're not going out because it's raining.",
+"s"
+],
+[
+"I think he's right.",
+"s"
+],
+[
+"If it rains, I take the bus.",
+"s"
+],
+[
+"I hope you come soon.",
+"s"
+],
+[
+"When I was little, I had a dog.",
+"s"
+],
+[
+"When we arrived, it was already dark.",
+"s"
+],
+[
+"I was happy when I read the letter.",
+"s"
+],
+[
+"I'm going by bus.",
+"s"
+],
+[
+"The present is from my grandma.",
+"s"
+],
+[
+"She lives with her parents.",
+"s"
+],
+[
+"I'm giving my mother flowers.",
+"s"
+],
+[
+"Can you pass me the salt?",
+"s"
+],
+[
+"He's showing us the town.",
+"s"
+],
+[
+"I'm going to the park.",
+"s"
+],
+[
+"Put the book on the table.",
+"s"
+],
+[
+"Berlin is bigger than Munich.",
+"s"
+],
+[
+"The book is better than the film.",
+"s"
+],
+[
+"Anna runs the fastest.",
+"s"
+],
+[
+"That's the best cake in the world.",
+"s"
+],
+[
+"The days are shortest in winter.",
+"s"
+],
+[
+"Hallo and tschüss with friends; Guten Tag and Auf Wiedersehen are more polite.",
+"g"
+],
+[
+"I am: sein",
+"g"
+],
+[
+"Sein says who or what someone is.",
+"g"
+],
+[
+"The: der, die, das",
+"g"
+],
+[
+"Every noun has one of three genders. Learn each word with its der, die or das, and write nouns with a capital letter.",
+"g"
+],
+[
+"A, an: ein, eine",
+"g"
+],
+[
+"Ein for der and das words, eine for die words.",
+"g"
+],
+[
+"All plurals take die. The endings vary, so learn them with the word.",
+"g"
+],
+[
+"I have: haben",
+"g"
+],
+[
+"Haben means to have.",
+"g"
+],
+[
+"Verb endings",
+"g"
+],
+[
+"The verb changes its ending for each person.",
+"g"
+],
+[
+"Verb in second place",
+"g"
+],
+[
+"In a statement the verb always comes second.",
+"g"
+],
+[
+"Question word first, then the verb. Yes or no questions start with the verb.",
+"g"
+],
+[
+"Saying no: nicht, kein",
+"g"
+],
+[
+"Kein goes before a noun, nicht says no to the rest.",
+"g"
+],
+[
+"After sein, describing words never change.",
+"g"
+],
+[
+"The object: den, einen",
+"g"
+],
+[
+"Der becomes den (and ein becomes einen) for the thing you do something to.",
+"g"
+],
+[
+"Possessives",
+"g"
+],
+[
+"Mein, dein … work like ein.",
+"g"
+],
+[
+"German says the units before the tens: einundzwanzig.",
+"g"
+],
+[
+"Halb drei means half past two (half to three).",
+"g"
+],
+[
+"Likes: gern, mögen",
+"g"
+],
+[
+"Gern after a verb says you like doing it; mögen likes things.",
+"g"
+],
+[
+"These verbs send the second verb to the end.",
+"g"
+],
+[
+"Must: müssen",
+"g"
+],
+[
+"Müssen also sends the second verb to the end.",
+"g"
+],
+[
+"Separable verbs",
+"g"
+],
+[
+"The front part jumps to the end of the sentence.",
+"g"
+],
+[
+"Vowel-change verbs",
+"g"
+],
+[
+"Some verbs change their vowel for du and er/sie/es.",
+"g"
+],
+[
+"Going places",
+"g"
+],
+[
+"Nach for towns and countries, zu for people and places, in for inside.",
+"g"
+],
+[
+"Days and months",
+"g"
+],
+[
+"Am for days, im for months.",
+"g"
+],
+[
+"Weather sentences start with es.",
+"g"
+],
+[
+"Ich hätte gern and ich möchte are polite ways to ask.",
+"g"
+],
+[
+"And, but, or",
+"g"
+],
+[
+"These words don't change the word order.",
+"g"
+],
+[
+"Sehr with describing words, viel with nouns and verbs.",
+"g"
+],
+[
+"Whose and from where",
+"g"
+],
+[
+"Aus says where someone comes from.",
+"g"
+],
+[
+"There is: es gibt",
+"g"
+],
+[
+"Es gibt + einen/eine/ein means there is.",
+"g"
+],
+[
+"Commands",
+"g"
+],
+[
+"For du, drop -st and du. For Sie, the verb comes first.",
+"g"
+],
+[
+"Me, you: mir, dir",
+"g"
+],
+[
+"Some verbs and phrases use mir, dir, ihm, ihr.",
+"g"
+],
+[
+"Past: Perfekt with haben",
+"g"
+],
+[
+"Haben + ge…t tells what happened. The participle goes to the end.",
+"g"
+],
+[
+"Past with sein",
+"g"
+],
+[
+"Verbs of movement and change use sein.",
+"g"
+],
+[
+"Irregular participles",
+"g"
+],
+[
+"Many common verbs end in -en.",
+"g"
+],
+[
+"Was and had: war, hatte",
+"g"
+],
+[
+"For sein and haben, German usually uses war and hatte.",
+"g"
+],
+[
+"Past of modal verbs",
+"g"
+],
+[
+"Modal verbs use the simple past.",
+"g"
+],
+[
+"Because: weil",
+"g"
+],
+[
+"After weil the verb goes to the end.",
+"g"
+],
+[
+"That and if: dass, wenn",
+"g"
+],
+[
+"Dass and wenn also send the verb to the end.",
+"g"
+],
+[
+"When in the past: als",
+"g"
+],
+[
+"Als is for one time or one period in the past.",
+"g"
+],
+[
+"The dative",
+"g"
+],
+[
+"After mit, von, bei, zu, aus and nach, use the dative.",
+"g"
+],
+[
+"Give someone something",
+"g"
+],
+[
+"The person (dative) usually comes before the thing.",
+"g"
+],
+[
+"Two-way prepositions",
+"g"
+],
+[
+"Movement takes den/die/das, location takes dem/der.",
+"g"
+],
+[
+"Add -er to compare. Gut becomes besser.",
+"g"
+],
+[
+"Am …sten after a verb, der/die/das …ste before a noun.",
+"g"
+],
+[
+"Endings before nouns",
+"g"
+],
+[
+"Describing words before a noun take an ending.",
+"g"
+],
+[
+"That's a beautiful house.",
+"s"
+],
+[
+"I like the red jacket.",
+"s"
+],
+[
+"Myself: reflexive verbs",
+"g"
+],
+[
+"Mich, dich, sich mean you do it to yourself.",
+"g"
+],
+[
+"I'm looking forward to the holidays.",
+"s"
+],
+[
+"Sit down, please!",
+"s"
+],
+[
+"He's caught a cold.",
+"s"
+],
+[
+"Should: sollen, sollte",
+"g"
+],
+[
+"Du solltest gives friendly advice.",
+"g"
+],
+[
+"We should go now.",
+"s"
+],
+[
+"Shall we take a taxi?",
+"s"
+],
+[
+"Would: würde, hätte, wäre",
+"g"
+],
+[
+"Würde + verb talks about wishes.",
+"g"
+],
+[
+"I'd love to travel to Japan.",
+"s"
+],
+[
+"That would be great!",
+"s"
+],
+[
+"The future: werden",
+"g"
+],
+[
+"Werden + verb at the end talks about the future.",
+"g"
+],
+[
+"It will rain tomorrow.",
+"s"
+],
+[
+"I'll call you.",
+"s"
+],
+[
+"We'll see.",
+"s"
+],
+[
+"Schon is already. Noch nicht is not yet.",
+"g"
+],
+[
+"Are you done already?",
+"s"
+],
+[
+"He's still asleep.",
+"s"
+],
+[
+"I've never been to Rome.",
+"s"
+],
+[
+"Nobody, nothing",
+"g"
+],
+[
+"These make a sentence negative on their own.",
+"g"
+],
+[
+"He hasn't eaten anything today.",
+"s"
+],
+[
+"She's never late.",
+"s"
+],
+[
+"Since and ago: seit, vor",
+"g"
+],
+[
+"Seit for something still going on, vor means ago.",
+"g"
+],
+[
+"I've been learning German for a year.",
+"s"
+],
+[
+"He has lived here since 2019.",
+"s"
+],
+[
+"Who, which: relative clauses",
+"g"
+],
+[
+"Der, die, das link a sentence; the verb goes to the end.",
+"g"
+],
+[
+"That's the friend who lives in Cologne.",
+"s"
+],
+[
+"The woman standing there is my teacher.",
+"s"
+],
+[
+"It hurts",
+"g"
+],
+[
+"Mir tut der Kopf weh means my head hurts.",
+"g"
+],
+[
+"My head hurts.",
+"s"
+],
+[
+"I have a stomach ache.",
+"s"
+],
+[
+"Does your foot still hurt?",
+"s"
+],
+[
+"Ich finde and ich denke give your opinion.",
+"g"
+],
+[
+"I find the film boring.",
+"s"
+],
+[
+"In my opinion she's right.",
+"s"
+],
+[
+"I think that's a good idea.",
+"s"
+],
+[
+"How much is the jumper?",
+"s"
+],
+[
+"I'll take the blue bag.",
+"s"
+],
+[
+"Can I pay by card?",
+"s"
+],
+[
+"Take the tablets three times a day.",
+"s"
+],
+[
+"Go straight on and then left.",
+"s"
+],
+[
+"In order to: um … zu",
+"g"
+],
+[
+"Um … zu says why you do something.",
+"g"
+],
+[
+"I'm learning German in order to work in Berlin.",
+"s"
+],
+[
+"He's saving money to buy a car.",
+"s"
+],
+[
+"We get up early to catch the train.",
+"s"
+],
+[
+"Whether: ob",
+"g"
+],
+[
+"Ob turns a yes or no question into part of a sentence.",
+"g"
+],
+[
+"I don't know if he's coming.",
+"s"
+],
+[
+"Do you know if the shop is open?",
+"s"
+],
+[
+"She's asking whether we have time.",
+"s"
+],
+[
+"Feelings: sich freuen auf, über",
+"g"
+],
+[
+"Auf for something coming, über for something that happened.",
+"g"
+],
+[
+"Hi, how are you?",
+"s"
+],
+[
+"Good morning, teacher!",
+"s"
+],
+[
+"See you, goodbye!",
+"s"
+],
+[
+"I'll go to the market tomorrow.",
+"s"
+],
+[
+"We'll travel in the summer.",
+"s"
+],
+[
+"Will you come to the party?",
+"s"
+],
+[
+"I'm Sara.",
+"s"
+],
+[
+"He's a university student.",
+"s"
+],
+[
+"She's from Egypt.",
+"s"
+],
+[
+"The house is big.",
+"s"
+],
+[
+"Where's the cat?",
+"s"
+],
+[
+"The tea is hot.",
+"s"
+],
+[
+"Ahmad is a student, and Layla is a student.",
+"s"
+],
+[
+"This is a new school.",
+"s"
+],
+[
+"My sister is a teacher.",
+"s"
+],
+[
+"This is my book.",
+"s"
+],
+[
+"This is my father's car.",
+"s"
+],
+[
+"Is that your house?",
+"s"
+],
+[
+"This is a beautiful house.",
+"s"
+],
+[
+"The girl is happy today.",
+"s"
+],
+[
+"I have one brother.",
+"s"
+],
+[
+"Do you have a pen?",
+"s"
+],
+[
+"She has a little cat.",
+"s"
+],
+[
+"This is my house.",
+"s"
+],
+[
+"His mother is a doctor.",
+"s"
+],
+[
+"There's milk in the fridge.",
+"s"
+],
+[
+"Is there a restaurant nearby?",
+"s"
+],
+[
+"Do you speak Arabic?",
+"s"
+],
+[
+"Where's the station?",
+"s"
+],
+[
+"Who is this boy?",
+"s"
+],
+[
+"I don't drink coffee.",
+"s"
+],
+[
+"He isn't at home.",
+"s"
+],
+[
+"No, thank you.",
+"s"
+],
+[
+"I live in Cairo.",
+"s"
+],
+[
+"My father works in a bank.",
+"s"
+],
+[
+"My sister studies medicine.",
+"s"
+],
+[
+"We play football on Fridays.",
+"s"
+],
+[
+"The boys are playing in the garden.",
+"s"
+],
+[
+"I'd like a glass of water, please.",
+"s"
+],
+[
+"I want to learn Arabic.",
+"s"
+],
+[
+"She likes reading.",
+"s"
+],
+[
+"I have three brothers.",
+"s"
+],
+[
+"There are five apples on the table.",
+"s"
+],
+[
+"It's eight o'clock now.",
+"s"
+],
+[
+"I'll wait for you in front of the restaurant.",
+"s"
+],
+[
+"I go to school by bus.",
+"s"
+],
+[
+"We go to the sea in summer.",
+"s"
+],
+[
+"When do you go to work?",
+"s"
+],
+[
+"I don't work on Fridays.",
+"s"
+],
+[
+"We'll meet on Saturday.",
+"s"
+],
+[
+"It's hot today.",
+"s"
+],
+[
+"It's cold in the morning.",
+"s"
+],
+[
+"It rains a lot in winter.",
+"s"
+],
+[
+"A coffee, please.",
+"s"
+],
+[
+"Excuse me, where's the bathroom?",
+"s"
+],
+[
+"The house is small but pretty.",
+"s"
+],
+[
+"I'm staying home because it's rainy.",
+"s"
+],
+[
+"These shoes are very expensive.",
+"s"
+],
+[
+"She's Moroccan.",
+"s"
+],
+[
+"My father is an engineer.",
+"s"
+],
+[
+"My mother is in the kitchen.",
+"s"
+],
+[
+"I have a little sister.",
+"s"
+],
+[
+"There are lots of books in the room.",
+"s"
+],
+[
+"The (female) teachers are at school.",
+"s"
+],
+[
+"These are my sister's children.",
+"s"
+],
+[
+"Sit down, please.",
+"s"
+],
+[
+"Write your name here.",
+"s"
+],
+[
+"The weather was nice yesterday.",
+"s"
+],
+[
+"My mother was at the market.",
+"s"
+],
+[
+"I was very tired.",
+"s"
+],
+[
+"Yesterday I watched a nice film.",
+"s"
+],
+[
+"Did you have breakfast?",
+"s"
+],
+[
+"I went to the sea last summer.",
+"s"
+],
+[
+"What are you doing now?",
+"s"
+],
+[
+"What's this?",
+"s"
+],
+[
+"What did you have for lunch?",
+"s"
+],
+[
+"The train arrived late.",
+"s"
+],
+[
+"My sister travelled to Dubai.",
+"s"
+],
+[
+"We played in the garden all day.",
+"s"
+],
+[
+"I didn't sleep well yesterday.",
+"s"
+],
+[
+"Ahmad didn't come to the party.",
+"s"
+],
+[
+"I was reading when the phone rang.",
+"s"
+],
+[
+"The children were playing outside.",
+"s"
+],
+[
+"It was raining all morning.",
+"s"
+],
+[
+"I won't be late.",
+"s"
+],
+[
+"We won't travel this summer.",
+"s"
+],
+[
+"She won't forget this day.",
+"s"
+],
+[
+"Cairo is bigger than Alexandria.",
+"s"
+],
+[
+"My brother is taller than me.",
+"s"
+],
+[
+"This is the most beautiful day of my life.",
+"s"
+],
+[
+"She's the best student in the class.",
+"s"
+],
+[
+"Winter is the coldest season of the year.",
+"s"
+],
+[
+"I saw Ahmad and spoke to him.",
+"s"
+],
+[
+"This is your letter, read it.",
+"s"
+],
+[
+"Do you know me?",
+"s"
+],
+[
+"This is the friend who lives in Amman.",
+"s"
+],
+[
+"The girl who's singing is my sister.",
+"s"
+],
+[
+"You must sleep early.",
+"s"
+],
+[
+"You don't need to worry.",
+"s"
+],
+[
+"This is my grandfather's house.",
+"s"
+],
+[
+"The room door is open.",
+"s"
+],
+[
+"My father's car is blue.",
+"s"
+],
+[
+"When we arrived, it was dark.",
+"s"
+],
+[
+"I drink tea when I'm tired.",
+"s"
+],
+[
+"If you want, we'll go together.",
+"s"
+],
+[
+"مرحبا is friendly; السلام عليكم is the greeting everyone knows, and the answer is وعليكم السلام.",
+"g"
+],
+[
+"I am …: sentences without a verb",
+"g"
+],
+[
+"Arabic needs no word for am, is, are in the present.",
+"g"
+],
+[
+"The: ال",
+"g"
+],
+[
+"ال in front of a word means the.",
+"g"
+],
+[
+"Masculine and feminine",
+"g"
+],
+[
+"Most feminine words end in ة.",
+"g"
+],
+[
+"هذا for masculine, هذه for feminine.",
+"g"
+],
+[
+"The describing word comes after the noun and matches it.",
+"g"
+],
+[
+"I have: عند",
+"g"
+],
+[
+"عند + an ending means to have.",
+"g"
+],
+[
+"My, your: endings",
+"g"
+],
+[
+"Endings on the noun show who owns it.",
+"g"
+],
+[
+"There is: هناك, في",
+"g"
+],
+[
+"هناك and في + place mean there is.",
+"g"
+],
+[
+"هل starts a yes or no question.",
+"g"
+],
+[
+"لا before a present verb, ليس for sentences without a verb.",
+"g"
+],
+[
+"Present verbs: I, you",
+"g"
+],
+[
+"أ for I, ت for you, ي for he.",
+"g"
+],
+[
+"Present verbs: she, we, they",
+"g"
+],
+[
+"ت for she, ن for we, يـ…ون for they.",
+"g"
+],
+[
+"Use أن + verb after them.",
+"g"
+],
+[
+"Likes",
+"g"
+],
+[
+"أحب + noun or + أن + verb.",
+"g"
+],
+[
+"Small numbers come before the noun, and the noun is plural.",
+"g"
+],
+[
+"الساعة الثالثة means three o'clock.",
+"g"
+],
+[
+"Going: ذهب, يذهب",
+"g"
+],
+[
+"إلى means to a place.",
+"g"
+],
+[
+"Days",
+"g"
+],
+[
+"Days usually come with يوم.",
+"g"
+],
+[
+"الجو means the weather.",
+"g"
+],
+[
+"Polite words for every day.",
+"g"
+],
+[
+"و is written joined to the next word.",
+"g"
+],
+[
+"جدا after describing words, كثيرا after verbs.",
+"g"
+],
+[
+"Where from",
+"g"
+],
+[
+"من + place says where someone is from.",
+"g"
+],
+[
+"Add an ending for my: أبي, أمي.",
+"g"
+],
+[
+"Many plurals change inside the word; -ون and -ات are regular endings.",
+"g"
+],
+[
+"The command form drops the ت and often starts with ا.",
+"g"
+],
+[
+"Was: كان",
+"g"
+],
+[
+"كان puts a sentence in the past.",
+"g"
+],
+[
+"Soon: سـ and سوف",
+"g"
+],
+[
+"سـ or سوف before a present verb talks about the future.",
+"g"
+],
+[
+"Past verbs: I, you",
+"g"
+],
+[
+"The past adds endings: ـتُ for I, ـتَ for you.",
+"g"
+],
+[
+"Past verbs: he, she, we, they",
+"g"
+],
+[
+"He is the basic form; she adds ت, we add نا, they add وا.",
+"g"
+],
+[
+"Not in the past: لم",
+"g"
+],
+[
+"لم + present verb means didn't.",
+"g"
+],
+[
+"Was doing: كان + present",
+"g"
+],
+[
+"كان + present verb for an action going on in the past.",
+"g"
+],
+[
+"Not in the future: لن",
+"g"
+],
+[
+"لن + verb means won't.",
+"g"
+],
+[
+"The form أفعل + من compares two things.",
+"g"
+],
+[
+"أفعل before a noun means the most.",
+"g"
+],
+[
+"Object endings",
+"g"
+],
+[
+"Endings on a verb show who receives the action.",
+"g"
+],
+[
+"Who, which: الذي, التي",
+"g"
+],
+[
+"الذي for masculine, التي for feminine.",
+"g"
+],
+[
+"Must: يجب أن",
+"g"
+],
+[
+"يجب أن + verb says something is necessary.",
+"g"
+],
+[
+"Possession: of (إضافة)",
+"g"
+],
+[
+"Two nouns side by side mean the …of…; the first has no ال.",
+"g"
+],
+[
+"When: عندما",
+"g"
+],
+[
+"عندما joins two events.",
+"g"
+],
+[
+"If: إذا",
+"g"
+],
+[
+"إذا + past verb, then the result, often with فـ.",
+"g"
+],
+[
+"Already and still",
+"g"
+],
+[
+"قد + past means already; ما زال means still.",
+"g"
+],
+[
+"The train has already arrived.",
+"s"
+],
+[
+"He hasn't finished yet.",
+"s"
+],
+[
+"Nobody and nothing",
+"g"
+],
+[
+"لا أحد is nobody, لا شيء is nothing.",
+"g"
+],
+[
+"There's nobody at home.",
+"s"
+],
+[
+"There's nothing in the fridge.",
+"s"
+],
+[
+"I didn't see anyone.",
+"s"
+],
+[
+"Since and ago",
+"g"
+],
+[
+"منذ means since, for or ago.",
+"g"
+],
+[
+"I've been studying Arabic for a year.",
+"s"
+],
+[
+"He's lived here since 2020.",
+"s"
+],
+[
+"أشعر بـ + noun says how you feel.",
+"g"
+],
+[
+"I feel tired.",
+"s"
+],
+[
+"We're happy about your visit.",
+"s"
+],
+[
+"Do you feel cold?",
+"s"
+],
+[
+"يؤلمني رأسي means my head hurts.",
+"g"
+],
+[
+"أظن أن and في رأيي give your opinion.",
+"g"
+],
+[
+"I think this is a good idea.",
+"s"
+],
+[
+"I find the film long.",
+"s"
+],
+[
+"How much is this shirt?",
+"s"
+],
+[
+"Take the medicine three times a day.",
+"s"
+],
+[
+"Walk straight on, then left.",
+"s"
+],
+[
+"In order to: لـ, كي",
+"g"
+],
+[
+"لـ or كي + present verb says why.",
+"g"
+],
+[
+"I'm studying Arabic to work in Jordan.",
+"s"
+],
+[
+"That: أن",
+"g"
+],
+[
+"أن links a verb to a second idea.",
+"g"
+],
+[
+"I know you're busy.",
+"s"
+],
+[
+"He told me that the weather is nice.",
+"s"
+],
+[
+"I hope you visit us soon.",
+"s"
+],
+[
+"Should: من الأفضل أن",
+"g"
+],
+[
+"A gentle way to give advice.",
+"g"
+],
+[
+"You'd better get some sleep.",
+"s"
+],
+[
+"We'd better leave now.",
+"s"
+],
+[
+"Should I call him?",
+"s"
+],
+[
+"Would like: أود",
+"g"
+],
+[
+"أود أن is a polite wish.",
+"g"
+],
+[
+"I'd love to visit Morocco.",
+"s"
+],
+[
+"Would you like some tea?",
+"s"
+],
+[
+"Dual: two of something",
+"g"
+],
+[
+"-ان (or -ين) means two.",
+"g"
+],
+[
+"I have two sisters.",
+"s"
+],
+[
+"I bought two books.",
+"s"
+],
+[
+"There are two new students in the class.",
+"s"
+],
+[
+"Most colors have a feminine form ending in اء.",
+"g"
+],
+[
+"I wore a red dress.",
+"s"
+],
+[
+"The sky is blue today.",
+"s"
+],
+[
+"I have a white cat.",
+"s"
+],
+[
+"Every and some: كل, بعض",
+"g"
+],
+[
+"كل means every or all; بعض means some.",
+"g"
+],
+[
+"I walk every day.",
+"s"
+],
+[
+"Some people like winter.",
+"s"
+],
+[
+"The boy ate the whole cake.",
+"s"
+],
+[
+"Instead of words: ما, ماذا",
+"g"
+],
+[
+"ماذا before a verb, ما before a noun.",
+"g"
+],
+[
+"Hello, nice to meet you.",
+"s"
+],
+[
+"Good morning, Mr Brown!",
+"s"
+],
+[
+"She comes from Brazil.",
+"s"
+],
+[
+"I am Hana.",
+"s"
+],
+[
+"Are you from Canada?",
+"s"
+],
+[
+"She has a new bike.",
+"s"
+],
+[
+"The children are in the park.",
+"s"
+],
+[
+"These boxes are heavy.",
+"s"
+],
+[
+"She has a red bag.",
+"s"
+],
+[
+"It's a beautiful day.",
+"s"
+],
+[
+"He has a fast car.",
+"s"
+],
+[
+"There is a cat in the window.",
+"s"
+],
+[
+"Is there any milk?",
+"s"
+],
+[
+"I don't like cheese.",
+"s"
+],
+[
+"He doesn't work on Sundays.",
+"s"
+],
+[
+"Do you speak Spanish?",
+"s"
+],
+[
+"What does she do?",
+"s"
+],
+[
+"She works in a hospital.",
+"s"
+],
+[
+"We play football on Saturdays.",
+"s"
+],
+[
+"I'm reading a book.",
+"s"
+],
+[
+"I can swim.",
+"s"
+],
+[
+"She can't drive.",
+"s"
+],
+[
+"Do you want to come?",
+"s"
+],
+[
+"She wants to learn French.",
+"s"
+],
+[
+"This is my brother, Tom.",
+"s"
+],
+[
+"Where is your bag?",
+"s"
+],
+[
+"Look at those birds!",
+"s"
+],
+[
+"Is that your car?",
+"s"
+],
+[
+"There are three cups on the table.",
+"s"
+],
+[
+"She loves dancing.",
+"s"
+],
+[
+"He doesn't like fish.",
+"s"
+],
+[
+"The bank is next to the café.",
+"s"
+],
+[
+"See you on Monday.",
+"s"
+],
+[
+"The class starts at nine.",
+"s"
+],
+[
+"I'm going to visit my aunt.",
+"s"
+],
+[
+"It's going to rain.",
+"s"
+],
+[
+"We're going to cook tonight.",
+"s"
+],
+[
+"You must wear a seatbelt.",
+"s"
+],
+[
+"Does she have to work today?",
+"s"
+],
+[
+"It's very hot today.",
+"s"
+],
+[
+"I like this song a lot.",
+"s"
+],
+[
+"These shoes are too expensive.",
+"s"
+],
+[
+"It's small, but it's cosy.",
+"s"
+],
+[
+"I'm staying in because it's raining.",
+"s"
+],
+[
+"Come in, please!",
+"s"
+],
+[
+"It's sunny today.",
+"s"
+],
+[
+"Take an umbrella, it's raining.",
+"s"
+],
+[
+"It's very cold this morning.",
+"s"
+],
+[
+"Could I have some water, please?",
+"s"
+],
+[
+"How many brothers do you have?",
+"s"
+],
+[
+"How much water do you drink?",
+"s"
+],
+[
+"I was tired yesterday.",
+"s"
+],
+[
+"We were at home last night.",
+"s"
+],
+[
+"Was it a good film?",
+"s"
+],
+[
+"I miss him a lot.",
+"s"
+],
+[
+"Call us tomorrow.",
+"s"
+],
+[
+"Yesterday I watched a film.",
+"s"
+],
+[
+"We played tennis on Sunday.",
+"s"
+],
+[
+"She lived in Rome for two years.",
+"s"
+],
+[
+"What's the weather like?",
+"s"
+],
+[
+"What does your sister look like?",
+"s"
+],
+[
+"What's your new flat like?",
+"s"
+],
+[
+"I went to London last summer.",
+"s"
+],
+[
+"We saw a fox in the garden.",
+"s"
+],
+[
+"He had pizza for lunch.",
+"s"
+],
+[
+"Did you sleep well?",
+"s"
+],
+[
+"I didn't see him yesterday.",
+"s"
+],
+[
+"Where did you go on holiday?",
+"s"
+],
+[
+"What were you doing at eight?",
+"s"
+],
+[
+"I have seen this film before.",
+"s"
+],
+[
+"She has lost her keys.",
+"s"
+],
+[
+"Have you ever been to Japan?",
+"s"
+],
+[
+"I've already eaten.",
+"s"
+],
+[
+"Have you finished yet?",
+"s"
+],
+[
+"I've never tried sushi.",
+"s"
+],
+[
+"I've lived here for five years.",
+"s"
+],
+[
+"She's worked here since March.",
+"s"
+],
+[
+"We've known each other since school.",
+"s"
+],
+[
+"London is bigger than Oxford.",
+"s"
+],
+[
+"The red dress is more expensive.",
+"s"
+],
+[
+"It's the tallest building in town.",
+"s"
+],
+[
+"She's the best player on the team.",
+"s"
+],
+[
+"It was the most beautiful day.",
+"s"
+],
+[
+"Today isn't as cold as yesterday.",
+"s"
+],
+[
+"He runs as fast as his brother.",
+"s"
+],
+[
+"I'll call you tonight.",
+"s"
+],
+[
+"I think it will rain tomorrow.",
+"s"
+],
+[
+"Don't worry, I won't be late.",
+"s"
+],
+[
+"You should see a doctor.",
+"s"
+],
+[
+"Should I bring anything?",
+"s"
+],
+[
+"I'd love to visit Japan.",
+"s"
+],
+[
+"Could you open the window?",
+"s"
+],
+[
+"Hi is friendly, hello works anywhere, good morning until lunch.",
+"g"
+],
+[
+"I am: be",
+"g"
+],
+[
+"Be says who or what someone is. Short forms: I'm, you're, he's.",
+"g"
+],
+[
+"A, an, the",
+"g"
+],
+[
+"A before a consonant sound, an before a vowel sound, the for something we both know.",
+"g"
+],
+[
+"Most nouns add -s. Some change: child → children.",
+"g"
+],
+[
+"Have got and have",
+"g"
+],
+[
+"Have shows what you own. He, she and it use has.",
+"g"
+],
+[
+"Describing words",
+"g"
+],
+[
+"Describing words don't change and come before the noun.",
+"g"
+],
+[
+"There is, there are",
+"g"
+],
+[
+"There is for one thing, there are for more.",
+"g"
+],
+[
+"Add not to be, or use don't and doesn't with other verbs.",
+"g"
+],
+[
+"Questions with most verbs use do or does.",
+"g"
+],
+[
+"Every day: present simple",
+"g"
+],
+[
+"Use it for habits and facts. He, she and it add -s.",
+"g"
+],
+[
+"Right now: present continuous",
+"g"
+],
+[
+"Be + -ing for what is happening now.",
+"g"
+],
+[
+"Can + verb for ability and asking.",
+"g"
+],
+[
+"Want and would like",
+"g"
+],
+[
+"I'd like is the polite way.",
+"g"
+],
+[
+"My, your",
+"g"
+],
+[
+"These show who owns something.",
+"g"
+],
+[
+"This, that, these, those",
+"g"
+],
+[
+"This and these are near, that and those are far.",
+"g"
+],
+[
+"Use be for age.",
+"g"
+],
+[
+"Half past three is 3:30.",
+"g"
+],
+[
+"Like + noun, or like + -ing.",
+"g"
+],
+[
+"When: in, on, at",
+"g"
+],
+[
+"In for months and years, on for days, at for times.",
+"g"
+],
+[
+"Be going to + verb for plans.",
+"g"
+],
+[
+"Must and have to",
+"g"
+],
+[
+"Both say something is necessary.",
+"g"
+],
+[
+"Very with describing words, a lot with verbs.",
+"g"
+],
+[
+"Use the verb alone. Don't makes it negative.",
+"g"
+],
+[
+"Weather sentences start with it.",
+"g"
+],
+[
+"Could I … is polite.",
+"g"
+],
+[
+"How much, how many",
+"g"
+],
+[
+"How many for things you count, how much for money and things you don't count.",
+"g"
+],
+[
+"Was and were",
+"g"
+],
+[
+"The past of be.",
+"g"
+],
+[
+"Object words",
+"g"
+],
+[
+"Use these after a verb or a little word.",
+"g"
+],
+[
+"From says where someone comes from.",
+"g"
+],
+[
+"Past simple: regular",
+"g"
+],
+[
+"Add -ed for finished actions in the past.",
+"g"
+],
+[
+"Past simple: irregular",
+"g"
+],
+[
+"Many common verbs have their own past form.",
+"g"
+],
+[
+"Past questions and no",
+"g"
+],
+[
+"Use did and didn't, and the verb goes back to its basic form.",
+"g"
+],
+[
+"Was doing: past continuous",
+"g"
+],
+[
+"Was/were + -ing for an action in progress in the past.",
+"g"
+],
+[
+"Present perfect",
+"g"
+],
+[
+"Have + past participle links the past to now.",
+"g"
+],
+[
+"Ever, never, already, yet",
+"g"
+],
+[
+"Already in positive sentences, yet in questions and negatives.",
+"g"
+],
+[
+"Since and for",
+"g"
+],
+[
+"For with a length of time, since with a starting point.",
+"g"
+],
+[
+"Short words add -er, long words use more. Good becomes better.",
+"g"
+],
+[
+"Short words add -est, long words use the most.",
+"g"
+],
+[
+"As … as",
+"g"
+],
+[
+"As … as says two things are equal.",
+"g"
+],
+[
+"The future: will",
+"g"
+],
+[
+"Will for decisions now, promises and predictions.",
+"g"
+],
+[
+"Should gives advice.",
+"g"
+],
+[
+"Would like and would",
+"g"
+],
+[
+"Would is polite and talks about wishes.",
+"g"
+],
+[
+"Some and any",
+"g"
+],
+[
+"Some in positive sentences, any in questions and negatives.",
+"g"
+],
+[
+"I'd like some water.",
+"s"
+],
+[
+"Do you have any brothers?",
+"s"
+],
+[
+"There isn't any milk left.",
+"s"
+],
+[
+"Much, many, a lot of",
+"g"
+],
+[
+"Many for counted things, much for uncounted, a lot of for both.",
+"g"
+],
+[
+"There were many people at the party.",
+"s"
+],
+[
+"I don't have much time.",
+"s"
+],
+[
+"She drinks a lot of coffee.",
+"s"
+],
+[
+"Nobody, nothing, nowhere",
+"g"
+],
+[
+"Nobody answered the phone.",
+"s"
+],
+[
+"I have nowhere to go.",
+"s"
+],
+[
+"Who, which, that",
+"g"
+],
+[
+"Who for people, which or that for things.",
+"g"
+],
+[
+"That's the friend who lives in Leeds.",
+"s"
+],
+[
+"The book that I'm reading is great.",
+"s"
+],
+[
+"The bus which goes to the airport is late.",
+"s"
+],
+[
+"If: first conditional",
+"g"
+],
+[
+"If + present, then will + verb.",
+"g"
+],
+[
+"If it rains, I'll take the bus.",
+"s"
+],
+[
+"If you're hungry, I'll make a sandwich.",
+"s"
+],
+[
+"We'll miss the train if we don't hurry.",
+"s"
+],
+[
+"Used to talks about past habits that have stopped.",
+"g"
+],
+[
+"I used to have a cat.",
+"s"
+],
+[
+"We used to live by the sea.",
+"s"
+],
+[
+"Did you use to play football?",
+"s"
+],
+[
+"Going places: to, at, in",
+"g"
+],
+[
+"To for movement, at for a point, in for inside.",
+"g"
+],
+[
+"I'm going to the bank.",
+"s"
+],
+[
+"She's at home today.",
+"s"
+],
+[
+"They live in a small village.",
+"s"
+],
+[
+"Ache for headache, stomach ache, toothache.",
+"g"
+],
+[
+"My back hurts.",
+"s"
+],
+[
+"I think and I find give your opinion.",
+"g"
+],
+[
+"In my opinion, she's right.",
+"s"
+],
+[
+"How much does this jumper cost?",
+"s"
+],
+[
+"I'll take the blue one.",
+"s"
+],
+[
+"I've had a temperature since yesterday.",
+"s"
+],
+[
+"Take these tablets three times a day.",
+"s"
+],
+[
+"To and for: purpose",
+"g"
+],
+[
+"To + verb says why you do something.",
+"g"
+],
+[
+"I'm learning English to work abroad.",
+"s"
+],
+[
+"She went to the shop for some bread.",
+"s"
+],
+[
+"He saves money to buy a car.",
+"s"
+],
+[
+"Too and enough",
+"g"
+],
+[
+"Too means more than OK, enough means OK.",
+"g"
+],
+[
+"This coffee is too hot.",
+"s"
+],
+[
+"I'm not old enough to drive.",
+"s"
+],
+[
+"Do we have enough chairs?",
+"s"
+],
+[
+"Phrasal verbs",
+"g"
+],
+[
+"A verb + a little word often has its own meaning.",
+"g"
+],
+[
+"Please turn off the light.",
+"s"
+],
+[
+"I'm looking for my glasses.",
+"s"
+],
+[
+"What time do you get up?",
+"s"
+],
+[
+"Feelings: -ed and -ing",
+"g"
+],
+[
+"-ed for how you feel, -ing for what causes it.",
+"g"
+],
+[
+"I'm bored. Let's go out.",
+"s"
+],
+[
+"This film is really boring.",
+"s"
+],
+[
+"She was surprised by the news.",
+"s"
+],
+[
+"Questions with like",
+"g"
+],
+[
+"What's … like asks for a description.",
+"g"
+]
+]
