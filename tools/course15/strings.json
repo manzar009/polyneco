@@ -21742,5 +21742,1512 @@
 [
 "Tell me the end of the story!",
 "s"
+],
+[
+"Hi, Anna! How are you?",
+"s"
+],
+[
+"Good morning, Mrs Schmidt.",
+"s"
+],
+[
+"Excuse me, where's the station?",
+"s"
+],
+[
+"Good night, sleep well!",
+"s"
+],
+[
+"nice to meet you",
+"w",
+"freut mich"
+],
+[
+"My name is Jonas. And you?",
+"s"
+],
+[
+"Nice to meet you, Lena.",
+"s"
+],
+[
+"He's from Berlin too.",
+"s"
+],
+[
+"Germany",
+"w",
+"Deutschland"
+],
+[
+"Austria",
+"w",
+"Österreich"
+],
+[
+"Switzerland",
+"w",
+"die Schweiz"
+],
+[
+"German",
+"w",
+"Deutsch"
+],
+[
+"I'm from Austria.",
+"s"
+],
+[
+"I speak a little German.",
+"s"
+],
+[
+"The country is very beautiful.",
+"s"
+],
+[
+"The language isn't easy.",
+"s"
+],
+[
+"Munich is a big city.",
+"s"
+],
+[
+"She speaks English and Japanese.",
+"s"
+],
+[
+"I have a brother and a sister.",
+"s"
+],
+[
+"My grandma lives in Hamburg.",
+"s"
+],
+[
+"She has a daughter.",
+"s"
+],
+[
+"My parents are very nice.",
+"s"
+],
+[
+"children",
+"w",
+"Kinder"
+],
+[
+"What's your number?",
+"s"
+],
+[
+"How many siblings do you have?",
+"s"
+],
+[
+"My daughter is ten.",
+"s"
+],
+[
+"I have a new job.",
+"s"
+],
+[
+"Do you have an office?",
+"s"
+],
+[
+"My father is a cook.",
+"s"
+],
+[
+"She works for a big company.",
+"s"
+],
+[
+"On Saturday I play football.",
+"s"
+],
+[
+"We study German on Tuesday.",
+"s"
+],
+[
+"I'm off tomorrow.",
+"s"
+],
+[
+"On Sunday I sleep in.",
+"s"
+],
+[
+"First I shower, then I have breakfast.",
+"s"
+],
+[
+"In the evening I read a book.",
+"s"
+],
+[
+"In the mornings I always drink coffee.",
+"s"
+],
+[
+"I go to bed late.",
+"s"
+],
+[
+"Breakfast is ready.",
+"s"
+],
+[
+"What do you like to eat?",
+"s"
+],
+[
+"Do you eat meat?",
+"s"
+],
+[
+"Where's the bread?",
+"s"
+],
+[
+"Would you like an apple?",
+"s"
+],
+[
+"Do you eat fish?",
+"s"
+],
+[
+"I eat a lot of vegetables.",
+"s"
+],
+[
+"I don't like drinking beer.",
+"s"
+],
+[
+"A cup of tea, please.",
+"s"
+],
+[
+"The juice is cold.",
+"s"
+],
+[
+"Would you like milk?",
+"s"
+],
+[
+"The kitchen is big and bright.",
+"s"
+],
+[
+"The bathroom is new.",
+"s"
+],
+[
+"The table is old.",
+"s"
+],
+[
+"The bedroom is quiet.",
+"s"
+],
+[
+"Please close the window.",
+"s"
+],
+[
+"post office",
+"w",
+"Post"
+],
+[
+"I'm looking for the station.",
+"s"
+],
+[
+"Can you see the park?",
+"s"
+],
+[
+"I need a supermarket.",
+"s"
+],
+[
+"The pharmacy is next to the bank.",
+"s"
+],
+[
+"We're going to the cinema today.",
+"s"
+],
+[
+"The post office is on the market square.",
+"s"
+],
+[
+"Then turn left.",
+"s"
+],
+[
+"Is it far?",
+"s"
+],
+[
+"Where's my phone?",
+"s"
+],
+[
+"Is that your bike?",
+"s"
+],
+[
+"The bank is on the corner.",
+"s"
+],
+[
+"to cost",
+"w",
+"kosten"
+],
+[
+"How much does that cost?",
+"s"
+],
+[
+"That's too expensive.",
+"s"
+],
+[
+"That costs twenty euros.",
+"s"
+],
+[
+"I'm buying bread and cheese.",
+"s"
+],
+[
+"The market is open on Saturday.",
+"s"
+],
+[
+"The shop opens at nine o'clock.",
+"s"
+],
+[
+"I need new trousers.",
+"s"
+],
+[
+"The dress is red.",
+"s"
+],
+[
+"My shoes are black.",
+"s"
+],
+[
+"The jacket is warm.",
+"s"
+],
+[
+"I like wearing blue.",
+"s"
+],
+[
+"weather",
+"w",
+"Wetter"
+],
+[
+"What's the weather like today?",
+"s"
+],
+[
+"I like the sun.",
+"s"
+],
+[
+"It's raining again.",
+"s"
+],
+[
+"I like going for walks.",
+"s"
+],
+[
+"Take your umbrella.",
+"s"
+],
+[
+"to paint",
+"w",
+"malen"
+],
+[
+"I can play the guitar.",
+"s"
+],
+[
+"I want to read more.",
+"s"
+],
+[
+"In my free time I listen to music.",
+"s"
+],
+[
+"She dances very well.",
+"s"
+],
+[
+"The book is exciting.",
+"s"
+],
+[
+"We cook together at the weekend.",
+"s"
+],
+[
+"team",
+"w",
+"Mannschaft"
+],
+[
+"I have to train today.",
+"s"
+],
+[
+"We play football every Saturday.",
+"s"
+],
+[
+"I'm going to the swimming pool.",
+"s"
+],
+[
+"The match starts at three.",
+"s"
+],
+[
+"I go by bike.",
+"s"
+],
+[
+"I'm calling the doctor.",
+"s"
+],
+[
+"My leg hurts.",
+"s"
+],
+[
+"You look tired.",
+"s"
+],
+[
+"He's going to Berlin tomorrow.",
+"s"
+],
+[
+"I'm very happy.",
+"s"
+],
+[
+"She takes the bus.",
+"s"
+],
+[
+"The cat is lying on the sofa.",
+"s"
+],
+[
+"The dog sleeps under the table.",
+"s"
+],
+[
+"My dog is called Bello.",
+"s"
+],
+[
+"teacher (f)",
+"w",
+"Lehrerin"
+],
+[
+"I go to school.",
+"s"
+],
+[
+"I'm doing my homework.",
+"s"
+],
+[
+"I'm going by train.",
+"s"
+],
+[
+"Where's the stop?",
+"s"
+],
+[
+"I'm walking.",
+"s"
+],
+[
+"I need a ticket.",
+"s"
+],
+[
+"In July we're flying to Spain.",
+"s"
+],
+[
+"We're taking a taxi.",
+"s"
+],
+[
+"to go out",
+"w",
+"ausgehen"
+],
+[
+"sunshine",
+"w",
+"Sonnenschein"
+],
+[
+"thunderstorm",
+"w",
+"Gewitter"
+],
+[
+"to go for a walk",
+"w",
+"spazieren gehen"
+],
+[
+"At the weekend I visit my grandma.",
+"s"
+],
+[
+"When it's sunny we go to the beach.",
+"s"
+],
+[
+"On Saturday I'm going out with friends.",
+"s"
+],
+[
+"On Sunday I rest.",
+"s"
+],
+[
+"We go for a walk in the park.",
+"s"
+],
+[
+"friendly",
+"w",
+"freundlich"
+],
+[
+"I'd like a coffee, please.",
+"s"
+],
+[
+"My grandpa wears glasses.",
+"s"
+],
+[
+"The new teacher is very nice.",
+"s"
+],
+[
+"The car is old but fast.",
+"s"
+],
+[
+"The exercise is easy.",
+"s"
+],
+[
+"The train is slow.",
+"s"
+],
+[
+"It snows a lot in winter.",
+"s"
+],
+[
+"We're going on holiday in August.",
+"s"
+],
+[
+"Spring is very beautiful.",
+"s"
+],
+[
+"all the best",
+"w",
+"Alles Gute"
+],
+[
+"whose",
+"w",
+"wessen"
+],
+[
+"celebration",
+"w",
+"Feier"
+],
+[
+"The present is for you.",
+"s"
+],
+[
+"The cake tastes great.",
+"s"
+],
+[
+"Whose jacket is this?",
+"s"
+],
+[
+"We're celebrating on Saturday.",
+"s"
+],
+[
+"Wi-Fi",
+"w",
+"WLAN"
+],
+[
+"There's no Wi-Fi here.",
+"s"
+],
+[
+"I'll write you a message.",
+"s"
+],
+[
+"Did you get my email?",
+"s"
+],
+[
+"What's the password?",
+"s"
+],
+[
+"He isn't answering.",
+"s"
+],
+[
+"centre",
+"w",
+"Zentrum"
+],
+[
+"come",
+"w",
+"komm"
+],
+[
+"wait",
+"w",
+"warte"
+],
+[
+"go",
+"w",
+"geh"
+],
+[
+"Come quickly!",
+"s"
+],
+[
+"Wait here for me.",
+"s"
+],
+[
+"The church is very old.",
+"s"
+],
+[
+"My neighbour is very friendly.",
+"s"
+],
+[
+"The bridge goes over the river.",
+"s"
+],
+[
+"admission",
+"w",
+"Eintritt"
+],
+[
+"to come back",
+"w",
+"zurückkommen"
+],
+[
+"me, to me",
+"w",
+"mir"
+],
+[
+"you, to you",
+"w",
+"dir"
+],
+[
+"I like the trip.",
+"s"
+],
+[
+"I'll show you the castle.",
+"s"
+],
+[
+"Admission costs ten euros.",
+"s"
+],
+[
+"We're having a picnic in the park.",
+"s"
+],
+[
+"That was a fun day!",
+"s"
+],
+[
+"to tidy up",
+"w",
+"aufräumen"
+],
+[
+"cooked",
+"w",
+"gekocht"
+],
+[
+"played",
+"w",
+"gespielt"
+],
+[
+"done",
+"w",
+"gemacht"
+],
+[
+"bought",
+"w",
+"gekauft"
+],
+[
+"On Saturday I played football.",
+"s"
+],
+[
+"I cooked for my friends.",
+"s"
+],
+[
+"I bought a new book.",
+"s"
+],
+[
+"The film was a bit boring.",
+"s"
+],
+[
+"born",
+"w",
+"geboren"
+],
+[
+"gone",
+"w",
+"gegangen"
+],
+[
+"driven, gone",
+"w",
+"gefahren"
+],
+[
+"stayed",
+"w",
+"geblieben"
+],
+[
+"I was born in Cologne.",
+"s"
+],
+[
+"We went to the sea every summer.",
+"s"
+],
+[
+"I walked to school.",
+"s"
+],
+[
+"Back then there were no mobile phones.",
+"s"
+],
+[
+"I have lovely memories of my childhood.",
+"s"
+],
+[
+"to get to know",
+"w",
+"kennenlernen"
+],
+[
+"met",
+"w",
+"getroffen"
+],
+[
+"seen",
+"w",
+"gesehen"
+],
+[
+"written",
+"w",
+"geschrieben"
+],
+[
+"spoken",
+"w",
+"gesprochen"
+],
+[
+"I got to know Max at university.",
+"s"
+],
+[
+"I met Lisa yesterday.",
+"s"
+],
+[
+"Have you seen the film?",
+"s"
+],
+[
+"He wrote me a letter.",
+"s"
+],
+[
+"We talked for a long time.",
+"s"
+],
+[
+"We do everything together.",
+"s"
+],
+[
+"was",
+"w",
+"war"
+],
+[
+"The flat was very small.",
+"s"
+],
+[
+"We didn't have a balcony.",
+"s"
+],
+[
+"The rent is too high.",
+"s"
+],
+[
+"The mirror hangs in the hall.",
+"s"
+],
+[
+"wanted",
+"w",
+"wollte"
+],
+[
+"had to",
+"w",
+"musste"
+],
+[
+"Yesterday I had to clean the kitchen.",
+"s"
+],
+[
+"I didn't want to iron.",
+"s"
+],
+[
+"The washing is in the washing machine.",
+"s"
+],
+[
+"The bathroom is very dirty.",
+"s"
+],
+[
+"Who's doing the washing up today?",
+"s"
+],
+[
+"I like cooking because it's relaxing.",
+"s"
+],
+[
+"Chop the onion finely.",
+"s"
+],
+[
+"Put some oil in the pan.",
+"s"
+],
+[
+"That's my grandma's recipe.",
+"s"
+],
+[
+"The soup needs more salt.",
+"s"
+],
+[
+"I think the food here is good.",
+"s"
+],
+[
+"If you're hungry, we'll go and eat.",
+"s"
+],
+[
+"I've booked a table.",
+"s"
+],
+[
+"That's delicious!",
+"s"
+],
+[
+"offer",
+"w",
+"Angebot"
+],
+[
+"When I was young, I had little money.",
+"s"
+],
+[
+"That's a good offer.",
+"s"
+],
+[
+"Can I pay cash?",
+"s"
+],
+[
+"I'd like to exchange these shoes.",
+"s"
+],
+[
+"I've spent too much money.",
+"s"
+],
+[
+"The coat suits you.",
+"s"
+],
+[
+"Can I try on the dress?",
+"s"
+],
+[
+"Do you have this in size 40?",
+"s"
+],
+[
+"The trousers are too tight.",
+"s"
+],
+[
+"The shoes don't fit me.",
+"s"
+],
+[
+"The doctor gives me a prescription.",
+"s"
+],
+[
+"I have a doctor's appointment tomorrow.",
+"s"
+],
+[
+"Take two tablets a day.",
+"s"
+],
+[
+"I've had a cough since yesterday.",
+"s"
+],
+[
+"to jog",
+"w",
+"joggen"
+],
+[
+"into the",
+"w",
+"in den"
+],
+[
+"in the",
+"w",
+"im"
+],
+[
+"at the",
+"w",
+"an der"
+],
+[
+"We jog in the park.",
+"s"
+],
+[
+"I put the bottle on the table.",
+"s"
+],
+[
+"I want to stay fit.",
+"s"
+],
+[
+"She does yoga in the mornings.",
+"s"
+],
+[
+"I train every day.",
+"s"
+],
+[
+"more beautiful",
+"w",
+"schöner"
+],
+[
+"The sea is more beautiful than the mountains.",
+"s"
+],
+[
+"Have you packed your suitcase yet?",
+"s"
+],
+[
+"We're spending a week on an island.",
+"s"
+],
+[
+"best",
+"w",
+"am besten"
+],
+[
+"view",
+"w",
+"Aussicht"
+],
+[
+"This room has the best view.",
+"s"
+],
+[
+"I have a booking under the name Müller.",
+"s"
+],
+[
+"The lift is broken.",
+"s"
+],
+[
+"I'd like a double room for two nights.",
+"s"
+],
+[
+"to change",
+"w",
+"umsteigen"
+],
+[
+"departure",
+"w",
+"Abfahrt"
+],
+[
+"next",
+"w",
+"nächste"
+],
+[
+"The next train leaves at eight.",
+"s"
+],
+[
+"The train leaves from platform three.",
+"s"
+],
+[
+"One return to Berlin, please.",
+"s"
+],
+[
+"We have to change in Cologne.",
+"s"
+],
+[
+"street map",
+"w",
+"Stadtplan"
+],
+[
+"to hurry",
+"w",
+"sich beeilen"
+],
+[
+"to be glad",
+"w",
+"sich freuen"
+],
+[
+"to sit down",
+"w",
+"sich setzen"
+],
+[
+"pedestrian",
+"w",
+"Fußgänger"
+],
+[
+"area",
+"w",
+"Gegend"
+],
+[
+"I've got lost.",
+"s"
+],
+[
+"We need to hurry.",
+"s"
+],
+[
+"Can you show me the way?",
+"s"
+],
+[
+"The post office is at the crossroads.",
+"s"
+],
+[
+"Do you know this area?",
+"s"
+],
+[
+"You should take a jacket.",
+"s"
+],
+[
+"job interview",
+"w",
+"Vorstellungsgespräch"
+],
+[
+"would",
+"w",
+"würde"
+],
+[
+"would have",
+"w",
+"hätte"
+],
+[
+"would be",
+"w",
+"wäre"
+],
+[
+"I'd like to work abroad.",
+"s"
+],
+[
+"If I had more time, I'd read more.",
+"s"
+],
+[
+"My colleague is very helpful.",
+"s"
+],
+[
+"course",
+"w",
+"Kurs"
+],
+[
+"semester",
+"w",
+"Semester"
+],
+[
+"Next year I'll study in Berlin.",
+"s"
+],
+[
+"I passed the exam!",
+"s"
+],
+[
+"I study in the library.",
+"s"
+],
+[
+"The course starts in October.",
+"s"
+],
+[
+"social media",
+"w",
+"soziale Netzwerke"
+],
+[
+"Have you downloaded the app yet?",
+"s"
+],
+[
+"I'm still at the office.",
+"s"
+],
+[
+"I haven't saved the file yet.",
+"s"
+],
+[
+"Please don't delete the photo.",
+"s"
+],
+[
+"song",
+"w",
+"Lied"
+],
+[
+"band",
+"w",
+"Band"
+],
+[
+"stage",
+"w",
+"Bühne"
+],
+[
+"Nobody has seen the film.",
+"s"
+],
+[
+"The actor is very famous.",
+"s"
+],
+[
+"I watch an episode every evening.",
+"s"
+],
+[
+"New Year's Eve",
+"w",
+"Silvester"
+],
+[
+"Easter",
+"w",
+"Ostern"
+],
+[
+"Christmas market",
+"w",
+"Weihnachtsmarkt"
+],
+[
+"I've lived in Munich for three years.",
+"s"
+],
+[
+"I was at the Christmas market two weeks ago.",
+"s"
+],
+[
+"There are fireworks on New Year's Eve.",
+"s"
+],
+[
+"The parade starts at eleven.",
+"s"
+],
+[
+"At Christmas we visit my parents.",
+"s"
+],
+[
+"date, appointment",
+"w",
+"Termin"
+],
+[
+"to suggest",
+"w",
+"vorschlagen"
+],
+[
+"to let know",
+"w",
+"Bescheid sagen"
+],
+[
+"who, that (f)",
+"w",
+"die"
+],
+[
+"That's the friend who lives in Vienna.",
+"s"
+],
+[
+"Do you feel like going to the cinema?",
+"s"
+],
+[
+"When shall we meet?",
+"s"
+],
+[
+"Unfortunately I have to cancel.",
+"s"
+],
+[
+"Let me know when you're there.",
+"s"
+],
+[
+"Are you free on Friday?",
+"s"
+],
+[
+"back",
+"w",
+"Rücken"
+],
+[
+"worries",
+"w",
+"Sorgen"
+],
+[
+"pain",
+"w",
+"Schmerzen"
+],
+[
+"stomach ache",
+"w",
+"Bauchschmerzen"
+],
+[
+"My tooth hurts.",
+"s"
+],
+[
+"I think the book is exciting.",
+"s"
+],
+[
+"You're right.",
+"s"
+],
+[
+"I was very surprised.",
+"s"
+],
+[
+"good value",
+"w",
+"günstig"
+],
+[
+"how much is",
+"w",
+"was kostet"
+],
+[
+"change",
+"w",
+"Wechselgeld"
+],
+[
+"Could you gift-wrap it?",
+"s"
+],
+[
+"I saw the jacket in the shop window.",
+"s"
+],
+[
+"That's a special offer.",
+"s"
+],
+[
+"cough syrup",
+"w",
+"Hustensaft"
+],
+[
+"sick note",
+"w",
+"Krankenschein"
+],
+[
+"I'm allergic to nuts.",
+"s"
+],
+[
+"The doctor examines me.",
+"s"
+],
+[
+"at the end",
+"w",
+"am Ende"
+],
+[
+"along",
+"w",
+"entlang"
+],
+[
+"second",
+"w",
+"zweite"
+],
+[
+"Take the second street on the right.",
+"s"
+],
+[
+"Go along the street.",
+"s"
+],
+[
+"Follow the sign.",
+"s"
+],
+[
+"The café is between the bank and the post office.",
+"s"
+],
+[
+"big city",
+"w",
+"Großstadt"
+],
+[
+"suburb",
+"w",
+"Vorort"
+],
+[
+"in order to",
+"w",
+"um zu"
+],
+[
+"I'm moving to the countryside to live more quietly.",
+"s"
+],
+[
+"I live in a suburb.",
+"s"
+],
+[
+"The air is fresh in the countryside.",
+"s"
+],
+[
+"Life in Berlin is lively.",
+"s"
+],
+[
+"to found",
+"w",
+"gründen"
+],
+[
+"I don't know whether I can do it.",
+"s"
+],
+[
+"One day I'll found a company.",
+"s"
+],
+[
+"I hope everything goes well.",
+"s"
+],
+[
+"I want to reach my goal.",
+"s"
+],
+[
+"finally",
+"w",
+"schließlich"
+],
+[
+"to look forward to",
+"w",
+"sich freuen auf"
+],
+[
+"to be happy about",
+"w",
+"sich freuen über"
+],
+[
+"I'm happy about your present.",
+"s"
+],
+[
+"After that we laughed a lot.",
+"s"
 ]
 ]
