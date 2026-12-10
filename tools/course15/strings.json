@@ -17351,5 +17351,2709 @@
 [
 "Meeting up",
 "u"
+],
+[
+"how are you",
+"w",
+"كَيْفَ حَالُك"
+],
+[
+"see you",
+"w",
+"إِلَى اللِّقَاء"
+],
+[
+"Hello, Sara!",
+"s"
+],
+[
+"Good morning, how are you?",
+"s"
+],
+[
+"I'm fine, thank you.",
+"s"
+],
+[
+"Thank you very much. — You're welcome.",
+"s"
+],
+[
+"Goodbye, see you!",
+"s"
+],
+[
+"Sorry, I don't understand.",
+"s"
+],
+[
+"student (m)",
+"w",
+"طَالِب"
+],
+[
+"student (f)",
+"w",
+"طَالِبَة"
+],
+[
+"My name is Ahmad. And you?",
+"s"
+],
+[
+"I'm a student.",
+"s"
+],
+[
+"He's a teacher at a school.",
+"s"
+],
+[
+"Pleased to meet you, Layla.",
+"s"
+],
+[
+"She's my friend.",
+"s"
+],
+[
+"Egypt",
+"w",
+"مِصْر"
+],
+[
+"Morocco",
+"w",
+"المَغْرِب"
+],
+[
+"Japan",
+"w",
+"اليَابَان"
+],
+[
+"Arabic",
+"w",
+"العَرَبِيَّة"
+],
+[
+"English",
+"w",
+"الإِنْجِلِيزِيَّة"
+],
+[
+"Arab, Arabic",
+"w",
+"عَرَبِيّ"
+],
+[
+"to speak",
+"w",
+"يَتَكَلَّم"
+],
+[
+"I'm from Egypt.",
+"s"
+],
+[
+"I speak a little Arabic.",
+"s"
+],
+[
+"Cairo is a big city.",
+"s"
+],
+[
+"Japanese is a difficult language.",
+"s"
+],
+[
+"Do you speak English?",
+"s"
+],
+[
+"My friend is from Morocco.",
+"s"
+],
+[
+"husband",
+"w",
+"زَوْج"
+],
+[
+"wife",
+"w",
+"زَوْجَة"
+],
+[
+"I have one sister.",
+"s"
+],
+[
+"My grandmother lives in the village.",
+"s"
+],
+[
+"This is my son, Sami.",
+"s"
+],
+[
+"My wife is a teacher.",
+"s"
+],
+[
+"age",
+"w",
+"عُمْر"
+],
+[
+"This is my brother, he's ten.",
+"s"
+],
+[
+"This is my little sister.",
+"s"
+],
+[
+"What's your phone number?",
+"s"
+],
+[
+"I have three children.",
+"s"
+],
+[
+"merchant",
+"w",
+"تَاجِر"
+],
+[
+"My father is a senior engineer.",
+"s"
+],
+[
+"My mother is a skilled nurse.",
+"s"
+],
+[
+"I work at a big company.",
+"s"
+],
+[
+"My brother is a new doctor at the hospital.",
+"s"
+],
+[
+"My office is close to home.",
+"s"
+],
+[
+"Khalid is a taxi driver.",
+"s"
+],
+[
+"I have",
+"w",
+"عِنْدِي"
+],
+[
+"appointment",
+"w",
+"مَوْعِد"
+],
+[
+"I have a lesson today.",
+"s"
+],
+[
+"I have an appointment tomorrow morning.",
+"s"
+],
+[
+"I don't have time now.",
+"s"
+],
+[
+"Do you have an appointment with the doctor?",
+"s"
+],
+[
+"He has a lesson in the evening.",
+"s"
+],
+[
+"to wake up",
+"w",
+"يَسْتَيْقِظ"
+],
+[
+"to sleep",
+"w",
+"يَنَام"
+],
+[
+"early",
+"w",
+"مُبَكِّرًا"
+],
+[
+"sometimes",
+"w",
+"أَحْيَانًا"
+],
+[
+"every day",
+"w",
+"يَوْمِيًّا"
+],
+[
+"I wake up early every day.",
+"s"
+],
+[
+"I eat breakfast with my family.",
+"s"
+],
+[
+"My room is small and nice.",
+"s"
+],
+[
+"My book is on the bed.",
+"s"
+],
+[
+"I always drink coffee in the morning.",
+"s"
+],
+[
+"I go to work in my car.",
+"s"
+],
+[
+"apples",
+"w",
+"تُفَّاح"
+],
+[
+"There's bread on the table.",
+"s"
+],
+[
+"There's cheese and eggs in the fridge.",
+"s"
+],
+[
+"I like chicken with rice.",
+"s"
+],
+[
+"Is there fish today?",
+"s"
+],
+[
+"Fruit is good for your health.",
+"s"
+],
+[
+"glass, cup",
+"w",
+"كُوب"
+],
+[
+"to drink",
+"w",
+"يَشْرَب"
+],
+[
+"hot",
+"w",
+"سَاخِن"
+],
+[
+"Do you drink coffee?",
+"s"
+],
+[
+"Where's the café?",
+"s"
+],
+[
+"The tea is very hot.",
+"s"
+],
+[
+"I drink coffee without sugar.",
+"s"
+],
+[
+"bedroom",
+"w",
+"غُرْفَة النَّوْم"
+],
+[
+"to live",
+"w",
+"يَسْكُن"
+],
+[
+"My house isn't big.",
+"s"
+],
+[
+"The kitchen is small but nice.",
+"s"
+],
+[
+"I don't live in a flat.",
+"s"
+],
+[
+"The chair is next to the window.",
+"s"
+],
+[
+"We don't have a new fridge.",
+"s"
+],
+[
+"Open the door, please.",
+"s"
+],
+[
+"mosque",
+"w",
+"مَسْجِد"
+],
+[
+"I write",
+"w",
+"أَكْتُب"
+],
+[
+"I go to the market every day.",
+"s"
+],
+[
+"Do you go to the mosque on Friday?",
+"s"
+],
+[
+"The pharmacy is near the bank.",
+"s"
+],
+[
+"The restaurant is on this street.",
+"s"
+],
+[
+"I'm writing a letter to my friend.",
+"s"
+],
+[
+"We play in the park.",
+"s"
+],
+[
+"right",
+"w",
+"يَمِين"
+],
+[
+"left",
+"w",
+"يَسَار"
+],
+[
+"we ask",
+"w",
+"نَسْأَل"
+],
+[
+"they look for",
+"w",
+"يَبْحَثُونَ"
+],
+[
+"The station is far from here.",
+"s"
+],
+[
+"She knows the way.",
+"s"
+],
+[
+"We ask the police officer the way.",
+"s"
+],
+[
+"They're looking for the hotel.",
+"s"
+],
+[
+"The restaurant is in front of the mosque.",
+"s"
+],
+[
+"to buy",
+"w",
+"يَشْتَرِي"
+],
+[
+"price",
+"w",
+"سِعْر"
+],
+[
+"money",
+"w",
+"نُقُود"
+],
+[
+"how much",
+"w",
+"بِكَمْ"
+],
+[
+"bag",
+"w",
+"كِيس"
+],
+[
+"card",
+"w",
+"بَطَاقَة"
+],
+[
+"I want this shirt.",
+"s"
+],
+[
+"This is too expensive!",
+"s"
+],
+[
+"Prices are cheap in this shop.",
+"s"
+],
+[
+"I don't have any money on me.",
+"s"
+],
+[
+"clothes",
+"w",
+"مَلَابِس"
+],
+[
+"colour",
+"w",
+"لَوْن"
+],
+[
+"I like the colour blue.",
+"s"
+],
+[
+"I don't like this dress.",
+"s"
+],
+[
+"My shirt is white.",
+"s"
+],
+[
+"The black coat is nice.",
+"s"
+],
+[
+"clouds",
+"w",
+"غُيُوم"
+],
+[
+"degree",
+"w",
+"دَرَجَة"
+],
+[
+"The sun is hot in summer.",
+"s"
+],
+[
+"Take the umbrella, it's raining.",
+"s"
+],
+[
+"It's thirty degrees.",
+"s"
+],
+[
+"It's cold in winter.",
+"s"
+],
+[
+"There's no snow in my city.",
+"s"
+],
+[
+"hobby",
+"w",
+"هِوَايَة"
+],
+[
+"to read",
+"w",
+"يَقْرَأ"
+],
+[
+"to draw",
+"w",
+"يَرْسُم"
+],
+[
+"to cook",
+"w",
+"يَطْبُخ"
+],
+[
+"to travel",
+"w",
+"يُسَافِر"
+],
+[
+"to swim",
+"w",
+"يَسْبَح"
+],
+[
+"drawing",
+"w",
+"الرَّسْم"
+],
+[
+"What's your hobby?",
+"s"
+],
+[
+"I like reading in my free time.",
+"s"
+],
+[
+"I listen to music every evening.",
+"s"
+],
+[
+"The film starts at eight o'clock.",
+"s"
+],
+[
+"I cook with my mother at half past seven.",
+"s"
+],
+[
+"I love travelling.",
+"s"
+],
+[
+"football",
+"w",
+"كُرَة القَدَم"
+],
+[
+"to play",
+"w",
+"يَلْعَب"
+],
+[
+"match",
+"w",
+"مُبَارَاة"
+],
+[
+"pitch, stadium",
+"w",
+"مَلْعَب"
+],
+[
+"swimming",
+"w",
+"سِبَاحَة"
+],
+[
+"to win",
+"w",
+"يَفُوز"
+],
+[
+"I play football with my friends.",
+"s"
+],
+[
+"The match is on Friday.",
+"s"
+],
+[
+"The ball is under the table.",
+"s"
+],
+[
+"Swimming is a healthy sport.",
+"s"
+],
+[
+"The stadium is in front of the school.",
+"s"
+],
+[
+"body",
+"w",
+"جِسْم"
+],
+[
+"medicine",
+"w",
+"دَوَاء"
+],
+[
+"doctor (f)",
+"w",
+"طَبِيبَة"
+],
+[
+"health",
+"w",
+"صِحَّة"
+],
+[
+"I'm ill today.",
+"s"
+],
+[
+"Take this medicine after eating.",
+"s"
+],
+[
+"Wash your hands before eating.",
+"s"
+],
+[
+"Sport is good for your health.",
+"s"
+],
+[
+"tired",
+"w",
+"تَعْبَان"
+],
+[
+"afraid",
+"w",
+"خَائِف"
+],
+[
+"busy",
+"w",
+"مَشْغُول"
+],
+[
+"hungry",
+"w",
+"جَائِع"
+],
+[
+"thirsty",
+"w",
+"عَطْشَان"
+],
+[
+"Friday",
+"w",
+"يَوْم الجُمُعَة"
+],
+[
+"Saturday",
+"w",
+"يَوْم السَّبْت"
+],
+[
+"worried",
+"w",
+"قَلِق"
+],
+[
+"pleased",
+"w",
+"مَبْسُوط"
+],
+[
+"I'm very happy today.",
+"s"
+],
+[
+"I'm tired after work.",
+"s"
+],
+[
+"I'm busy on Saturday.",
+"s"
+],
+[
+"Don't be worried.",
+"s"
+],
+[
+"animal",
+"w",
+"حَيَوَان"
+],
+[
+"camel",
+"w",
+"جَمَل"
+],
+[
+"lion",
+"w",
+"أَسَد"
+],
+[
+"I have a little cat.",
+"s"
+],
+[
+"The camel is a patient animal.",
+"s"
+],
+[
+"It's cold, and the cat is in the house.",
+"s"
+],
+[
+"We saw the lion at the zoo.",
+"s"
+],
+[
+"class",
+"w",
+"صَفّ"
+],
+[
+"exam",
+"w",
+"امْتِحَان"
+],
+[
+"question",
+"w",
+"سُؤَال"
+],
+[
+"answer",
+"w",
+"جَوَاب"
+],
+[
+"to study",
+"w",
+"يَدْرُس"
+],
+[
+"excuse me, please",
+"w",
+"لَوْ سَمَحْت"
+],
+[
+"to understand",
+"w",
+"يَفْهَم"
+],
+[
+"Excuse me, I have a question.",
+"s"
+],
+[
+"I have an exam tomorrow.",
+"s"
+],
+[
+"Do you have a pen, please?",
+"s"
+],
+[
+"I write my homework in my notebook.",
+"s"
+],
+[
+"I don't understand this question.",
+"s"
+],
+[
+"plane",
+"w",
+"طَائِرَة"
+],
+[
+"taxi",
+"w",
+"تَاكْسِي"
+],
+[
+"metro",
+"w",
+"مِتْرُو"
+],
+[
+"to arrive",
+"w",
+"يَصِل"
+],
+[
+"I like the train because the trip is comfortable.",
+"s"
+],
+[
+"The plane is fast but the ticket is expensive.",
+"s"
+],
+[
+"We get to the airport at ten.",
+"s"
+],
+[
+"to visit",
+"w",
+"يَزُور"
+],
+[
+"to rest",
+"w",
+"يَرْتَاح"
+],
+[
+"fun",
+"w",
+"مُمْتِع"
+],
+[
+"At the weekend I visit my grandmother.",
+"s"
+],
+[
+"I love the sea very much.",
+"s"
+],
+[
+"The trip was a lot of fun.",
+"s"
+],
+[
+"I rest at home on Friday.",
+"s"
+],
+[
+"We go to the beach with friends.",
+"s"
+],
+[
+"The mountain is very beautiful.",
+"s"
+],
+[
+"elderly",
+"w",
+"كَبِير فِي السِّنّ"
+],
+[
+"clever",
+"w",
+"ذَكِيّ"
+],
+[
+"thin",
+"w",
+"نَحِيف"
+],
+[
+"Her hair is black and long.",
+"s"
+],
+[
+"My friend is kind and clever.",
+"s"
+],
+[
+"The teacher is a young man from Jordan.",
+"s"
+],
+[
+"fast",
+"w",
+"سَرِيع"
+],
+[
+"slow",
+"w",
+"بَطِيء"
+],
+[
+"heavy",
+"w",
+"ثَقِيل"
+],
+[
+"light",
+"w",
+"خَفِيف"
+],
+[
+"expensive",
+"w",
+"غَالِي"
+],
+[
+"My father's car is old.",
+"s"
+],
+[
+"This lesson is easy.",
+"s"
+],
+[
+"The bag is very heavy.",
+"s"
+],
+[
+"This chair is comfortable.",
+"s"
+],
+[
+"My brother's house is new and clean.",
+"s"
+],
+[
+"The train is fast but the bus is slow.",
+"s"
+],
+[
+"season",
+"w",
+"فَصْل"
+],
+[
+"Ramadan",
+"w",
+"رَمَضَان"
+],
+[
+"holiday, leave",
+"w",
+"إِجَازَة"
+],
+[
+"calendar",
+"w",
+"تَقْوِيم"
+],
+[
+"There are twelve months in a year.",
+"s"
+],
+[
+"Spring is my favourite season.",
+"s"
+],
+[
+"My birthday is in January.",
+"s"
+],
+[
+"We fast in the month of Ramadan.",
+"s"
+],
+[
+"I have lots of books.",
+"s"
+],
+[
+"We have a holiday in summer.",
+"s"
+],
+[
+"birthday",
+"w",
+"عِيد مِيلَاد"
+],
+[
+"to invite",
+"w",
+"يَدْعُو"
+],
+[
+"to celebrate",
+"w",
+"يَحْتَفِل"
+],
+[
+"guests",
+"w",
+"ضُيُوف"
+],
+[
+"sit down!",
+"w",
+"اِجْلِسْ"
+],
+[
+"This is a present for you.",
+"s"
+],
+[
+"Come to my party on Thursday.",
+"s"
+],
+[
+"Sit here, please.",
+"s"
+],
+[
+"Have a piece of the cake!",
+"s"
+],
+[
+"Congratulations on passing!",
+"s"
+],
+[
+"to call",
+"w",
+"يَتَّصِل"
+],
+[
+"mobile",
+"w",
+"جَوَّال"
+],
+[
+"to answer",
+"w",
+"يَرُدّ"
+],
+[
+"busy (f)",
+"w",
+"مَشْغُولَة"
+],
+[
+"I called you yesterday.",
+"s"
+],
+[
+"My phone was at home.",
+"s"
+],
+[
+"She was busy at work.",
+"s"
+],
+[
+"I sent you a message.",
+"s"
+],
+[
+"The internet is slow today.",
+"s"
+],
+[
+"This is a photo of my family.",
+"s"
+],
+[
+"building",
+"w",
+"مَبْنَى"
+],
+[
+"bridge",
+"w",
+"جِسْر"
+],
+[
+"square",
+"w",
+"مَيْدَان"
+],
+[
+"quiet",
+"w",
+"هَادِئ"
+],
+[
+"crowded",
+"w",
+"مُزْدَحِم"
+],
+[
+"will move",
+"w",
+"سَيَنْتَقِل"
+],
+[
+"I'll visit the museum tomorrow.",
+"s"
+],
+[
+"I'll go to the market after work.",
+"s"
+],
+[
+"Our neighbourhood is quiet and nice.",
+"s"
+],
+[
+"The city centre is always crowded.",
+"s"
+],
+[
+"Our neighbour is a kind man.",
+"s"
+],
+[
+"The river flows under the bridge.",
+"s"
+],
+[
+"last week",
+"w",
+"الأُسْبُوع المَاضِي"
+],
+[
+"I visited",
+"w",
+"زُرْتُ"
+],
+[
+"I watched",
+"w",
+"شَاهَدْتُ"
+],
+[
+"I spent",
+"w",
+"قَضَيْتُ"
+],
+[
+"boring",
+"w",
+"مُمِلّ"
+],
+[
+"evening out",
+"w",
+"سَهْرَة"
+],
+[
+"I enjoyed",
+"w",
+"اسْتَمْتَعْتُ"
+],
+[
+"I cooked",
+"w",
+"طَبَخْتُ"
+],
+[
+"I slept",
+"w",
+"نِمْتُ"
+],
+[
+"I went to the cinema on Saturday.",
+"s"
+],
+[
+"Did you visit your grandmother?",
+"s"
+],
+[
+"I watched the football match with my father.",
+"s"
+],
+[
+"I spent Friday at home.",
+"s"
+],
+[
+"The film was boring.",
+"s"
+],
+[
+"I slept a lot at the weekend.",
+"s"
+],
+[
+"grew up",
+"w",
+"كَبِرَ"
+],
+[
+"small village",
+"w",
+"قَرْيَة صَغِيرَة"
+],
+[
+"neighbour (f)",
+"w",
+"جَارَة"
+],
+[
+"We played in the street every day.",
+"s"
+],
+[
+"My brother grew up in Cairo.",
+"s"
+],
+[
+"My family lived near the sea.",
+"s"
+],
+[
+"They studied at the same school.",
+"s"
+],
+[
+"My favourite toy was a little car.",
+"s"
+],
+[
+"got to know",
+"w",
+"تَعَرَّفَ عَلَى"
+],
+[
+"colleague, classmate",
+"w",
+"زَمِيل"
+],
+[
+"to trust",
+"w",
+"يَثِق"
+],
+[
+"promise",
+"w",
+"وَعْد"
+],
+[
+"to laugh",
+"w",
+"يَضْحَك"
+],
+[
+"to meet",
+"w",
+"يَلْتَقِي"
+],
+[
+"secret",
+"w",
+"سِرّ"
+],
+[
+"I didn't go to the party.",
+"s"
+],
+[
+"I haven't seen my friend for a month.",
+"s"
+],
+[
+"I got to know Sami at university.",
+"s"
+],
+[
+"We've been friends since childhood.",
+"s"
+],
+[
+"We meet at the café every week.",
+"s"
+],
+[
+"My friend keeps my secret.",
+"s"
+],
+[
+"sofa",
+"w",
+"أَرِيكَة"
+],
+[
+"shelf",
+"w",
+"رَفّ"
+],
+[
+"carpet",
+"w",
+"سَجَّادَة"
+],
+[
+"to move",
+"w",
+"يَنْتَقِل"
+],
+[
+"balcony",
+"w",
+"شُرْفَة"
+],
+[
+"was reading",
+"w",
+"كَانَ يَقْرَأ"
+],
+[
+"I was reading when my brother arrived.",
+"s"
+],
+[
+"My mother was cooking in the kitchen.",
+"s"
+],
+[
+"We bought a new sofa.",
+"s"
+],
+[
+"The books are on the shelf.",
+"s"
+],
+[
+"We rent a flat with a balcony.",
+"s"
+],
+[
+"Rent is expensive in this neighbourhood.",
+"s"
+],
+[
+"to clean",
+"w",
+"يُنَظِّف"
+],
+[
+"to wash",
+"w",
+"يَغْسِل"
+],
+[
+"rubbish",
+"w",
+"قُمَامَة"
+],
+[
+"dishes",
+"w",
+"أَطْبَاق"
+],
+[
+"to tidy",
+"w",
+"يُرَتِّب"
+],
+[
+"dirty",
+"w",
+"وَسِخ"
+],
+[
+"broom",
+"w",
+"مِكْنَسَة"
+],
+[
+"to help",
+"w",
+"يُسَاعِد"
+],
+[
+"I won't clean my room today.",
+"s"
+],
+[
+"I won't wash the dishes now.",
+"s"
+],
+[
+"Please tidy your room.",
+"s"
+],
+[
+"My brother helps my mother at home.",
+"s"
+],
+[
+"The floor is very dirty.",
+"s"
+],
+[
+"to cut",
+"w",
+"يَقْطَع"
+],
+[
+"tastier",
+"w",
+"أَطْيَب"
+],
+[
+"taste",
+"w",
+"طَعْم"
+],
+[
+"My mother's cooking is tastier than mine.",
+"s"
+],
+[
+"This recipe is easier than that one.",
+"s"
+],
+[
+"Cut the onion first.",
+"s"
+],
+[
+"Put a little oil in the pan.",
+"s"
+],
+[
+"The soup needs salt.",
+"s"
+],
+[
+"menu",
+"w",
+"قَائِمَة الطَّعَام"
+],
+[
+"to order",
+"w",
+"يَطْلُب"
+],
+[
+"dish",
+"w",
+"طَبَق"
+],
+[
+"the bill",
+"w",
+"الحِسَاب"
+],
+[
+"starters",
+"w",
+"مُقَبِّلَات"
+],
+[
+"This is the best restaurant in the city.",
+"s"
+],
+[
+"Couscous is the most famous dish in Morocco.",
+"s"
+],
+[
+"The menu, please.",
+"s"
+],
+[
+"I booked a table for two.",
+"s"
+],
+[
+"The food is very delicious.",
+"s"
+],
+[
+"to spend",
+"w",
+"يُنْفِق"
+],
+[
+"in cash",
+"w",
+"نَقْدًا"
+],
+[
+"I liked it",
+"w",
+"أَعْجَبَنِي"
+],
+[
+"I saw it",
+"w",
+"رَأَيْتُهُ"
+],
+[
+"I liked this shirt.",
+"s"
+],
+[
+"I saw the dress and bought it.",
+"s"
+],
+[
+"There are sales at the shopping centre.",
+"s"
+],
+[
+"Shall I pay in cash?",
+"s"
+],
+[
+"The queue is very long.",
+"s"
+],
+[
+"jacket",
+"w",
+"جَاكِيت"
+],
+[
+"to wear",
+"w",
+"يَلْبَس"
+],
+[
+"headscarf",
+"w",
+"حِجَاب"
+],
+[
+"The shirt I bought is loose.",
+"s"
+],
+[
+"The girl wearing the headscarf is my sister.",
+"s"
+],
+[
+"Can I try on this jacket?",
+"s"
+],
+[
+"This colour suits you.",
+"s"
+],
+[
+"The trousers are a bit tight.",
+"s"
+],
+[
+"He's always smartly dressed.",
+"s"
+],
+[
+"clinic",
+"w",
+"عِيَادَة"
+],
+[
+"check-up",
+"w",
+"فَحْص"
+],
+[
+"better",
+"w",
+"أَحْسَن"
+],
+[
+"injection",
+"w",
+"إِبْرَة"
+],
+[
+"pharmacist",
+"w",
+"صَيْدَلِيّ"
+],
+[
+"I must go to the doctor.",
+"s"
+],
+[
+"You must rest for two days.",
+"s"
+],
+[
+"I've had a cough for a week.",
+"s"
+],
+[
+"I feel better today.",
+"s"
+],
+[
+"I have an appointment at the clinic.",
+"s"
+],
+[
+"exercise",
+"w",
+"تَمْرِين"
+],
+[
+"weight",
+"w",
+"وَزْن"
+],
+[
+"fitness",
+"w",
+"لِيَاقَة"
+],
+[
+"to walk",
+"w",
+"يَمْشِي"
+],
+[
+"muscles",
+"w",
+"عَضَلَات"
+],
+[
+"daily",
+"w",
+"يَوْمِيًّا"
+],
+[
+"coach",
+"w",
+"مُدَرِّب"
+],
+[
+"My brother's bike is new.",
+"s"
+],
+[
+"I go to the gym three times a week.",
+"s"
+],
+[
+"The team's coach is strict.",
+"s"
+],
+[
+"I walk for an hour every day.",
+"s"
+],
+[
+"I want to lose some weight.",
+"s"
+],
+[
+"Healthy food is important.",
+"s"
+],
+[
+"suitcase",
+"w",
+"حَقِيبَة سَفَر"
+],
+[
+"passport",
+"w",
+"جَوَاز سَفَر"
+],
+[
+"island",
+"w",
+"جَزِيرَة"
+],
+[
+"coast",
+"w",
+"سَاحِل"
+],
+[
+"flight",
+"w",
+"رِحْلَة جَوِّيَّة"
+],
+[
+"When I was little, we travelled to Tunisia.",
+"s"
+],
+[
+"I bought a souvenir for my mother.",
+"s"
+],
+[
+"We spend the holiday on the coast.",
+"s"
+],
+[
+"When I travel, I take my camera.",
+"s"
+],
+[
+"The suitcase is very heavy.",
+"s"
+],
+[
+"double room",
+"w",
+"غُرْفَة مُزْدَوَجَة"
+],
+[
+"stay",
+"w",
+"إِقَامَة"
+],
+[
+"air conditioning",
+"w",
+"مُكَيِّف"
+],
+[
+"If you have a question, ask at reception.",
+"s"
+],
+[
+"I have a booking under the name Ahmad.",
+"s"
+],
+[
+"Where's the room key?",
+"s"
+],
+[
+"The air conditioning in my room is broken.",
+"s"
+],
+[
+"I'd like a room for three nights.",
+"s"
+],
+[
+"return",
+"w",
+"ذَهَاب وَإِيَاب"
+],
+[
+"luggage",
+"w",
+"أَمْتِعَة"
+],
+[
+"gate",
+"w",
+"بَوَّابَة"
+],
+[
+"still",
+"w",
+"مَا زَالَ"
+],
+[
+"to leave",
+"w",
+"يُغَادِر"
+],
+[
+"The train has already left.",
+"s"
+],
+[
+"The bus is still at the station.",
+"s"
+],
+[
+"The plane hasn't arrived yet.",
+"s"
+],
+[
+"There's an hour's delay.",
+"s"
+],
+[
+"nobody",
+"w",
+"لَا أَحَد"
+],
+[
+"wallet",
+"w",
+"مَحْفَظَة"
+],
+[
+"keys",
+"w",
+"مَفَاتِيح"
+],
+[
+"to look for",
+"w",
+"يَبْحَث"
+],
+[
+"lost property",
+"w",
+"مَكْتَب المَفْقُودَات"
+],
+[
+"There's nothing in the bag.",
+"s"
+],
+[
+"I lost my wallet on the bus.",
+"s"
+],
+[
+"I found your keys under the chair.",
+"s"
+],
+[
+"I'm looking for my phone.",
+"s"
+],
+[
+"Go to the lost property office.",
+"s"
+],
+[
+"Lost and found",
+"u"
+],
+[
+"forest",
+"w",
+"غَابَة"
+],
+[
+"flower",
+"w",
+"زَهْرَة"
+],
+[
+"tree",
+"w",
+"شَجَرَة"
+],
+[
+"sky",
+"w",
+"سَمَاء"
+],
+[
+"stars",
+"w",
+"نُجُوم"
+],
+[
+"It hasn't rained for two months.",
+"s"
+],
+[
+"We visited the desert a year ago.",
+"s"
+],
+[
+"The sky is clear, and the stars are beautiful.",
+"s"
+],
+[
+"There was a strong storm yesterday.",
+"s"
+],
+[
+"We walked around the lake.",
+"s"
+],
+[
+"manager",
+"w",
+"مُدِير"
+],
+[
+"meeting",
+"w",
+"اجْتِمَاع"
+],
+[
+"project",
+"w",
+"مَشْرُوع"
+],
+[
+"customer",
+"w",
+"زُبُون"
+],
+[
+"experience",
+"w",
+"خِبْرَة"
+],
+[
+"to feel",
+"w",
+"يَشْعُر"
+],
+[
+"proud",
+"w",
+"فَخُور"
+],
+[
+"boredom",
+"w",
+"مَلَل"
+],
+[
+"stressed",
+"w",
+"مُتَوَتِّر"
+],
+[
+"job",
+"w",
+"وَظِيفَة"
+],
+[
+"I'm happy in my new job.",
+"s"
+],
+[
+"I feel tired after the meeting.",
+"s"
+],
+[
+"The manager is busy today.",
+"s"
+],
+[
+"I'm proud of this project.",
+"s"
+],
+[
+"I'm nervous before the meeting.",
+"s"
+],
+[
+"it hurts me",
+"w",
+"يُؤْلِمُنِي"
+],
+[
+"my back",
+"w",
+"ظَهْرِي"
+],
+[
+"teeth",
+"w",
+"أَسْنَان"
+],
+[
+"molar tooth",
+"w",
+"ضِرْس"
+],
+[
+"knee",
+"w",
+"رُكْبَة"
+],
+[
+"worry",
+"w",
+"قَلَق"
+],
+[
+"I have a bad headache.",
+"s"
+],
+[
+"My knee hurts after running.",
+"s"
+],
+[
+"My tooth hurts, I must go to the dentist.",
+"s"
+],
+[
+"Aches and pains",
+"u"
+],
+[
+"I think",
+"w",
+"أَظُنّ"
+],
+[
+"in my opinion",
+"w",
+"فِي رَأْيِي"
+],
+[
+"useful",
+"w",
+"مُفِيد"
+],
+[
+"I think this app is useful.",
+"s"
+],
+[
+"In my opinion, the old phone is better.",
+"s"
+],
+[
+"Do you have a charger?",
+"s"
+],
+[
+"The battery is flat.",
+"s"
+],
+[
+"Don't forget to save the file.",
+"s"
+],
+[
+"I changed my password.",
+"s"
+],
+[
+"how much is this",
+"w",
+"بِكَمْ هَذَا"
+],
+[
+"do you accept",
+"w",
+"هَلْ تَقْبَل"
+],
+[
+"till",
+"w",
+"صُنْدُوق"
+],
+[
+"shopkeeper",
+"w",
+"بَائِع"
+],
+[
+"brand",
+"w",
+"مَارْكَة"
+],
+[
+"to exchange",
+"w",
+"يُبَدِّل"
+],
+[
+"open",
+"w",
+"مَفْتُوح"
+],
+[
+"closed",
+"w",
+"مُغْلَق"
+],
+[
+"cheaper",
+"w",
+"أَرْخَص"
+],
+[
+"How much is this watch?",
+"s"
+],
+[
+"Do you have anything cheaper?",
+"s"
+],
+[
+"The shop is closed on Friday.",
+"s"
+],
+[
+"temperature, fever",
+"w",
+"حَرَارَة"
+],
+[
+"dizziness",
+"w",
+"دَوْخَة"
+],
+[
+"emergency",
+"w",
+"طَوَارِئ"
+],
+[
+"symptoms",
+"w",
+"أَعْرَاض"
+],
+[
+"to vomit",
+"w",
+"يَتَقَيَّأ"
+],
+[
+"since yesterday",
+"w",
+"مُنْذُ أَمْس"
+],
+[
+"to examine",
+"w",
+"يَفْحَص"
+],
+[
+"blood pressure",
+"w",
+"ضَغْط"
+],
+[
+"I'm allergic to dust.",
+"s"
+],
+[
+"I feel dizzy.",
+"s"
+],
+[
+"I have a cold.",
+"s"
+],
+[
+"The doctor is examining the patient.",
+"s"
+],
+[
+"Go to the emergency room right away.",
+"s"
+],
+[
+"turn",
+"w",
+"لِفّ"
+],
+[
+"to cross",
+"w",
+"يَعْبُر"
+],
+[
+"got lost",
+"w",
+"ضَاعَ"
+],
+[
+"to show the way",
+"w",
+"يَدُلّ"
+],
+[
+"distance",
+"w",
+"مَسَافَة"
+],
+[
+"address",
+"w",
+"عُنْوَان"
+],
+[
+"junction",
+"w",
+"تَقَاطُع"
+],
+[
+"direction",
+"w",
+"جِهَة"
+],
+[
+"Go straight ahead, then turn right.",
+"s"
+],
+[
+"Turn left at the lights.",
+"s"
+],
+[
+"Cross the street after the roundabout.",
+"s"
+],
+[
+"Could you show me the way to the station?",
+"s"
+],
+[
+"What's the hotel's address?",
+"s"
+],
+[
+"I got lost in this city.",
+"s"
+],
+[
+"Finding your way",
+"u"
+],
+[
+"to learn",
+"w",
+"يَتَعَلَّم"
+],
+[
+"skill",
+"w",
+"مَهَارَة"
+],
+[
+"goal",
+"w",
+"هَدَف"
+],
+[
+"to compare",
+"w",
+"يُقَارِن"
+],
+[
+"difference",
+"w",
+"فَرْق"
+],
+[
+"I study Arabic to learn the Quran.",
+"s"
+],
+[
+"I work a lot so that I can travel in summer.",
+"s"
+],
+[
+"What's the difference between these two books?",
+"s"
+],
+[
+"This phone is like mine.",
+"s"
+],
+[
+"They're the same colour.",
+"s"
+],
+[
+"I go to the library to read.",
+"s"
+],
+[
+"law",
+"w",
+"قَانُون"
+],
+[
+"smoking",
+"w",
+"التَّدْخِين"
+],
+[
+"advice",
+"w",
+"نَصِيحَة"
+],
+[
+"to advise",
+"w",
+"يَنْصَح"
+],
+[
+"necessary",
+"w",
+"ضَرُورِيّ"
+],
+[
+"be careful",
+"w",
+"انْتَبِهْ"
+],
+[
+"rule",
+"w",
+"قَاعِدَة"
+],
+[
+"I know smoking is forbidden here.",
+"s"
+],
+[
+"Smoking is forbidden in the hospital.",
+"s"
+],
+[
+"Be careful, the floor is wet!",
+"s"
+],
+[
+"The seatbelt is required.",
+"s"
+],
+[
+"I advise you to sleep early.",
+"s"
+],
+[
+"This is an important rule.",
+"s"
+],
+[
+"broken",
+"w",
+"مَكْسُور"
+],
+[
+"to fix",
+"w",
+"يُصْلِح"
+],
+[
+"theft",
+"w",
+"سَرِقَة"
+],
+[
+"solution",
+"w",
+"حَلّ"
+],
+[
+"it's better",
+"w",
+"مِنَ الأَفْضَل"
+],
+[
+"It's better to call the police.",
+"s"
+],
+[
+"I forgot my keys at home.",
+"s"
+],
+[
+"There was an accident on the road.",
+"s"
+],
+[
+"opinion",
+"w",
+"رَأْي"
+],
+[
+"he's right",
+"w",
+"مَعَهُ حَقّ"
+],
+[
+"feeling",
+"w",
+"شُعُور"
+],
+[
+"optimistic",
+"w",
+"مُتَفَائِل"
+],
+[
+"to believe",
+"w",
+"يَعْتَقِد"
+],
+[
+"to sense",
+"w",
+"يُحِسّ"
+],
+[
+"I'd like to say something.",
+"s"
+],
+[
+"I'd like to visit Mecca.",
+"s"
+],
+[
+"I agree with you.",
+"s"
+],
+[
+"I'm optimistic about the future.",
+"s"
+],
+[
+"I was surprised by the news.",
+"s"
+],
+[
+"plastic",
+"w",
+"بِلَاسْتِيك"
+],
+[
+"energy",
+"w",
+"طَاقَة"
+],
+[
+"to protect",
+"w",
+"يَحْمِي"
+],
+[
+"planet",
+"w",
+"كَوْكَب"
+],
+[
+"waste",
+"w",
+"نِفَايَات"
+],
+[
+"two trees",
+"w",
+"شَجَرَتَان"
+],
+[
+"two seas",
+"w",
+"بَحْرَان"
+],
+[
+"recycling",
+"w",
+"إِعَادَة التَّدْوِير"
+],
+[
+"We planted two trees in the garden.",
+"s"
+],
+[
+"I have two books about the environment.",
+"s"
+],
+[
+"We must protect our planet.",
+"s"
+],
+[
+"Use less plastic.",
+"s"
+],
+[
+"Recycling is important for the environment.",
+"s"
+],
+[
+"countryside",
+"w",
+"رِيف"
+],
+[
+"cities",
+"w",
+"مُدُن"
+],
+[
+"suburbs",
+"w",
+"ضَوَاحِي"
+],
+[
+"traffic jam",
+"w",
+"زَحْمَة"
+],
+[
+"farmer",
+"w",
+"فَلَّاح"
+],
+[
+"field",
+"w",
+"حَقْل"
+],
+[
+"green (f)",
+"w",
+"خَضْرَاء"
+],
+[
+"yellow (f)",
+"w",
+"صَفْرَاء"
+],
+[
+"red (f)",
+"w",
+"حَمْرَاء"
+],
+[
+"houses",
+"w",
+"بُيُوت"
+],
+[
+"The fields are green in spring.",
+"s"
+],
+[
+"The red car is my brother's.",
+"s"
+],
+[
+"My grandfather is a farmer in a small village.",
+"s"
+],
+[
+"Life in the countryside is quiet.",
+"s"
+],
+[
+"dream",
+"w",
+"حُلْم"
+],
+[
+"future",
+"w",
+"مُسْتَقْبَل"
+],
+[
+"ambition",
+"w",
+"طُمُوح"
+],
+[
+"my own company",
+"w",
+"شَرِكَتِي الخَاصَّة"
+],
+[
+"one day",
+"w",
+"يَوْمًا مَا"
+],
+[
+"to plan",
+"w",
+"يُخَطِّط"
+],
+[
+"plan",
+"w",
+"خُطَّة"
+],
+[
+"success",
+"w",
+"نَجَاح"
+],
+[
+"to dream",
+"w",
+"يَحْلُم"
+],
+[
+"I study every day.",
+"s"
+],
+[
+"Some people love travelling.",
+"s"
+],
+[
+"My dream is to become a doctor.",
+"s"
+],
+[
+"One day I'll open my own company.",
+"s"
+],
+[
+"What's your plan for the future?",
+"s"
+],
+[
+"I want to achieve my dreams.",
+"s"
+],
+[
+"at first",
+"w",
+"فِي البِدَايَة"
+],
+[
+"in the end",
+"w",
+"فِي النِّهَايَة"
+],
+[
+"hero",
+"w",
+"بَطَل"
+],
+[
+"news",
+"w",
+"خَبَر"
+],
+[
+"to tell",
+"w",
+"يَحْكِي"
+],
+[
+"What happened after that?",
+"s"
+],
+[
+"What's that noise?",
+"s"
+],
+[
+"Suddenly the power went out.",
+"s"
+],
+[
+"At first I was scared.",
+"s"
+],
+[
+"Then we laughed a lot.",
+"s"
+],
+[
+"In the end we found the cat.",
+"s"
 ]
 ]

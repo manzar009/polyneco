@@ -5,7 +5,8 @@
 # -> out/<lg>_<lv>.json {groups, units:{n:{sentences:[{t,en}], extra:[{w,tr,en}]}}}
 import json,re,sys,os,unicodedata
 H=os.path.dirname(os.path.abspath(__file__));lg,lv=sys.argv[1],sys.argv[2]
-norm=lambda w:unicodedata.normalize('NFC',re.sub(r'^(el|la|los|las|le|la|l\'|les|der|die|das|the|a|an|un|une|ال)\s*','',w.strip().lower()))
+DIA=re.compile('[\u064B-\u0652\u0670\u0640]')
+norm=lambda w:unicodedata.normalize('NFC',re.sub(r'^ال','',DIA.sub('',w.strip().lower()).replace('أ','ا').replace('إ','ا').replace('آ','ا'))) if re.search('[\u0600-\u06FF]',w) else unicodedata.normalize('NFC',re.sub(r'^(el|la|los|las|le|la|l\'|les|der|die|das|the|a|an|un|une|ال)\s*','',w.strip().lower()))
 BY={}
 def add(i,w,full=True):
     for k in ([w.strip().lower(),norm(w)] if full else [norm(w)]):
