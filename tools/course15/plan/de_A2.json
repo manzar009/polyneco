@@ -1,1 +1,1304 @@
-{"lang": "de", "level": "A2", "units": [{"topic": "Last weekend", "em": "🗓️", "about": "what you did, past events, weekend", "g": 0, "grammar": ["Past: Perfekt with haben", "ich habe gespielt", "Haben + ge…t tells what happened. The participle goes to the end."]}, {"topic": "When I was a child", "em": "🧒", "about": "childhood, memories, used to", "g": 1, "grammar": ["Past with sein", "ich bin gefahren", "Verbs of movement and change use sein."]}, {"topic": "Friends", "em": "🤝", "about": "friends, meeting people, relationships", "g": 2, "grammar": ["Irregular participles", "gegessen · getrunken · geschrieben", "Many common verbs end in -en."]}, {"topic": "Home and furniture", "em": "🛋️", "about": "flat, house, furniture, moving", "g": 3, "grammar": ["Was and had: war, hatte", "ich war · ich hatte", "For sein and haben, German usually uses war and hatte."]}, {"topic": "Housework", "em": "🧹", "about": "cleaning, washing, chores, helping at home", "g": 4, "grammar": ["Past of modal verbs", "ich konnte · ich musste · ich wollte", "Modal verbs use the simple past."]}, {"topic": "Cooking", "em": "🍳", "about": "cooking, recipes, ingredients, kitchen", "g": 5, "grammar": ["Because: weil", "…, weil ich müde bin", "After weil the verb goes to the end."]}, {"topic": "Eating out", "em": "🍝", "about": "restaurants, ordering, tastes, recommendations", "g": 6, "grammar": ["That and if: dass, wenn", "…, dass … · Wenn …, dann …", "Dass and wenn also send the verb to the end."]}, {"topic": "Shopping and prices", "em": "🛍️", "about": "shopping, prices, sales, cheap, expensive", "g": 7, "grammar": ["When in the past: als", "Als ich klein war, …", "Als is for one time or one period in the past."]}, {"topic": "Clothes and fashion", "em": "👗", "about": "fashion, trying on, sizes, style", "g": 8, "grammar": ["The dative", "dem Mann · der Frau · den Kindern", "After mit, von, bei, zu, aus and nach, use the dative."]}, {"topic": "At the doctor's", "em": "🩺", "about": "illness, symptoms, medicine, advice", "g": 9, "grammar": ["Give someone something", "Ich gebe dir das Buch.", "The person (dative) usually comes before the thing."]}, {"topic": "Keeping fit", "em": "🏃", "about": "exercise, sport, healthy habits", "g": 10, "grammar": ["Two-way prepositions", "in den Park · im Park", "Movement takes den/die/das, location takes dem/der."]}, {"topic": "Holidays", "em": "🏖️", "about": "holidays, travel, beach, mountains", "g": 11, "grammar": ["Comparing", "größer als · so groß wie", "Add -er to compare. Gut becomes besser."]}, {"topic": "At the hotel", "em": "🏨", "about": "booking, rooms, reception, problems", "g": 12, "grammar": ["The most", "am schnellsten · der beste", "Am …sten after a verb, der/die/das …ste before a noun."]}, {"topic": "Trains, buses and planes", "em": "✈️", "about": "tickets, timetables, airport, station", "g": 13, "grammar": ["Endings before nouns", "ein kleiner Hund · der kleine Hund", "Describing words before a noun take an ending."]}, {"topic": "Asking the way", "em": "🗺️", "about": "directions, maps, landmarks", "g": 14, "grammar": ["Myself: reflexive verbs", "ich freue mich · du wäschst dich", "Mich, dich, sich mean you do it to yourself."]}, {"topic": "Nature and weather", "em": "🌦️", "about": "nature, seasons, weather forecast", "g": 15, "grammar": ["Should: sollen, sollte", "du solltest", "Du solltest gives friendly advice."]}, {"topic": "Work", "em": "💼", "about": "jobs, workplace, colleagues, meetings", "g": 16, "grammar": ["Would: würde, hätte, wäre", "ich würde gern …", "Würde + verb talks about wishes."]}, {"topic": "Studying", "em": "📚", "about": "school, exams, studying, languages", "g": 17, "grammar": ["The future: werden", "ich werde … fahren", "Werden + verb at the end talks about the future."]}, {"topic": "Phones and computers", "em": "💻", "about": "technology, internet, apps, messages", "g": 18, "grammar": ["Already, still, not yet", "schon · noch · noch nicht", "Schon is already. Noch nicht is not yet."]}, {"topic": "Films, music and books", "em": "🎬", "about": "entertainment, likes, recommendations", "g": 19, "grammar": ["Nobody, nothing", "niemand · nichts · nie", "These make a sentence negative on their own."]}, {"topic": "Festivals", "em": "🎆", "about": "festivals, holidays, traditions", "g": 20, "grammar": ["Since and ago: seit, vor", "seit zwei Jahren · vor zwei Jahren", "Seit for something still going on, vor means ago."]}, {"topic": "Making plans", "em": "📅", "about": "invitations, accepting, declining, arranging to meet", "g": 21, "grammar": ["Who, which: relative clauses", "der Mann, der …", "Der, die, das link a sentence; the verb goes to the end."]}, {"topic": "Comparing things", "em": "⚖️", "about": "comparisons, better, the best, more, less", "g": 22, "grammar": ["It hurts", "Mir tut … weh · Ich habe …schmerzen", "Mir tut der Kopf weh means my head hurts."]}, {"topic": "Rules and advice", "em": "🚦", "about": "must, should, rules, advice", "g": 23, "grammar": ["Opinions", "Ich finde … · Meiner Meinung nach …", "Ich finde and ich denke give your opinion."]}, {"topic": "Problems", "em": "🔧", "about": "things going wrong, complaints, help", "g": 24, "grammar": ["In the shop", "Was kostet …? · Ich nehme …", "Useful words for buying things."]}, {"topic": "Feelings and opinions", "em": "💭", "about": "opinions, agreeing, feelings, reasons", "g": 25, "grammar": ["At the doctor", "Ich habe Fieber · seit gestern", "Telling the doctor how you feel."]}, {"topic": "Our planet", "em": "🌍", "about": "environment, recycling, nature", "g": 26, "grammar": ["Asking the way", "geradeaus · links · rechts", "Directions in the street."]}, {"topic": "City and countryside", "em": "🌾", "about": "city life, country life, differences", "g": 27, "grammar": ["In order to: um … zu", "um … zu + verb", "Um … zu says why you do something."]}, {"topic": "Dreams and plans", "em": "🌠", "about": "future, dreams, plans, hopes", "g": 28, "grammar": ["Whether: ob", "Ich weiß nicht, ob …", "Ob turns a yes or no question into part of a sentence."]}, {"topic": "Telling a story", "em": "📖", "about": "stories, sequence, then, after that", "g": 29, "grammar": ["Feelings: sich freuen auf, über", "Ich freue mich auf …", "Auf for something coming, über for something that happened."]}], "words": [["de701", "guten Morgen", "", "", "good morning"], ["de702", "guten Tag", "", "", "good day, hello"], ["de703", "guten Abend", "", "", "good evening"], ["de704", "gute Nacht", "", "", "good night"], ["de705", "auf Wiedersehen", "", "", "goodbye"], ["de706", "der Nachbar", "", "", "neighbor"], ["de707", "die Nachbarin", "", "", "female neighbor"], ["de708", "die Hochzeit", "", "", "wedding"], ["de709", "der Partner", "", "", "partner"], ["de710", "die Dame", "", "", "lady"], ["de711", "die Lady", "", "", "lady"], ["de712", "die Beziehung", "", "", "relationship"], ["de713", "der Winter", "", "", "winter"], ["de714", "der Sommer", "", "", "summer"], ["de715", "der Frühling", "", "", "spring"], ["de716", "der Herbst", "", "", "autumn"], ["de717", "bald", "", "", "soon"], ["de718", "endlich", "", "", "finally"], ["de719", "plötzlich", "", "", "suddenly"], ["de720", "die Mitternacht", "", "", "midnight"], ["de721", "der Mittag", "", "", "noon"], ["de722", "der Geburtstag", "", "", "birthday"], ["de723", "das Ende", "", "", "end"], ["de724", "irgendwann", "", "", "sometime"], ["de725", "die Weile", "", "", "while"], ["de726", "bisher", "", "", "so far"], ["de727", "die Sekunde", "", "", "seconds"], ["de728", "dauern", "", "", "to last"], ["de729", "draußen", "", "", "outside"], ["de730", "drinnen", "", "", "inside"], ["de731", "dahin", "", "", "there"], ["de732", "die Richtung", "", "", "direction"], ["de733", "die Lage", "", "", "situation"], ["de734", "die Bar", "", "", "bar"], ["de735", "abholen", "", "", "to pick up"], ["de736", "ausmachen", "", "", "to turn off"], ["de737", "anmachen", "", "", "to turn on"], ["de738", "verschwinden", "", "", "to disappear"], ["de739", "springen", "", "", "to jump"], ["de740", "lachen", "", "", "to laugh"], ["de741", "lächeln", "", "", "to smile"], ["de742", "weinen", "", "", "to cry"], ["de743", "setzen", "", "", "to put"], ["de744", "vergessen", "", "", "to forget"], ["de745", "erinnern", "", "", "to remember"], ["de746", "verlieren", "", "", "to lose"], ["de747", "gewinnen", "", "", "to win"], ["de748", "schicken", "", "", "to send"], ["de749", "zusammen", "", "", "together"], ["de750", "allein", "", "", "alone"], ["de751", "nah", "", "", "near"], ["de752", "weit", "", "", "far"], ["de753", "süß", "", "", "sweet"], ["de754", "wach", "", "", "awake"], ["de755", "wunderbar", "", "", "wonderful"], ["de756", "bekannt", "", "", "known"], ["de757", "weise", "", "", "wise"], ["de758", "hübsch", "", "", "pretty"], ["de759", "tief", "", "", "deep"], ["de760", "normal", "", "", "normal"], ["de761", "fühlen", "", "", "to feel"], ["de762", "hoffentlich", "", "", "hopefully"], ["de763", "freuen", "", "", "to make happy"], ["de764", "die Seele", "", "", "soul"], ["de765", "wütend", "", "", "angry"], ["de766", "die Vorsicht", "", "", "caution"], ["de767", "vermissen", "", "", "missed"], ["de768", "die Ehre", "", "", "honor"], ["de769", "der Koch", "", "", "cook"], ["de770", "der Kellner", "", "", "waiter"], ["de771", "der Arzt", "", "", "doctor"], ["de772", "die Ärztin", "", "", "female doctor"], ["de773", "der Lehrer", "", "", "teacher"], ["de774", "der Polizist", "", "", "police officer"], ["de775", "der Chef", "", "", "boss"], ["de776", "der Beweis", "", "", "proof"], ["de777", "der Koffer", "", "", "suitcase"], ["de778", "der Pass", "", "", "passport"], ["de779", "das Ticket", "", "", "ticket"], ["de780", "die Fahrkarte", "", "", "ticket"], ["de781", "das Hotel", "", "", "hotel"], ["de782", "die Reise", "", "", "journey"], ["de783", "der Flug", "", "", "flight"], ["de784", "der Urlaub", "", "", "vacation"], ["de785", "die Ferien", "", "", "holidays"], ["de786", "der Unfall", "", "", "accident"], ["de787", "der Regen", "", "", "rain"], ["de788", "der Schnee", "", "", "snow"], ["de789", "die Sonne", "", "", "sun"], ["de790", "der Wind", "", "", "wind"], ["de791", "die Wolke", "", "", "cloud"], ["de792", "regnen", "", "", "to rain"], ["de793", "schneien", "", "", "to snow"], ["de794", "die Kerze", "", "", "candle"], ["de795", "die Taschenlampe", "", "", "flashlight"], ["de796", "das Licht", "", "", "light"], ["de797", "die Klappe", "", "", "flap, lid"], ["de798", "die Rolle", "", "", "role, roll"], ["de799", "der Brief", "", "", "letter"], ["de800", "die Kontrolle", "", "", "control"], ["de801", "die Verbindung", "", "", "connection"], ["de802", "das Rezept", "", "", "recipe"], ["de803", "das Fest", "", "", "festival"], ["de804", "die Party", "", "", "party"], ["de805", "der Finger", "", "", "finger"], ["de806", "die Kraft", "", "", "strength"], ["de807", "der Hunger", "", "", "hunger"], ["de808", "die Ehe", "", "", "marriage"], ["de809", "die Information", "", "", "information"], ["de810", "das Beispiel", "", "", "example"], ["de811", "zuhause", "", "", "at home"], ["de812", "der Raum", "", "", "room"], ["de813", "noch", "", "", "still"], ["de814", "schon", "", "", "already"], ["de815", "für das", "", "", "for the"], ["de816", "wozu", "", "", "what for"], ["de817", "jedenfalls", "", "", "in any case"], ["de818", "hinüber", "", "", "over there"], ["de819", "irgendetwas", "", "", "something"], ["de820", "unbedingt", "", "", "absolutely"], ["de821", "wofür", "", "", "what for"], ["de822", "dasselbe", "", "", "the same"], ["de823", "darin", "", "", "in it"], ["de824", "zumindest", "", "", "at least"], ["de825", "sowieso", "", "", "anyway"], ["de826", "ändern", "", "", "to change"], ["de827", "wählen", "", "", "to choose"], ["de828", "probieren", "", "", "to try"], ["de829", "erledigen", "", "", "done, finished"], ["de830", "ansehen", "", "", "to look at, to watch"], ["de831", "stecken", "", "", "to stick"], ["de832", "schreien", "", "", "to shout"], ["de833", "schlagen", "", "", "to hit, to beat"], ["de834", "fehlen", "", "", "is missing"], ["de835", "beweisen", "", "", "to prove"], ["de836", "der Lauf", "", "", "run"], ["de837", "stehlen", "", "", "stolen"], ["de838", "lügen", "", "", "to lie"]]}
+{
+ "lang": "de",
+ "level": "A2",
+ "units": [
+  {
+   "topic": "Last weekend",
+   "em": "🗓️",
+   "about": "what you did, past events, weekend",
+   "g": 0,
+   "grammar": [
+    "Past: Perfekt with haben",
+    "ich habe gespielt",
+    "Haben + ge…t tells what happened. The participle goes to the end."
+   ]
+  },
+  {
+   "topic": "When I was a child",
+   "em": "🧒",
+   "about": "childhood, memories, used to",
+   "g": 1,
+   "grammar": [
+    "Past with sein",
+    "ich bin gefahren",
+    "Verbs of movement and change use sein."
+   ]
+  },
+  {
+   "topic": "Friends",
+   "em": "🤝",
+   "about": "friends, meeting people, relationships",
+   "g": 2,
+   "grammar": [
+    "Irregular participles",
+    "gegessen · getrunken · geschrieben",
+    "Many common verbs end in -en."
+   ]
+  },
+  {
+   "topic": "Home and furniture",
+   "em": "🛋️",
+   "about": "flat, house, furniture, moving",
+   "g": 3,
+   "grammar": [
+    "Was and had: war, hatte",
+    "ich war · ich hatte",
+    "For sein and haben, German usually uses war and hatte."
+   ]
+  },
+  {
+   "topic": "Housework",
+   "em": "🧹",
+   "about": "cleaning, washing, chores, helping at home",
+   "g": 4,
+   "grammar": [
+    "Past of modal verbs",
+    "ich konnte · ich musste · ich wollte",
+    "Modal verbs use the simple past."
+   ]
+  },
+  {
+   "topic": "Cooking",
+   "em": "🍳",
+   "about": "cooking, recipes, ingredients, kitchen",
+   "g": 5,
+   "grammar": [
+    "Because: weil",
+    "…, weil ich müde bin",
+    "After weil the verb goes to the end."
+   ]
+  },
+  {
+   "topic": "Eating out",
+   "em": "🍝",
+   "about": "restaurants, ordering, tastes, recommendations",
+   "g": 6,
+   "grammar": [
+    "That and if: dass, wenn",
+    "…, dass … · Wenn …, dann …",
+    "Dass and wenn also send the verb to the end."
+   ]
+  },
+  {
+   "topic": "Shopping and prices",
+   "em": "🛍️",
+   "about": "shopping, prices, sales, cheap, expensive",
+   "g": 7,
+   "grammar": [
+    "When in the past: als",
+    "Als ich klein war, …",
+    "Als is for one time or one period in the past."
+   ]
+  },
+  {
+   "topic": "Clothes and fashion",
+   "em": "👗",
+   "about": "fashion, trying on, sizes, style",
+   "g": 8,
+   "grammar": [
+    "The dative",
+    "dem Mann · der Frau · den Kindern",
+    "After mit, von, bei, zu, aus and nach, use the dative."
+   ]
+  },
+  {
+   "topic": "At the doctor's",
+   "em": "🩺",
+   "about": "illness, symptoms, medicine, advice",
+   "g": 9,
+   "grammar": [
+    "Give someone something",
+    "Ich gebe dir das Buch.",
+    "The person (dative) usually comes before the thing."
+   ]
+  },
+  {
+   "topic": "Keeping fit",
+   "em": "🏃",
+   "about": "exercise, sport, healthy habits",
+   "g": 10,
+   "grammar": [
+    "Two-way prepositions",
+    "in den Park · im Park",
+    "Movement takes den/die/das, location takes dem/der."
+   ]
+  },
+  {
+   "topic": "Holidays",
+   "em": "🏖️",
+   "about": "holidays, travel, beach, mountains",
+   "g": 11,
+   "grammar": [
+    "Comparing",
+    "größer als · so groß wie",
+    "Add -er to compare. Gut becomes besser."
+   ]
+  },
+  {
+   "topic": "At the hotel",
+   "em": "🏨",
+   "about": "booking, rooms, reception, problems",
+   "g": 12,
+   "grammar": [
+    "The most",
+    "am schnellsten · der beste",
+    "Am …sten after a verb, der/die/das …ste before a noun."
+   ]
+  },
+  {
+   "topic": "Trains, buses and planes",
+   "em": "✈️",
+   "about": "tickets, timetables, airport, station",
+   "g": 13,
+   "grammar": [
+    "Endings before nouns",
+    "ein kleiner Hund · der kleine Hund",
+    "Describing words before a noun take an ending."
+   ]
+  },
+  {
+   "topic": "Asking the way",
+   "em": "🗺️",
+   "about": "directions, maps, landmarks",
+   "g": 14,
+   "grammar": [
+    "Myself: reflexive verbs",
+    "ich freue mich · du wäschst dich",
+    "Mich, dich, sich mean you do it to yourself."
+   ]
+  },
+  {
+   "topic": "Nature and weather",
+   "em": "🌦️",
+   "about": "nature, seasons, weather forecast",
+   "g": 15,
+   "grammar": [
+    "Should: sollen, sollte",
+    "du solltest",
+    "Du solltest gives friendly advice."
+   ]
+  },
+  {
+   "topic": "Work",
+   "em": "💼",
+   "about": "jobs, workplace, colleagues, meetings",
+   "g": 16,
+   "grammar": [
+    "Would: würde, hätte, wäre",
+    "ich würde gern …",
+    "Würde + verb talks about wishes."
+   ]
+  },
+  {
+   "topic": "Studying",
+   "em": "📚",
+   "about": "school, exams, studying, languages",
+   "g": 17,
+   "grammar": [
+    "The future: werden",
+    "ich werde … fahren",
+    "Werden + verb at the end talks about the future."
+   ]
+  },
+  {
+   "topic": "Phones and computers",
+   "em": "💻",
+   "about": "technology, internet, apps, messages",
+   "g": 18,
+   "grammar": [
+    "Already, still, not yet",
+    "schon · noch · noch nicht",
+    "Schon is already. Noch nicht is not yet."
+   ]
+  },
+  {
+   "topic": "Films, music and books",
+   "em": "🎬",
+   "about": "entertainment, likes, recommendations",
+   "g": 19,
+   "grammar": [
+    "Nobody, nothing",
+    "niemand · nichts · nie",
+    "These make a sentence negative on their own."
+   ]
+  },
+  {
+   "topic": "Festivals",
+   "em": "🎆",
+   "about": "festivals, holidays, traditions",
+   "g": 20,
+   "grammar": [
+    "Since and ago: seit, vor",
+    "seit zwei Jahren · vor zwei Jahren",
+    "Seit for something still going on, vor means ago."
+   ]
+  },
+  {
+   "topic": "Making plans",
+   "em": "📅",
+   "about": "invitations, accepting, declining, arranging to meet",
+   "g": 21,
+   "grammar": [
+    "Who, which: relative clauses",
+    "der Mann, der …",
+    "Der, die, das link a sentence; the verb goes to the end."
+   ]
+  },
+  {
+   "topic": "Aches and pains",
+   "em": "🤕",
+   "about": "comparisons, better, the best, more, less",
+   "g": 22,
+   "grammar": [
+    "It hurts",
+    "Mir tut … weh · Ich habe …schmerzen",
+    "Mir tut der Kopf weh means my head hurts."
+   ]
+  },
+  {
+   "topic": "Giving opinions",
+   "em": "💭",
+   "about": "must, should, rules, advice",
+   "g": 23,
+   "grammar": [
+    "Opinions",
+    "Ich finde … · Meiner Meinung nach …",
+    "Ich finde and ich denke give your opinion."
+   ]
+  },
+  {
+   "topic": "At the shops",
+   "em": "🛍️",
+   "about": "things going wrong, complaints, help",
+   "g": 24,
+   "grammar": [
+    "In the shop",
+    "Was kostet …? · Ich nehme …",
+    "Useful words for buying things."
+   ]
+  },
+  {
+   "topic": "Feeling unwell",
+   "em": "🤒",
+   "about": "opinions, agreeing, feelings, reasons",
+   "g": 25,
+   "grammar": [
+    "At the doctor",
+    "Ich habe Fieber · seit gestern",
+    "Telling the doctor how you feel."
+   ]
+  },
+  {
+   "topic": "Finding your way",
+   "em": "🧭",
+   "about": "environment, recycling, nature",
+   "g": 26,
+   "grammar": [
+    "Asking the way",
+    "geradeaus · links · rechts",
+    "Directions in the street."
+   ]
+  },
+  {
+   "topic": "City and countryside",
+   "em": "🌾",
+   "about": "city life, country life, differences",
+   "g": 27,
+   "grammar": [
+    "In order to: um … zu",
+    "um … zu + verb",
+    "Um … zu says why you do something."
+   ]
+  },
+  {
+   "topic": "Dreams and plans",
+   "em": "🌠",
+   "about": "future, dreams, plans, hopes",
+   "g": 28,
+   "grammar": [
+    "Whether: ob",
+    "Ich weiß nicht, ob …",
+    "Ob turns a yes or no question into part of a sentence."
+   ]
+  },
+  {
+   "topic": "Telling a story",
+   "em": "📖",
+   "about": "stories, sequence, then, after that",
+   "g": 29,
+   "grammar": [
+    "Feelings: sich freuen auf, über",
+    "Ich freue mich auf …",
+    "Auf for something coming, über for something that happened."
+   ]
+  }
+ ],
+ "words": [
+  [
+   "de701",
+   "guten Morgen",
+   "",
+   "",
+   "good morning"
+  ],
+  [
+   "de702",
+   "guten Tag",
+   "",
+   "",
+   "good day, hello"
+  ],
+  [
+   "de703",
+   "guten Abend",
+   "",
+   "",
+   "good evening"
+  ],
+  [
+   "de704",
+   "gute Nacht",
+   "",
+   "",
+   "good night"
+  ],
+  [
+   "de705",
+   "auf Wiedersehen",
+   "",
+   "",
+   "goodbye"
+  ],
+  [
+   "de706",
+   "der Nachbar",
+   "",
+   "",
+   "neighbor"
+  ],
+  [
+   "de707",
+   "die Nachbarin",
+   "",
+   "",
+   "female neighbor"
+  ],
+  [
+   "de708",
+   "die Hochzeit",
+   "",
+   "",
+   "wedding"
+  ],
+  [
+   "de709",
+   "der Partner",
+   "",
+   "",
+   "partner"
+  ],
+  [
+   "de710",
+   "die Dame",
+   "",
+   "",
+   "lady"
+  ],
+  [
+   "de711",
+   "die Lady",
+   "",
+   "",
+   "lady"
+  ],
+  [
+   "de712",
+   "die Beziehung",
+   "",
+   "",
+   "relationship"
+  ],
+  [
+   "de713",
+   "der Winter",
+   "",
+   "",
+   "winter"
+  ],
+  [
+   "de714",
+   "der Sommer",
+   "",
+   "",
+   "summer"
+  ],
+  [
+   "de715",
+   "der Frühling",
+   "",
+   "",
+   "spring"
+  ],
+  [
+   "de716",
+   "der Herbst",
+   "",
+   "",
+   "autumn"
+  ],
+  [
+   "de717",
+   "bald",
+   "",
+   "",
+   "soon"
+  ],
+  [
+   "de718",
+   "endlich",
+   "",
+   "",
+   "finally"
+  ],
+  [
+   "de719",
+   "plötzlich",
+   "",
+   "",
+   "suddenly"
+  ],
+  [
+   "de720",
+   "die Mitternacht",
+   "",
+   "",
+   "midnight"
+  ],
+  [
+   "de721",
+   "der Mittag",
+   "",
+   "",
+   "noon"
+  ],
+  [
+   "de722",
+   "der Geburtstag",
+   "",
+   "",
+   "birthday"
+  ],
+  [
+   "de723",
+   "das Ende",
+   "",
+   "",
+   "end"
+  ],
+  [
+   "de724",
+   "irgendwann",
+   "",
+   "",
+   "sometime"
+  ],
+  [
+   "de725",
+   "die Weile",
+   "",
+   "",
+   "while"
+  ],
+  [
+   "de726",
+   "bisher",
+   "",
+   "",
+   "so far"
+  ],
+  [
+   "de727",
+   "die Sekunde",
+   "",
+   "",
+   "seconds"
+  ],
+  [
+   "de728",
+   "dauern",
+   "",
+   "",
+   "to last"
+  ],
+  [
+   "de729",
+   "draußen",
+   "",
+   "",
+   "outside"
+  ],
+  [
+   "de730",
+   "drinnen",
+   "",
+   "",
+   "inside"
+  ],
+  [
+   "de731",
+   "dahin",
+   "",
+   "",
+   "there"
+  ],
+  [
+   "de732",
+   "die Richtung",
+   "",
+   "",
+   "direction"
+  ],
+  [
+   "de733",
+   "die Lage",
+   "",
+   "",
+   "situation"
+  ],
+  [
+   "de734",
+   "die Bar",
+   "",
+   "",
+   "bar"
+  ],
+  [
+   "de735",
+   "abholen",
+   "",
+   "",
+   "to pick up"
+  ],
+  [
+   "de736",
+   "ausmachen",
+   "",
+   "",
+   "to turn off"
+  ],
+  [
+   "de737",
+   "anmachen",
+   "",
+   "",
+   "to turn on"
+  ],
+  [
+   "de738",
+   "verschwinden",
+   "",
+   "",
+   "to disappear"
+  ],
+  [
+   "de739",
+   "springen",
+   "",
+   "",
+   "to jump"
+  ],
+  [
+   "de740",
+   "lachen",
+   "",
+   "",
+   "to laugh"
+  ],
+  [
+   "de741",
+   "lächeln",
+   "",
+   "",
+   "to smile"
+  ],
+  [
+   "de742",
+   "weinen",
+   "",
+   "",
+   "to cry"
+  ],
+  [
+   "de743",
+   "setzen",
+   "",
+   "",
+   "to put"
+  ],
+  [
+   "de744",
+   "vergessen",
+   "",
+   "",
+   "to forget"
+  ],
+  [
+   "de745",
+   "erinnern",
+   "",
+   "",
+   "to remember"
+  ],
+  [
+   "de746",
+   "verlieren",
+   "",
+   "",
+   "to lose"
+  ],
+  [
+   "de747",
+   "gewinnen",
+   "",
+   "",
+   "to win"
+  ],
+  [
+   "de748",
+   "schicken",
+   "",
+   "",
+   "to send"
+  ],
+  [
+   "de749",
+   "zusammen",
+   "",
+   "",
+   "together"
+  ],
+  [
+   "de750",
+   "allein",
+   "",
+   "",
+   "alone"
+  ],
+  [
+   "de751",
+   "nah",
+   "",
+   "",
+   "near"
+  ],
+  [
+   "de752",
+   "weit",
+   "",
+   "",
+   "far"
+  ],
+  [
+   "de753",
+   "süß",
+   "",
+   "",
+   "sweet"
+  ],
+  [
+   "de754",
+   "wach",
+   "",
+   "",
+   "awake"
+  ],
+  [
+   "de755",
+   "wunderbar",
+   "",
+   "",
+   "wonderful"
+  ],
+  [
+   "de756",
+   "bekannt",
+   "",
+   "",
+   "known"
+  ],
+  [
+   "de757",
+   "weise",
+   "",
+   "",
+   "wise"
+  ],
+  [
+   "de758",
+   "hübsch",
+   "",
+   "",
+   "pretty"
+  ],
+  [
+   "de759",
+   "tief",
+   "",
+   "",
+   "deep"
+  ],
+  [
+   "de760",
+   "normal",
+   "",
+   "",
+   "normal"
+  ],
+  [
+   "de761",
+   "fühlen",
+   "",
+   "",
+   "to feel"
+  ],
+  [
+   "de762",
+   "hoffentlich",
+   "",
+   "",
+   "hopefully"
+  ],
+  [
+   "de763",
+   "freuen",
+   "",
+   "",
+   "to make happy"
+  ],
+  [
+   "de764",
+   "die Seele",
+   "",
+   "",
+   "soul"
+  ],
+  [
+   "de765",
+   "wütend",
+   "",
+   "",
+   "angry"
+  ],
+  [
+   "de766",
+   "die Vorsicht",
+   "",
+   "",
+   "caution"
+  ],
+  [
+   "de767",
+   "vermissen",
+   "",
+   "",
+   "missed"
+  ],
+  [
+   "de768",
+   "die Ehre",
+   "",
+   "",
+   "honor"
+  ],
+  [
+   "de769",
+   "der Koch",
+   "",
+   "",
+   "cook"
+  ],
+  [
+   "de770",
+   "der Kellner",
+   "",
+   "",
+   "waiter"
+  ],
+  [
+   "de771",
+   "der Arzt",
+   "",
+   "",
+   "doctor"
+  ],
+  [
+   "de772",
+   "die Ärztin",
+   "",
+   "",
+   "female doctor"
+  ],
+  [
+   "de773",
+   "der Lehrer",
+   "",
+   "",
+   "teacher"
+  ],
+  [
+   "de774",
+   "der Polizist",
+   "",
+   "",
+   "police officer"
+  ],
+  [
+   "de775",
+   "der Chef",
+   "",
+   "",
+   "boss"
+  ],
+  [
+   "de776",
+   "der Beweis",
+   "",
+   "",
+   "proof"
+  ],
+  [
+   "de777",
+   "der Koffer",
+   "",
+   "",
+   "suitcase"
+  ],
+  [
+   "de778",
+   "der Pass",
+   "",
+   "",
+   "passport"
+  ],
+  [
+   "de779",
+   "das Ticket",
+   "",
+   "",
+   "ticket"
+  ],
+  [
+   "de780",
+   "die Fahrkarte",
+   "",
+   "",
+   "ticket"
+  ],
+  [
+   "de781",
+   "das Hotel",
+   "",
+   "",
+   "hotel"
+  ],
+  [
+   "de782",
+   "die Reise",
+   "",
+   "",
+   "journey"
+  ],
+  [
+   "de783",
+   "der Flug",
+   "",
+   "",
+   "flight"
+  ],
+  [
+   "de784",
+   "der Urlaub",
+   "",
+   "",
+   "vacation"
+  ],
+  [
+   "de785",
+   "die Ferien",
+   "",
+   "",
+   "holidays"
+  ],
+  [
+   "de786",
+   "der Unfall",
+   "",
+   "",
+   "accident"
+  ],
+  [
+   "de787",
+   "der Regen",
+   "",
+   "",
+   "rain"
+  ],
+  [
+   "de788",
+   "der Schnee",
+   "",
+   "",
+   "snow"
+  ],
+  [
+   "de789",
+   "die Sonne",
+   "",
+   "",
+   "sun"
+  ],
+  [
+   "de790",
+   "der Wind",
+   "",
+   "",
+   "wind"
+  ],
+  [
+   "de791",
+   "die Wolke",
+   "",
+   "",
+   "cloud"
+  ],
+  [
+   "de792",
+   "regnen",
+   "",
+   "",
+   "to rain"
+  ],
+  [
+   "de793",
+   "schneien",
+   "",
+   "",
+   "to snow"
+  ],
+  [
+   "de794",
+   "die Kerze",
+   "",
+   "",
+   "candle"
+  ],
+  [
+   "de795",
+   "die Taschenlampe",
+   "",
+   "",
+   "flashlight"
+  ],
+  [
+   "de796",
+   "das Licht",
+   "",
+   "",
+   "light"
+  ],
+  [
+   "de797",
+   "die Klappe",
+   "",
+   "",
+   "flap, lid"
+  ],
+  [
+   "de798",
+   "die Rolle",
+   "",
+   "",
+   "role, roll"
+  ],
+  [
+   "de799",
+   "der Brief",
+   "",
+   "",
+   "letter"
+  ],
+  [
+   "de800",
+   "die Kontrolle",
+   "",
+   "",
+   "control"
+  ],
+  [
+   "de801",
+   "die Verbindung",
+   "",
+   "",
+   "connection"
+  ],
+  [
+   "de802",
+   "das Rezept",
+   "",
+   "",
+   "recipe"
+  ],
+  [
+   "de803",
+   "das Fest",
+   "",
+   "",
+   "festival"
+  ],
+  [
+   "de804",
+   "die Party",
+   "",
+   "",
+   "party"
+  ],
+  [
+   "de805",
+   "der Finger",
+   "",
+   "",
+   "finger"
+  ],
+  [
+   "de806",
+   "die Kraft",
+   "",
+   "",
+   "strength"
+  ],
+  [
+   "de807",
+   "der Hunger",
+   "",
+   "",
+   "hunger"
+  ],
+  [
+   "de808",
+   "die Ehe",
+   "",
+   "",
+   "marriage"
+  ],
+  [
+   "de809",
+   "die Information",
+   "",
+   "",
+   "information"
+  ],
+  [
+   "de810",
+   "das Beispiel",
+   "",
+   "",
+   "example"
+  ],
+  [
+   "de811",
+   "zuhause",
+   "",
+   "",
+   "at home"
+  ],
+  [
+   "de812",
+   "der Raum",
+   "",
+   "",
+   "room"
+  ],
+  [
+   "de813",
+   "noch",
+   "",
+   "",
+   "still"
+  ],
+  [
+   "de814",
+   "schon",
+   "",
+   "",
+   "already"
+  ],
+  [
+   "de815",
+   "für das",
+   "",
+   "",
+   "for the"
+  ],
+  [
+   "de816",
+   "wozu",
+   "",
+   "",
+   "what for"
+  ],
+  [
+   "de817",
+   "jedenfalls",
+   "",
+   "",
+   "in any case"
+  ],
+  [
+   "de818",
+   "hinüber",
+   "",
+   "",
+   "over there"
+  ],
+  [
+   "de819",
+   "irgendetwas",
+   "",
+   "",
+   "something"
+  ],
+  [
+   "de820",
+   "unbedingt",
+   "",
+   "",
+   "absolutely"
+  ],
+  [
+   "de821",
+   "wofür",
+   "",
+   "",
+   "what for"
+  ],
+  [
+   "de822",
+   "dasselbe",
+   "",
+   "",
+   "the same"
+  ],
+  [
+   "de823",
+   "darin",
+   "",
+   "",
+   "in it"
+  ],
+  [
+   "de824",
+   "zumindest",
+   "",
+   "",
+   "at least"
+  ],
+  [
+   "de825",
+   "sowieso",
+   "",
+   "",
+   "anyway"
+  ],
+  [
+   "de826",
+   "ändern",
+   "",
+   "",
+   "to change"
+  ],
+  [
+   "de827",
+   "wählen",
+   "",
+   "",
+   "to choose"
+  ],
+  [
+   "de828",
+   "probieren",
+   "",
+   "",
+   "to try"
+  ],
+  [
+   "de829",
+   "erledigen",
+   "",
+   "",
+   "done, finished"
+  ],
+  [
+   "de830",
+   "ansehen",
+   "",
+   "",
+   "to look at, to watch"
+  ],
+  [
+   "de831",
+   "stecken",
+   "",
+   "",
+   "to stick"
+  ],
+  [
+   "de832",
+   "schreien",
+   "",
+   "",
+   "to shout"
+  ],
+  [
+   "de833",
+   "schlagen",
+   "",
+   "",
+   "to hit, to beat"
+  ],
+  [
+   "de834",
+   "fehlen",
+   "",
+   "",
+   "is missing"
+  ],
+  [
+   "de835",
+   "beweisen",
+   "",
+   "",
+   "to prove"
+  ],
+  [
+   "de836",
+   "der Lauf",
+   "",
+   "",
+   "run"
+  ],
+  [
+   "de837",
+   "stehlen",
+   "",
+   "",
+   "stolen"
+  ],
+  [
+   "de838",
+   "lügen",
+   "",
+   "",
+   "to lie"
+  ]
+ ]
+}

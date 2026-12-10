@@ -20055,5 +20055,1692 @@
 [
 "In the end we found the cat.",
 "s"
+],
+[
+"please",
+"w",
+"s'il vous plaît"
+],
+[
+"Hello, Mrs Martin!",
+"s"
+],
+[
+"Hi Léa, how are you?",
+"s"
+],
+[
+"Thank you very much! — You're welcome.",
+"s"
+],
+[
+"Excuse me, sir, where's the station?",
+"s"
+],
+[
+"Goodbye, see you tomorrow!",
+"s"
+],
+[
+"student",
+"w",
+"étudiant"
+],
+[
+"first name",
+"w",
+"prénom"
+],
+[
+"My name is Hugo. And you?",
+"s"
+],
+[
+"Pleased to meet you, Camille.",
+"s"
+],
+[
+"He's a student in Lyon.",
+"s"
+],
+[
+"I'm from Paris too.",
+"s"
+],
+[
+"France",
+"w",
+"France"
+],
+[
+"Canada",
+"w",
+"Canada"
+],
+[
+"French",
+"w",
+"français"
+],
+[
+"Spanish",
+"w",
+"espagnol"
+],
+[
+"European",
+"w",
+"européen"
+],
+[
+"I come from Canada.",
+"s"
+],
+[
+"French is a beautiful language.",
+"s"
+],
+[
+"Marseille is a big city.",
+"s"
+],
+[
+"They speak Spanish and French.",
+"s"
+],
+[
+"Paul's uncle lives in Nice.",
+"s"
+],
+[
+"I have a sister and two brothers.",
+"s"
+],
+[
+"My grandmother is eighty.",
+"s"
+],
+[
+"Their son is called Lucas.",
+"s"
+],
+[
+"My parents live in the countryside.",
+"s"
+],
+[
+"I have two children.",
+"s"
+],
+[
+"The three brothers are at school.",
+"s"
+],
+[
+"How many sisters do you have?",
+"s"
+],
+[
+"company",
+"w",
+"entreprise"
+],
+[
+"I have an interesting job.",
+"s"
+],
+[
+"He works in a hospital.",
+"s"
+],
+[
+"My office is in town.",
+"s"
+],
+[
+"Do you have a shop?",
+"s"
+],
+[
+"She's a nurse.",
+"s"
+],
+[
+"Saturday is my favourite day.",
+"s"
+],
+[
+"I have a class on Tuesday.",
+"s"
+],
+[
+"The week is long.",
+"s"
+],
+[
+"Tomorrow I'm free.",
+"s"
+],
+[
+"The shop is closed on Sundays.",
+"s"
+],
+[
+"shower",
+"w",
+"douche"
+],
+[
+"there is",
+"w",
+"il y a"
+],
+[
+"first",
+"w",
+"d'abord"
+],
+[
+"There's coffee in the kitchen.",
+"s"
+],
+[
+"In the morning I drink a tea.",
+"s"
+],
+[
+"I take a shower in the evening.",
+"s"
+],
+[
+"I get up early.",
+"s"
+],
+[
+"I have breakfast at seven.",
+"s"
+],
+[
+"I work late on Thursdays.",
+"s"
+],
+[
+"French cheese is very good.",
+"s"
+],
+[
+"I eat an apple every day.",
+"s"
+],
+[
+"She eats rice with chicken.",
+"s"
+],
+[
+"That isn't fresh bread.",
+"s"
+],
+[
+"Would you like a coffee?",
+"s"
+],
+[
+"What are you drinking?",
+"s"
+],
+[
+"The tea is too hot.",
+"s"
+],
+[
+"Do you take milk?",
+"s"
+],
+[
+"An orange juice, please.",
+"s"
+],
+[
+"bathroom",
+"w",
+"salle de bains"
+],
+[
+"The kitchen is big.",
+"s"
+],
+[
+"My bedroom is next to the living room.",
+"s"
+],
+[
+"Will you close the window?",
+"s"
+],
+[
+"They watch TV in the living room.",
+"s"
+],
+[
+"cinema",
+"w",
+"cinéma"
+],
+[
+"Are you going to the cinema tonight?",
+"s"
+],
+[
+"There's a pharmacy in the street.",
+"s"
+],
+[
+"My neighbourhood is quiet.",
+"s"
+],
+[
+"We go to the museum on Sundays.",
+"s"
+],
+[
+"The station is near here.",
+"s"
+],
+[
+"I'm going to look for the post office.",
+"s"
+],
+[
+"Turn left.",
+"s"
+],
+[
+"Go straight on.",
+"s"
+],
+[
+"The bank is on the corner of the street.",
+"s"
+],
+[
+"I'm lost.",
+"s"
+],
+[
+"cheap",
+"w",
+"pas cher"
+],
+[
+"bank card",
+"w",
+"carte bancaire"
+],
+[
+"It's too expensive.",
+"s"
+],
+[
+"I'm going to buy some vegetables.",
+"s"
+],
+[
+"I pay by card.",
+"s"
+],
+[
+"My bag is red.",
+"s"
+],
+[
+"The market is open on Saturdays.",
+"s"
+],
+[
+"T-shirt",
+"w",
+"t-shirt"
+],
+[
+"This dress is beautiful.",
+"s"
+],
+[
+"These shoes are too small.",
+"s"
+],
+[
+"This coat is black.",
+"s"
+],
+[
+"I like these blue trousers.",
+"s"
+],
+[
+"This shirt is white.",
+"s"
+],
+[
+"These clothes are new.",
+"s"
+],
+[
+"it's raining",
+"w",
+"il pleut"
+],
+[
+"the weather's nice",
+"w",
+"il fait beau"
+],
+[
+"It's been raining since this morning.",
+"s"
+],
+[
+"It's twenty degrees.",
+"s"
+],
+[
+"Take your umbrella!",
+"s"
+],
+[
+"It's very windy.",
+"s"
+],
+[
+"In winter there's snow.",
+"s"
+],
+[
+"In my free time I read.",
+"s"
+],
+[
+"She likes singing.",
+"s"
+],
+[
+"This book is gripping.",
+"s"
+],
+[
+"It's half past ten.",
+"s"
+],
+[
+"I like football.",
+"s"
+],
+[
+"He hates running.",
+"s"
+],
+[
+"I go to the pool on Wednesdays.",
+"s"
+],
+[
+"Our team often wins.",
+"s"
+],
+[
+"The match is at three p.m.",
+"s"
+],
+[
+"I go cycling at the weekend.",
+"s"
+],
+[
+"eyes",
+"w",
+"yeux"
+],
+[
+"I can't come, I'm ill.",
+"s"
+],
+[
+"Do you want a glass of water?",
+"s"
+],
+[
+"He has blue eyes.",
+"s"
+],
+[
+"Wash your hands.",
+"s"
+],
+[
+"nervous",
+"w",
+"nerveux"
+],
+[
+"What are you doing tonight?",
+"s"
+],
+[
+"She's very happy.",
+"s"
+],
+[
+"I'm afraid of dogs.",
+"s"
+],
+[
+"goldfish",
+"w",
+"poisson rouge"
+],
+[
+"rabbit",
+"w",
+"lapin"
+],
+[
+"I give the cat some milk.",
+"s"
+],
+[
+"My dog is called Max.",
+"s"
+],
+[
+"There are cows on the farm.",
+"s"
+],
+[
+"The cat is sleeping on the bed.",
+"s"
+],
+[
+"The birds sing in the morning.",
+"s"
+],
+[
+"My sister has a rabbit.",
+"s"
+],
+[
+"exercise book",
+"w",
+"cahier"
+],
+[
+"I wake up at seven for school.",
+"s"
+],
+[
+"I do my homework in the evening.",
+"s"
+],
+[
+"underground",
+"w",
+"métro"
+],
+[
+"The ticket is on the table.",
+"s"
+],
+[
+"The bus stop is in front of the station.",
+"s"
+],
+[
+"I take the underground.",
+"s"
+],
+[
+"The train leaves at nine.",
+"s"
+],
+[
+"My car is behind the house.",
+"s"
+],
+[
+"walk",
+"w",
+"promenade"
+],
+[
+"This weekend I'm going to the beach.",
+"s"
+],
+[
+"I love the mountains.",
+"s"
+],
+[
+"It's very pretty here.",
+"s"
+],
+[
+"We're going out with friends.",
+"s"
+],
+[
+"Shall we go for a walk?",
+"s"
+],
+[
+"On Sundays I rest.",
+"s"
+],
+[
+"hair",
+"w",
+"cheveux"
+],
+[
+"My brother is tall.",
+"s"
+],
+[
+"Our teacher is young.",
+"s"
+],
+[
+"She's blonde and has green eyes.",
+"s"
+],
+[
+"old",
+"w",
+"ancien"
+],
+[
+"This exercise is easy.",
+"s"
+],
+[
+"This bag is very heavy.",
+"s"
+],
+[
+"The sofa is comfortable.",
+"s"
+],
+[
+"The train is faster.",
+"s"
+],
+[
+"The day is long.",
+"s"
+],
+[
+"May",
+"w",
+"mai"
+],
+[
+"July",
+"w",
+"juillet"
+],
+[
+"I would like",
+"w",
+"je voudrais"
+],
+[
+"could you",
+"w",
+"pourriez-vous"
+],
+[
+"I'd like to go on holiday in May.",
+"s"
+],
+[
+"Could you repeat that, please?",
+"s"
+],
+[
+"My favourite season is autumn.",
+"s"
+],
+[
+"In spring it's mild.",
+"s"
+],
+[
+"We're leaving in August.",
+"s"
+],
+[
+"happy",
+"w",
+"joyeux"
+],
+[
+"because",
+"w",
+"parce que"
+],
+[
+"Happy birthday, Marie!",
+"s"
+],
+[
+"I'm inviting you to my party on Saturday.",
+"s"
+],
+[
+"The cake is delicious.",
+"s"
+],
+[
+"I'm not coming because I'm ill.",
+"s"
+],
+[
+"There are candles but no cake!",
+"s"
+],
+[
+"I'm answering your message.",
+"s"
+],
+[
+"I'm waiting for the bus.",
+"s"
+],
+[
+"My mobile is broken.",
+"s"
+],
+[
+"He finishes work at six.",
+"s"
+],
+[
+"Which film are you choosing?",
+"s"
+],
+[
+"town centre",
+"w",
+"centre-ville"
+],
+[
+"you must",
+"w",
+"il faut"
+],
+[
+"You have to take the bus to get to the town centre.",
+"s"
+],
+[
+"I have to be home before ten.",
+"s"
+],
+[
+"There's a lot of noise in my street.",
+"s"
+],
+[
+"The church is on the square.",
+"s"
+],
+[
+"My neighbour is very kind.",
+"s"
+],
+[
+"There's an old bridge over the river.",
+"s"
+],
+[
+"castle",
+"w",
+"château"
+],
+[
+"entry ticket",
+"w",
+"billet d'entrée"
+],
+[
+"picnic",
+"w",
+"pique-nique"
+],
+[
+"where from",
+"w",
+"d'où"
+],
+[
+"I come from Belgium.",
+"s"
+],
+[
+"Shall we have a picnic in the park?",
+"s"
+],
+[
+"We're visiting a castle.",
+"s"
+],
+[
+"It was a great day!",
+"s"
+],
+[
+"I'm buying a souvenir for my sister.",
+"s"
+],
+[
+"On Saturday I watched a film with my sister.",
+"s"
+],
+[
+"We had dinner at some friends' house.",
+"s"
+],
+[
+"I had a quiet weekend.",
+"s"
+],
+[
+"Did you tidy your room?",
+"s"
+],
+[
+"The evening was a bit boring.",
+"s"
+],
+[
+"to be born",
+"w",
+"naître"
+],
+[
+"to grow up",
+"w",
+"grandir"
+],
+[
+"silly thing",
+"w",
+"bêtise"
+],
+[
+"I was born in Lille.",
+"s"
+],
+[
+"We left for Paris in 1999.",
+"s"
+],
+[
+"One day I fell off my bike.",
+"s"
+],
+[
+"She arrived in France at six.",
+"s"
+],
+[
+"I have good memories of my childhood.",
+"s"
+],
+[
+"argument",
+"w",
+"dispute"
+],
+[
+"I met Léo at secondary school.",
+"s"
+],
+[
+"He told me a secret.",
+"s"
+],
+[
+"Did you see Sarah yesterday?",
+"s"
+],
+[
+"We had a coffee together.",
+"s"
+],
+[
+"I trust my best friend.",
+"s"
+],
+[
+"We laughed a lot.",
+"s"
+],
+[
+"I haven't moved yet.",
+"s"
+],
+[
+"We've never had a garden.",
+"s"
+],
+[
+"We bought a green sofa.",
+"s"
+],
+[
+"The rent is too expensive.",
+"s"
+],
+[
+"I rent a flat with a balcony.",
+"s"
+],
+[
+"housework",
+"w",
+"ménage"
+],
+[
+"washing up",
+"w",
+"vaisselle"
+],
+[
+"bin",
+"w",
+"poubelle"
+],
+[
+"chore",
+"w",
+"corvée"
+],
+[
+"When I was little, I did the washing up.",
+"s"
+],
+[
+"My mother used to iron on Sundays.",
+"s"
+],
+[
+"Can you take out the bin?",
+"s"
+],
+[
+"I vacuum on Saturdays.",
+"s"
+],
+[
+"The kitchen is very dirty.",
+"s"
+],
+[
+"I help my father with the housework.",
+"s"
+],
+[
+"saucepan",
+"w",
+"casserole"
+],
+[
+"to mix",
+"w",
+"mélanger"
+],
+[
+"I was making dinner when the phone rang.",
+"s"
+],
+[
+"It was raining when we arrived.",
+"s"
+],
+[
+"Cut the onion into small pieces.",
+"s"
+],
+[
+"The cake is in the oven.",
+"s"
+],
+[
+"It's my grandmother's recipe.",
+"s"
+],
+[
+"bill",
+"w",
+"addition"
+],
+[
+"to have just",
+"w",
+"venir de"
+],
+[
+"to taste",
+"w",
+"goûter"
+],
+[
+"I've just ordered.",
+"s"
+],
+[
+"What are you having for dessert?",
+"s"
+],
+[
+"This dish is delicious.",
+"s"
+],
+[
+"special offer",
+"w",
+"promotion"
+],
+[
+"cash",
+"w",
+"espèces"
+],
+[
+"This coat is more expensive than the other one.",
+"s"
+],
+[
+"These shoes are cheaper here.",
+"s"
+],
+[
+"It's the sales season.",
+"s"
+],
+[
+"There's a long queue at the till.",
+"s"
+],
+[
+"style",
+"w",
+"style"
+],
+[
+"It's the most expensive jacket in the shop.",
+"s"
+],
+[
+"Can I try on this dress?",
+"s"
+],
+[
+"This colour really suits you.",
+"s"
+],
+[
+"She always wears boots.",
+"s"
+],
+[
+"surgery",
+"w",
+"cabinet"
+],
+[
+"to get better",
+"w",
+"guérir"
+],
+[
+"tablet",
+"w",
+"comprimé"
+],
+[
+"rest",
+"w",
+"repos"
+],
+[
+"The medicine? I take it in the morning.",
+"s"
+],
+[
+"The tablets, I forgot them.",
+"s"
+],
+[
+"I have a doctor's appointment.",
+"s"
+],
+[
+"I have a temperature.",
+"s"
+],
+[
+"The doctor gave me a prescription.",
+"s"
+],
+[
+"You need rest.",
+"s"
+],
+[
+"I gave him my number.",
+"s"
+],
+[
+"I talk to them every day.",
+"s"
+],
+[
+"She does yoga in the morning.",
+"s"
+],
+[
+"I walk an hour a day.",
+"s"
+],
+[
+"abroad",
+"w",
+"étranger"
+],
+[
+"there",
+"w",
+"y"
+],
+[
+"Brittany? I go there every summer.",
+"s"
+],
+[
+"Postcards? I bought three.",
+"s"
+],
+[
+"I haven't packed my suitcase yet.",
+"s"
+],
+[
+"We're going abroad.",
+"s"
+],
+[
+"Our flight leaves at noon.",
+"s"
+],
+[
+"Go up to the second floor.",
+"s"
+],
+[
+"I have a booking under the name Dupont.",
+"s"
+],
+[
+"Here's your key.",
+"s"
+],
+[
+"The lift is out of order.",
+"s"
+],
+[
+"Could you give me another towel?",
+"s"
+],
+[
+"The room has a nice view.",
+"s"
+],
+[
+"to miss",
+"w",
+"rater"
+],
+[
+"connection",
+"w",
+"correspondance"
+],
+[
+"ticket inspector",
+"w",
+"contrôleur"
+],
+[
+"to validate",
+"w",
+"composter"
+],
+[
+"Tomorrow I'll take the eight o'clock train.",
+"s"
+],
+[
+"The train will leave from platform three.",
+"s"
+],
+[
+"A return to Lyon, please.",
+"s"
+],
+[
+"I missed the bus.",
+"s"
+],
+[
+"to show",
+"w",
+"indiquer"
+],
+[
+"could",
+"w",
+"pourrais"
+],
+[
+"would like",
+"w",
+"aimerais"
+],
+[
+"crossroads",
+"w",
+"carrefour"
+],
+[
+"pavement",
+"w",
+"trottoir"
+],
+[
+"Could you show me the way?",
+"s"
+],
+[
+"I'd like to go to the station.",
+"s"
+],
+[
+"Turn right at the lights.",
+"s"
+],
+[
+"Cross the square and keep going straight.",
+"s"
+],
+[
+"I got lost in the neighbourhood.",
+"s"
+],
+[
+"It's at the crossroads.",
+"s"
+],
+[
+"star",
+"w",
+"étoile"
+],
+[
+"should",
+"w",
+"devrais"
+],
+[
+"You should take an umbrella.",
+"s"
+],
+[
+"We should protect nature.",
+"s"
+],
+[
+"We went for a walk in the forest.",
+"s"
+],
+[
+"There was a big storm yesterday.",
+"s"
+],
+[
+"It's foggy this morning.",
+"s"
+],
+[
+"contract",
+"w",
+"contrat"
+],
+[
+"colleague",
+"w",
+"collègue"
+],
+[
+"not yet",
+"w",
+"pas encore"
+],
+[
+"retirement",
+"w",
+"retraite"
+],
+[
+"I've already finished my project.",
+"s"
+],
+[
+"He's still at the office.",
+"s"
+],
+[
+"I haven't signed the contract yet.",
+"s"
+],
+[
+"The meeting starts at nine.",
+"s"
+],
+[
+"My colleague is very nice.",
+"s"
+],
+[
+"to pass",
+"w",
+"réussir"
+],
+[
+"mark",
+"w",
+"note"
+],
+[
+"diploma",
+"w",
+"diplôme"
+],
+[
+"I don't know anyone in this class.",
+"s"
+],
+[
+"I didn't understand anything.",
+"s"
+],
+[
+"I passed my exam!",
+"s"
+],
+[
+"He got a good mark.",
+"s"
+],
+[
+"ago",
+"w",
+"il y a"
+],
+[
+"I've had this phone for two years.",
+"s"
+],
+[
+"I bought the computer a month ago.",
+"s"
+],
+[
+"I've forgotten my password.",
+"s"
+],
+[
+"My battery is flat.",
+"s"
+],
+[
+"author",
+"w",
+"auteur"
+],
+[
+"actor",
+"w",
+"acteur"
+],
+[
+"series",
+"w",
+"série"
+],
+[
+"viewer",
+"w",
+"spectateur"
+],
+[
+"That's the actor who's in my favourite series.",
+"s"
+],
+[
+"The book I'm reading is gripping.",
+"s"
+],
+[
+"My favourite band is playing tonight.",
+"s"
+],
+[
+"The new film comes out on Friday.",
+"s"
+],
+[
+"This novel is very long.",
+"s"
+],
+[
+"national holiday",
+"w",
+"fête nationale"
+],
+[
+"carnival",
+"w",
+"carnaval"
+],
+[
+"dance",
+"w",
+"bal"
+],
+[
+"On 14 July there are fireworks.",
+"s"
+],
+[
+"The parade goes along the main street.",
+"s"
+],
+[
+"At Christmas the whole family gets together.",
+"s"
+],
+[
+"It's an old tradition.",
+"s"
+],
+[
+"My son has a pirate costume.",
+"s"
+],
+[
+"to hurt",
+"w",
+"avoir mal"
+],
+[
+"ear",
+"w",
+"oreille"
+],
+[
+"neck",
+"w",
+"cou"
+],
+[
+"I have a pain in my knee.",
+"s"
+],
+[
+"I have a lot of stress at work.",
+"s"
+],
+[
+"agreed",
+"w",
+"d'accord"
+],
+[
+"In my opinion it's a good idea.",
+"s"
+],
+[
+"I don't agree.",
+"s"
+],
+[
+"Do you find this film interesting?",
+"s"
+],
+[
+"to respect",
+"w",
+"respecter"
+],
+[
+"fine",
+"w",
+"amende"
+],
+[
+"If you're tired, go to bed.",
+"s"
+],
+[
+"If you smoke here, you'll get a fine.",
+"s"
+],
+[
+"Smoking is forbidden.",
+"s"
+],
+[
+"Be careful when crossing.",
+"s"
+],
+[
+"parcel",
+"w",
+"paquet"
+],
+[
+"I'll take it",
+"w",
+"je le prends"
+],
+[
+"I saw this bag in the shop window.",
+"s"
+],
+[
+"I'd like to exchange these trousers.",
+"s"
+],
+[
+"to cough",
+"w",
+"tousser"
+],
+[
+"The doctor takes my blood pressure.",
+"s"
+],
+[
+"Go to A&E straight away.",
+"s"
+],
+[
+"very near",
+"w",
+"tout près"
+],
+[
+"opposite",
+"w",
+"en face de"
+],
+[
+"at the end of",
+"w",
+"au bout de"
+],
+[
+"sign",
+"w",
+"panneau"
+],
+[
+"passer-by",
+"w",
+"passant"
+],
+[
+"Take the second street on the left.",
+"s"
+],
+[
+"The post office is opposite the bank.",
+"s"
+],
+[
+"It's at the end of the street.",
+"s"
+],
+[
+"Follow the \"Town centre\" sign.",
+"s"
+],
+[
+"I asked a passer-by for directions.",
+"s"
+],
+[
+"something",
+"w",
+"quelque chose"
+],
+[
+"lively",
+"w",
+"animé"
+],
+[
+"I'm looking for something simple.",
+"s"
+],
+[
+"There's a lot of traffic in town.",
+"s"
+],
+[
+"I live in the suburbs.",
+"s"
+],
+[
+"In the countryside the air is clean.",
+"s"
+],
+[
+"My uncle is a farmer.",
+"s"
+],
+[
+"City life is lively.",
+"s"
+],
+[
+"to make come true",
+"w",
+"réaliser"
+],
+[
+"to set up",
+"w",
+"créer"
+],
+[
+"to wish",
+"w",
+"souhaiter"
+],
+[
+"job, trade",
+"w",
+"métier"
+],
+[
+"I hope you'll succeed.",
+"s"
+],
+[
+"My dream is to live in Japan.",
+"s"
+],
+[
+"One day I'll set up my own business.",
+"s"
+],
+[
+"I wish to change jobs.",
+"s"
+],
+[
+"I want to make my dreams come true.",
+"s"
+],
+[
+"What do you want to do in the future?",
+"s"
+],
+[
+"suddenly",
+"w",
+"soudain"
+],
+[
+"while walking",
+"w",
+"en marchant"
+],
+[
+"while singing",
+"w",
+"en chantant"
+],
+[
+"I found a cat while walking in the park.",
+"s"
+],
+[
+"She sings while she cooks.",
+"s"
+],
+[
+"Suddenly the light went out.",
+"s"
+],
+[
+"At first we were scared.",
+"s"
+],
+[
+"Tell me the end of the story!",
+"s"
 ]
 ]
