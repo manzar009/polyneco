@@ -47,15 +47,17 @@ const groups = st.groups ? st.groups.map((g) => g.map((id) => plan.words.find((w
 st.groups = groups.map((g) => g.map((w) => w[0])); save();
 // 3. write the lesson sentences, three lessons per request
 const isJa = LG === "ja";
-const spec = (k) => { const u = U[k], ws = groups[k], [gT, gP, gN] = u.grammar, need = Math.max(0, 12 - ws.length);
-  return `LESSON ${k + 1}: topic "${u.topic}" (${u.about}). Grammar point: ${gT} — ${gP}. ${gN}
+const spec = (k) => { const u = U[k], ws = groups[k], [gT, gP] = u.grammar, need = Math.max(0, 12 - ws.length);
+  return `LESSON ${k + 1}: topic "${u.topic}" (${u.about}). New grammar in this lesson: ${gT} (${gP}).
 Lesson words: ${ws.map(wtxt).join("; ") || "(none yet)"}
 Extra words needed: ${need}`; };
-const rules = `For EACH lesson write 6 practice sentences:
-- each sentence is about the lesson topic AND uses its grammar point; use the lesson words where natural;
-- natural, correct ${NAME} a native speaker would really say, ${LV} level, 4 to 12 words, everyday situations; vary them (statements, questions, short dialogue lines);
-- wrap the grammar part (or the key word that shows the grammar) in curly braces exactly once, like "{Tengo} que estudiar.";
-${isJa ? `- give "t": the sentence in hiragana/katakana only, with a space between each phrase (bunsetsu), braces inside it, e.g. "まいにち {コーヒーを} のみます。"; "kanji": the same sentence written normally with kanji, braces around the same part; "en": English meaning.`
+const gramSoFar = (k) => U.slice(0, k + 1).map((u) => u.grammar[0]).join("; ");
+const rules = `For EACH lesson write 6 sentences a learner would really need for that topic (things people actually say in that situation):
+- the first priority is that every sentence sounds completely natural to a native ${NAME} speaker and makes sense on its own; never force a word or pattern in;
+- only use grammar the learner has met so far (this lesson's grammar or the earlier ones listed), ${LV} level, 3 to 10 words; mix statements, questions and short dialogue lines;
+- use the lesson words: each sentence should contain at least one of them;
+- wrap ONE lesson word (or a short key phrase) in curly braces, the word the learner should fill in, like "Me gusta el {café}.";
+${isJa ? `- give "t": the sentence in hiragana/katakana, written the way Japanese textbooks for beginners do, with a space only after each particle phrase (e.g. "わたしは まいあさ {コーヒーを} のみます。" — particles stay attached to the word before them); "kanji": the same sentence written normally with kanji and NO spaces, braces around the same part; "en": natural English meaning.`
  : LG === "en" ? `- give "t": the English sentence (with braces).`
  : `- give "t": the ${NAME} sentence (with braces); "en": its natural English meaning.${LG === "ar" ? " Modern Standard Arabic, no vowel marks." : ""}`}
 When a lesson needs extra words, give that many more useful ${LV} words for its topic that are not in its list, each {"w": the word${LG === "ar" ? " fully vowelled" : ""}${["es", "fr", "de"].includes(LG) ? " (nouns with the definite article)" : ""}, "tr": ${isJa ? "the kana reading" : LG === "ar" ? "simple Latin transliteration" : "\"\""}, ${isJa ? '"kanji": kanji form or "", ' : ""}"en": short English meaning${LG === "en" ? " (simple explanation)" : ""}, ${["ja", "zh", "es", "fr", "de", "ar"].filter((x) => x !== LG).map((x) => `"${x}"`).join(", ")}: short meanings in those languages}.
@@ -65,6 +67,8 @@ const todoL = U.map((_, k) => k).filter((k) => !st.units[k]);
 for (let i = 0; i < todoL.length; i += 3) {
   const ks = todoL.slice(i, i + 3);
   const res = await askHard(`You write lessons of a ${NAME} ${LV} course in Polyneco, a friendly language app. Learners know the earlier lessons.
+
+Grammar the learner has met up to the last of these lessons: ${gramSoFar(ks[ks.length - 1])}
 
 ${ks.map(spec).join("\n\n")}
 

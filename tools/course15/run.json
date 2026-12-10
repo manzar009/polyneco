@@ -1,1 +1,1 @@
-{"lanes":[["units ja A1","units ja A2","units es A1","units es A2","units ar A1","units ar A2"],["jassign B1","jassign B2","junits B1","junits B2","translate"]],"minutes":105,"taskMinutes":40}
+{"lanes":[["units es A1","units es A2","units ar A1","units ar A2","units fr A1"],["jassign B1","jassign B2","translate","units de A1","units en A1"]],"minutes":105,"taskMinutes":35}
