@@ -4,11 +4,11 @@ const PET_JS=new URL('cat/catroom.js',document.baseURI).href;
 const petMode=()=>S.mode==='cat';
 TB.pet=svg('0 0 40 40',`<path d="M7 33c0-9 5-15 13-15s13 6 13 15Z" fill="currentColor" opacity=".55"/><path d="M8 19c0-7 4-11 12-11s12 4 12 11-5 8-12 8-12-1-12-8Z" fill="currentColor"/><path d="M9 14L8 4l8 5M31 14l1-10-8 5" fill="currentColor"/><circle cx="15.5" cy="18" r="1.8" fill="#fff"/><circle cx="24.5" cy="18" r="1.8" fill="#fff"/>`);
 Object.assign(IC,{
- feather:()=>svg('0 0 40 40',`<path d="M31 5C19 6 10 15 9 27l4-1c1-8 7-15 15-18-7 5-11 11-13 19l3 1c3-9 9-15 15-18Z" fill="#fff"/><path d="M9 27l-3 8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`),
- bowl:()=>svg('0 0 40 40',`<path d="M4 19h32c0 8-7 14-16 14S4 27 4 19Z" fill="#fff"/><path d="M11 17c1-4 4-6 7-6M17 16c2-3 5-4 8-3M24 16c1-2 4-3 6-2" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>`),
- lips:()=>svg('0 0 40 40',`<path d="M5 20c4-6 9-8 15-5 6-3 11-1 15 5-4 7-9 10-15 10S9 27 5 20Z" fill="#fff"/><path d="M8 20h24" stroke="#F07A1F" stroke-width="2.5" stroke-linecap="round" opacity=".45"/>`),
+ feather:(c='#fff')=>svg('0 0 40 40',`<path d="M31 5C19 6 10 15 9 27l4-1c1-8 7-15 15-18-7 5-11 11-13 19l3 1c3-9 9-15 15-18Z" fill="${c}"/><path d="M9 27l-3 8" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`),
+ bowl:(c='#fff')=>svg('0 0 40 40',`<path d="M4 19h32c0 8-7 14-16 14S4 27 4 19Z" fill="${c}"/><path d="M11 17c1-4 4-6 7-6M17 16c2-3 5-4 8-3M24 16c1-2 4-3 6-2" stroke="${c}" stroke-width="3" stroke-linecap="round" fill="none"/>`),
+ lips:(c='#fff')=>svg('0 0 40 40',`<path d="M5 20c4-6 9-8 15-5 6-3 11-1 15 5-4 7-9 10-15 10S9 27 5 20Z" fill="${c}"/><path d="M8 20h24" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".45"/>`),
  micw:()=>svg('0 0 40 40',`<rect x="14" y="4" width="12" height="21" rx="6" fill="#fff"/><path d="M8.5 19a11.5 11.5 0 0 0 23 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M20 31v5" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>`),
- kbd:()=>svg('0 0 40 40',`<rect x="4" y="10" width="32" height="20" rx="5" fill="#fff"/><g fill="#F07A1F" opacity=".6"><rect x="8" y="14" width="4" height="4" rx="1"/><rect x="14" y="14" width="4" height="4" rx="1"/><rect x="20" y="14" width="4" height="4" rx="1"/><rect x="26" y="14" width="4" height="4" rx="1"/><rect x="11" y="22" width="18" height="4" rx="1.5"/></g>`),
+ kbd:(c='#fff')=>svg('0 0 40 40',`<rect x="4" y="10" width="32" height="20" rx="5" fill="${c}"/><g fill="#fff" opacity=".85"><rect x="8" y="14" width="4" height="4" rx="1"/><rect x="14" y="14" width="4" height="4" rx="1"/><rect x="20" y="14" width="4" height="4" rx="1"/><rect x="26" y="14" width="4" height="4" rx="1"/><rect x="11" y="22" width="18" height="4" rx="1.5"/></g>`),
  turtle:()=>svg('0 0 40 40',`<ellipse cx="19" cy="22" rx="12" ry="8" fill="#34C77B"/><path d="M11 22h16M19 14v16" stroke="#fff" stroke-width="2" opacity=".6"/><circle cx="33" cy="20" r="4" fill="#34C77B"/><path d="M10 29l-2 4M28 29l2 4" stroke="#34C77B" stroke-width="3.5" stroke-linecap="round"/>`)
 });
 (function petCSS(){const st=document.createElement('style');st.textContent=`
@@ -21,89 +21,92 @@ Object.assign(IC,{
 .pr-load .lc{width:120px;height:120px}
 .pr-spark{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;animation:prsp 4s ease-in-out infinite;pointer-events:none}
 @keyframes prsp{0%,100%{transform:translateY(0) scale(.6);opacity:.2}50%{transform:translateY(-14px) scale(1);opacity:.9}}
-.pr-top{position:absolute;left:14px;right:14px;top:14px;display:flex;align-items:center;gap:8px;z-index:3;pointer-events:none}
+.pr-top{position:absolute;left:20px;right:20px;top:14px;display:flex;align-items:center;gap:8px;z-index:3;pointer-events:none}
 .pr-top>*{pointer-events:auto}
-.pr-title{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:18px;padding:8px 12px 8px 8px;box-shadow:0 6px 18px rgba(154,66,18,.12)}
-.pr-title .pav{width:34px;height:34px;border-radius:12px;background:linear-gradient(160deg,#FFB36B,#F07A1F);display:grid;place-items:center;color:#fff}
-.pr-title .pav .ico{width:24px;height:24px}
-.pr-title b{display:block;font-size:15px;font-weight:900;line-height:1.1}
-.pr-hearts{display:flex;gap:2px;margin-top:2px}
-.pr-hearts i{width:13px;height:12px;display:block;background:#F1D9D2;clip-path:path('M6.5 11.5C3 9 0 6.8 0 3.8 0 1.6 1.6 0 3.5 0c1.3 0 2.4.7 3 1.7C7.1.7 8.2 0 9.5 0 11.4 0 13 1.6 13 3.8c0 3-3 5.2-6.5 7.7Z')}
-.pr-hearts i.on{background:#FF5C8A}
-.pr-hearts i.pop{animation:popsq .6s}
-.pr-pill{display:flex;align-items:center;gap:6px;height:40px;padding:0 12px 0 8px;border-radius:14px;background:rgba(255,255,255,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-weight:900;font-size:12px;box-shadow:0 6px 18px rgba(154,66,18,.12)}
-.pr-pill .flag{width:24px;height:17px}
-.pr-help{width:40px;height:40px;border-radius:14px;background:rgba(255,255,255,.86);display:grid;place-items:center;font-weight:900;font-size:18px;color:var(--o600);box-shadow:0 6px 18px rgba(154,66,18,.12)}
-.pr-bubbles{position:absolute;left:16px;right:16px;top:74px;display:flex;flex-direction:column;gap:8px;z-index:3;pointer-events:none}
-.pr-bub{max-width:86%;padding:10px 14px;border-radius:20px;font-weight:800;font-size:14.5px;line-height:1.35;box-shadow:0 8px 22px rgba(154,66,18,.14);animation:prin .35s cubic-bezier(.34,1.56,.64,1);pointer-events:auto}
-.pr-bub.neko{background:#fff;color:var(--ink);align-self:flex-start;border-bottom-left-radius:6px}
-.pr-bub.neko::before{content:'Neko';display:block;font-size:10.5px;font-weight:900;color:var(--o500);letter-spacing:.4px;text-transform:uppercase;margin-bottom:2px}
-.pr-bub.me{background:linear-gradient(160deg,#FF9F59,#F07A1F);color:#fff;align-self:flex-end;border-bottom-right-radius:6px}
-.pr-bub.me.live{opacity:.85}
-.pr-bub.out{animation:prout .3s ease-in forwards}
-@keyframes prin{from{transform:translateY(8px) scale(.9);opacity:0}to{transform:none;opacity:1}}
-@keyframes prout{to{transform:translateY(-6px) scale(.96);opacity:0}}
-.pr-dock{position:absolute;left:12px;right:12px;bottom:98px;display:flex;align-items:flex-end;justify-content:space-around;z-index:3;pointer-events:none}
-.pr-dock>*{pointer-events:auto}
-.pr-act{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11.5px;font-weight:900;color:var(--ink);width:66px}
-.pr-act .bub{width:54px;height:54px;border-radius:19px;display:grid;place-items:center;background:linear-gradient(160deg,var(--c1),var(--c2));box-shadow:0 6px 0 var(--c3),0 10px 20px rgba(0,0,0,.12);transition:transform .15s,box-shadow .15s}
-.pr-act .bub .ico{width:28px;height:28px}
-.pr-act:active .bub,.pr-act.on .bub{transform:translateY(4px);box-shadow:0 2px 0 var(--c3),0 6px 14px rgba(0,0,0,.1)}
-.pr-act.on span:last-child{color:var(--o600)}
-.night .pr-act,.night .pr-talk span{color:#fff}
-.pr-talk{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;font-weight:900;color:var(--ink);width:96px;touch-action:none;user-select:none;-webkit-user-select:none}
-.pr-talk .big{position:relative;width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(160deg,#FF8FB1,#F2545B);box-shadow:0 7px 0 #C93A48,0 14px 26px rgba(242,84,91,.35);transition:transform .15s,box-shadow .15s}
-.pr-talk .big .ico{width:36px;height:36px}
-.pr-talk.rec .big{transform:translateY(5px) scale(1.04);box-shadow:0 2px 0 #C93A48,0 8px 20px rgba(242,84,91,.4)}
-.pr-talk.rec .big::before,.pr-talk.rec .big::after{content:'';position:absolute;inset:-8px;border-radius:50%;border:4px solid rgba(242,84,91,.45);animation:prring 1.2s ease-out infinite}
-.pr-talk.rec .big::after{animation-delay:.6s}
-.pr-talk.busy .big{background:linear-gradient(160deg,#C9B6FF,#9B7BF7);box-shadow:0 7px 0 #7458D6,0 14px 26px rgba(155,123,247,.35)}
-@keyframes prring{from{transform:scale(.9);opacity:1}to{transform:scale(1.45);opacity:0}}
+.pr-title{display:flex;align-items:center;gap:10px;height:48px;background:#fff;border-radius:22px;padding:6px 14px 6px 6px;box-shadow:var(--sh1)}
+.pr-title .pav{width:36px;height:36px;border-radius:14px;background:var(--o50);display:grid;place-items:center;color:var(--o500)}
+.pr-title .pav svg{width:26px;height:26px}
+.pr-title b{display:block;font-size:16px;font-weight:800;line-height:1.1}
+.pr-hearts{display:flex;gap:2px;margin-top:3px;height:12px}
+.pr-hearts i{width:13px;height:12px;display:block;background:var(--line);clip-path:path('M6.5 11.5C3 9 0 6.8 0 3.8 0 1.6 1.6 0 3.5 0c1.3 0 2.4.7 3 1.7C7.1.7 8.2 0 9.5 0 11.4 0 13 1.6 13 3.8c0 3-3 5.2-6.5 7.7Z')}
+.pr-hearts i.on{background:var(--pink)}
+.pr-hearts i.pop{animation:jelly .6s cubic-bezier(.3,1.6,.5,1)}
+.pr-top .langpill{height:44px}
+.pr-top .langpill .flag{width:24px;height:17px}
+.pr-bubbles{position:absolute;left:20px;right:20px;top:72px;display:flex;flex-direction:column;gap:14px;z-index:3;pointer-events:none}
+.pr-bub{max-width:86%;animation:prin .5s cubic-bezier(.3,1.5,.5,1);pointer-events:auto}
+.pr-bub.neko{align-self:flex-start}
+.pr-bub.neko::before{content:'Neko';display:block;font-size:11px;font-weight:900;color:var(--o500);letter-spacing:.3px;margin-bottom:2px}
+.pr-bub.me{align-self:flex-end;background:var(--o500);color:#fff}
+.pr-bub.me::after{background:var(--o500);left:auto;right:28px}
+.pr-bub.me.live{opacity:.8}
+.pr-bub.out{animation:prout .25s ease forwards}
+@keyframes prin{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes prout{to{transform:scale(.9);opacity:0}}
+.pr-dock{position:absolute;left:12px;right:12px;bottom:92px;z-index:3;display:flex;align-items:flex-end;gap:4px;background:#fff;border-radius:22px;box-shadow:var(--sh2);padding:10px 8px 8px}
+.pr-act{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:800;color:var(--ink2);width:52px;flex:none;transition:transform .15s}
+.pr-act .bub{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;background:var(--bg);transition:filter .15s}
+.pr-act .bub .ico{width:26px;height:26px}
+.pr-act:active{transform:scale(.97)}.pr-act:active .bub{filter:brightness(.95)}
+.pr-act.on .bub{background:var(--o500)}.pr-act.on .bub svg path{fill:#fff;stroke:#fff}.pr-act.on{color:var(--o600)}
+.pr-talk{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;height:48px;margin:0 4px 13px;border-radius:12px;background:var(--o500);color:#fff;font-weight:800;font-size:15px;white-space:nowrap;touch-action:none;user-select:none;-webkit-user-select:none;position:relative;transition:transform .15s,background .15s}
+.pr-talk .ico{width:24px;height:24px}
+.pr-talk:active,.pr-talk.rec{transform:scale(.97);background:var(--o600)}
+.pr-talk.rec::before,.pr-talk.rec::after{content:'';position:absolute;inset:-4px;border-radius:16px;border:3px solid var(--o300);animation:prring 1.2s ease-out infinite;pointer-events:none}
+.pr-talk.rec::after{animation-delay:.6s}
+.pr-talk.busy{background:var(--o100);color:var(--o600)}
+.pr-talk.busy .ico svg path,.pr-talk.busy .ico svg rect{fill:var(--o500);stroke:var(--o500)}
+@keyframes prring{from{transform:scale(.96);opacity:1}to{transform:scale(1.14,1.4);opacity:0}}
 .pr-dots{display:inline-flex;gap:3px}.pr-dots i{width:5px;height:5px;border-radius:50%;background:currentColor;animation:prdot 1s infinite}.pr-dots i:nth-child(2){animation-delay:.15s}.pr-dots i:nth-child(3){animation-delay:.3s}
 @keyframes prdot{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
-.pr-hint{position:absolute;left:50%;bottom:190px;transform:translateX(-50%);z-index:3;background:rgba(58,42,32,.82);color:#fff;font-weight:800;font-size:12.5px;border-radius:999px;padding:8px 14px;white-space:nowrap;pointer-events:none;animation:prin .4s}
-.pr-panel{position:absolute;left:10px;right:10px;bottom:90px;z-index:5;background:#fff;border-radius:28px;box-shadow:0 18px 50px rgba(80,40,20,.28);padding:16px 16px 18px;max-height:calc(100% - 120px);overflow-y:auto;animation:prup .4s cubic-bezier(.16,1,.3,1)}
-@keyframes prup{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
-.pr-panel .x{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:12px;background:var(--sand);display:grid;place-items:center;font-weight:900;color:var(--ink2)}
-.pr-tag{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(160deg,#C9B6FF,#9B7BF7);color:#fff;font-weight:900;font-size:11px;border-radius:999px;padding:4px 10px 4px 6px;letter-spacing:.3px}
+.pr-hint{position:absolute;left:50%;bottom:188px;transform:translateX(-50%);z-index:3;background:#fff;color:var(--ink);font-weight:800;font-size:13px;border-radius:999px;padding:9px 16px;white-space:nowrap;pointer-events:none;box-shadow:var(--sh2);animation:prdrop .45s cubic-bezier(.3,1.5,.5,1)}
+@keyframes prdrop{from{transform:translate(-50%,20px);opacity:0}to{transform:translateX(-50%);opacity:1}}
+.pr-panel{position:absolute;left:0;right:0;bottom:0;z-index:25;background:#fff;border-radius:30px 30px 0 0;box-shadow:var(--sh2);padding:20px 20px 28px;max-height:calc(100% - 150px);overflow-y:auto;animation:prup .45s cubic-bezier(.3,1.3,.5,1)}
+.pr-panel::before{content:'';display:block;width:40px;height:5px;border-radius:9px;background:var(--line);margin:-8px auto 12px}
+@keyframes prup{from{transform:translateY(100%)}to{transform:none}}
+.pr-panel .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:14px;background:#fff;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:900;color:var(--ink2)}
+.pr-tag{display:inline-flex;align-items:center;gap:6px;background:var(--o50);color:var(--o600);font-weight:900;font-size:11px;border-radius:999px;padding:4px 10px 4px 6px;letter-spacing:.3px}
 .pr-tag .flag{width:20px;height:14px;border-radius:4px}
-.pr-target{margin-top:12px;background:linear-gradient(160deg,#FFF7EE,#FFEBDD);border-radius:20px;padding:14px}
+.pr-target{margin-top:14px;background:var(--cream);border:1.5px solid var(--line);border-radius:22px;padding:14px 16px}
 .pr-words{display:flex;flex-wrap:wrap;gap:6px;font-size:21px;font-weight:900;line-height:1.3}
 .pr-words.rtl{direction:rtl}
-.pr-w{padding:2px 8px;border-radius:10px;background:rgba(255,255,255,.75);transition:background .3s,color .3s}
-.pr-w.ok{background:#DDF7E8;color:#16924F}
-.pr-w.bad{background:#FFE1E3;color:#D93A44;text-decoration:underline wavy rgba(217,58,68,.5);text-underline-offset:5px;cursor:pointer}
+.pr-w{padding:2px 8px;border-radius:10px;background:#fff;transition:background .3s,color .3s}
+.pr-w.ok{background:#E3F8EC;color:#1E9E5C;box-shadow:inset 0 0 0 2px var(--green)}
+.pr-w.bad{background:#FFE4E6;color:#E0434B;cursor:pointer;text-decoration:underline dotted rgba(224,67,75,.6);text-underline-offset:5px}
 .pr-w.bad::after{content:' ›';font-size:.75em}
 .pr-rom{margin-top:6px;font-size:13px;font-weight:800;color:var(--ink2)}
 .pr-mean{margin-top:4px;font-size:13px;font-weight:800;color:var(--mute)}
 .pr-row{display:flex;gap:8px;margin-top:12px;align-items:center}
-.pr-sbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:42px;border-radius:14px;background:var(--o50);color:var(--o600);font-weight:900;font-size:13px}
+.pr-sbtn{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:12px;background:var(--o100);color:var(--o600);font-weight:800;font-size:14px;transition:transform .15s}
+.pr-sbtn:active{transform:scale(.97);background:var(--o200)}
 .pr-sbtn .ico{width:20px;height:20px}
 .pr-sbtn.spk .ico svg path{fill:var(--o500);stroke:var(--o500)}
-.pr-rec{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:56px;margin-top:14px;border-radius:18px;font-weight:900;font-size:16px;color:#fff;background:linear-gradient(160deg,#FF8FB1,#F2545B);box-shadow:0 5px 0 #C93A48}
+.pr-rec{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:48px;margin-top:16px;border-radius:12px;font-weight:800;font-size:16px;color:#fff;background:var(--o500);transition:transform .15s}
+.pr-rec:active{transform:scale(.97);background:var(--o600)}
 .pr-rec .ico{width:26px;height:26px}
-.pr-rec.rec{background:linear-gradient(160deg,#F2545B,#C93A48);animation:prpulse 1s infinite}
+.pr-rec.rec{background:var(--o600);animation:prpulse 1s infinite}
 @keyframes prpulse{50%{transform:scale(1.02)}}
 .pr-heard{margin-top:12px;font-size:13px;font-weight:800;color:var(--ink2)}
 .pr-heard b{color:var(--ink)}
 .pr-score{display:flex;align-items:center;gap:10px;margin-top:12px}
 .pr-score .ring{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:15px;color:#fff;flex:none}
 .pr-score .stars{font-size:18px;letter-spacing:2px}
-.pr-teach{margin-top:12px;border:2px dashed #FFC2C6;border-radius:20px;padding:12px 14px;background:#FFF8F8}
-.pr-teach .tw{font-size:26px;font-weight:900;color:#D93A44}
+.pr-teach{margin-top:14px;border-radius:22px;padding:14px 16px;background:#FFF1F2}
+.pr-teach .tw{font-size:26px;font-weight:900;color:var(--ink)}
 .pr-syl{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
-.pr-syl span{background:#fff;border-radius:10px;padding:4px 10px;font-weight:900;font-size:16px;box-shadow:0 2px 0 #FFD0D4}
-.pr-syl span.hot{background:#F2545B;color:#fff;box-shadow:0 2px 0 #C93A48;transform:translateY(-2px)}
+.pr-syl span{background:#fff;border-radius:10px;padding:4px 10px;font-weight:900;font-size:16px;transition:transform .2s}
+.pr-syl span.hot{background:var(--o500);color:#fff;transform:translateY(-2px) scale(1.06)}
 .pr-tip{margin-top:8px;font-size:13px;font-weight:800;color:var(--ink2);line-height:1.4}
-.pr-type{position:absolute;left:12px;right:12px;bottom:186px;z-index:4;display:flex;gap:8px;background:#fff;border-radius:18px;padding:6px;box-shadow:0 10px 30px rgba(80,40,20,.2);animation:prup .3s}
+.pr-type{position:absolute;left:12px;right:12px;bottom:186px;z-index:4;display:flex;gap:8px;background:#fff;border-radius:22px;padding:6px;box-shadow:var(--sh2);animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
+@keyframes prdrop2{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 .pr-type input{flex:1;border:0;outline:0;font-weight:800;font-size:15px;padding:0 10px;background:transparent;min-width:0}
 .modegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.modecard{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px;border-radius:22px;background:var(--sand);border:3px solid transparent;text-align:center;transition:transform .15s}
+.modecard{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px;border-radius:22px;background:#fff;border:1.5px solid var(--line);text-align:center;transition:transform .15s}
 .modecard:active{transform:scale(.97)}
-.modecard.on{border-color:var(--o500);background:var(--o50)}
-.modecard .mart{width:64px;height:64px;border-radius:22px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#7FD1C1,#19B5A5);box-shadow:0 5px 0 #12897C}
+.modecard.on{background:var(--o50);border-color:transparent;box-shadow:0 0 0 3px var(--o400)}
+.modecard .mart{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;color:#fff;background:var(--teal)}
 .modecard .mart svg{width:38px;height:38px}
-.modecard.cat .mart{background:linear-gradient(160deg,#FFB36B,#F07A1F);box-shadow:0 5px 0 #C25A10}
+.modecard.cat .mart{background:var(--o500)}
 .modecard .new{font-size:10px;font-weight:900;color:#fff;background:var(--pink);border-radius:999px;padding:2px 8px}
 `;document.head.appendChild(st)})();
 
@@ -127,15 +130,15 @@ function petView(){const sk=(()=>{const h=new Date().getHours();return h>=20||h<
   <div class="pr-stage" id="prstage"><div class="pr-load"><div class="lc" id="prlc"></div><span>Neko is tidying the room…</span></div></div>
   <div class="pr-top"><div class="pr-title"><span class="pav">${TB.pet}</span><div><b>Neko's room</b><div class="pr-hearts" id="prjoy" aria-label="Neko's mood">${petHearts()}</div></div></div>
    <span class="grow"></span>
-   <button class="pr-pill" id="prlang" aria-label="Language you talk in">${petFlag(tl.k)}<span class="noi18n">${esc(tl.name)}</span></button>
-   <button class="pr-help" id="prhelp" aria-label="What can I do here?">?</button></div>
+   <button class="langpill" id="prlang" aria-label="Language you talk in">${petFlag(tl.k)}<span class="noi18n small">${esc(tl.name)}</span></button>
+   <button class="iconbtn" id="prhelp" aria-label="What can I do here?"><b style="font-size:19px;color:var(--o500)">?</b></button></div>
   <div class="pr-bubbles" id="prbub" aria-live="polite"></div>
   <div class="pr-dock">
-   <button class="pr-act" id="prfeed" style="--c1:#FFB36B;--c2:#F07A1F;--c3:#C25A10"><span class="bub">${ic('bowl')}</span><span>Feed</span></button>
-   <button class="pr-act" id="prplay" style="--c1:#8FD3FF;--c2:#3BA8F5;--c3:#1F7FC4"><span class="bub">${ic('feather')}</span><span>Play</span></button>
-   <button class="pr-talk" id="prtalk" aria-label="Hold to talk to Neko"><span class="big">${ic('micw')}</span><span id="prtalkl">Hold to talk</span></button>
-   <button class="pr-act" id="prsay" style="--c1:#C9B6FF;--c2:#9B7BF7;--c3:#7458D6"><span class="bub">${ic('lips')}</span><span>Speak</span></button>
-   <button class="pr-act" id="prtype" style="--c1:#7FE0B0;--c2:#34C77B;--c3:#22955A"><span class="bub">${ic('kbd')}</span><span>Type</span></button>
+   <button class="pr-act" id="prfeed" style="--bg:#FFF4EA"><span class="bub">${ic('bowl','#F07A1F')}</span><span>Food</span></button>
+   <button class="pr-act" id="prplay" style="--bg:#E6F4FF"><span class="bub">${ic('feather','#3BA8F5')}</span><span>Play</span></button>
+   <button class="pr-talk" id="prtalk" aria-label="Hold to talk to Neko">${ic('micw')}<span id="prtalkl">Hold to talk</span></button>
+   <button class="pr-act" id="prsay" style="--bg:#F1ECFF"><span class="bub">${ic('lips','#9B7BF7')}</span><span>Speak</span></button>
+   <button class="pr-act" id="prtype" style="--bg:#E3F8EC"><span class="bub">${ic('kbd','#34C77B')}</span><span>Type</span></button>
   </div></div>`}
 
 function bindPet(d){
@@ -147,7 +150,7 @@ function bindPet(d){
  (window.__petMod||(window.__petMod=import(PET_JS))).then(mod=>{
   if(!d.isConnected)return;
   stage.innerHTML='';
-  try{PET.room=mod.mountCatRoom(stage,{coat,sound:S.sound!==false,onEvent,pad:{top:.13,bottom:.25},zoom:.94})}
+  try{PET.room=mod.mountCatRoom(stage,{coat,sound:S.sound!==false,onEvent,pad:{top:.13,bottom:.25},zoom:.95})}
   catch(e){console.warn(e);petNoGL(stage);return}
   if(!S.petHello){S.petHello=1;save();setTimeout(()=>petHint('Tap Neko, the sofa, the books, the radio or the wool basket!',4200),900);setTimeout(()=>petSay(petLine('hello'),{voice:false}),1800)}
  }).catch(e=>{console.warn(e);window.__petMod=null;petNoGL(stage)});
@@ -156,14 +159,14 @@ function bindPet(d){
  $('#prsay',d).onclick=()=>{Sound.tap();pronPanel()};
  $('#prtype',d).onclick=()=>{Sound.tap();petTypeBox()};
  $('#prhelp',d).onclick=()=>{Sound.tap();petHelp()};
- $('#prlang',d).onclick=()=>{Sound.tap();S.petTalk=S.petTalk==='learn'?'ui':'learn';if(uiL()===L())S.petTalk='ui';save();const tl=petTalkLang();$('#prlang',d).innerHTML=`${petFlag(tl.k)}<span class="noi18n">${esc(tl.name)}</span>`;toast(`${petFlag(tl.k)} Talk to Neko in ${esc(tl.name)}`)};
+ $('#prlang',d).onclick=()=>{Sound.tap();S.petTalk=S.petTalk==='learn'?'ui':'learn';if(uiL()===L())S.petTalk='ui';save();const tl=petTalkLang();$('#prlang',d).innerHTML=`${petFlag(tl.k)}<span class="noi18n small">${esc(tl.name)}</span>`;toast(`${petFlag(tl.k)} Talk to Neko in ${esc(tl.name)}`)};
  petBindTalk($('#prtalk',d));
  // stop listening and speaking when you leave the room
  const iv=setInterval(()=>{if(!d.isConnected){clearInterval(iv);petStopAll()}},500);
 }
 function petNoGL(stage){stage.innerHTML=`<div class="pr-load"><div class="lc" id="prlc2"></div><span>Neko's 3D room needs WebGL.</span><span class="small muted b" style="max-width:260px;text-align:center">Try another browser, or turn on hardware acceleration.</span></div>`;try{catIn($('#prlc2',stage),{state:'confused',wander:false})}catch(e){}}
 function petStopAll(){try{PET&&PET.rec&&PET.rec.abort()}catch(e){}try{speechSynthesis.cancel()}catch(e){}if(PET)PET.room=null}
-function petHint(text,ms=2600){const r=$('#petroom');if(!r)return;$$('.pr-hint',r).forEach(x=>x.remove());const h=document.createElement('div');h.className='pr-hint';h.textContent=text;r.appendChild(h);i18nRefresh&&i18nRefresh();setTimeout(()=>h.remove(),ms)}
+function petHint(text,ms=2600){const r=$('#petroom');if(!r)return;$$('.pr-hint',r).forEach(x=>x.remove());const h=document.createElement('div');h.className='pr-hint';h.textContent=text;r.appendChild(h);setTimeout(()=>h.remove(),ms)}
 function petHelp(){const v=sheet(`<h2 class="h2">Neko's room</h2><div class="col mt12 small b" style="line-height:1.5">
  <div>🐾 <b>Tap Neko</b> to hear a meow. Rub Neko to pet.</div>
  <div>🛋️ <b>Tap the sofa, table or books.</b> Neko jumps there, step by step.</div>
@@ -183,7 +186,7 @@ function petOnEvent(t,x){
 }
 const PET_LINES={
  greet:{en:"Hi there! I'm Neko. How are you today?",ja:'やあ！ネコだよ。今日は元気？',zh:'你好呀！我是 Neko。今天过得好吗？',es:'¡Hola! Soy Neko. ¿Cómo estás hoy?',fr:'Coucou ! Je suis Neko. Ça va aujourd’hui ?',de:'Hallo! Ich bin Neko. Wie geht es dir heute?',ar:'أهلًا! أنا نيكو. كيف حالك اليوم؟'},
- hello:{en:"Hi! I'm Neko. Hold the red button and talk to me!",ja:'やあ！ネコだよ。赤いボタンを押したまま話しかけてね！',zh:'嗨！我是 Neko。按住红色按钮跟我说话吧！',es:'¡Hola! Soy Neko. ¡Mantén el botón rojo y háblame!',fr:'Coucou ! Je suis Neko. Garde le bouton rouge appuyé et parle-moi !',de:'Hallo! Ich bin Neko. Halte den roten Knopf und sprich mit mir!',ar:'مرحبًا! أنا نيكو. اضغط مطولًا على الزر الأحمر وتحدث معي!'},
+ hello:{en:"Hi! I'm Neko. Hold the talk button and tell me anything!",ja:'やあ！ネコだよ。話すボタンを押したまま、なんでも話してね！',zh:'嗨！我是 Neko。按住说话按钮，跟我说什么都行！',es:'¡Hola! Soy Neko. ¡Mantén el botón de hablar y cuéntame lo que quieras!',fr:'Coucou ! Je suis Neko. Garde le bouton appuyé et dis-moi tout !',de:'Hallo! Ich bin Neko. Halte die Sprechtaste und erzähl mir alles!',ar:'مرحبًا! أنا نيكو. اضغط مطولًا على زر التحدث وأخبرني بأي شيء!'},
  fed:{en:'Yum! Thank you, that was delicious!',ja:'おいしい！ありがとう！',zh:'好吃！谢谢你！',es:'¡Qué rico! ¡Gracias!',fr:'Miam ! Merci, c’était délicieux !',de:'Lecker! Danke schön!',ar:'لذيذ! شكرًا لك!'},
  music:{en:'Ooh, I love this song!',ja:'この曲、大好き！',zh:'哇，我喜欢这首歌！',es:'¡Me encanta esta canción!',fr:'J’adore cette chanson !',de:'Ich liebe dieses Lied!',ar:'أحب هذه الأغنية!'},
  deaf:{en:"Mew? I didn't catch that. Try again?",ja:'にゃ？よく聞こえなかった。もう一回いい？',zh:'喵？我没听清，再说一次？',es:'¿Miau? No te oí bien. ¿Otra vez?',fr:'Miaou ? Je n’ai pas bien entendu. Encore ?',de:'Miau? Das habe ich nicht verstanden. Nochmal?',ar:'مياو؟ لم أسمع جيدًا. مرة أخرى؟'},
@@ -198,7 +201,7 @@ function petLine(k,lg){lg=lg||petTalkLang().k;const t=PET_LINES[k]||PET_LINES.ge
 
 /* speech bubbles, typed out, and Neko's voice (higher pitch, mouth moves while speaking) */
 function petBubble(who,text,{live=false,id}={}){const box=$('#prbub');if(!box)return null;
- let b=id&&$('#'+id,box);if(!b){b=document.createElement('div');b.className=`pr-bub ${who} noi18n`;if(id)b.id=id;box.appendChild(b)}
+ let b=id&&$('#'+id,box);if(!b){b=document.createElement('div');b.className=`bubble pr-bub ${who} noi18n`;if(id)b.id=id;box.appendChild(b)}
  b.classList.toggle('live',live);b.textContent=text;
  const all=$$('.pr-bub:not(.out)',box);while(all.length>3){const o=all.shift();o.classList.add('out');setTimeout(()=>o.remove(),300)}
  clearTimeout(b._h);if(!live)b._h=setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),300)},who==='neko'?Math.max(6000,text.length*90):7000);
@@ -238,7 +241,7 @@ function petJSON(t){t=String(t||'');const a=t.indexOf('{'),b=t.lastIndexOf('}');
 
 /* push to talk */
 function petBindTalk(btn){if(!btn)return;let st=null;
- const lab=s=>{const l=$('#prtalkl');if(l)l.textContent=s;i18nRefresh&&i18nRefresh()};
+ const lab=s=>{const l=$('#prtalkl');if(l)l.textContent=s;};
  const start=async e=>{e.preventDefault();if(st||PET.busy)return;try{btn.setPointerCapture(e.pointerId)}catch(x){}
   st={t0:Date.now(),up:false};btn.classList.add('rec');lab('Listening…');try{speechSynthesis.cancel()}catch(x){}
   PET.room&&PET.room.setListening(true);Sound.t&&Sound.t(880,.06,'sine',.05);
@@ -264,7 +267,7 @@ function petBindTalk(btn){if(!btn)return;let st=null;
  ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>btn.addEventListener(ev,()=>{if(st)end()}));
  btn.addEventListener('contextmenu',e=>e.preventDefault())}
 function petTypeBox(){const r=$('#petroom');if(!r)return;let b=$('.pr-type',r);if(b){b.remove();return}
- b=document.createElement('form');b.className='pr-type';b.innerHTML=`<input id="prin" maxlength="300" placeholder="Say something to Neko…" autocomplete="off" aria-label="Message to Neko"><button class="btn sm" type="submit">Send</button>`;r.appendChild(b);i18nRefresh&&i18nRefresh();
+ b=document.createElement('form');b.className='pr-type';b.innerHTML=`<input id="prin" maxlength="300" placeholder="Say something to Neko…" autocomplete="off" aria-label="Message to Neko"><button class="btn sm" type="submit">Send</button>`;r.appendChild(b);
  const inp=$('#prin',b);inp.focus();b.onsubmit=async e=>{e.preventDefault();const t=inp.value.trim();if(!t||PET.busy)return;inp.value='';petBubble('me',t);await petReply(t,petTalkLang(),null)}}
 
 function petState(){const r=PET&&PET.room;if(!r)return 'Neko is in the room.';const where={box:'in your cardboard box',sofa:'on the sofa',table:'on the table',books:'on top of the books',floor:'on the floor'}[r.spot]||'in the room';
@@ -359,7 +362,7 @@ function pronHot(syl,lg){if(syl.length<2)return 0;if(lg==='es'||lg==='en'||lg===
 function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEach(x=>x.remove());const lg=L();
  const row=PRON.row||pronNext();
  const p=document.createElement('div');p.className='pr-panel';r.appendChild(p);
- if(!row){p.innerHTML=`<button class="x" id="px" aria-label="Close">✕</button><h3 class="h3">Speak with Neko</h3><p class="small muted b mt8">Finish a lesson first, then come back to practise its sentences.</p>`;$('#px',p).onclick=()=>p.remove();i18nRefresh&&i18nRefresh();return}
+ if(!row){p.innerHTML=`<button class="x" id="px" aria-label="Close">✕</button><h3 class="h3">Speak with Neko</h3><p class="small muted b mt8">Finish a lesson first, then come back to practise its sentences.</p>`;$('#px',p).onclick=()=>p.remove();return}
  const draw=()=>{const res=PRON.last,toks=pronTokens(row,lg),rm=sRom(row,lg),mean=sMeanUI(row,lg),ar=lg==='ar',ja=lg==='ja';
   const words=res?res.words:toks.map(x=>({w:x.t,ok:null}));
   p.innerHTML=`<button class="x" id="px" aria-label="Close">✕</button>
@@ -367,11 +370,11 @@ function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEac
    <div class="pr-target"><div class="pr-words ${ar?'rtl':''} ${ja?'ja':''} noi18n" id="pw">${words.map((w,i)=>`<span class="pr-w ${w.ok===true?'ok':w.ok===false?'bad':''}" data-wi="${i}" ${w.ok===false?'role="button" tabindex="0"':''}>${esc(w.w)}</span>`).join('')}</div>
     ${rm?`<div class="pr-rom noi18n">${esc(rm)}</div>`:''}${mean?`<div class="pr-mean noi18n">${esc(mean)}</div>`:''}</div>
    <div class="pr-row"><button class="pr-sbtn spk" id="pl">${ic('speaker')}Listen</button><button class="pr-sbtn" id="ps">${ic('turtle')}Slow</button><button class="pr-sbtn" id="pn">${ic('replay')}New</button></div>
-   ${res?`<div class="pr-score"><span class="ring" style="background:${res.score>=80?'var(--green)':res.score>=50?'var(--sun)':'var(--red)'}">${res.score}%</span><div class="grow"><div class="stars">${'★'.repeat(res.score>=90?3:res.score>=60?2:res.score>0?1:0)}${'☆'.repeat(3-(res.score>=90?3:res.score>=60?2:res.score>0?1:0))}</div><div class="small b" style="color:var(--ink2)">${res.score>=80?'Great job! Neko is proud of you.':res.words.some(w=>!w.ok)?'Tap a red word to learn how to say it.':'Try again!'}</div></div></div>
+   ${res?`<div class="pr-score"><span class="ring" style="background:${res.score>=80?'var(--green)':res.score>=50?'var(--sun)':'var(--o400)'}">${res.score}%</span><div class="grow"><div class="stars">${'★'.repeat(res.score>=90?3:res.score>=60?2:res.score>0?1:0)}${'☆'.repeat(3-(res.score>=90?3:res.score>=60?2:res.score>0?1:0))}</div><div class="small b" style="color:var(--ink2)">${res.score>=80?'Great job! Neko is proud of you.':res.words.some(w=>!w.ok)?'Almost! Tap a red word to learn how to say it.':'Almost! Try again.'}</div></div></div>
     <div class="pr-heard">You said: <b class="noi18n">${esc(res.heard||'…')}</b>${res.ai?'':' '}</div>${res.cheer?`<div class="pr-tip noi18n">🐾 ${esc(res.cheer)}</div>`:''}${res.pending?`<div class="pr-tip"><span class="pr-dots"><i></i><i></i><i></i></span> Neko is listening closely…</div>`:''}`:''}
    <div id="pteach"></div>
    <button class="pr-rec" id="pr">${ic('micw')}<span>${res?'Try again':'Tap and say it'}</span></button>`;
-  i18nRefresh&&i18nRefresh();
+  
   $('#px',p).onclick=()=>{rec&&rec.cancel();p.remove()};
   $('#pl',p).onclick=()=>speak(sPlain(row,lg),LANGS[lg].code);
   $('#ps',p).onclick=()=>pronSlow(sPlain(row,lg),LANGS[lg].code);
@@ -385,7 +388,7 @@ function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEac
   if(can.audio){try{mr=await petRecorder()}catch(e){}}
   if(!sr&&!mr){petBubble('neko',"This browser can't check speaking yet. Try Chrome, Edge or Safari.");return}
   PET.room&&PET.room.setListening(true);
-  const b=$('#pr',p);b.classList.add('rec');b.innerHTML=`${ic('micw')}<span>Listening… tap when done</span>`;i18nRefresh&&i18nRefresh();
+  const b=$('#pr',p);b.classList.add('rec');b.innerHTML=`${ic('micw')}<span>Listening… tap when done</span>`;
   const auto=setTimeout(()=>rec&&rec.finish(),12000);
   rec={cancel(){clearTimeout(auto);sr&&sr.abort();mr&&mr.abort();rec=null;PET.room&&PET.room.setListening(false)},
    async finish(){clearTimeout(auto);const me=rec;rec=null;PET.room&&PET.room.setListening(false);b.classList.remove('rec');b.innerHTML=`${ic('micw')}<span>Checking…</span>`;
@@ -401,12 +404,12 @@ function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEac
  };
  draw();
  function pronTeach(i){const res=PRON.last;if(!res)return;const w=res.words[i];if(!w)return;const syl=pronSyl(w.w,lg),hot=pronHot(syl,lg),rom=lg==='ja'?kanaRomaji(w.w.replace(/[\p{P}\p{S}]/gu,'')):'';
-  const t=$('#pteach',p);$$('.pr-w',p).forEach(x=>x.style.outline='');const el=$(`[data-wi="${i}"]`,p);if(el)el.style.outline='3px solid #F2545B';
-  t.innerHTML=`<div class="pr-teach"><div class="small b" style="color:#D93A44">How to say it</div><div class="tw ${lg==='ja'?'ja':''} ${lg==='ar'?'ar':''} noi18n">${esc(w.w.replace(/[\p{P}]/gu,''))}</div>${rom&&!/[^\x00-\x7F]/.test(rom)?`<div class="pr-rom noi18n">${esc(rom)}</div>`:''}
+  const t=$('#pteach',p);$$('.pr-w',p).forEach(x=>x.style.outline='');const el=$(`[data-wi="${i}"]`,p);if(el)el.style.outline='3px solid var(--o400)';
+  t.innerHTML=`<div class="pr-teach"><span class="tag" style="background:#FFE4E6;color:#E0434B">How to say it</span><div class="tw ${lg==='ja'?'ja':''} ${lg==='ar'?'ar':''} noi18n">${esc(w.w.replace(/[\p{P}]/gu,''))}</div>${rom&&!/[^\x00-\x7F]/.test(rom)?`<div class="pr-rom noi18n">${esc(rom)}</div>`:''}
    ${syl.length>1?`<div class="pr-syl noi18n">${syl.map((s,k)=>`<span class="${k===hot?'hot':''}">${esc(s)}</span>`).join('')}</div>`:''}
    <div class="pr-tip ${w.tip?'noi18n':''}">${esc(w.tip||PRON_TIP[lg]||PRON_TIP.en)}</div>
    <div class="pr-row"><button class="pr-sbtn spk" id="tl">${ic('speaker')}Listen</button><button class="pr-sbtn" id="ts">${ic('turtle')}Slow</button><button class="pr-sbtn" id="tt">${ic('micw')}Try it</button></div></div>`;
-  i18nRefresh&&i18nRefresh();
+  
   const word=w.w.replace(/[\p{P}]/gu,'');
   $('#tl',t).onclick=()=>speak(word,LANGS[lg].code);
   $('#ts',t).onclick=()=>{pronSlow(word,LANGS[lg].code);const ss=$$('.pr-syl span',t);ss.forEach((s,k)=>setTimeout(()=>{ss.forEach(x=>x.classList.remove('hot'));s.classList.add('hot')},k*420))};

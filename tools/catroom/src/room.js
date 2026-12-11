@@ -21,18 +21,22 @@ export function buildRoom(scene) {
   const R = { pick: [], wiggle: {}, spots: {} };
   const root = G(0, 0, 0, scene); R.root = root;
 
-  // ---- floor slab and walls ----
-  const slab = mesh(rbox(4.3, 0.34, 4.3, 0.1), M('#C98B5B'), 0.03, -0.17, 0.03, root); slab.castShadow = false;
-  const floor = mesh(new THREE.PlaneGeometry(4, 4), M('#ffffff', { map: TX.floorTex(), roughness: 0.62 }), 0, 0.002, 0, root);
+  // ---- floor and walls: they run far past the frame, so the room fills the whole screen ----
+  const ft = TX.floorTex(); ft.wrapS = ft.wrapT = THREE.RepeatWrapping; ft.repeat.set(3, 3);
+  const floor = mesh(new THREE.PlaneGeometry(12, 12), M('#ffffff', { map: ft, roughness: 0.62 }), 4, 0.002, 4, root);
   floor.rotation.x = -Math.PI / 2; floor.castShadow = false; tag(floor, 'floor'); R.pick.push(floor); R.floor = floor;
-
-  const backWall = mesh(rbox(4.3, 3.1, 0.16, 0.05), M('#F3C9A8'), 0.03, 1.52, -2.08, root); backWall.castShadow = false;
-  const leftWall = mesh(rbox(0.16, 3.1, 4.3, 0.05), M('#9FD3C7'), -2.08, 1.52, 0.03, root); leftWall.castShadow = false;
-  const bp = mesh(new THREE.PlaneGeometry(4, 3), M('#fff', { map: TX.wallpaperTex('#FFE3CC', '#FFCDAA', '#FFB98C', '#F49A68') }), 0, 1.5, -1.999, root); bp.castShadow = false; tag(bp, 'wall'); R.pick.push(bp);
-  const lp = mesh(new THREE.PlaneGeometry(4, 3), M('#fff', { map: TX.stripeTex('#BFE8DE', '#AEDFD3') }), -1.999, 1.5, 0, root); lp.rotation.y = Math.PI / 2; lp.castShadow = false; tag(lp, 'wall'); R.pick.push(lp);
+  const bt = TX.wallpaperTex('#FFE3CC', '#FFCDAA', '#FFB98C', '#F49A68'); bt.wrapS = THREE.RepeatWrapping; bt.repeat.set(3, 1);
+  const bp = mesh(new THREE.PlaneGeometry(12, 3), M('#fff', { map: bt }), 4, 1.5, -1.999, root); bp.castShadow = false; tag(bp, 'wall'); R.pick.push(bp);
+  const lt = TX.stripeTex('#BFE8DE', '#AEDFD3'); lt.wrapS = THREE.RepeatWrapping; lt.repeat.set(3, 1);
+  const lp = mesh(new THREE.PlaneGeometry(12, 3), M('#fff', { map: lt }), -1.999, 1.5, 4, root); lp.rotation.y = Math.PI / 2; lp.castShadow = false; tag(lp, 'wall'); R.pick.push(lp);
+  // upper walls above the picture rail, and the rail itself
+  const ub = mesh(new THREE.PlaneGeometry(12, 4), M('#FFE3CC'), 4, 5, -1.999, root); ub.castShadow = false;
+  const ul = mesh(new THREE.PlaneGeometry(12, 4), M('#BFE8DE'), -1.999, 5, 4, root); ul.rotation.y = Math.PI / 2; ul.castShadow = false;
+  mesh(rbox(12, 0.08, 0.06, 0.02), M('#FFF6EC'), 4, 3.0, -1.97, root);
+  mesh(rbox(0.06, 0.08, 12, 0.02), M('#FFF6EC'), -1.97, 3.0, 4, root);
   // baseboards
-  mesh(rbox(4, 0.1, 0.05, 0.02), M('#FFF6EC'), 0, 0.05, -1.975, root);
-  mesh(rbox(0.05, 0.1, 4, 0.02), M('#FFF6EC'), -1.975, 0.05, 0, root);
+  mesh(rbox(12, 0.1, 0.05, 0.02), M('#FFF6EC'), 4, 0.05, -1.975, root);
+  mesh(rbox(0.05, 0.1, 12, 0.02), M('#FFF6EC'), -1.975, 0.05, 4, root);
 
   // ---- window with sky, clouds and curtains ----
   const win = G(-0.45, 1.95, -1.99, root); R.window = win;
@@ -161,7 +165,7 @@ export function buildRoom(scene) {
   // ---- cat box (front left) ----
   const box = G(-1.12, 0, 0.98, root); box.rotation.y = 0.18; R.box = box;
   const cbt = TX.cardboardTex(), cbm = M('#fff', { map: cbt, roughness: 0.95 }), cbIn = M('#C38E55', { roughness: 1 });
-  const BW = 0.74, BD = 0.6, BH = 0.4, T = 0.025;
+  const BW = 0.74, BD = 0.6, BH = 0.3, T = 0.025;
   mesh(rbox(BW, T, BD, 0.008), cbIn, 0, T / 2, 0, box);
   mesh(rbox(BW, BH, T, 0.008), [cbIn, cbIn, cbIn, cbIn, cbm, cbIn], 0, BH / 2, BD / 2, box);
   mesh(rbox(BW, BH, T, 0.008), cbIn, 0, BH / 2, -BD / 2, box);

@@ -405,7 +405,8 @@ export function mountCatRoom(host, opts = {}) {
 
   // ---------- camera fit ----------
   const par = { x: 0, y: 0, tx: 0, ty: 0 };
-  const fitPts = [V3(1.95, 0, -2), V3(1.95, 0, 2), V3(-2, 0, 2), V3(-2.1, 3.05, -2.1), V3(2.0, 3.05, -2.1), V3(-2.1, 3.05, 1.9)];
+  // the things that must stay in view; the walls and floor run on past the frame
+  const fitPts = [V3(1.88, 0, -1.6), V3(1.7, 0.3, 1.5), V3(-1.45, 0, 1.3), V3(-1.95, 2.45, -0.9), V3(-0.45, 2.5, -2), V3(1.7, 2.2, -2)];
   let W = 1, H = 1;
   function placeCamera(dist) {
     camera.position.copy(camTarget).addScaledVector(camDir, dist);
@@ -420,12 +421,22 @@ export function mountCatRoom(host, opts = {}) {
     let lo = 3, hi = 40;
     for (let i = 0; i < 28; i++) {
       const mid = (lo + hi) / 2; placeCamera(mid);
-      let ok = true; for (const p of fitPts) { const q = p.clone().project(camera); if (Math.abs(q.x) > 1.0 || q.y > 1 - pad.top * 2 + 0.0 || q.y < -1 + pad.bottom * 2) { ok = false; break; } }
+      let ok = true; for (const p of fitPts) { const q = p.clone().project(camera); if (Math.abs(q.x) > 0.98 || q.y > 1 - pad.top * 2 + 0.0 || q.y < -1 + pad.bottom * 2) { ok = false; break; } }
       if (ok) hi = mid; else lo = mid;
     }
     camDist = hi * (opts.zoom || 1);
+    // centre the room in the free space between the header and the buttons
+    placeCamera(camDist);
+    let y0 = 1, y1 = -1; for (const p of fitPts) { const q = p.clone().project(camera); y0 = Math.min(y0, q.y); y1 = Math.max(y1, q.y); }
+    const want = ((1 - pad.top * 2) + (-1 + pad.bottom * 2)) / 2, have = (y0 + y1) / 2;
+    const halfH = Math.tan(camera.fov * Math.PI / 360) * camDist;
+    const up = new THREE.Vector3(0, 1, 0).applyQuaternion(camera.quaternion);
+    camTarget.addScaledVector(up, (have - want) * halfH);
+    return iter;
   }
-  const ro = new ResizeObserver(() => fit()); ro.observe(host); fit();
+  let iter = 0;
+  function refit() { for (iter = 0; iter < 3; iter++) fit(); }
+  const ro = new ResizeObserver(() => refit()); ro.observe(host); refit();
 
   // ---------- loop ----------
   let alive = true, raf = 0, lastT = performance.now();

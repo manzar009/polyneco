@@ -33,7 +33,7 @@ export const wallpaperTex = (base, dot, wains, wainsLine) => canvasTex(1024, 768
   g.fillStyle = base; g.fillRect(0, 0, w, h);
   const top = h * 0.70;
   g.fillStyle = dot;
-  for (let y = 26; y < top - 10; y += 52) for (let x = (y / 52) % 2 ? 26 : 52; x < w; x += 52) {
+  for (let y = 32; y < top - 10; y += 64) for (let x = ((y - 32) / 64) % 2 ? 0 : 32; x < w; x += 64) {
     g.beginPath(); g.arc(x, y, 5, 0, 7); g.fill();
   }
   g.fillStyle = wains; g.fillRect(0, top, w, h - top);
@@ -43,7 +43,7 @@ export const wallpaperTex = (base, dot, wains, wainsLine) => canvasTex(1024, 768
 
 export const stripeTex = (a, b) => canvasTex(1024, 768, (g, w, h) => {
   g.fillStyle = a; g.fillRect(0, 0, w, h);
-  g.fillStyle = b; for (let x = 0; x < w; x += 72) g.fillRect(x, 0, 30, h * 0.7);
+  g.fillStyle = b; for (let x = 0; x < w; x += 64) g.fillRect(x, 0, 28, h * 0.7);
   const top = h * 0.70; g.fillStyle = '#FFFFFF'; g.globalAlpha = .55; g.fillRect(0, top, w, h - top); g.globalAlpha = 1;
   g.fillStyle = 'rgba(0,0,0,.08)'; g.fillRect(0, top, w, 10);
 });
