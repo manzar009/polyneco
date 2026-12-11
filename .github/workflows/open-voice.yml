@@ -1,0 +1,41 @@
+# Free open-source voice clips (Kokoro and Piper, no key, no daily limit) for lines that have no Kore clip yet.
+# Runs when the list of voice texts changes, once a day, or by hand.
+name: Make open voice clips
+on:
+  push:
+    branches: ["main", "claude/**"]
+    paths: ["tools/voice/voice_texts.json", "tools/voice/open_voice.py"]
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+concurrency:
+  group: open-voice-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - name: Install the voices
+        run: |
+          pip install -q "kokoro>=0.9.4" "misaki[ja]>=0.9.4" soundfile "piper-tts>=1.3" huggingface_hub
+          python -m unidic download || true
+      - name: Make clips
+        env:
+          MINUTES: "170"
+        run: python tools/voice/open_voice.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "polyneco-voice-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A app/audio/open
+          git diff --cached --quiet || git commit -m "Add open voice clips"
+          for i in 1 2 3; do git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep 5; done

@@ -1,0 +1,1852 @@
+{
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "{Hello}, Tom! How are you?",
+     "en": "{Hello}, Tom! How are you?"
+    },
+    {
+     "t": "{Good morning}, Mrs Brown.",
+     "en": "{Good morning}, Mrs Brown."
+    },
+    {
+     "t": "{Thank you} very much! — You're welcome.",
+     "en": "{Thank you} very much! — You're welcome."
+    },
+    {
+     "t": "A cup of tea, {please}.",
+     "en": "A cup of tea, {please}."
+    },
+    {
+     "t": "{Excuse me}, where is the station?",
+     "en": "{Excuse me}, where is the station?"
+    },
+    {
+     "t": "Bye, {see you later}!",
+     "en": "Bye, {see you later}!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "hi",
+     "tr": "",
+     "en": "a friendly way to say hello"
+    },
+    {
+     "w": "good morning",
+     "tr": "",
+     "en": "a greeting before noon"
+    },
+    {
+     "w": "good evening",
+     "tr": "",
+     "en": "a greeting after dark"
+    },
+    {
+     "w": "good night",
+     "tr": "",
+     "en": "what you say before sleeping"
+    },
+    {
+     "w": "thank you",
+     "tr": "",
+     "en": "words to show you are grateful"
+    },
+    {
+     "w": "excuse me",
+     "tr": "",
+     "en": "a polite way to get attention"
+    },
+    {
+     "w": "see you later",
+     "tr": "",
+     "en": "goodbye, until another time"
+    }
+   ]
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "My {name} is Sam.",
+     "en": "My {name} is Sam."
+    },
+    {
+     "t": "{I am} a student.",
+     "en": "{I am} a student."
+    },
+    {
+     "t": "{She is} a teacher.",
+     "en": "{She is} a teacher."
+    },
+    {
+     "t": "{Nice to meet you}, Emma.",
+     "en": "{Nice to meet you}, Emma."
+    },
+    {
+     "t": "Where are you {from}?",
+     "en": "Where are you {from}?"
+    },
+    {
+     "t": "I'm a student {too}.",
+     "en": "I'm a student {too}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "I am",
+     "tr": "",
+     "en": "I + be"
+    },
+    {
+     "w": "you are",
+     "tr": "",
+     "en": "you + be"
+    },
+    {
+     "w": "he is",
+     "tr": "",
+     "en": "he + be"
+    },
+    {
+     "w": "she is",
+     "tr": "",
+     "en": "she + be"
+    },
+    {
+     "w": "student",
+     "tr": "",
+     "en": "a person who studies"
+    },
+    {
+     "w": "nice to meet you",
+     "tr": "",
+     "en": "what you say when you meet someone new"
+    }
+   ]
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "London is {the} capital of England.",
+     "en": "London is {the} capital of England."
+    },
+    {
+     "t": "I speak {a little} Japanese.",
+     "en": "I speak {a little} Japanese."
+    },
+    {
+     "t": "It's {an} old city.",
+     "en": "It's {an} old city."
+    },
+    {
+     "t": "What {country} are you from?",
+     "en": "What {country} are you from?"
+    },
+    {
+     "t": "English is a useful {language}.",
+     "en": "English is a useful {language}."
+    },
+    {
+     "t": "Do you {speak} Spanish?",
+     "en": "Do you {speak} Spanish?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "language",
+     "tr": "",
+     "en": "the words people use to talk"
+    },
+    {
+     "w": "Spanish",
+     "tr": "",
+     "en": "the language of Spain"
+    },
+    {
+     "w": "Japanese",
+     "tr": "",
+     "en": "the language of Japan"
+    },
+    {
+     "w": "England",
+     "tr": "",
+     "en": "a country in the UK"
+    },
+    {
+     "w": "capital",
+     "tr": "",
+     "en": "the main city of a country"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "This is my {family}.",
+     "en": "This is my {family}."
+    },
+    {
+     "t": "I have two {brothers}.",
+     "en": "I have two {brothers}."
+    },
+    {
+     "t": "My {grandmother} is eighty.",
+     "en": "My {grandmother} is eighty."
+    },
+    {
+     "t": "They have three {children}.",
+     "en": "They have three {children}."
+    },
+    {
+     "t": "My {parents} live in Leeds.",
+     "en": "My {parents} live in Leeds."
+    },
+    {
+     "t": "My sister is {married}.",
+     "en": "My sister is {married}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "parents",
+     "tr": "",
+     "en": "your mother and father"
+    },
+    {
+     "w": "children",
+     "tr": "",
+     "en": "more than one child"
+    }
+   ]
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "I'm twenty years {old}.",
+     "en": "I'm twenty years {old}."
+    },
+    {
+     "t": "How {old} are you?",
+     "en": "How {old} are you?"
+    },
+    {
+     "t": "I've {got} two sisters.",
+     "en": "I've {got} two sisters."
+    },
+    {
+     "t": "What's your phone {number}?",
+     "en": "What's your phone {number}?"
+    },
+    {
+     "t": "She has {three} cats.",
+     "en": "She has {three} cats."
+    },
+    {
+     "t": "My dad is {fifty}.",
+     "en": "My dad is {fifty}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "have got",
+     "tr": "",
+     "en": "to have"
+    }
+   ]
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "My mother is a {doctor}.",
+     "en": "My mother is a {doctor}."
+    },
+    {
+     "t": "He {works} in a hospital.",
+     "en": "He {works} in a hospital."
+    },
+    {
+     "t": "My office is very {busy}.",
+     "en": "My office is very {busy}."
+    },
+    {
+     "t": "She's a {friendly} nurse.",
+     "en": "She's a {friendly} nurse."
+    },
+    {
+     "t": "He has a new {job}.",
+     "en": "He has a new {job}."
+    },
+    {
+     "t": "I work for a big {company}.",
+     "en": "I work for a big {company}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "engineer",
+     "tr": "",
+     "en": "a person who designs machines or buildings"
+    },
+    {
+     "w": "friendly",
+     "tr": "",
+     "en": "kind and pleasant"
+    }
+   ]
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "{Today} is Monday.",
+     "en": "{Today} is Monday."
+    },
+    {
+     "t": "{There is} a market on Saturday.",
+     "en": "{There is} a market on Saturday."
+    },
+    {
+     "t": "{There are} seven days in a week.",
+     "en": "{There are} seven days in a week."
+    },
+    {
+     "t": "I'm free {tomorrow}.",
+     "en": "I'm free {tomorrow}."
+    },
+    {
+     "t": "The shop is closed on {Sunday}.",
+     "en": "The shop is closed on {Sunday}."
+    },
+    {
+     "t": "What {time} is it?",
+     "en": "What {time} is it?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "there is",
+     "tr": "",
+     "en": "used to say something exists"
+    },
+    {
+     "w": "there are",
+     "tr": "",
+     "en": "used to say things exist"
+    }
+   ]
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "I {get up} at seven.",
+     "en": "I {get up} at seven."
+    },
+    {
+     "t": "I {don't} drink coffee.",
+     "en": "I {don't} drink coffee."
+    },
+    {
+     "t": "She {doesn't} work on Fridays.",
+     "en": "She {doesn't} work on Fridays."
+    },
+    {
+     "t": "I {always} have breakfast.",
+     "en": "I {always} have breakfast."
+    },
+    {
+     "t": "I go to bed {late}.",
+     "en": "I go to bed {late}."
+    },
+    {
+     "t": "I have a {shower} in the morning.",
+     "en": "I have a {shower} in the morning."
+    }
+   ],
+   "extra": [
+    {
+     "w": "get up",
+     "tr": "",
+     "en": "to get out of bed"
+    },
+    {
+     "w": "shower",
+     "tr": "",
+     "en": "washing under running water"
+    },
+    {
+     "w": "don't",
+     "tr": "",
+     "en": "do not"
+    },
+    {
+     "w": "doesn't",
+     "tr": "",
+     "en": "does not"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "{What} do you eat for lunch?",
+     "en": "{What} do you eat for lunch?"
+    },
+    {
+     "t": "{Do you} like fish?",
+     "en": "{Do you} like fish?"
+    },
+    {
+     "t": "I don't eat {meat}.",
+     "en": "I don't eat {meat}."
+    },
+    {
+     "t": "Is there any {bread}?",
+     "en": "Is there any {bread}?"
+    },
+    {
+     "t": "I eat {fruit} every day.",
+     "en": "I eat {fruit} every day."
+    },
+    {
+     "t": "She loves {cheese}.",
+     "en": "She loves {cheese}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "vegetables",
+     "tr": "",
+     "en": "plants you eat, like carrots"
+    },
+    {
+     "w": "do you",
+     "tr": "",
+     "en": "used to ask questions"
+    }
+   ]
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "I {drink} coffee every morning.",
+     "en": "I {drink} coffee every morning."
+    },
+    {
+     "t": "She {usually} has tea.",
+     "en": "She {usually} has tea."
+    },
+    {
+     "t": "A {glass} of water, please.",
+     "en": "A {glass} of water, please."
+    },
+    {
+     "t": "Do you take {sugar}?",
+     "en": "Do you take {sugar}?"
+    },
+    {
+     "t": "We meet at the {café} on Fridays.",
+     "en": "We meet at the {café} on Fridays."
+    },
+    {
+     "t": "He drinks orange {juice} every day.",
+     "en": "He drinks orange {juice} every day."
+    }
+   ],
+   "extra": [
+    {
+     "w": "glass",
+     "tr": "",
+     "en": "a cup made of glass"
+    },
+    {
+     "w": "cup",
+     "tr": "",
+     "en": "a small container for hot drinks"
+    },
+    {
+     "w": "usually",
+     "tr": "",
+     "en": "most of the time"
+    },
+    {
+     "w": "every day",
+     "tr": "",
+     "en": "each day"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "I'm {cooking} in the kitchen right now.",
+     "en": "I'm {cooking} in the kitchen right now."
+    },
+    {
+     "t": "She's {sleeping} in the bedroom.",
+     "en": "She's {sleeping} in the bedroom."
+    },
+    {
+     "t": "We live in a small {flat}.",
+     "en": "We live in a small {flat}."
+    },
+    {
+     "t": "The {living room} is big.",
+     "en": "The {living room} is big."
+    },
+    {
+     "t": "Can you close the {window}?",
+     "en": "Can you close the {window}?"
+    },
+    {
+     "t": "They're watching TV in the {living room} now.",
+     "en": "They're watching TV in the {living room} now."
+    }
+   ],
+   "extra": [
+    {
+     "w": "living room",
+     "tr": "",
+     "en": "the room where you relax"
+    },
+    {
+     "w": "right now",
+     "tr": "",
+     "en": "at this moment"
+    }
+   ]
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "You {can} buy medicine at the pharmacy.",
+     "en": "You {can} buy medicine at the pharmacy."
+    },
+    {
+     "t": "I {can't} find the station.",
+     "en": "I {can't} find the station."
+    },
+    {
+     "t": "Is there a {bank} near here?",
+     "en": "Is there a {bank} near here?"
+    },
+    {
+     "t": "The {supermarket} is open late.",
+     "en": "The {supermarket} is open late."
+    },
+    {
+     "t": "Let's go to the {cinema}.",
+     "en": "Let's go to the {cinema}."
+    },
+    {
+     "t": "The {museum} is in the square.",
+     "en": "The {museum} is in the square."
+    }
+   ],
+   "extra": [
+    {
+     "w": "pharmacy",
+     "tr": "",
+     "en": "a shop that sells medicine"
+    },
+    {
+     "w": "square",
+     "tr": "",
+     "en": "an open area in a town"
+    },
+    {
+     "w": "museum",
+     "tr": "",
+     "en": "a building with old or interesting things"
+    },
+    {
+     "w": "cinema",
+     "tr": "",
+     "en": "a place to watch films"
+    },
+    {
+     "w": "can't",
+     "tr": "",
+     "en": "cannot"
+    }
+   ]
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "I {want} a map.",
+     "en": "I {want} a map."
+    },
+    {
+     "t": "I'd {like} to go to the museum.",
+     "en": "I'd {like} to go to the museum."
+    },
+    {
+     "t": "Turn {left} at the corner.",
+     "en": "Turn {left} at the corner."
+    },
+    {
+     "t": "Go {straight on}.",
+     "en": "Go {straight on}."
+    },
+    {
+     "t": "Is it {far}?",
+     "en": "Is it {far}?"
+    },
+    {
+     "t": "Excuse me, which {way} is the station?",
+     "en": "Excuse me, which {way} is the station?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "straight on",
+     "tr": "",
+     "en": "forward, without turning"
+    },
+    {
+     "w": "map",
+     "tr": "",
+     "en": "a picture of an area"
+    },
+    {
+     "w": "corner",
+     "tr": "",
+     "en": "where two streets meet"
+    },
+    {
+     "w": "would like",
+     "tr": "",
+     "en": "a polite way to say want"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "Is this {your} bag?",
+     "en": "Is this {your} bag?"
+    },
+    {
+     "t": "That's {his} car.",
+     "en": "That's {his} car."
+    },
+    {
+     "t": "It's too {expensive}.",
+     "en": "It's too {expensive}."
+    },
+    {
+     "t": "Can I pay by {card}?",
+     "en": "Can I pay by {card}?"
+    },
+    {
+     "t": "I {buy} vegetables at the market.",
+     "en": "I {buy} vegetables at the market."
+    },
+    {
+     "t": "What's the {price} of this?",
+     "en": "What's the {price} of this?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "price",
+     "tr": "",
+     "en": "how much something costs"
+    }
+   ]
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "{This} shirt is blue.",
+     "en": "{This} shirt is blue."
+    },
+    {
+     "t": "{Those} shoes are nice.",
+     "en": "{Those} shoes are nice."
+    },
+    {
+     "t": "I need a new {coat}.",
+     "en": "I need a new {coat}."
+    },
+    {
+     "t": "Her {dress} is red.",
+     "en": "Her {dress} is red."
+    },
+    {
+     "t": "These {trousers} are too long.",
+     "en": "These {trousers} are too long."
+    },
+    {
+     "t": "I like your {T-shirt}.",
+     "en": "I like your {T-shirt}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "T-shirt",
+     "tr": "",
+     "en": "a simple top"
+    },
+    {
+     "w": "shoes",
+     "tr": "",
+     "en": "things you wear on your feet"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "What's the {weather} like?",
+     "en": "What's the {weather} like?"
+    },
+    {
+     "t": "It's twenty {degrees}.",
+     "en": "It's twenty {degrees}."
+    },
+    {
+     "t": "It's {sunny} today.",
+     "en": "It's {sunny} today."
+    },
+    {
+     "t": "Take your {umbrella}.",
+     "en": "Take your {umbrella}."
+    },
+    {
+     "t": "It's very {windy}.",
+     "en": "It's very {windy}."
+    },
+    {
+     "t": "There's {snow} on the mountains.",
+     "en": "There's {snow} on the mountains."
+    }
+   ],
+   "extra": [
+    {
+     "w": "weather",
+     "tr": "",
+     "en": "how hot, cold, wet or dry it is"
+    },
+    {
+     "w": "umbrella",
+     "tr": "",
+     "en": "what you hold over you in the rain"
+    },
+    {
+     "w": "sunny",
+     "tr": "",
+     "en": "with lots of sun"
+    },
+    {
+     "w": "degrees",
+     "tr": "",
+     "en": "a unit of temperature"
+    },
+    {
+     "w": "windy",
+     "tr": "",
+     "en": "with lots of wind"
+    }
+   ]
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "The film starts at eight {o'clock}.",
+     "en": "The film starts at eight {o'clock}."
+    },
+    {
+     "t": "It's {half past} three.",
+     "en": "It's {half past} three."
+    },
+    {
+     "t": "In my {free time} I read.",
+     "en": "In my {free time} I read."
+    },
+    {
+     "t": "I play the {guitar}.",
+     "en": "I play the {guitar}."
+    },
+    {
+     "t": "She loves to {dance}.",
+     "en": "She loves to {dance}."
+    },
+    {
+     "t": "This {book} is great.",
+     "en": "This {book} is great."
+    }
+   ],
+   "extra": [
+    {
+     "w": "paint",
+     "tr": "",
+     "en": "to make a picture with colours"
+    },
+    {
+     "w": "free time",
+     "tr": "",
+     "en": "time when you're not working"
+    },
+    {
+     "w": "guitar",
+     "tr": "",
+     "en": "a musical instrument with strings"
+    },
+    {
+     "w": "half past",
+     "tr": "",
+     "en": "thirty minutes after the hour"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "I {like} football.",
+     "en": "I {like} football."
+    },
+    {
+     "t": "She {loves} swimming.",
+     "en": "She {loves} swimming."
+    },
+    {
+     "t": "We {play} tennis on Sundays.",
+     "en": "We {play} tennis on Sundays."
+    },
+    {
+     "t": "Our {team} won the match.",
+     "en": "Our {team} won the match."
+    },
+    {
+     "t": "I go to the {pool} on Wednesdays.",
+     "en": "I go to the {pool} on Wednesdays."
+    },
+    {
+     "t": "I ride my {bike} to school.",
+     "en": "I ride my {bike} to school."
+    }
+   ],
+   "extra": [
+    {
+     "w": "football",
+     "tr": "",
+     "en": "a game with a ball and two teams"
+    },
+    {
+     "w": "sport",
+     "tr": "",
+     "en": "a game or physical activity"
+    },
+    {
+     "w": "match",
+     "tr": "",
+     "en": "a game between two teams"
+    },
+    {
+     "w": "pool",
+     "tr": "",
+     "en": "a place to swim"
+    }
+   ]
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "The medicine is {in} the bag.",
+     "en": "The medicine is {in} the bag."
+    },
+    {
+     "t": "My keys are {on} the table.",
+     "en": "My keys are {on} the table."
+    },
+    {
+     "t": "The cat is {under} the bed.",
+     "en": "The cat is {under} the bed."
+    },
+    {
+     "t": "I'm {ill} today.",
+     "en": "I'm {ill} today."
+    },
+    {
+     "t": "My {head} hurts.",
+     "en": "My {head} hurts."
+    },
+    {
+     "t": "Wash your {hands}.",
+     "en": "Wash your {hands}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "medicine",
+     "tr": "",
+     "en": "something that makes you better"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "I was born {in} May.",
+     "en": "I was born {in} May."
+    },
+    {
+     "t": "My birthday is {on} Friday.",
+     "en": "My birthday is {on} Friday."
+    },
+    {
+     "t": "The class starts {at} nine.",
+     "en": "The class starts {at} nine."
+    },
+    {
+     "t": "I {feel} happy today.",
+     "en": "I {feel} happy today."
+    },
+    {
+     "t": "Why are you {sad}?",
+     "en": "Why are you {sad}?"
+    },
+    {
+     "t": "She's {nervous} before the exam.",
+     "en": "She's {nervous} before the exam."
+    }
+   ],
+   "extra": [
+    {
+     "w": "nervous",
+     "tr": "",
+     "en": "worried before something"
+    },
+    {
+     "w": "bored",
+     "tr": "",
+     "en": "not interested"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "I'm {going to} visit the zoo.",
+     "en": "I'm {going to} visit the zoo."
+    },
+    {
+     "t": "We're going to {feed} the ducks.",
+     "en": "We're going to {feed} the ducks."
+    },
+    {
+     "t": "Do you have a {pet}?",
+     "en": "Do you have a {pet}?"
+    },
+    {
+     "t": "My {dog} is called Max.",
+     "en": "My {dog} is called Max."
+    },
+    {
+     "t": "There are cows on the {farm}.",
+     "en": "There are cows on the {farm}."
+    },
+    {
+     "t": "The {birds} sing in the morning.",
+     "en": "The {birds} sing in the morning."
+    }
+   ],
+   "extra": [
+    {
+     "w": "animal",
+     "tr": "",
+     "en": "a living creature"
+    },
+    {
+     "w": "farm",
+     "tr": "",
+     "en": "land where food and animals are raised"
+    },
+    {
+     "w": "pet",
+     "tr": "",
+     "en": "an animal you keep at home"
+    },
+    {
+     "w": "feed",
+     "tr": "",
+     "en": "to give food to"
+    },
+    {
+     "w": "zoo",
+     "tr": "",
+     "en": "a place where you can see wild animals"
+    },
+    {
+     "w": "rabbit",
+     "tr": "",
+     "en": "a small animal with long ears"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "You {must} be quiet in class.",
+     "en": "You {must} be quiet in class."
+    },
+    {
+     "t": "I {have to} do my homework.",
+     "en": "I {have to} do my homework."
+    },
+    {
+     "t": "I have an {exam} tomorrow.",
+     "en": "I have an {exam} tomorrow."
+    },
+    {
+     "t": "Do you have a {pen}?",
+     "en": "Do you have a {pen}?"
+    },
+    {
+     "t": "The teacher writes on the {board}.",
+     "en": "The teacher writes on the {board}."
+    },
+    {
+     "t": "Can I ask a {question}?",
+     "en": "Can I ask a {question}?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "exam",
+     "tr": "",
+     "en": "a test"
+    },
+    {
+     "w": "homework",
+     "tr": "",
+     "en": "school work you do at home"
+    },
+    {
+     "w": "notebook",
+     "tr": "",
+     "en": "a book for writing notes"
+    },
+    {
+     "w": "pen",
+     "tr": "",
+     "en": "something you write with"
+    },
+    {
+     "w": "board",
+     "tr": "",
+     "en": "what a teacher writes on"
+    },
+    {
+     "w": "have to",
+     "tr": "",
+     "en": "to need to"
+    }
+   ]
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "I go to work by {bus}.",
+     "en": "I go to work by {bus}."
+    },
+    {
+     "t": "The train is {very} fast.",
+     "en": "The train is {very} fast."
+    },
+    {
+     "t": "I walk {a lot}.",
+     "en": "I walk {a lot}."
+    },
+    {
+     "t": "Where can I buy a {ticket}?",
+     "en": "Where can I buy a {ticket}?"
+    },
+    {
+     "t": "I go to school {on foot}.",
+     "en": "I go to school {on foot}."
+    },
+    {
+     "t": "We're taking a {taxi} to the airport.",
+     "en": "We're taking a {taxi} to the airport."
+    }
+   ],
+   "extra": [
+    {
+     "w": "taxi",
+     "tr": "",
+     "en": "a car you pay to ride in"
+    },
+    {
+     "w": "plane",
+     "tr": "",
+     "en": "a vehicle that flies"
+    },
+    {
+     "w": "on foot",
+     "tr": "",
+     "en": "walking"
+    }
+   ]
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "At the {weekend} I visit my grandparents.",
+     "en": "At the {weekend} I visit my grandparents."
+    },
+    {
+     "t": "I stay at home {because} I'm tired.",
+     "en": "I stay at home {because} I'm tired."
+    },
+    {
+     "t": "I like the beach, {but} I love the mountains.",
+     "en": "I like the beach, {but} I love the mountains."
+    },
+    {
+     "t": "We go on a {trip} every summer.",
+     "en": "We go on a {trip} every summer."
+    },
+    {
+     "t": "I {rest} on Sundays.",
+     "en": "I {rest} on Sundays."
+    },
+    {
+     "t": "We cook {together}.",
+     "en": "We cook {together}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "weekend",
+     "tr": "",
+     "en": "Saturday and Sunday"
+    },
+    {
+     "w": "countryside",
+     "tr": "",
+     "en": "land away from towns"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "{Sit down}, please.",
+     "en": "{Sit down}, please."
+    },
+    {
+     "t": "{Come in}!",
+     "en": "{Come in}!"
+    },
+    {
+     "t": "{Listen} to me.",
+     "en": "{Listen} to me."
+    },
+    {
+     "t": "My brother is very {tall}.",
+     "en": "My brother is very {tall}."
+    },
+    {
+     "t": "She has long {hair}.",
+     "en": "She has long {hair}."
+    },
+    {
+     "t": "My grandfather wears {glasses}.",
+     "en": "My grandfather wears {glasses}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "tall",
+     "tr": "",
+     "en": "high, not short"
+    },
+    {
+     "w": "good-looking",
+     "tr": "",
+     "en": "attractive"
+    },
+    {
+     "w": "blond",
+     "tr": "",
+     "en": "yellow hair"
+    },
+    {
+     "w": "glasses",
+     "tr": "",
+     "en": "what you wear to see better"
+    },
+    {
+     "w": "sit down",
+     "tr": "",
+     "en": "to take a seat"
+    },
+    {
+     "w": "come in",
+     "tr": "",
+     "en": "to enter"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "It's {rainy} today.",
+     "en": "It's {rainy} today."
+    },
+    {
+     "t": "This exercise is {easy}.",
+     "en": "This exercise is {easy}."
+    },
+    {
+     "t": "My bag is very {heavy}.",
+     "en": "My bag is very {heavy}."
+    },
+    {
+     "t": "The sofa is {comfortable}.",
+     "en": "The sofa is {comfortable}."
+    },
+    {
+     "t": "My car is {new}.",
+     "en": "My car is {new}."
+    },
+    {
+     "t": "The bus is {slow}.",
+     "en": "The bus is {slow}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "slow",
+     "tr": "",
+     "en": "not fast"
+    },
+    {
+     "w": "heavy",
+     "tr": "",
+     "en": "weighing a lot"
+    },
+    {
+     "w": "comfortable",
+     "tr": "",
+     "en": "pleasant to sit or be in"
+    },
+    {
+     "w": "rainy",
+     "tr": "",
+     "en": "with lots of rain"
+    }
+   ]
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "{Could you} help me, please?",
+     "en": "{Could you} help me, please?"
+    },
+    {
+     "t": "{May I} open the window?",
+     "en": "{May I} open the window?"
+    },
+    {
+     "t": "My birthday is in {July}.",
+     "en": "My birthday is in {July}."
+    },
+    {
+     "t": "My favourite {season} is spring.",
+     "en": "My favourite {season} is spring."
+    },
+    {
+     "t": "It's very cold in {winter}.",
+     "en": "It's very cold in {winter}."
+    },
+    {
+     "t": "We go on holiday in {summer}.",
+     "en": "We go on holiday in {summer}."
+    }
+   ],
+   "extra": [
+    {
+     "w": "January",
+     "tr": "",
+     "en": "the first month"
+    },
+    {
+     "w": "July",
+     "tr": "",
+     "en": "the seventh month"
+    },
+    {
+     "w": "December",
+     "tr": "",
+     "en": "the last month"
+    },
+    {
+     "w": "season",
+     "tr": "",
+     "en": "one of four parts of the year"
+    },
+    {
+     "w": "could you",
+     "tr": "",
+     "en": "a polite way to ask"
+    },
+    {
+     "w": "may I",
+     "tr": "",
+     "en": "a polite way to ask for permission"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "{How many} guests are coming?",
+     "en": "{How many} guests are coming?"
+    },
+    {
+     "t": "{How much} is the cake?",
+     "en": "{How much} is the cake?"
+    },
+    {
+     "t": "Happy {birthday}, Anna!",
+     "en": "Happy {birthday}, Anna!"
+    },
+    {
+     "t": "This {present} is for you.",
+     "en": "This {present} is for you."
+    },
+    {
+     "t": "I'd like to {invite} you to my party.",
+     "en": "I'd like to {invite} you to my party."
+    },
+    {
+     "t": "{Congratulations} on your new job!",
+     "en": "{Congratulations} on your new job!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "invite",
+     "tr": "",
+     "en": "to ask someone to come"
+    },
+    {
+     "w": "celebrate",
+     "tr": "",
+     "en": "to do something special for an event"
+    },
+    {
+     "w": "guest",
+     "tr": "",
+     "en": "a person you invite"
+    },
+    {
+     "w": "how much",
+     "tr": "",
+     "en": "used to ask about amounts or prices"
+    },
+    {
+     "w": "how many",
+     "tr": "",
+     "en": "used to ask about numbers"
+    },
+    {
+     "w": "balloon",
+     "tr": "",
+     "en": "a rubber bag filled with air"
+    },
+    {
+     "w": "congratulations",
+     "tr": "",
+     "en": "what you say when someone does well"
+    }
+   ]
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "I {was} at home yesterday.",
+     "en": "I {was} at home yesterday."
+    },
+    {
+     "t": "They {were} at the party.",
+     "en": "They {were} at the party."
+    },
+    {
+     "t": "I'll {call} you tonight.",
+     "en": "I'll {call} you tonight."
+    },
+    {
+     "t": "I sent you a {message}.",
+     "en": "I sent you a {message}."
+    },
+    {
+     "t": "My {computer} is slow.",
+     "en": "My {computer} is slow."
+    },
+    {
+     "t": "Are you {online}?",
+     "en": "Are you {online}?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "email",
+     "tr": "",
+     "en": "a message sent by computer"
+    },
+    {
+     "w": "internet",
+     "tr": "",
+     "en": "a worldwide computer network"
+    },
+    {
+     "w": "was",
+     "tr": "",
+     "en": "past of is"
+    },
+    {
+     "w": "were",
+     "tr": "",
+     "en": "past of are"
+    },
+    {
+     "w": "online",
+     "tr": "",
+     "en": "connected to the internet"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "I know {him} from school.",
+     "en": "I know {him} from school."
+    },
+    {
+     "t": "Can you help {us}?",
+     "en": "Can you help {us}?"
+    },
+    {
+     "t": "I see {them} every day.",
+     "en": "I see {them} every day."
+    },
+    {
+     "t": "There's a lot of {noise} in the centre.",
+     "en": "There's a lot of {noise} in the centre."
+    },
+    {
+     "t": "My {neighbour} is very kind.",
+     "en": "My {neighbour} is very kind."
+    },
+    {
+     "t": "There's an old {bridge} over the river.",
+     "en": "There's an old {bridge} over the river."
+    }
+   ],
+   "extra": [
+    {
+     "w": "centre",
+     "tr": "",
+     "en": "the middle"
+    },
+    {
+     "w": "church",
+     "tr": "",
+     "en": "a building for Christian worship"
+    },
+    {
+     "w": "bridge",
+     "tr": "",
+     "en": "a structure over a river"
+    },
+    {
+     "w": "noise",
+     "tr": "",
+     "en": "a loud sound"
+    },
+    {
+     "w": "him",
+     "tr": "",
+     "en": "object form of he"
+    }
+   ]
+  },
+  "30": {
+   "sentences": [
+    {
+     "t": "Where do you {come from}?",
+     "en": "Where do you {come from}?"
+    },
+    {
+     "t": "I come {from} Scotland.",
+     "en": "I come {from} Scotland."
+    },
+    {
+     "t": "We're having a {picnic} in the park.",
+     "en": "We're having a {picnic} in the park."
+    },
+    {
+     "t": "We visited an old {castle}.",
+     "en": "We visited an old {castle}."
+    },
+    {
+     "t": "It was a really {fun} day!",
+     "en": "It was a really {fun} day!"
+    },
+    {
+     "t": "I bought a {souvenir} for my mum.",
+     "en": "I bought a {souvenir} for my mum."
+    }
+   ],
+   "extra": [
+    {
+     "w": "day out",
+     "tr": "",
+     "en": "a trip for one day"
+    },
+    {
+     "w": "castle",
+     "tr": "",
+     "en": "a big old building with strong walls"
+    },
+    {
+     "w": "picnic",
+     "tr": "",
+     "en": "a meal you eat outside"
+    },
+    {
+     "w": "ticket office",
+     "tr": "",
+     "en": "where you buy tickets"
+    },
+    {
+     "w": "souvenir",
+     "tr": "",
+     "en": "something you buy to remember a place"
+    },
+    {
+     "w": "come from",
+     "tr": "",
+     "en": "to be born in or live in"
+    },
+    {
+     "w": "queue",
+     "tr": "",
+     "en": "a line of people waiting"
+    }
+   ]
+  }
+ },
+ "groups": [
+  [
+   "en1",
+   "en2",
+   "en3",
+   "en6",
+   "en7"
+  ],
+  [
+   "en340",
+   "en542",
+   "en462",
+   "en463",
+   "en324",
+   "en780"
+  ],
+  [
+   "en162",
+   "en159",
+   "en855",
+   "en191",
+   "en398",
+   "en543",
+   "en457"
+  ],
+  [
+   "en44",
+   "en28",
+   "en29",
+   "en33",
+   "en34",
+   "en39",
+   "en40",
+   "en35",
+   "en36",
+   "en47"
+  ],
+  [
+   "en52",
+   "en53",
+   "en54",
+   "en56",
+   "en61",
+   "en64",
+   "en65",
+   "en120",
+   "en206",
+   "en70",
+   "en478"
+  ],
+  [
+   "en261",
+   "en778",
+   "en779",
+   "en777",
+   "en260",
+   "en169",
+   "en164",
+   "en266",
+   "en259",
+   "en622"
+  ],
+  [
+   "en121",
+   "en122",
+   "en123",
+   "en128",
+   "en132",
+   "en364",
+   "en365",
+   "en118",
+   "en374",
+   "en117"
+  ],
+  [
+   "en356",
+   "en492",
+   "en486",
+   "en370",
+   "en371",
+   "en368",
+   "en367",
+   "en389"
+  ],
+  [
+   "en362",
+   "en73",
+   "en84",
+   "en82",
+   "en83",
+   "en81",
+   "en79",
+   "en80",
+   "en88",
+   "en329"
+  ],
+  [
+   "en76",
+   "en77",
+   "en75",
+   "en74",
+   "en78",
+   "en194",
+   "en168",
+   "en352"
+  ],
+  [
+   "en101",
+   "en102",
+   "en104",
+   "en106",
+   "en105",
+   "en108",
+   "en109",
+   "en110",
+   "en112",
+   "en113"
+  ],
+  [
+   "en170",
+   "en166",
+   "en163",
+   "en158",
+   "en171",
+   "en187",
+   "en739"
+  ],
+  [
+   "en175",
+   "en399",
+   "en740",
+   "en319",
+   "en320",
+   "en188",
+   "en172",
+   "en722"
+  ],
+  [
+   "en384",
+   "en212",
+   "en213",
+   "en302",
+   "en819",
+   "en299",
+   "en165",
+   "en385",
+   "en334",
+   "en333"
+  ],
+  [
+   "en157",
+   "en148",
+   "en149",
+   "en150",
+   "en151",
+   "en153",
+   "en91",
+   "en92",
+   "en461",
+   "en600"
+  ],
+  [
+   "en802",
+   "en800",
+   "en803",
+   "en804",
+   "en801",
+   "en217",
+   "en216"
+  ],
+  [
+   "en196",
+   "en298",
+   "en239",
+   "en240",
+   "en236",
+   "en237",
+   "en386",
+   "en127"
+  ],
+  [
+   "en235",
+   "en387",
+   "en238",
+   "en263",
+   "en281",
+   "en733",
+   "en219",
+   "en220"
+  ],
+  [
+   "en144",
+   "en133",
+   "en134",
+   "en135",
+   "en136",
+   "en139",
+   "en140",
+   "en224",
+   "en315",
+   "en453",
+   "en452"
+  ],
+  [
+   "en221",
+   "en222",
+   "en223",
+   "en764",
+   "en427",
+   "en430",
+   "en538",
+   "en728"
+  ],
+  [
+   "en443",
+   "en444",
+   "en445",
+   "en446",
+   "en447",
+   "en546"
+  ],
+  [
+   "en250",
+   "en255",
+   "en249",
+   "en596",
+   "en254",
+   "en501"
+  ],
+  [
+   "en279",
+   "en280",
+   "en278",
+   "en791",
+   "en509",
+   "en321",
+   "en323",
+   "en277",
+   "en283"
+  ],
+  [
+   "en563",
+   "en19",
+   "en276",
+   "en287",
+   "en288",
+   "en793",
+   "en459",
+   "en325",
+   "en326",
+   "en824"
+  ],
+  [
+   "en211",
+   "en207",
+   "en407",
+   "en138",
+   "en198",
+   "en199"
+  ],
+  [
+   "en201",
+   "en202",
+   "en205",
+   "en214",
+   "en215",
+   "en210",
+   "en569",
+   "en810"
+  ],
+  [
+   "en119",
+   "en642",
+   "en703",
+   "en702",
+   "en704",
+   "en701"
+  ],
+  [
+   "en770",
+   "en769",
+   "en303",
+   "en355",
+   "en808"
+  ],
+  [
+   "en300",
+   "en439",
+   "en392",
+   "en197",
+   "en301"
+  ],
+  [
+   "en160",
+   "en289",
+   "en181",
+   "en821",
+   "en336",
+   "en335"
+  ],
+  [
+   "en241",
+   "en328",
+   "en304",
+   "en503",
+   "en504"
+  ]
+ ]
+}

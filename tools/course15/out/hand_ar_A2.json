@@ -1,0 +1,2494 @@
+{
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "{ذهبت} إلى السينما يوم السبت.",
+     "en": "I went to the cinema on Saturday."
+    },
+    {
+     "t": "هل {زرت} جدتك؟",
+     "en": "Did you visit your grandmother?"
+    },
+    {
+     "t": "{شاهدت} مباراة كرة القدم مع أبي.",
+     "en": "I watched the football match with my father."
+    },
+    {
+     "t": "{قضيت} يوم الجمعة في البيت.",
+     "en": "I spent Friday at home."
+    },
+    {
+     "t": "كان الفيلم {مملا}.",
+     "en": "The film was boring."
+    },
+    {
+     "t": "{نمت} كثيرا في عطلة نهاية الأسبوع.",
+     "en": "I slept a lot at the weekend."
+    }
+   ],
+   "extra": [
+    {
+     "w": "الأُسْبُوع المَاضِي",
+     "tr": "al-usbūʿ al-māḍī",
+     "en": "last week"
+    },
+    {
+     "w": "حَفْلَة مُوسِيقِيَّة",
+     "tr": "ḥafla mūsīqiyya",
+     "en": "concert"
+    },
+    {
+     "w": "زُرْتُ",
+     "tr": "zurtu",
+     "en": "I visited"
+    },
+    {
+     "w": "شَاهَدْتُ",
+     "tr": "šāhadtu",
+     "en": "I watched"
+    },
+    {
+     "w": "قَضَيْتُ",
+     "tr": "qaḍaytu",
+     "en": "I spent"
+    },
+    {
+     "w": "مُمِلّ",
+     "tr": "mumill",
+     "en": "boring"
+    },
+    {
+     "w": "سَهْرَة",
+     "tr": "sahra",
+     "en": "evening out"
+    },
+    {
+     "w": "اسْتَمْتَعْتُ",
+     "tr": "istamtaʿtu",
+     "en": "I enjoyed"
+    },
+    {
+     "w": "طَبَخْتُ",
+     "tr": "ṭabakhtu",
+     "en": "I cooked"
+    },
+    {
+     "w": "نِمْتُ",
+     "tr": "nimtu",
+     "en": "I slept"
+    }
+   ]
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "{ولدت} في قرية صغيرة.",
+     "en": "I was born in a small village."
+    },
+    {
+     "t": "{لعبنا} في الشارع كل يوم.",
+     "en": "We played in the street every day."
+    },
+    {
+     "t": "{كبر} أخي في القاهرة.",
+     "en": "My brother grew up in Cairo."
+    },
+    {
+     "t": "{سكنت} عائلتي قرب البحر.",
+     "en": "My family lived near the sea."
+    },
+    {
+     "t": "{درسوا} في نفس المدرسة.",
+     "en": "They studied at the same school."
+    },
+    {
+     "t": "كانت {لعبتي} المفضلة سيارة صغيرة.",
+     "en": "My favourite toy was a little car."
+    }
+   ],
+   "extra": [
+    {
+     "w": "طُفُولَة",
+     "tr": "ṭufūla",
+     "en": "childhood"
+    },
+    {
+     "w": "كَبِرَ",
+     "tr": "kabira",
+     "en": "grew up"
+    },
+    {
+     "w": "قَرْيَة صَغِيرَة",
+     "tr": "qarya ṣaġīra",
+     "en": "small village"
+    },
+    {
+     "w": "ابْتِدَائِيَّة",
+     "tr": "ibtidāʾiyya",
+     "en": "primary school"
+    },
+    {
+     "w": "جَارَة",
+     "tr": "jāra",
+     "en": "neighbour (f)"
+    },
+    {
+     "w": "شَقِيّ",
+     "tr": "šaqiyy",
+     "en": "naughty"
+    }
+   ]
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "{لم} أذهب إلى الحفلة.",
+     "en": "I didn't go to the party."
+    },
+    {
+     "t": "لم {أر} صديقي منذ شهر.",
+     "en": "I haven't seen my friend for a month."
+    },
+    {
+     "t": "{تعرفت} على سامي في الجامعة.",
+     "en": "I got to know Sami at university."
+    },
+    {
+     "t": "نحن أصدقاء {منذ} الطفولة.",
+     "en": "We've been friends since childhood."
+    },
+    {
+     "t": "{نلتقي} في المقهى كل أسبوع.",
+     "en": "We meet at the café every week."
+    },
+    {
+     "t": "صديقي يحفظ {سري}.",
+     "en": "My friend keeps my secret."
+    }
+   ],
+   "extra": [
+    {
+     "w": "صَدَاقَة",
+     "tr": "ṣadāqa",
+     "en": "friendship"
+    },
+    {
+     "w": "أَعَزّ صَدِيق",
+     "tr": "aʿazz ṣadīq",
+     "en": "best friend"
+    },
+    {
+     "w": "تَعَرَّفَ عَلَى",
+     "tr": "taʿarrafa ʿalā",
+     "en": "got to know"
+    },
+    {
+     "w": "زَمِيل",
+     "tr": "zamīl",
+     "en": "colleague, classmate"
+    },
+    {
+     "w": "يَثِق",
+     "tr": "yaṯiq",
+     "en": "to trust"
+    },
+    {
+     "w": "وَعْد",
+     "tr": "waʿd",
+     "en": "promise"
+    },
+    {
+     "w": "يَضْحَك",
+     "tr": "yaḍḥak",
+     "en": "to laugh"
+    },
+    {
+     "w": "يَلْتَقِي",
+     "tr": "yaltaqī",
+     "en": "to meet"
+    },
+    {
+     "w": "مُخْلِص",
+     "tr": "mukhliṣ",
+     "en": "loyal"
+    },
+    {
+     "w": "سِرّ",
+     "tr": "sirr",
+     "en": "secret"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "{كنت} أقرأ عندما وصل أخي.",
+     "en": "I was reading when my brother arrived."
+    },
+    {
+     "t": "كانت أمي {تطبخ} في المطبخ.",
+     "en": "My mother was cooking in the kitchen."
+    },
+    {
+     "t": "اشترينا {أريكة} جديدة.",
+     "en": "We bought a new sofa."
+    },
+    {
+     "t": "الكتب على {الرف}.",
+     "en": "The books are on the shelf."
+    },
+    {
+     "t": "{نستأجر} شقة فيها شرفة.",
+     "en": "We rent a flat with a balcony."
+    },
+    {
+     "t": "{الإيجار} غال في هذا الحي.",
+     "en": "Rent is expensive in this neighbourhood."
+    }
+   ],
+   "extra": [
+    {
+     "w": "أَثَاث",
+     "tr": "aṯāṯ",
+     "en": "furniture"
+    },
+    {
+     "w": "أَرِيكَة",
+     "tr": "arīka",
+     "en": "sofa"
+    },
+    {
+     "w": "خِزَانَة",
+     "tr": "khizāna",
+     "en": "wardrobe"
+    },
+    {
+     "w": "رَفّ",
+     "tr": "raff",
+     "en": "shelf"
+    },
+    {
+     "w": "سَجَّادَة",
+     "tr": "sajjāda",
+     "en": "carpet"
+    },
+    {
+     "w": "يَنْتَقِل",
+     "tr": "yantaqil",
+     "en": "to move"
+    },
+    {
+     "w": "يَسْتَأْجِر",
+     "tr": "yastaʾjir",
+     "en": "to rent"
+    },
+    {
+     "w": "شُرْفَة",
+     "tr": "šurfa",
+     "en": "balcony"
+    },
+    {
+     "w": "كَانَ يَقْرَأ",
+     "tr": "kāna yaqraʾ",
+     "en": "was reading"
+    },
+    {
+     "w": "إِيجَار",
+     "tr": "ījār",
+     "en": "rent"
+    }
+   ]
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "{لن} أنظف غرفتي اليوم.",
+     "en": "I won't clean my room today."
+    },
+    {
+     "t": "لن {أغسل} الأطباق الآن.",
+     "en": "I won't wash the dishes now."
+    },
+    {
+     "t": "من فضلك {رتب} غرفتك.",
+     "en": "Please tidy your room."
+    },
+    {
+     "t": "ضع الملابس في {الغسالة}.",
+     "en": "Put the clothes in the washing machine."
+    },
+    {
+     "t": "أخي {يساعد} أمي في البيت.",
+     "en": "My brother helps my mother at home."
+    },
+    {
+     "t": "الأرض {وسخة} جدا.",
+     "en": "The floor is very dirty."
+    }
+   ],
+   "extra": [
+    {
+     "w": "يُنَظِّف",
+     "tr": "yunaẓẓif",
+     "en": "to clean"
+    },
+    {
+     "w": "يَغْسِل",
+     "tr": "yaġsil",
+     "en": "to wash"
+    },
+    {
+     "w": "يَكْوِي",
+     "tr": "yakwī",
+     "en": "to iron"
+    },
+    {
+     "w": "غَسَّالَة",
+     "tr": "ġassāla",
+     "en": "washing machine"
+    },
+    {
+     "w": "قُمَامَة",
+     "tr": "qumāma",
+     "en": "rubbish"
+    },
+    {
+     "w": "أَطْبَاق",
+     "tr": "aṭbāq",
+     "en": "dishes"
+    },
+    {
+     "w": "يُرَتِّب",
+     "tr": "yurattib",
+     "en": "to tidy"
+    },
+    {
+     "w": "وَسِخ",
+     "tr": "wasikh",
+     "en": "dirty"
+    },
+    {
+     "w": "مِكْنَسَة",
+     "tr": "miknasa",
+     "en": "broom"
+    },
+    {
+     "w": "يُسَاعِد",
+     "tr": "yusāʿid",
+     "en": "to help"
+    }
+   ]
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "طبخ أمي {أطيب} من طبخي.",
+     "en": "My mother's cooking is tastier than mine."
+    },
+    {
+     "t": "هذه الوصفة {أسهل} من تلك.",
+     "en": "This recipe is easier than that one."
+    },
+    {
+     "t": "{اقطع} البصل أولا.",
+     "en": "Cut the onion first."
+    },
+    {
+     "t": "ضع قليلا من {الزيت} في المقلاة.",
+     "en": "Put a little oil in the pan."
+    },
+    {
+     "t": "الدجاج في {الفرن}.",
+     "en": "The chicken is in the oven."
+    },
+    {
+     "t": "الشوربة تحتاج إلى {ملح}.",
+     "en": "The soup needs salt."
+    }
+   ],
+   "extra": [
+    {
+     "w": "يَقْطَع",
+     "tr": "yaqṭaʿ",
+     "en": "to cut"
+    },
+    {
+     "w": "يَقْلِي",
+     "tr": "yaqlī",
+     "en": "to fry"
+    },
+    {
+     "w": "يَغْلِي",
+     "tr": "yaġlī",
+     "en": "to boil"
+    },
+    {
+     "w": "فُرْن",
+     "tr": "furn",
+     "en": "oven"
+    },
+    {
+     "w": "مِقْلَاة",
+     "tr": "miqlāh",
+     "en": "frying pan"
+    },
+    {
+     "w": "زَيْت",
+     "tr": "zayt",
+     "en": "oil"
+    },
+    {
+     "w": "بَصَل",
+     "tr": "baṣal",
+     "en": "onion"
+    },
+    {
+     "w": "ثُوم",
+     "tr": "ṯūm",
+     "en": "garlic"
+    },
+    {
+     "w": "أَطْيَب",
+     "tr": "aṭyab",
+     "en": "tastier"
+    },
+    {
+     "w": "طَعْم",
+     "tr": "ṭaʿm",
+     "en": "taste"
+    }
+   ]
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "هذا {أفضل} مطعم في المدينة.",
+     "en": "This is the best restaurant in the city."
+    },
+    {
+     "t": "الكسكس {أشهر} طبق في المغرب.",
+     "en": "Couscous is the most famous dish in Morocco."
+    },
+    {
+     "t": "{قائمة} الطعام من فضلك.",
+     "en": "The menu, please."
+    },
+    {
+     "t": "{حجزت} طاولة لشخصين.",
+     "en": "I booked a table for two."
+    },
+    {
+     "t": "الطعام {لذيذ} جدا.",
+     "en": "The food is very delicious."
+    },
+    {
+     "t": "{الحساب} من فضلك.",
+     "en": "The bill, please."
+    }
+   ],
+   "extra": [
+    {
+     "w": "قَائِمَة الطَّعَام",
+     "tr": "qāʾimat aṭ-ṭaʿām",
+     "en": "menu"
+    },
+    {
+     "w": "يَطْلُب",
+     "tr": "yaṭlub",
+     "en": "to order"
+    },
+    {
+     "w": "طَبَق",
+     "tr": "ṭabaq",
+     "en": "dish"
+    },
+    {
+     "w": "حَلْوَى",
+     "tr": "ḥalwā",
+     "en": "dessert"
+    },
+    {
+     "w": "الحِسَاب",
+     "tr": "al-ḥisāb",
+     "en": "the bill"
+    },
+    {
+     "w": "يَحْجِز",
+     "tr": "yaḥjiz",
+     "en": "to book"
+    },
+    {
+     "w": "لَذِيذ",
+     "tr": "laḏīḏ",
+     "en": "delicious"
+    },
+    {
+     "w": "مُقَبِّلَات",
+     "tr": "muqabbilāt",
+     "en": "starters"
+    },
+    {
+     "w": "بَقْشِيش",
+     "tr": "baqšīš",
+     "en": "tip"
+    }
+   ]
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "هذا القميص {أعجبني}.",
+     "en": "I liked this shirt."
+    },
+    {
+     "t": "رأيت الفستان {واشتريته}.",
+     "en": "I saw the dress and bought it."
+    },
+    {
+     "t": "هناك {تخفيضات} في المركز التجاري.",
+     "en": "There are sales at the shopping centre."
+    },
+    {
+     "t": "أريد أن {أرجع} هذا الحذاء.",
+     "en": "I want to return these shoes."
+    },
+    {
+     "t": "هل أدفع {نقدا}؟",
+     "en": "Shall I pay in cash?"
+    },
+    {
+     "t": "{الطابور} طويل جدا.",
+     "en": "The queue is very long."
+    }
+   ],
+   "extra": [
+    {
+     "w": "تَخْفِيضَات",
+     "tr": "takhfīḍāt",
+     "en": "sales"
+    },
+    {
+     "w": "خَصْم",
+     "tr": "khaṣm",
+     "en": "discount"
+    },
+    {
+     "w": "إِيصَال",
+     "tr": "īṣāl",
+     "en": "receipt"
+    },
+    {
+     "w": "يُرْجِع",
+     "tr": "yurjiʿ",
+     "en": "to return"
+    },
+    {
+     "w": "مَقَاس",
+     "tr": "maqās",
+     "en": "size"
+    },
+    {
+     "w": "يُنْفِق",
+     "tr": "yunfiq",
+     "en": "to spend"
+    },
+    {
+     "w": "يُوَفِّر",
+     "tr": "yuwaffir",
+     "en": "to save"
+    },
+    {
+     "w": "نَقْدًا",
+     "tr": "naqdan",
+     "en": "in cash"
+    },
+    {
+     "w": "مَرْكَز تِجَارِيّ",
+     "tr": "markaz tijāriyy",
+     "en": "shopping centre"
+    },
+    {
+     "w": "طَابُور",
+     "tr": "ṭābūr",
+     "en": "queue"
+    },
+    {
+     "w": "أَعْجَبَنِي",
+     "tr": "aʿjabanī",
+     "en": "I liked it"
+    },
+    {
+     "w": "رَأَيْتُهُ",
+     "tr": "raʾaytuhu",
+     "en": "I saw it"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "القميص {الذي} اشتريته واسع.",
+     "en": "The shirt I bought is loose."
+    },
+    {
+     "t": "البنت {التي} تلبس الحجاب أختي.",
+     "en": "The girl wearing the headscarf is my sister."
+    },
+    {
+     "t": "هل أستطيع أن {أجرب} هذه الجاكيت؟",
+     "en": "Can I try on this jacket?"
+    },
+    {
+     "t": "هذا اللون {يناسبك}.",
+     "en": "This colour suits you."
+    },
+    {
+     "t": "البنطال {ضيق} قليلا.",
+     "en": "The trousers are a bit tight."
+    },
+    {
+     "t": "هو دائما {أنيق}.",
+     "en": "He's always smartly dressed."
+    }
+   ],
+   "extra": [
+    {
+     "w": "مُوضَة",
+     "tr": "mūḍa",
+     "en": "fashion"
+    },
+    {
+     "w": "أَنِيق",
+     "tr": "anīq",
+     "en": "smart"
+    },
+    {
+     "w": "وَاسِع",
+     "tr": "wāsiʿ",
+     "en": "loose"
+    },
+    {
+     "w": "ضَيِّق",
+     "tr": "ḍayyiq",
+     "en": "tight"
+    },
+    {
+     "w": "جَاكِيت",
+     "tr": "jākīt",
+     "en": "jacket"
+    },
+    {
+     "w": "يَلْبَس",
+     "tr": "yalbas",
+     "en": "to wear"
+    },
+    {
+     "w": "يُجَرِّب",
+     "tr": "yujarrib",
+     "en": "to try on"
+    },
+    {
+     "w": "غُرْفَة القِيَاس",
+     "tr": "ġurfat al-qiyās",
+     "en": "fitting room"
+    },
+    {
+     "w": "يُنَاسِب",
+     "tr": "yunāsib",
+     "en": "to suit"
+    },
+    {
+     "w": "حِجَاب",
+     "tr": "ḥijāb",
+     "en": "headscarf"
+    }
+   ]
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "{يجب} أن أذهب إلى الطبيب.",
+     "en": "I must go to the doctor."
+    },
+    {
+     "t": "يجب أن {ترتاح} يومين.",
+     "en": "You must rest for two days."
+    },
+    {
+     "t": "خذ {حبة} بعد الأكل.",
+     "en": "Take a pill after eating."
+    },
+    {
+     "t": "عندي {سعال} منذ أسبوع.",
+     "en": "I've had a cough for a week."
+    },
+    {
+     "t": "أشعر {أحسن} اليوم.",
+     "en": "I feel better today."
+    },
+    {
+     "t": "عندي موعد في {العيادة}.",
+     "en": "I have an appointment at the clinic."
+    }
+   ],
+   "extra": [
+    {
+     "w": "عِيَادَة",
+     "tr": "ʿiyāda",
+     "en": "clinic"
+    },
+    {
+     "w": "وَصْفَة طِبِّيَّة",
+     "tr": "waṣfa ṭibbiyya",
+     "en": "prescription"
+    },
+    {
+     "w": "حَبَّة",
+     "tr": "ḥabba",
+     "en": "pill"
+    },
+    {
+     "w": "سُعَال",
+     "tr": "suʿāl",
+     "en": "cough"
+    },
+    {
+     "w": "زُكَام",
+     "tr": "zukām",
+     "en": "cold"
+    },
+    {
+     "w": "فَحْص",
+     "tr": "faḥṣ",
+     "en": "check-up"
+    },
+    {
+     "w": "يَرْتَاح",
+     "tr": "yartāḥ",
+     "en": "to rest"
+    },
+    {
+     "w": "أَحْسَن",
+     "tr": "aḥsan",
+     "en": "better"
+    },
+    {
+     "w": "إِبْرَة",
+     "tr": "ibra",
+     "en": "injection"
+    },
+    {
+     "w": "مَوْعِد",
+     "tr": "mawʿid",
+     "en": "appointment"
+    },
+    {
+     "w": "صَيْدَلِيّ",
+     "tr": "ṣaydaliyy",
+     "en": "pharmacist"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "{دراجة} أخي جديدة.",
+     "en": "My brother's bike is new."
+    },
+    {
+     "t": "أذهب إلى {النادي} الرياضي ثلاث مرات في الأسبوع.",
+     "en": "I go to the gym three times a week."
+    },
+    {
+     "t": "{مدرب} الفريق صارم.",
+     "en": "The team's coach is strict."
+    },
+    {
+     "t": "أمشي ساعة {يوميا}.",
+     "en": "I walk for an hour every day."
+    },
+    {
+     "t": "أريد أن أخسر بعض {الوزن}.",
+     "en": "I want to lose some weight."
+    },
+    {
+     "t": "الطعام {الصحي} مهم.",
+     "en": "Healthy food is important."
+    }
+   ],
+   "extra": [
+    {
+     "w": "تَمْرِين",
+     "tr": "tamrīn",
+     "en": "exercise"
+    },
+    {
+     "w": "نَادٍ رِيَاضِيّ",
+     "tr": "nādin riyāḍiyy",
+     "en": "gym"
+    },
+    {
+     "w": "وَزْن",
+     "tr": "wazn",
+     "en": "weight"
+    },
+    {
+     "w": "رِجِيم",
+     "tr": "rijīm",
+     "en": "diet"
+    },
+    {
+     "w": "لِيَاقَة",
+     "tr": "liyāqa",
+     "en": "fitness"
+    },
+    {
+     "w": "يَمْشِي",
+     "tr": "yamšī",
+     "en": "to walk"
+    },
+    {
+     "w": "عَضَلَات",
+     "tr": "ʿaḍalāt",
+     "en": "muscles"
+    },
+    {
+     "w": "يَتَدَرَّب",
+     "tr": "yatadarrab",
+     "en": "to train"
+    },
+    {
+     "w": "صِحِّيّ",
+     "tr": "ṣiḥḥiyy",
+     "en": "healthy"
+    },
+    {
+     "w": "يَوْمِيًّا",
+     "tr": "yawmiyyan",
+     "en": "daily"
+    },
+    {
+     "w": "مُدَرِّب",
+     "tr": "mudarrib",
+     "en": "coach"
+    }
+   ]
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "{عندما} كنت صغيرا، سافرنا إلى تونس.",
+     "en": "When I was little, we travelled to Tunisia."
+    },
+    {
+     "t": "لا أجد {جواز} سفري.",
+     "en": "I can't find my passport."
+    },
+    {
+     "t": "اشتريت {تذكارا} لأمي.",
+     "en": "I bought a souvenir for my mother."
+    },
+    {
+     "t": "نقضي العطلة على {الساحل}.",
+     "en": "We spend the holiday on the coast."
+    },
+    {
+     "t": "عندما {أسافر}، آخذ الكاميرا.",
+     "en": "When I travel, I take my camera."
+    },
+    {
+     "t": "{حقيبة} السفر ثقيلة جدا.",
+     "en": "The suitcase is very heavy."
+    }
+   ],
+   "extra": [
+    {
+     "w": "حَقِيبَة سَفَر",
+     "tr": "ḥaqībat safar",
+     "en": "suitcase"
+    },
+    {
+     "w": "جَوَاز سَفَر",
+     "tr": "jawāz safar",
+     "en": "passport"
+    },
+    {
+     "w": "سَائِح",
+     "tr": "sāʾiḥ",
+     "en": "tourist"
+    },
+    {
+     "w": "تِذْكَار",
+     "tr": "tiḏkār",
+     "en": "souvenir"
+    },
+    {
+     "w": "جَزِيرَة",
+     "tr": "jazīra",
+     "en": "island"
+    },
+    {
+     "w": "سَاحِل",
+     "tr": "sāḥil",
+     "en": "coast"
+    },
+    {
+     "w": "رِحْلَة جَوِّيَّة",
+     "tr": "riḥla jawwiyya",
+     "en": "flight"
+    },
+    {
+     "w": "يُسَافِر",
+     "tr": "yusāfir",
+     "en": "to travel"
+    }
+   ]
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "{إذا} كان عندك سؤال، فاسأل في الاستقبال.",
+     "en": "If you have a question, ask at reception."
+    },
+    {
+     "t": "عندي {حجز} باسم أحمد.",
+     "en": "I have a booking under the name Ahmad."
+    },
+    {
+     "t": "أين {مفتاح} الغرفة؟",
+     "en": "Where's the room key?"
+    },
+    {
+     "t": "{المصعد} لا يعمل.",
+     "en": "The lift isn't working."
+    },
+    {
+     "t": "المكيف {معطل} في غرفتي.",
+     "en": "The air conditioning in my room is broken."
+    },
+    {
+     "t": "أريد غرفة لثلاث {ليال}.",
+     "en": "I'd like a room for three nights."
+    }
+   ],
+   "extra": [
+    {
+     "w": "اسْتِقْبَال",
+     "tr": "istiqbāl",
+     "en": "reception"
+    },
+    {
+     "w": "حَجْز",
+     "tr": "ḥajz",
+     "en": "booking"
+    },
+    {
+     "w": "غُرْفَة مُزْدَوَجَة",
+     "tr": "ġurfa muzdawaja",
+     "en": "double room"
+    },
+    {
+     "w": "مِصْعَد",
+     "tr": "miṣʿad",
+     "en": "lift"
+    },
+    {
+     "w": "مِنْشَفَة",
+     "tr": "minšafa",
+     "en": "towel"
+    },
+    {
+     "w": "يَشْتَكِي",
+     "tr": "yaštakī",
+     "en": "to complain"
+    },
+    {
+     "w": "إِقَامَة",
+     "tr": "iqāma",
+     "en": "stay"
+    },
+    {
+     "w": "مُكَيِّف",
+     "tr": "mukayyif",
+     "en": "air conditioning"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "{قد} غادر القطار.",
+     "en": "The train has already left."
+    },
+    {
+     "t": "ما {زال} الباص في المحطة.",
+     "en": "The bus is still at the station."
+    },
+    {
+     "t": "لم تصل الطائرة {بعد}.",
+     "en": "The plane hasn't arrived yet."
+    },
+    {
+     "t": "هناك {تأخير} ساعة.",
+     "en": "There's an hour's delay."
+    },
+    {
+     "t": "تذكرة {ذهاب} وإياب من فضلك.",
+     "en": "A return ticket, please."
+    },
+    {
+     "t": "هل هذا {المقعد} فارغ؟",
+     "en": "Is this seat free?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "رَصِيف",
+     "tr": "raṣīf",
+     "en": "platform"
+    },
+    {
+     "w": "تَأْخِير",
+     "tr": "taʾkhīr",
+     "en": "delay"
+    },
+    {
+     "w": "جَدْوَل",
+     "tr": "jadwal",
+     "en": "timetable"
+    },
+    {
+     "w": "ذَهَاب وَإِيَاب",
+     "tr": "ḏahāb wa-iyāb",
+     "en": "return"
+    },
+    {
+     "w": "مَقْعَد",
+     "tr": "maqʿad",
+     "en": "seat"
+    },
+    {
+     "w": "أَمْتِعَة",
+     "tr": "amtiʿa",
+     "en": "luggage"
+    },
+    {
+     "w": "بَوَّابَة",
+     "tr": "bawwāba",
+     "en": "gate"
+    },
+    {
+     "w": "مَا زَالَ",
+     "tr": "mā zāla",
+     "en": "still"
+    },
+    {
+     "w": "يُغَادِر",
+     "tr": "yuġādir",
+     "en": "to leave"
+    },
+    {
+     "w": "سَائِق",
+     "tr": "sāʾiq",
+     "en": "driver"
+    }
+   ]
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "لا {أحد} في البيت.",
+     "en": "There's nobody at home."
+    },
+    {
+     "t": "لا {شيء} في الحقيبة.",
+     "en": "There's nothing in the bag."
+    },
+    {
+     "t": "{فقدت} محفظتي في الحافلة.",
+     "en": "I lost my wallet on the bus."
+    },
+    {
+     "t": "{وجدت} مفاتيحك تحت الكرسي.",
+     "en": "I found your keys under the chair."
+    },
+    {
+     "t": "أنا {أبحث} عن هاتفي.",
+     "en": "I'm looking for my phone."
+    },
+    {
+     "t": "اذهب إلى {مكتب} المفقودات.",
+     "en": "Go to the lost property office."
+    }
+   ],
+   "extra": [
+    {
+     "w": "لَا أَحَد",
+     "tr": "lā aḥad",
+     "en": "nobody"
+    },
+    {
+     "w": "لَا شَيْء",
+     "tr": "lā šayʾ",
+     "en": "nothing"
+    },
+    {
+     "w": "مَحْفَظَة",
+     "tr": "maḥfaẓa",
+     "en": "wallet"
+    },
+    {
+     "w": "مَفَاتِيح",
+     "tr": "mafātīḥ",
+     "en": "keys"
+    },
+    {
+     "w": "ضَائِع",
+     "tr": "ḍāʾiʿ",
+     "en": "lost"
+    },
+    {
+     "w": "يَبْحَث",
+     "tr": "yabḥaṯ",
+     "en": "to look for"
+    },
+    {
+     "w": "مَكْتَب المَفْقُودَات",
+     "tr": "maktab al-mafqūdāt",
+     "en": "lost property"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "لم تمطر {منذ} شهرين.",
+     "en": "It hasn't rained for two months."
+    },
+    {
+     "t": "زرنا {الصحراء} منذ سنة.",
+     "en": "We visited the desert a year ago."
+    },
+    {
+     "t": "السماء صافية، و{النجوم} جميلة.",
+     "en": "The sky is clear, and the stars are beautiful."
+    },
+    {
+     "t": "كانت هناك {عاصفة} قوية أمس.",
+     "en": "There was a strong storm yesterday."
+    },
+    {
+     "t": "هناك {ضباب} كثير هذا الصباح.",
+     "en": "It's very foggy this morning."
+    },
+    {
+     "t": "مشينا حول {البحيرة}.",
+     "en": "We walked around the lake."
+    }
+   ],
+   "extra": [
+    {
+     "w": "طَبِيعَة",
+     "tr": "ṭabīʿa",
+     "en": "nature"
+    },
+    {
+     "w": "غَابَة",
+     "tr": "ġāba",
+     "en": "forest"
+    },
+    {
+     "w": "بُحَيْرَة",
+     "tr": "buḥayra",
+     "en": "lake"
+    },
+    {
+     "w": "زَهْرَة",
+     "tr": "zahra",
+     "en": "flower"
+    },
+    {
+     "w": "شَجَرَة",
+     "tr": "šajara",
+     "en": "tree"
+    },
+    {
+     "w": "عَاصِفَة",
+     "tr": "ʿāṣifa",
+     "en": "storm"
+    },
+    {
+     "w": "سَمَاء",
+     "tr": "samāʾ",
+     "en": "sky"
+    },
+    {
+     "w": "نُجُوم",
+     "tr": "nujūm",
+     "en": "stars"
+    },
+    {
+     "w": "ضَبَاب",
+     "tr": "ḍabāb",
+     "en": "fog"
+    },
+    {
+     "w": "صَحْرَاء",
+     "tr": "ṣaḥrāʾ",
+     "en": "desert"
+    },
+    {
+     "w": "جَفَاف",
+     "tr": "jafāf",
+     "en": "drought"
+    }
+   ]
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "أنا {سعيد} في عملي الجديد.",
+     "en": "I'm happy in my new job."
+    },
+    {
+     "t": "{أشعر} بالتعب بعد الاجتماع.",
+     "en": "I feel tired after the meeting."
+    },
+    {
+     "t": "عندي {مقابلة} عمل غدا.",
+     "en": "I have a job interview tomorrow."
+    },
+    {
+     "t": "{المدير} مشغول اليوم.",
+     "en": "The manager is busy today."
+    },
+    {
+     "t": "أنا {فخور} بهذا المشروع.",
+     "en": "I'm proud of this project."
+    },
+    {
+     "t": "أنا {متوتر} قبل الاجتماع.",
+     "en": "I'm nervous before the meeting."
+    }
+   ],
+   "extra": [
+    {
+     "w": "مُدِير",
+     "tr": "mudīr",
+     "en": "manager"
+    },
+    {
+     "w": "اجْتِمَاع",
+     "tr": "ijtimāʿ",
+     "en": "meeting"
+    },
+    {
+     "w": "رَاتِب",
+     "tr": "rātib",
+     "en": "salary"
+    },
+    {
+     "w": "مُقَابَلَة",
+     "tr": "muqābala",
+     "en": "interview"
+    },
+    {
+     "w": "مَشْرُوع",
+     "tr": "mašrūʿ",
+     "en": "project"
+    },
+    {
+     "w": "زُبُون",
+     "tr": "zubūn",
+     "en": "customer"
+    },
+    {
+     "w": "خِبْرَة",
+     "tr": "khibra",
+     "en": "experience"
+    },
+    {
+     "w": "يَشْعُر",
+     "tr": "yašʿur",
+     "en": "to feel"
+    },
+    {
+     "w": "فَخُور",
+     "tr": "fakhūr",
+     "en": "proud"
+    },
+    {
+     "w": "مَلَل",
+     "tr": "malal",
+     "en": "boredom"
+    },
+    {
+     "w": "مُتَوَتِّر",
+     "tr": "mutawattir",
+     "en": "stressed"
+    },
+    {
+     "w": "وَظِيفَة",
+     "tr": "waẓīfa",
+     "en": "job"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "{يؤلمني} ظهري.",
+     "en": "My back hurts."
+    },
+    {
+     "t": "عندي {ألم} في المعدة.",
+     "en": "I have a stomach ache."
+    },
+    {
+     "t": "عندي {صداع} شديد.",
+     "en": "I have a bad headache."
+    },
+    {
+     "t": "{ركبتي} تؤلمني بعد الجري.",
+     "en": "My knee hurts after running."
+    },
+    {
+     "t": "يؤلمني {ضرسي}، يجب أن أذهب إلى طبيب الأسنان.",
+     "en": "My tooth hurts, I must go to the dentist."
+    },
+    {
+     "t": "عندي ألم في {حلقي}.",
+     "en": "I have a sore throat."
+    }
+   ],
+   "extra": [
+    {
+     "w": "يُؤْلِمُنِي",
+     "tr": "yuʾlimunī",
+     "en": "it hurts me"
+    },
+    {
+     "w": "ظَهْرِي",
+     "tr": "ẓahrī",
+     "en": "my back"
+    },
+    {
+     "w": "أَسْنَان",
+     "tr": "asnān",
+     "en": "teeth"
+    },
+    {
+     "w": "حَلْق",
+     "tr": "ḥalq",
+     "en": "throat"
+    },
+    {
+     "w": "ضِرْس",
+     "tr": "ḍirs",
+     "en": "molar tooth"
+    },
+    {
+     "w": "صُدَاع",
+     "tr": "ṣudāʿ",
+     "en": "headache"
+    },
+    {
+     "w": "رُكْبَة",
+     "tr": "rukba",
+     "en": "knee"
+    },
+    {
+     "w": "كَتِف",
+     "tr": "katif",
+     "en": "shoulder"
+    },
+    {
+     "w": "مَعِدَة",
+     "tr": "maʿida",
+     "en": "stomach"
+    },
+    {
+     "w": "قَلَق",
+     "tr": "qalaq",
+     "en": "worry"
+    }
+   ]
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "{أظن} أن هذا التطبيق مفيد.",
+     "en": "I think this app is useful."
+    },
+    {
+     "t": "{في} رأيي، الهاتف القديم أفضل.",
+     "en": "In my opinion, the old phone is better."
+    },
+    {
+     "t": "هل عندك {شاحن}؟",
+     "en": "Do you have a charger?"
+    },
+    {
+     "t": "{البطارية} فارغة.",
+     "en": "The battery is flat."
+    },
+    {
+     "t": "لا تنس أن {تحفظ} الملف.",
+     "en": "Don't forget to save the file."
+    },
+    {
+     "t": "غيّرت {كلمة} السر.",
+     "en": "I changed my password."
+    }
+   ],
+   "extra": [
+    {
+     "w": "شَاشَة",
+     "tr": "šāša",
+     "en": "screen"
+    },
+    {
+     "w": "كَلِمَة السِّرّ",
+     "tr": "kalimat as-sirr",
+     "en": "password"
+    },
+    {
+     "w": "تَطْبِيق",
+     "tr": "taṭbīq",
+     "en": "app"
+    },
+    {
+     "w": "يُحَمِّل",
+     "tr": "yuḥammil",
+     "en": "to download"
+    },
+    {
+     "w": "شَاحِن",
+     "tr": "šāḥin",
+     "en": "charger"
+    },
+    {
+     "w": "بَطَّارِيَّة",
+     "tr": "baṭṭāriyya",
+     "en": "battery"
+    },
+    {
+     "w": "مِلَفّ",
+     "tr": "milaff",
+     "en": "file"
+    },
+    {
+     "w": "يَحْفَظ",
+     "tr": "yaḥfaẓ",
+     "en": "to save"
+    },
+    {
+     "w": "يَحْذِف",
+     "tr": "yaḥḏif",
+     "en": "to delete"
+    },
+    {
+     "w": "أَظُنّ",
+     "tr": "aẓunn",
+     "en": "I think"
+    },
+    {
+     "w": "فِي رَأْيِي",
+     "tr": "fī raʾyī",
+     "en": "in my opinion"
+    },
+    {
+     "w": "مُفِيد",
+     "tr": "mufīd",
+     "en": "useful"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "{بكم} هذه الساعة؟",
+     "en": "How much is this watch?"
+    },
+    {
+     "t": "هل {تقبل} البطاقة؟",
+     "en": "Do you take cards?"
+    },
+    {
+     "t": "هل عندك شيء {أرخص}؟",
+     "en": "Do you have anything cheaper?"
+    },
+    {
+     "t": "هل يمكن أن {تغلفها}؟ هي هدية.",
+     "en": "Could you wrap it? It's a present."
+    },
+    {
+     "t": "الدكان {مغلق} يوم الجمعة.",
+     "en": "The shop is closed on Friday."
+    },
+    {
+     "t": "ادفع عند {الصندوق} من فضلك.",
+     "en": "Please pay at the till."
+    }
+   ],
+   "extra": [
+    {
+     "w": "بِكَمْ هَذَا",
+     "tr": "bikam hāḏā",
+     "en": "how much is this"
+    },
+    {
+     "w": "هَلْ تَقْبَل",
+     "tr": "hal taqbal",
+     "en": "do you accept"
+    },
+    {
+     "w": "صُنْدُوق",
+     "tr": "ṣundūq",
+     "en": "till"
+    },
+    {
+     "w": "بَائِع",
+     "tr": "bāʾiʿ",
+     "en": "shopkeeper"
+    },
+    {
+     "w": "يُغَلِّف",
+     "tr": "yuġallif",
+     "en": "to wrap"
+    },
+    {
+     "w": "وَاجِهَة",
+     "tr": "wājiha",
+     "en": "shop window"
+    },
+    {
+     "w": "مَارْكَة",
+     "tr": "mārka",
+     "en": "brand"
+    },
+    {
+     "w": "يُبَدِّل",
+     "tr": "yubaddil",
+     "en": "to exchange"
+    },
+    {
+     "w": "كِيس",
+     "tr": "kīs",
+     "en": "bag"
+    },
+    {
+     "w": "مَفْتُوح",
+     "tr": "maftūḥ",
+     "en": "open"
+    },
+    {
+     "w": "مُغْلَق",
+     "tr": "muġlaq",
+     "en": "closed"
+    },
+    {
+     "w": "أَرْخَص",
+     "tr": "arkhaṣ",
+     "en": "cheaper"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "عندي {حرارة} منذ أمس.",
+     "en": "I've had a fever since yesterday."
+    },
+    {
+     "t": "عندي {حساسية} من الغبار.",
+     "en": "I'm allergic to dust."
+    },
+    {
+     "t": "أشعر {بدوخة}.",
+     "en": "I feel dizzy."
+    },
+    {
+     "t": "عندي {نزلة} برد.",
+     "en": "I have a cold."
+    },
+    {
+     "t": "الطبيب {يفحص} المريض.",
+     "en": "The doctor is examining the patient."
+    },
+    {
+     "t": "اذهب إلى {الطوارئ} فورا.",
+     "en": "Go to the emergency room right away."
+    }
+   ],
+   "extra": [
+    {
+     "w": "حَرَارَة",
+     "tr": "ḥarāra",
+     "en": "temperature, fever"
+    },
+    {
+     "w": "دَوْخَة",
+     "tr": "dawkha",
+     "en": "dizziness"
+    },
+    {
+     "w": "حَسَاسِيَّة",
+     "tr": "ḥassāsiyya",
+     "en": "allergy"
+    },
+    {
+     "w": "شَرَاب",
+     "tr": "šarāb",
+     "en": "syrup"
+    },
+    {
+     "w": "طَوَارِئ",
+     "tr": "ṭawāriʾ",
+     "en": "emergency"
+    },
+    {
+     "w": "أَعْرَاض",
+     "tr": "aʿrāḍ",
+     "en": "symptoms"
+    },
+    {
+     "w": "إِنْفُلُونْزَا",
+     "tr": "influwanzā",
+     "en": "flu"
+    },
+    {
+     "w": "يَتَقَيَّأ",
+     "tr": "yataqayyaʾ",
+     "en": "to vomit"
+    },
+    {
+     "w": "مُنْذُ أَمْس",
+     "tr": "munḏu ams",
+     "en": "since yesterday"
+    },
+    {
+     "w": "نَزْلَة بَرْد",
+     "tr": "nazlat bard",
+     "en": "cold"
+    },
+    {
+     "w": "يَفْحَص",
+     "tr": "yafḥaṣ",
+     "en": "to examine"
+    },
+    {
+     "w": "ضَغْط",
+     "tr": "ḍaġṭ",
+     "en": "blood pressure"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "امش {على} طول، ثم لف يمينا.",
+     "en": "Go straight ahead, then turn right."
+    },
+    {
+     "t": "{لف} يسارا عند الإشارة.",
+     "en": "Turn left at the lights."
+    },
+    {
+     "t": "اعبر {الشارع} بعد الدوار.",
+     "en": "Cross the street after the roundabout."
+    },
+    {
+     "t": "هل يمكن أن {تدلني} على المحطة؟",
+     "en": "Could you show me the way to the station?"
+    },
+    {
+     "t": "ما {عنوان} الفندق؟",
+     "en": "What's the hotel's address?"
+    },
+    {
+     "t": "{ضعت} في هذه المدينة.",
+     "en": "I got lost in this city."
+    }
+   ],
+   "extra": [
+    {
+     "w": "عَلَى طُول",
+     "tr": "ʿalā ṭūl",
+     "en": "straight ahead"
+    },
+    {
+     "w": "لِفّ",
+     "tr": "liff",
+     "en": "turn"
+    },
+    {
+     "w": "إِشَارَة المُرُور",
+     "tr": "išārat al-murūr",
+     "en": "traffic light"
+    },
+    {
+     "w": "دَوَّار",
+     "tr": "dawwār",
+     "en": "roundabout"
+    },
+    {
+     "w": "زَاوِيَة",
+     "tr": "zāwiya",
+     "en": "corner"
+    },
+    {
+     "w": "يَعْبُر",
+     "tr": "yaʿbur",
+     "en": "to cross"
+    },
+    {
+     "w": "ضَاعَ",
+     "tr": "ḍāʿa",
+     "en": "got lost"
+    },
+    {
+     "w": "يَدُلّ",
+     "tr": "yadull",
+     "en": "to show the way"
+    },
+    {
+     "w": "مَسَافَة",
+     "tr": "masāfa",
+     "en": "distance"
+    },
+    {
+     "w": "عُنْوَان",
+     "tr": "ʿunwān",
+     "en": "address"
+    },
+    {
+     "w": "تَقَاطُع",
+     "tr": "taqāṭuʿ",
+     "en": "junction"
+    },
+    {
+     "w": "جِهَة",
+     "tr": "jiha",
+     "en": "direction"
+    }
+   ]
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "أدرس العربية {لأتعلم} القرآن.",
+     "en": "I study Arabic to learn the Quran."
+    },
+    {
+     "t": "أعمل كثيرا {كي} أسافر في الصيف.",
+     "en": "I work a lot so that I can travel in summer."
+    },
+    {
+     "t": "ما {الفرق} بين هذين الكتابين؟",
+     "en": "What's the difference between these two books?"
+    },
+    {
+     "t": "هذا الهاتف {مثل} هاتفي.",
+     "en": "This phone is like mine."
+    },
+    {
+     "t": "لهما {نفس} اللون.",
+     "en": "They're the same colour."
+    },
+    {
+     "t": "أذهب إلى {المكتبة} لأقرأ.",
+     "en": "I go to the library to read."
+    }
+   ],
+   "extra": [
+    {
+     "w": "يَتَعَلَّم",
+     "tr": "yataʿallam",
+     "en": "to learn"
+    },
+    {
+     "w": "مَهَارَة",
+     "tr": "mahāra",
+     "en": "skill"
+    },
+    {
+     "w": "هَدَف",
+     "tr": "hadaf",
+     "en": "goal"
+    },
+    {
+     "w": "مَكْتَبَة",
+     "tr": "maktaba",
+     "en": "library"
+    },
+    {
+     "w": "مِنْحَة",
+     "tr": "minḥa",
+     "en": "scholarship"
+    },
+    {
+     "w": "يُقَارِن",
+     "tr": "yuqārin",
+     "en": "to compare"
+    },
+    {
+     "w": "فَرْق",
+     "tr": "farq",
+     "en": "difference"
+    }
+   ]
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "أعرف {أن} التدخين ممنوع هنا.",
+     "en": "I know smoking is forbidden here."
+    },
+    {
+     "t": "{التدخين} ممنوع في المستشفى.",
+     "en": "Smoking is forbidden in the hospital."
+    },
+    {
+     "t": "{انتبه}، الأرض مبللة!",
+     "en": "Be careful, the floor is wet!"
+    },
+    {
+     "t": "حزام {الأمان} ضروري.",
+     "en": "The seatbelt is required."
+    },
+    {
+     "t": "أنصحك {أن} تنام مبكرا.",
+     "en": "I advise you to sleep early."
+    },
+    {
+     "t": "هذه {قاعدة} مهمة.",
+     "en": "This is an important rule."
+    }
+   ],
+   "extra": [
+    {
+     "w": "قَانُون",
+     "tr": "qānūn",
+     "en": "law"
+    },
+    {
+     "w": "مَمْنُوع",
+     "tr": "mamnūʿ",
+     "en": "forbidden"
+    },
+    {
+     "w": "مَسْمُوح",
+     "tr": "masmūḥ",
+     "en": "allowed"
+    },
+    {
+     "w": "حِزَام الأَمَان",
+     "tr": "ḥizām al-amān",
+     "en": "seatbelt"
+    },
+    {
+     "w": "التَّدْخِين",
+     "tr": "at-tadkhīn",
+     "en": "smoking"
+    },
+    {
+     "w": "نَصِيحَة",
+     "tr": "naṣīḥa",
+     "en": "advice"
+    },
+    {
+     "w": "يَنْصَح",
+     "tr": "yanṣaḥ",
+     "en": "to advise"
+    },
+    {
+     "w": "ضَرُورِيّ",
+     "tr": "ḍarūriyy",
+     "en": "necessary"
+    },
+    {
+     "w": "انْتَبِهْ",
+     "tr": "intabih",
+     "en": "be careful"
+    },
+    {
+     "w": "قَاعِدَة",
+     "tr": "qāʿida",
+     "en": "rule"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "من {الأفضل} أن تتصل بالشرطة.",
+     "en": "It's better to call the police."
+    },
+    {
+     "t": "هاتفي {مكسور}.",
+     "en": "My phone is broken."
+    },
+    {
+     "t": "{نسيت} مفاتيحي في البيت.",
+     "en": "I forgot my keys at home."
+    },
+    {
+     "t": "أحتاج إلى {مساعدة} من فضلك.",
+     "en": "I need help, please."
+    },
+    {
+     "t": "هل تستطيع أن {تصلح} الغسالة؟",
+     "en": "Can you fix the washing machine?"
+    },
+    {
+     "t": "وقع {حادث} على الطريق.",
+     "en": "There was an accident on the road."
+    }
+   ],
+   "extra": [
+    {
+     "w": "مَكْسُور",
+     "tr": "maksūr",
+     "en": "broken"
+    },
+    {
+     "w": "عُطْل",
+     "tr": "ʿuṭl",
+     "en": "breakdown"
+    },
+    {
+     "w": "مُسْتَعْجِل",
+     "tr": "mustaʿjil",
+     "en": "urgent"
+    },
+    {
+     "w": "يُصْلِح",
+     "tr": "yuṣliḥ",
+     "en": "to fix"
+    },
+    {
+     "w": "سَرِقَة",
+     "tr": "sariqa",
+     "en": "theft"
+    },
+    {
+     "w": "حَادِث",
+     "tr": "ḥādiṯ",
+     "en": "accident"
+    },
+    {
+     "w": "حَلّ",
+     "tr": "ḥall",
+     "en": "solution"
+    },
+    {
+     "w": "مِنَ الأَفْضَل",
+     "tr": "mina l-afḍal",
+     "en": "it's better"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "{أود} أن أقول شيئا.",
+     "en": "I'd like to say something."
+    },
+    {
+     "t": "أود {أن} أزور مكة.",
+     "en": "I'd like to visit Mecca."
+    },
+    {
+     "t": "أنا {أوافق} على رأيك.",
+     "en": "I agree with you."
+    },
+    {
+     "t": "هذه {فكرة} جيدة.",
+     "en": "That's a good idea."
+    },
+    {
+     "t": "أنا {متفائل} بالمستقبل.",
+     "en": "I'm optimistic about the future."
+    },
+    {
+     "t": "كنت {متفاجئا} بالخبر.",
+     "en": "I was surprised by the news."
+    }
+   ],
+   "extra": [
+    {
+     "w": "رَأْي",
+     "tr": "raʾy",
+     "en": "opinion"
+    },
+    {
+     "w": "يُوَافِق",
+     "tr": "yuwāfiq",
+     "en": "to agree"
+    },
+    {
+     "w": "مَعَهُ حَقّ",
+     "tr": "maʿahu ḥaqq",
+     "en": "he's right"
+    },
+    {
+     "w": "شُعُور",
+     "tr": "šuʿūr",
+     "en": "feeling"
+    },
+    {
+     "w": "مُتَفَائِل",
+     "tr": "mutafāʾil",
+     "en": "optimistic"
+    },
+    {
+     "w": "مُتَفَاجِئ",
+     "tr": "mutafājiʾ",
+     "en": "surprised"
+    },
+    {
+     "w": "غَيُور",
+     "tr": "ġayūr",
+     "en": "jealous"
+    },
+    {
+     "w": "يَعْتَقِد",
+     "tr": "yaʿtaqid",
+     "en": "to believe"
+    },
+    {
+     "w": "يُحِسّ",
+     "tr": "yuḥiss",
+     "en": "to sense"
+    }
+   ]
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "زرعنا {شجرتين} في الحديقة.",
+     "en": "We planted two trees in the garden."
+    },
+    {
+     "t": "عندي {كتابان} عن البيئة.",
+     "en": "I have two books about the environment."
+    },
+    {
+     "t": "{التلوث} مشكلة كبيرة.",
+     "en": "Pollution is a big problem."
+    },
+    {
+     "t": "يجب أن {نحمي} كوكبنا.",
+     "en": "We must protect our planet."
+    },
+    {
+     "t": "قلّل من {البلاستيك}.",
+     "en": "Use less plastic."
+    },
+    {
+     "t": "{إعادة} التدوير مهمة للبيئة.",
+     "en": "Recycling is important for the environment."
+    }
+   ],
+   "extra": [
+    {
+     "w": "بِيئَة",
+     "tr": "bīʾa",
+     "en": "environment"
+    },
+    {
+     "w": "تَلَوُّث",
+     "tr": "talawwuṯ",
+     "en": "pollution"
+    },
+    {
+     "w": "بِلَاسْتِيك",
+     "tr": "blāstīk",
+     "en": "plastic"
+    },
+    {
+     "w": "طَاقَة",
+     "tr": "ṭāqa",
+     "en": "energy"
+    },
+    {
+     "w": "يَحْمِي",
+     "tr": "yaḥmī",
+     "en": "to protect"
+    },
+    {
+     "w": "كَوْكَب",
+     "tr": "kawkab",
+     "en": "planet"
+    },
+    {
+     "w": "نِفَايَات",
+     "tr": "nifāyāt",
+     "en": "waste"
+    },
+    {
+     "w": "شَجَرَتَان",
+     "tr": "šajaratān",
+     "en": "two trees"
+    },
+    {
+     "w": "بَحْرَان",
+     "tr": "baḥrān",
+     "en": "two seas"
+    },
+    {
+     "w": "إِعَادَة التَّدْوِير",
+     "tr": "iʿādat at-tadwīr",
+     "en": "recycling"
+    },
+    {
+     "w": "مُنَاخ",
+     "tr": "munākh",
+     "en": "climate"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "الحقول {خضراء} في الربيع.",
+     "en": "The fields are green in spring."
+    },
+    {
+     "t": "السيارة {الحمراء} لأخي.",
+     "en": "The red car is my brother's."
+    },
+    {
+     "t": "في المدينة {زحمة} كثيرة.",
+     "en": "There's a lot of traffic in the city."
+    },
+    {
+     "t": "في {الريف} هواء نقي.",
+     "en": "There's fresh air in the countryside."
+    },
+    {
+     "t": "جدي {فلاح} في قرية صغيرة.",
+     "en": "My grandfather is a farmer in a small village."
+    },
+    {
+     "t": "{الحياة} في الريف هادئة.",
+     "en": "Life in the countryside is quiet."
+    }
+   ],
+   "extra": [
+    {
+     "w": "رِيف",
+     "tr": "rīf",
+     "en": "countryside"
+    },
+    {
+     "w": "مُدُن",
+     "tr": "mudun",
+     "en": "cities"
+    },
+    {
+     "w": "ضَوَاحِي",
+     "tr": "ḍawāḥī",
+     "en": "suburbs"
+    },
+    {
+     "w": "زَحْمَة",
+     "tr": "zaḥma",
+     "en": "traffic jam"
+    },
+    {
+     "w": "هَوَاء نَقِيّ",
+     "tr": "hawāʾ naqiyy",
+     "en": "fresh air"
+    },
+    {
+     "w": "فَلَّاح",
+     "tr": "fallāḥ",
+     "en": "farmer"
+    },
+    {
+     "w": "حَقْل",
+     "tr": "ḥaql",
+     "en": "field"
+    },
+    {
+     "w": "خَضْرَاء",
+     "tr": "khaḍrāʾ",
+     "en": "green (f)"
+    },
+    {
+     "w": "صَفْرَاء",
+     "tr": "ṣafrāʾ",
+     "en": "yellow (f)"
+    },
+    {
+     "w": "حَمْرَاء",
+     "tr": "ḥamrāʾ",
+     "en": "red (f)"
+    },
+    {
+     "w": "بُيُوت",
+     "tr": "buyūt",
+     "en": "houses"
+    }
+   ]
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "أدرس {كل} يوم.",
+     "en": "I study every day."
+    },
+    {
+     "t": "{بعض} الناس يحبون السفر.",
+     "en": "Some people love travelling."
+    },
+    {
+     "t": "{حلمي} أن أصبح طبيبة.",
+     "en": "My dream is to become a doctor."
+    },
+    {
+     "t": "{يوما} ما سأفتح شركتي الخاصة.",
+     "en": "One day I'll open my own company."
+    },
+    {
+     "t": "ما {خطتك} للمستقبل؟",
+     "en": "What's your plan for the future?"
+    },
+    {
+     "t": "أريد أن {أحقق} أحلامي.",
+     "en": "I want to achieve my dreams."
+    }
+   ],
+   "extra": [
+    {
+     "w": "حُلْم",
+     "tr": "ḥulm",
+     "en": "dream"
+    },
+    {
+     "w": "مُسْتَقْبَل",
+     "tr": "mustaqbal",
+     "en": "future"
+    },
+    {
+     "w": "طُمُوح",
+     "tr": "ṭumūḥ",
+     "en": "ambition"
+    },
+    {
+     "w": "يُحَقِّق",
+     "tr": "yuḥaqqiq",
+     "en": "to achieve"
+    },
+    {
+     "w": "شَرِكَتِي الخَاصَّة",
+     "tr": "šarikatī al-khāṣṣa",
+     "en": "my own company"
+    },
+    {
+     "w": "يَوْمًا مَا",
+     "tr": "yawman mā",
+     "en": "one day"
+    },
+    {
+     "w": "يُخَطِّط",
+     "tr": "yukhaṭṭiṭ",
+     "en": "to plan"
+    },
+    {
+     "w": "خُطَّة",
+     "tr": "khuṭṭa",
+     "en": "plan"
+    },
+    {
+     "w": "نَجَاح",
+     "tr": "najāḥ",
+     "en": "success"
+    },
+    {
+     "w": "يَحْلُم",
+     "tr": "yaḥlum",
+     "en": "to dream"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "{ماذا} حدث بعد ذلك؟",
+     "en": "What happened after that?"
+    },
+    {
+     "t": "{ما} هذا الصوت؟",
+     "en": "What's that noise?"
+    },
+    {
+     "t": "{فجأة} انقطعت الكهرباء.",
+     "en": "Suddenly the power went out."
+    },
+    {
+     "t": "في {البداية} كنت خائفا.",
+     "en": "At first I was scared."
+    },
+    {
+     "t": "{ثم} ضحكنا كثيرا.",
+     "en": "Then we laughed a lot."
+    },
+    {
+     "t": "في {النهاية} وجدنا القطة.",
+     "en": "In the end we found the cat."
+    }
+   ],
+   "extra": [
+    {
+     "w": "فِي البِدَايَة",
+     "tr": "fī l-bidāya",
+     "en": "at first"
+    },
+    {
+     "w": "فِي النِّهَايَة",
+     "tr": "fī n-nihāya",
+     "en": "in the end"
+    },
+    {
+     "w": "بَطَل",
+     "tr": "baṭal",
+     "en": "hero"
+    },
+    {
+     "w": "خَبَر",
+     "tr": "khabar",
+     "en": "news"
+    },
+    {
+     "w": "يَحْكِي",
+     "tr": "yaḥkī",
+     "en": "to tell"
+    }
+   ]
+  }
+ },
+ "groups": [
+  [
+   "ar590",
+   "ar220"
+  ],
+  [
+   "ar31",
+   "ar356",
+   "ar862",
+   "ar750",
+   "ar189",
+   "ar192"
+  ],
+  [
+   "ar416",
+   "ar804"
+  ],
+  [
+   "ar803",
+   "ar707"
+  ],
+  [
+   "ar429",
+   "ar256"
+  ],
+  [
+   "ar857",
+   "ar327"
+  ],
+  [
+   "ar774",
+   "ar384",
+   "ar738"
+  ],
+  [],
+  [
+   "ar425",
+   "ar494"
+  ],
+  [
+   "ar428"
+  ],
+  [
+   "ar248"
+  ],
+  [
+   "ar798",
+   "ar799",
+   "ar289",
+   "ar796"
+  ],
+  [
+   "ar258",
+   "ar486",
+   "ar349",
+   "ar330"
+  ],
+  [
+   "ar807",
+   "ar340"
+  ],
+  [
+   "ar751",
+   "ar370",
+   "ar400",
+   "ar260",
+   "ar38"
+  ],
+  [
+   "ar343"
+  ],
+  [],
+  [
+   "ar226",
+   "ar565"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "ar297",
+   "ar679",
+   "ar236",
+   "ar522",
+   "ar379"
+  ],
+  [
+   "ar130",
+   "ar458"
+  ],
+  [
+   "ar278",
+   "ar749",
+   "ar478",
+   "ar837"
+  ],
+  [
+   "ar230",
+   "ar271",
+   "ar268"
+  ],
+  [],
+  [
+   "ar316"
+  ],
+  [
+   "ar421",
+   "ar500"
+  ],
+  [
+   "ar861",
+   "ar805",
+   "ar724",
+   "ar508",
+   "ar291",
+   "ar806",
+   "ar344"
+  ]
+ ]
+}

@@ -1,0 +1,248 @@
+## 1
+W: hallo=hello; tschüss=bye; guten Morgen=good morning; guten Tag=good day, hello; guten Abend=good evening; gute Nacht=good night; auf Wiedersehen=goodbye; bis morgen=see you tomorrow; danke=thanks; bitte=please, you're welcome; Entschuldigung=sorry, excuse me; Herr=Mr
+{Hallo}, Anna! Wie geht's?|Hi, Anna! How are you?
+{Guten Morgen}, Frau Schmidt.|Good morning, Mrs Schmidt.
+Vielen {Dank}! — Bitte.|Thank you very much! — You're welcome.
+{Entschuldigung}, wo ist der Bahnhof?|Excuse me, where's the station?
+Tschüss, {bis morgen}!|Bye, see you tomorrow!
+{Gute Nacht}, schlaf gut!|Good night, sleep well!
+## 2
+W: Name=name; heißen=to be called; sein=to be; ich=I; du=you; er=he; sie=she; Sie=you (formal); Student=student; freut mich=nice to meet you; auch=also; woher=where from
+Ich {heiße} Jonas. Und du?|My name is Jonas. And you?
+Wie ist Ihr {Name}?|What's your name?
+Ich {bin} Studentin.|I'm a student.
+{Freut mich}, Lena.|Nice to meet you, Lena.
+Er ist {auch} aus Berlin.|He's from Berlin too.
+{Woher} kommst du?|Where are you from?
+## 3
+W: Land=country; Sprache=language; Deutschland=Germany; Österreich=Austria; die Schweiz=Switzerland; Deutsch=German; Englisch=English; Stadt=city; sprechen=to speak; ein bisschen=a little; Japan=Japan; kommen=to come
+Ich komme aus {Österreich}.|I'm from Austria.
+Ich spreche {ein bisschen} Deutsch.|I speak a little German.
+Das {Land} ist sehr schön.|The country is very beautiful.
+Die {Sprache} ist nicht leicht.|The language isn't easy.
+München ist eine große {Stadt}.|Munich is a big city.
+Sie {spricht} Englisch und Japanisch.|She speaks English and Japanese.
+## 4
+W: Familie=family; Vater=father; Mutter=mother; Bruder=brother; Schwester=sister; Sohn=son; Tochter=daughter; Opa=grandpa; Oma=grandma; Eltern=parents; Kind=child; verheiratet=married
+Das ist meine {Familie}.|This is my family.
+Ich habe einen {Bruder} und eine Schwester.|I have a brother and a sister.
+Meine {Oma} wohnt in Hamburg.|My grandma lives in Hamburg.
+Sie hat eine {Tochter}.|She has a daughter.
+Meine {Eltern} sind sehr nett.|My parents are very nice.
+Mein Bruder ist {verheiratet}.|My brother is married.
+## 5
+W: eins=one; zwei=two; drei=three; fünf=five; zehn=ten; zwanzig=twenty; dreißig=thirty; Jahr=year; alt=old; Nummer=number; wie viele=how many; Kinder=children
+Ich bin zwanzig {Jahre} alt.|I'm twenty years old.
+Wie {alt} bist du?|How old are you?
+Ich habe zwei {Kinder}.|I have two children.
+Wie ist deine {Nummer}?|What's your number?
+{Wie viele} Geschwister hast du?|How many siblings do you have?
+Meine Tochter ist {zehn}.|My daughter is ten.
+## 6
+W: Arbeit=work; arbeiten=to work; Arzt=doctor; Lehrer=teacher; Kellner=waiter; Ingenieur=engineer; Krankenschwester=nurse; Büro=office; Krankenhaus=hospital; Geschäft=shop; Firma=company; Koch=cook
+Ich {habe} eine neue Arbeit.|I have a new job.
+Meine Mutter ist {Ärztin}.|My mother is a doctor.
+Er {arbeitet} in einem Krankenhaus.|He works in a hospital.
+Hast du ein {Büro}?|Do you have an office?
+Mein Vater ist {Koch}.|My father is a cook.
+Sie arbeitet bei einer großen {Firma}.|She works for a big company.
+## 7
+W: heute=today; morgen=tomorrow; gestern=yesterday; Montag=Monday; Dienstag=Tuesday; Mittwoch=Wednesday; Donnerstag=Thursday; Freitag=Friday; Samstag=Saturday; Sonntag=Sunday; Woche=week; Uhr=o'clock
+{Heute} ist Montag.|Today is Monday.
+Am {Samstag} spiele ich Fußball.|On Saturday I play football.
+Wir {lernen} am Dienstag Deutsch.|We study German on Tuesday.
+Die {Woche} ist lang.|The week is long.
+{Morgen} habe ich frei.|I'm off tomorrow.
+Am {Sonntag} schlafe ich lange.|On Sunday I sleep in.
+## 8
+W: aufstehen=to get up; Frühstück=breakfast; duschen=to shower; früh=early; spät=late; immer=always; nie=never; Morgen=morning; Abend=evening; schlafen=to sleep; zuerst=first; dann=then
+Um sieben Uhr {stehe} ich auf.|I get up at seven.
+Zuerst {dusche} ich, dann frühstücke ich.|First I shower, then I have breakfast.
+Am {Abend} lese ich ein Buch.|In the evening I read a book.
+Morgens trinke ich {immer} Kaffee.|In the mornings I always drink coffee.
+Ich gehe {spät} ins Bett.|I go to bed late.
+Das {Frühstück} ist fertig.|Breakfast is ready.
+## 9
+W: Essen=food; Brot=bread; Reis=rice; Hähnchen=chicken; Fisch=fish; Fleisch=meat; Ei=egg; Käse=cheese; Obst=fruit; Apfel=apple; Gemüse=vegetables; essen=to eat
+Was {isst} du gern?|What do you like to eat?
+Isst du {Fleisch}?|Do you eat meat?
+Wo ist das {Brot}?|Where's the bread?
+Möchtest du einen {Apfel}?|Would you like an apple?
+Isst du {Fisch}?|Do you eat fish?
+Ich esse viel {Gemüse}.|I eat a lot of vegetables.
+## 10
+W: Kaffee=coffee; Tee=tea; Wasser=water; Milch=milk; Saft=juice; Bier=beer; Wein=wine; Glas=glass; Tasse=cup; trinken=to drink; kein=no, not a; nicht=not
+Ich trinke {keinen} Kaffee.|I don't drink coffee.
+Ich trinke {nicht} gern Bier.|I don't like drinking beer.
+Ein {Glas} Wasser, bitte.|A glass of water, please.
+Eine {Tasse} Tee, bitte.|A cup of tea, please.
+Der {Saft} ist kalt.|The juice is cold.
+Möchtest du {Milch}?|Would you like milk?
+## 11
+W: Haus=house; Wohnung=flat; Küche=kitchen; Schlafzimmer=bedroom; Bad=bathroom; Wohnzimmer=living room; Tisch=table; Stuhl=chair; Bett=bed; Fenster=window; Tür=door; wohnen=to live
+Ich {wohne} in einer kleinen Wohnung.|I live in a small flat.
+Die {Küche} ist groß und hell.|The kitchen is big and bright.
+Das {Bad} ist neu.|The bathroom is new.
+Der {Tisch} ist alt.|The table is old.
+Das {Schlafzimmer} ist ruhig.|The bedroom is quiet.
+Mach bitte das {Fenster} zu.|Please close the window.
+## 12
+W: Bank=bank; Apotheke=pharmacy; Supermarkt=supermarket; Park=park; Straße=street; Platz=square; Bahnhof=station; Museum=museum; Restaurant=restaurant; Kino=cinema; suchen=to look for; Post=post office
+Ich {suche} den Bahnhof.|I'm looking for the station.
+Siehst du den {Park}?|Can you see the park?
+Ich brauche einen {Supermarkt}.|I need a supermarket.
+Die {Apotheke} ist neben der Bank.|The pharmacy is next to the bank.
+Wir gehen heute ins {Kino}.|We're going to the cinema today.
+Die {Post} ist am Marktplatz.|The post office is on the market square.
+## 13
+W: rechts=right; links=left; geradeaus=straight on; weit=far; nah=near; hier=here; dort=there; Karte=map; Ecke=corner; Weg=way; mein=my; dein=your
+Gehen Sie {geradeaus}.|Go straight on.
+Dann biegen Sie {links} ab.|Then turn left.
+Ist das {weit}?|Is it far?
+Wo ist {mein} Handy?|Where's my phone?
+Ist das {dein} Fahrrad?|Is that your bike?
+Die Bank ist an der {Ecke}.|The bank is on the corner.
+## 14
+W: kaufen=to buy; Preis=price; teuer=expensive; billig=cheap; Geld=money; Karte=card; Euro=euro; Tasche=bag; Markt=market; kosten=to cost; bezahlen=to pay; offen=open
+Was {kostet} das?|How much does that cost?
+Das ist zu {teuer}.|That's too expensive.
+Das kostet zwanzig {Euro}.|That costs twenty euros.
+Kann ich mit {Karte} bezahlen?|Can I pay by card?
+Ich {kaufe} Brot und Käse.|I'm buying bread and cheese.
+Der {Markt} ist am Samstag offen.|The market is open on Saturday.
+## 15
+W: Kleidung=clothes; Hemd=shirt; T-Shirt=T-shirt; Hose=trousers; Rock=skirt; Kleid=dress; Schuhe=shoes; Jacke=jacket; rot=red; blau=blue; schwarz=black; weiß=white
+Das Geschäft öffnet um neun {Uhr}.|The shop opens at nine o'clock.
+Ich brauche eine neue {Hose}.|I need new trousers.
+Das {Kleid} ist rot.|The dress is red.
+Meine {Schuhe} sind schwarz.|My shoes are black.
+Die {Jacke} ist warm.|The jacket is warm.
+Ich trage gern {blau}.|I like wearing blue.
+## 16
+W: Wetter=weather; Sonne=sun; Regen=rain; Wind=wind; Wolke=cloud; Schnee=snow; Regenschirm=umbrella; regnen=to rain; warm=warm; kalt=cold; gern=gladly, like to; mögen=to like
+Wie ist das {Wetter} heute?|What's the weather like today?
+Ich mag die {Sonne}.|I like the sun.
+Es {regnet} schon wieder.|It's raining again.
+Ich gehe {gern} spazieren.|I like going for walks.
+Nimm deinen {Regenschirm} mit.|Take your umbrella.
+Im Winter ist es {kalt}.|It's cold in winter.
+## 17
+W: lesen=to read; Buch=book; Musik=music; Film=film; tanzen=to dance; singen=to sing; kochen=to cook; malen=to paint; reisen=to travel; Foto=photo; Gitarre=guitar; Freizeit=free time
+Ich {kann} Gitarre spielen.|I can play the guitar.
+Ich {will} mehr lesen.|I want to read more.
+In meiner {Freizeit} höre ich Musik.|In my free time I listen to music.
+Sie {tanzt} sehr gut.|She dances very well.
+Das {Buch} ist spannend.|The book is exciting.
+Wir {kochen} am Wochenende zusammen.|We cook together at the weekend.
+## 18
+W: Sport=sport; Fußball=football; spielen=to play; laufen=to run; schwimmen=to swim; Mannschaft=team; Spiel=match; Schwimmbad=swimming pool; Fahrrad=bicycle; gewinnen=to win; Ball=ball; müssen=to have to
+Ich {muss} heute trainieren.|I have to train today.
+Wir {spielen} jeden Samstag Fußball.|We play football every Saturday.
+Unsere {Mannschaft} gewinnt oft.|Our team often wins.
+Ich gehe ins {Schwimmbad}.|I'm going to the swimming pool.
+Das {Spiel} beginnt um drei.|The match starts at three.
+Ich fahre mit dem {Fahrrad}.|I go by bike.
+## 19
+W: Körper=body; Kopf=head; Hand=hand; Fuß=foot; Auge=eye; Mund=mouth; Arm=arm; Bein=leg; Bauch=stomach; krank=ill; anrufen=to call; Arzt=doctor
+Ich {rufe} den Arzt an.|I'm calling the doctor.
+Mein {Kopf} tut weh.|My head hurts.
+Ich bin heute {krank}.|I'm ill today.
+Wasch dir die {Hände}.|Wash your hands.
+Sie hat blaue {Augen}.|She has blue eyes.
+Mein {Bein} tut weh.|My leg hurts.
+## 20
+W: froh=glad; traurig=sad; müde=tired; wütend=angry; nervös=nervous; ruhig=calm; glücklich=happy; Angst=fear; fahren=to drive, to go; sehen=to see; nehmen=to take; geben=to give
+Du {siehst} müde aus.|You look tired.
+Er {fährt} morgen nach Berlin.|He's going to Berlin tomorrow.
+Ich bin sehr {glücklich}.|I'm very happy.
+Warum bist du {traurig}?|Why are you sad?
+Ich habe {Angst} vor Hunden.|I'm afraid of dogs.
+Sie {nimmt} den Bus.|She takes the bus.
+## 21
+W: Tier=animal; Hund=dog; Katze=cat; Vogel=bird; Pferd=horse; Kuh=cow; Maus=mouse; Bauernhof=farm; unter=under; auf=on; neben=next to; hinter=behind
+Die Katze liegt {auf} dem Sofa.|The cat is lying on the sofa.
+Der Hund schläft {unter} dem Tisch.|The dog sleeps under the table.
+Hast du ein {Haustier}?|Do you have a pet?
+Auf dem {Bauernhof} gibt es Kühe.|There are cows on the farm.
+Mein {Hund} heißt Bello.|My dog is called Bello.
+Die {Vögel} singen am Morgen.|The birds sing in the morning.
+## 22
+W: Schule=school; Klasse=class; Schüler=pupil; Prüfung=exam; Hausaufgaben=homework; Heft=exercise book; Kuli=pen; Tafel=board; lernen=to learn; Frage=question; Antwort=answer; Lehrerin=teacher (f)
+Ich gehe zur {Schule}.|I go to school.
+Morgen habe ich eine {Prüfung}.|I have an exam tomorrow.
+Ich mache meine {Hausaufgaben}.|I'm doing my homework.
+Hast du einen {Kuli}?|Do you have a pen?
+Die Lehrerin schreibt an die {Tafel}.|The teacher writes on the board.
+Ich habe eine {Frage}.|I have a question.
+## 23
+W: Bus=bus; Zug=train; U-Bahn=underground; Auto=car; Taxi=taxi; Flugzeug=plane; Fahrkarte=ticket; Haltestelle=stop; zu Fuß=on foot; Januar=January; Juli=July; Dezember=December
+Ich fahre mit dem {Zug}.|I'm going by train.
+Wo ist die {Haltestelle}?|Where's the stop?
+Ich gehe {zu Fuß}.|I'm walking.
+Ich brauche eine {Fahrkarte}.|I need a ticket.
+Im {Juli} fliegen wir nach Spanien.|In July we're flying to Spain.
+Wir nehmen ein {Taxi}.|We're taking a taxi.
+## 24
+W: Wochenende=weekend; ausruhen=to rest; Freund=friend; ausgehen=to go out; besuchen=to visit; Strand=beach; Land=countryside; Berg=mountain; Ausflug=trip; Sonnenschein=sunshine; Gewitter=thunderstorm; spazieren gehen=to go for a walk
+Am {Wochenende} besuche ich meine Oma.|At the weekend I visit my grandma.
+Wir machen einen {Ausflug} in die Berge.|We're going on a trip to the mountains.
+Bei {Sonnenschein} gehen wir an den Strand.|When it's sunny we go to the beach.
+Am Samstag {gehe} ich mit Freunden aus.|On Saturday I'm going out with friends.
+Am Sonntag {ruhe} ich mich aus.|On Sunday I rest.
+Wir {gehen} im Park spazieren.|We go for a walk in the park.
+## 25
+W: groß=tall, big; klein=small, short; jung=young; alt=old; hübsch=pretty; nett=nice; Haare=hair; blond=blond; Brille=glasses; freundlich=friendly; könnten=could; möchte=would like
+{Könnten} Sie mir helfen?|Could you help me?
+Ich {möchte} einen Kaffee, bitte.|I'd like a coffee, please.
+Mein Bruder ist sehr {groß}.|My brother is very tall.
+Sie hat lange {Haare}.|She has long hair.
+Mein Opa trägt eine {Brille}.|My grandpa wears glasses.
+Die neue Lehrerin ist sehr {nett}.|The new teacher is very nice.
+## 26
+W: neu=new; schön=beautiful; leicht=easy; schwer=difficult, heavy; lang=long; kurz=short; schnell=fast; langsam=slow; bequem=comfortable; aber=but; oder=or; und=and
+Das Auto ist alt, {aber} schnell.|The car is old but fast.
+Möchtest du Tee {oder} Kaffee?|Would you like tea or coffee?
+Die Aufgabe ist {leicht}.|The exercise is easy.
+Die Tasche ist sehr {schwer}.|The bag is very heavy.
+Das Sofa ist {bequem}.|The sofa is comfortable.
+Der Zug ist {langsam}.|The train is slow.
+## 27
+W: Monat=month; Frühling=spring; Sommer=summer; Herbst=autumn; Winter=winter; Jahreszeit=season; Urlaub=holiday; sehr=very; viel=a lot; Mai=May; August=August; Geburtstag=birthday
+Im {Sommer} ist es sehr heiß.|It's very hot in summer.
+Meine {Lieblingsjahreszeit} ist der Herbst.|My favourite season is autumn.
+Mein Geburtstag ist im {Mai}.|My birthday is in May.
+Im Winter schneit es {viel}.|It snows a lot in winter.
+Wir machen im {August} Urlaub.|We're going on holiday in August.
+Der Frühling ist {sehr} schön.|Spring is very beautiful.
+## 28
+W: Party=party; Geschenk=present; Kuchen=cake; Kerze=candle; einladen=to invite; feiern=to celebrate; Gast=guest; Alles Gute=all the best; herzlichen Glückwunsch=congratulations; wessen=whose; Luftballon=balloon; Feier=celebration
+{Herzlichen Glückwunsch} zum Geburtstag!|Happy birthday!
+Das {Geschenk} ist für dich.|The present is for you.
+Ich {lade} dich zu meiner Party ein.|I'm inviting you to my party.
+Der {Kuchen} schmeckt super.|The cake tastes great.
+{Wessen} Jacke ist das?|Whose jacket is this?
+Wir {feiern} am Samstag.|We're celebrating on Saturday.
+## 29
+W: Telefon=phone; Handy=mobile; Nachricht=message; schreiben=to write; antworten=to reply; Computer=computer; E-Mail=email; Internet=internet; es gibt=there is; WLAN=Wi-Fi; Passwort=password; anrufen=to call
+Hier {gibt} es kein WLAN.|There's no Wi-Fi here.
+Ich {schreibe} dir eine Nachricht.|I'll write you a message.
+Mein {Handy} ist kaputt.|My phone is broken.
+Hast du meine {E-Mail} bekommen?|Did you get my email?
+Wie ist das {Passwort}?|What's the password?
+Er {antwortet} nicht.|He isn't answering.
+## 30
+W: Dorf=village; Zentrum=centre; Kirche=church; Rathaus=town hall; Brücke=bridge; Fluss=river; Gebäude=building; Lärm=noise; Nachbar=neighbour; komm=come; warte=wait; geh=go
+{Komm} schnell!|Come quickly!
+{Warte} hier auf mich.|Wait here for me.
+Die {Kirche} ist sehr alt.|The church is very old.
+In meiner Straße gibt es viel {Lärm}.|There's a lot of noise in my street.
+Mein {Nachbar} ist sehr freundlich.|My neighbour is very friendly.
+Die {Brücke} geht über den Fluss.|The bridge goes over the river.
+## 31
+W: Zoo=zoo; Schloss=castle; Eintritt=admission; Picknick=picnic; zurückkommen=to come back; anfangen=to start; lustig=fun; mir=me, to me; dir=you, to you; helfen=to help; gefallen=to please; zeigen=to show
+Kannst du {mir} helfen?|Can you help me?
+Der Ausflug {gefällt} mir.|I like the trip.
+Ich zeige {dir} das Schloss.|I'll show you the castle.
+Der {Eintritt} kostet zehn Euro.|Admission costs ten euros.
+Wir machen ein {Picknick} im Park.|We're having a picnic in the park.
+Das war ein {lustiger} Tag!|That was a fun day!

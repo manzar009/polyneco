@@ -1,0 +1,2089 @@
+{
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "El concierto {estuvo} genial.",
+     "en": "The concert was great."
+    },
+    {
+     "t": "La película es {aburrida}.",
+     "en": "The film is boring."
+    },
+    {
+     "t": "El bar estaba muy {lleno}.",
+     "en": "The bar was really full."
+    },
+    {
+     "t": "Me {quedé} en casa el sábado.",
+     "en": "I stayed at home on Saturday."
+    },
+    {
+     "t": "Estoy {cansado} después del fin de semana.",
+     "en": "I'm tired after the weekend."
+    },
+    {
+     "t": "Mi fin de semana fue muy {tranquilo}.",
+     "en": "My weekend was very quiet."
+    }
+   ],
+   "extra": [
+    {
+     "w": "fin de semana pasado",
+     "tr": "",
+     "en": "last weekend"
+    },
+    {
+     "w": "aburrido",
+     "tr": "",
+     "en": "boring, bored"
+    },
+    {
+     "w": "concierto",
+     "tr": "",
+     "en": "concert"
+    },
+    {
+     "w": "quedarse",
+     "tr": "",
+     "en": "to stay"
+    },
+    {
+     "w": "ruidoso",
+     "tr": "",
+     "en": "noisy"
+    }
+   ]
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "{Nací} en un pueblo pequeño.",
+     "en": "I was born in a small village."
+    },
+    {
+     "t": "{Crecí} cerca del mar.",
+     "en": "I grew up near the sea."
+    },
+    {
+     "t": "De niño {jugué} mucho en la calle.",
+     "en": "As a child I played a lot in the street."
+    },
+    {
+     "t": "Mi {juguete} favorito era un tren.",
+     "en": "My favourite toy was a train."
+    },
+    {
+     "t": "No {recuerdo} mucho de mi infancia.",
+     "en": "I don't remember much from my childhood."
+    },
+    {
+     "t": "Mi hermano era muy {travieso}.",
+     "en": "My brother was very naughty."
+    }
+   ],
+   "extra": [
+    {
+     "w": "infancia",
+     "tr": "",
+     "en": "childhood"
+    },
+    {
+     "w": "juguete",
+     "tr": "",
+     "en": "toy"
+    },
+    {
+     "w": "escuela primaria",
+     "tr": "",
+     "en": "primary school"
+    },
+    {
+     "w": "travieso",
+     "tr": "",
+     "en": "naughty"
+    }
+   ]
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "{Fui} a casa de mi mejor amigo.",
+     "en": "I went to my best friend's house."
+    },
+    {
+     "t": "{Conocí} a Marta en la universidad.",
+     "en": "I met Marta at university."
+    },
+    {
+     "t": "Ayer {quedamos} para tomar algo.",
+     "en": "Yesterday we met up for a drink."
+    },
+    {
+     "t": "Siempre estamos {juntos}.",
+     "en": "We're always together."
+    },
+    {
+     "t": "Fue un {compañero} de clase.",
+     "en": "He was a classmate."
+    },
+    {
+     "t": "Le {conté} todo a mi amiga.",
+     "en": "I told my friend everything."
+    }
+   ],
+   "extra": [
+    {
+     "w": "amistad",
+     "tr": "",
+     "en": "friendship"
+    },
+    {
+     "w": "mejor amigo",
+     "tr": "",
+     "en": "best friend"
+    },
+    {
+     "w": "risa",
+     "tr": "",
+     "en": "laugh"
+    },
+    {
+     "w": "reunirse",
+     "tr": "",
+     "en": "to get together"
+    },
+    {
+     "w": "cumplir",
+     "tr": "",
+     "en": "to keep (a promise)"
+    },
+    {
+     "w": "fiel",
+     "tr": "",
+     "en": "loyal"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "El año pasado {tuve} que mudarme.",
+     "en": "Last year I had to move house."
+    },
+    {
+     "t": "{Pusimos} el sofá delante de la tele.",
+     "en": "We put the sofa in front of the TV."
+    },
+    {
+     "t": "Compré una {lámpara} nueva para el salón.",
+     "en": "I bought a new lamp for the living room."
+    },
+    {
+     "t": "El {armario} no cabe en el dormitorio.",
+     "en": "The wardrobe doesn't fit in the bedroom."
+    },
+    {
+     "t": "{Alquilamos} un piso con terraza.",
+     "en": "We rented a flat with a terrace."
+    },
+    {
+     "t": "Hay un {espejo} grande en el baño.",
+     "en": "There's a big mirror in the bathroom."
+    }
+   ],
+   "extra": [
+    {
+     "w": "mueble",
+     "tr": "",
+     "en": "piece of furniture"
+    },
+    {
+     "w": "armario",
+     "tr": "",
+     "en": "wardrobe"
+    },
+    {
+     "w": "estantería",
+     "tr": "",
+     "en": "bookshelf"
+    },
+    {
+     "w": "lámpara",
+     "tr": "",
+     "en": "lamp"
+    },
+    {
+     "w": "alfombra",
+     "tr": "",
+     "en": "rug"
+    },
+    {
+     "w": "espejo",
+     "tr": "",
+     "en": "mirror"
+    },
+    {
+     "w": "nevera",
+     "tr": "",
+     "en": "fridge"
+    },
+    {
+     "w": "mudarse",
+     "tr": "",
+     "en": "to move house"
+    },
+    {
+     "w": "alquilar",
+     "tr": "",
+     "en": "to rent"
+    },
+    {
+     "w": "terraza",
+     "tr": "",
+     "en": "terrace"
+    }
+   ]
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "De pequeño nunca {limpiaba} mi habitación.",
+     "en": "As a kid I never cleaned my room."
+    },
+    {
+     "t": "Mi padre siempre {fregaba} los platos.",
+     "en": "My dad always did the dishes."
+    },
+    {
+     "t": "¿Puedes sacar la {basura}?",
+     "en": "Can you take out the rubbish?"
+    },
+    {
+     "t": "Pon la ropa en la {lavadora}.",
+     "en": "Put the clothes in the washing machine."
+    },
+    {
+     "t": "La cocina está muy {sucia}.",
+     "en": "The kitchen is really dirty."
+    },
+    {
+     "t": "Odio {planchar}.",
+     "en": "I hate ironing."
+    }
+   ],
+   "extra": [
+    {
+     "w": "fregar",
+     "tr": "",
+     "en": "to wash up"
+    },
+    {
+     "w": "planchar",
+     "tr": "",
+     "en": "to iron"
+    },
+    {
+     "w": "barrer",
+     "tr": "",
+     "en": "to sweep"
+    },
+    {
+     "w": "lavadora",
+     "tr": "",
+     "en": "washing machine"
+    },
+    {
+     "w": "polvo",
+     "tr": "",
+     "en": "dust"
+    },
+    {
+     "w": "aspiradora",
+     "tr": "",
+     "en": "vacuum cleaner"
+    }
+   ]
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "{Estaba} cocinando cuando llegó mi hermana.",
+     "en": "I was cooking when my sister arrived."
+    },
+    {
+     "t": "Primero {corta} la cebolla.",
+     "en": "First, cut the onion."
+    },
+    {
+     "t": "Pon un poco de {aceite} en la sartén.",
+     "en": "Put a little oil in the frying pan."
+    },
+    {
+     "t": "Esta {receta} es de mi abuela.",
+     "en": "This recipe is my grandmother's."
+    },
+    {
+     "t": "La sopa no tiene {sal}.",
+     "en": "The soup has no salt."
+    },
+    {
+     "t": "El pollo está en el {horno}.",
+     "en": "The chicken is in the oven."
+    }
+   ],
+   "extra": [
+    {
+     "w": "freír",
+     "tr": "",
+     "en": "to fry"
+    },
+    {
+     "w": "hervir",
+     "tr": "",
+     "en": "to boil"
+    },
+    {
+     "w": "horno",
+     "tr": "",
+     "en": "oven"
+    },
+    {
+     "w": "sartén",
+     "tr": "",
+     "en": "frying pan"
+    },
+    {
+     "w": "aceite",
+     "tr": "",
+     "en": "oil"
+    },
+    {
+     "w": "cebolla",
+     "tr": "",
+     "en": "onion"
+    },
+    {
+     "w": "ajo",
+     "tr": "",
+     "en": "garlic"
+    },
+    {
+     "w": "sabor",
+     "tr": "",
+     "en": "taste, flavour"
+    }
+   ]
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "¿{Has} probado la paella?",
+     "en": "Have you tried paella?"
+    },
+    {
+     "t": "¿Nos trae la {carta}, por favor?",
+     "en": "Could you bring us the menu, please?"
+    },
+    {
+     "t": "He {reservado} una mesa para dos.",
+     "en": "I've booked a table for two."
+    },
+    {
+     "t": "¿Qué hay de {postre}?",
+     "en": "What's for dessert?"
+    },
+    {
+     "t": "La {cuenta}, por favor.",
+     "en": "The bill, please."
+    },
+    {
+     "t": "Hemos dejado {propina}.",
+     "en": "We've left a tip."
+    }
+   ],
+   "extra": [
+    {
+     "w": "postre",
+     "tr": "",
+     "en": "dessert"
+    },
+    {
+     "w": "propina",
+     "tr": "",
+     "en": "tip"
+    },
+    {
+     "w": "reservar",
+     "tr": "",
+     "en": "to book"
+    },
+    {
+     "w": "delicioso",
+     "tr": "",
+     "en": "delicious"
+    },
+    {
+     "w": "primer plato",
+     "tr": "",
+     "en": "starter"
+    }
+   ]
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "¿Has {visto} las rebajas?",
+     "en": "Have you seen the sales?"
+    },
+    {
+     "t": "He {hecho} la compra en el centro comercial.",
+     "en": "I've done the shopping at the shopping centre."
+    },
+    {
+     "t": "Este abrigo tiene un {descuento} del treinta por ciento.",
+     "en": "This coat is thirty percent off."
+    },
+    {
+     "t": "¿Puedo pagar en {efectivo}?",
+     "en": "Can I pay in cash?"
+    },
+    {
+     "t": "Quiero {devolver} estos zapatos.",
+     "en": "I want to return these shoes."
+    },
+    {
+     "t": "Este mes he {gastado} demasiado.",
+     "en": "I've spent too much this month."
+    }
+   ],
+   "extra": [
+    {
+     "w": "rebajas",
+     "tr": "",
+     "en": "sales"
+    },
+    {
+     "w": "descuento",
+     "tr": "",
+     "en": "discount"
+    },
+    {
+     "w": "cajero",
+     "tr": "",
+     "en": "cash machine"
+    },
+    {
+     "w": "recibo",
+     "tr": "",
+     "en": "receipt"
+    },
+    {
+     "w": "devolver",
+     "tr": "",
+     "en": "to return"
+    },
+    {
+     "w": "probador",
+     "tr": "",
+     "en": "fitting room"
+    },
+    {
+     "w": "ahorrar",
+     "tr": "",
+     "en": "to save"
+    },
+    {
+     "w": "centro comercial",
+     "tr": "",
+     "en": "shopping centre"
+    },
+    {
+     "w": "cola",
+     "tr": "",
+     "en": "queue"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "Esta chaqueta es {más} cara que la otra.",
+     "en": "This jacket is more expensive than the other one."
+    },
+    {
+     "t": "Las botas son {tan} cómodas como las zapatillas.",
+     "en": "The boots are as comfortable as the trainers."
+    },
+    {
+     "t": "¿Me puedo {probar} este vestido?",
+     "en": "Can I try this dress on?"
+    },
+    {
+     "t": "Esa camisa te {queda} muy bien.",
+     "en": "That shirt really suits you."
+    },
+    {
+     "t": "¿Tiene una {talla} más grande?",
+     "en": "Do you have a bigger size?"
+    },
+    {
+     "t": "Estos pantalones son muy {estrechos}.",
+     "en": "These trousers are too tight."
+    }
+   ],
+   "extra": [
+    {
+     "w": "moda",
+     "tr": "",
+     "en": "fashion"
+    },
+    {
+     "w": "talla",
+     "tr": "",
+     "en": "size"
+    },
+    {
+     "w": "probarse",
+     "tr": "",
+     "en": "to try on"
+    },
+    {
+     "w": "quedar bien",
+     "tr": "",
+     "en": "to suit"
+    },
+    {
+     "w": "elegante",
+     "tr": "",
+     "en": "smart"
+    },
+    {
+     "w": "cómodo",
+     "tr": "",
+     "en": "comfortable"
+    },
+    {
+     "w": "ancho",
+     "tr": "",
+     "en": "loose"
+    },
+    {
+     "w": "estrecho",
+     "tr": "",
+     "en": "tight"
+    },
+    {
+     "w": "botas",
+     "tr": "",
+     "en": "boots"
+    }
+   ]
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "Este es el {mejor} médico de la ciudad.",
+     "en": "This is the best doctor in the city."
+    },
+    {
+     "t": "Tengo {cita} con el médico a las diez.",
+     "en": "I have a doctor's appointment at ten."
+    },
+    {
+     "t": "Tómate una {pastilla} después de comer.",
+     "en": "Take a pill after eating."
+    },
+    {
+     "t": "Hoy me siento {peor} que ayer.",
+     "en": "Today I feel worse than yesterday."
+    },
+    {
+     "t": "Creo que tengo {gripe}.",
+     "en": "I think I've got the flu."
+    },
+    {
+     "t": "El {centro de salud} está al lado del parque.",
+     "en": "The health centre is next to the park."
+    }
+   ],
+   "extra": [
+    {
+     "w": "receta médica",
+     "tr": "",
+     "en": "prescription"
+    },
+    {
+     "w": "pastilla",
+     "tr": "",
+     "en": "pill"
+    },
+    {
+     "w": "fiebre",
+     "tr": "",
+     "en": "fever"
+    },
+    {
+     "w": "tos",
+     "tr": "",
+     "en": "cough"
+    },
+    {
+     "w": "gripe",
+     "tr": "",
+     "en": "flu"
+    },
+    {
+     "w": "consulta",
+     "tr": "",
+     "en": "surgery, consultation"
+    },
+    {
+     "w": "sano",
+     "tr": "",
+     "en": "healthy"
+    },
+    {
+     "w": "centro de salud",
+     "tr": "",
+     "en": "health centre"
+    },
+    {
+     "w": "enfermero",
+     "tr": "",
+     "en": "nurse"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "Hago {ejercicio} tres veces por semana.",
+     "en": "I exercise three times a week."
+    },
+    {
+     "t": "Mi bicicleta es nueva; la {uso} todos los días.",
+     "en": "My bike is new; I use it every day."
+    },
+    {
+     "t": "Antes de correr, hay que {estirar}.",
+     "en": "Before running, you have to stretch."
+    },
+    {
+     "t": "Quiero estar en {forma} para el verano.",
+     "en": "I want to be fit for the summer."
+    },
+    {
+     "t": "Mi hermana hace {yoga} los martes.",
+     "en": "My sister does yoga on Tuesdays."
+    },
+    {
+     "t": "¿El agua? {La} tengo en la mochila.",
+     "en": "The water? I've got it in my bag."
+    }
+   ],
+   "extra": [
+    {
+     "w": "entrenar",
+     "tr": "",
+     "en": "to train"
+    },
+    {
+     "w": "estirar",
+     "tr": "",
+     "en": "to stretch"
+    },
+    {
+     "w": "dieta",
+     "tr": "",
+     "en": "diet"
+    },
+    {
+     "w": "adelgazar",
+     "tr": "",
+     "en": "to lose weight"
+    },
+    {
+     "w": "músculo",
+     "tr": "",
+     "en": "muscle"
+    },
+    {
+     "w": "sudar",
+     "tr": "",
+     "en": "to sweat"
+    },
+    {
+     "w": "yoga",
+     "tr": "",
+     "en": "yoga"
+    },
+    {
+     "w": "en forma",
+     "tr": "",
+     "en": "fit"
+    }
+   ]
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "¿Dónde vas de {vacaciones}?",
+     "en": "Where are you going on holiday?"
+    },
+    {
+     "t": "Le compré un {recuerdo} a mi madre.",
+     "en": "I bought my mother a souvenir."
+    },
+    {
+     "t": "¿Le das la {postal} a tu abuela? Sí, se la doy mañana.",
+     "en": "Are you giving your grandmother the postcard? Yes, I'll give it to her tomorrow."
+    },
+    {
+     "t": "No encuentro mi {pasaporte}.",
+     "en": "I can't find my passport."
+    },
+    {
+     "t": "Todavía no he hecho la {maleta}.",
+     "en": "I still haven't packed."
+    },
+    {
+     "t": "Este verano vamos a una {isla}.",
+     "en": "This summer we're going to an island."
+    }
+   ],
+   "extra": [
+    {
+     "w": "vacaciones",
+     "tr": "",
+     "en": "holidays"
+    },
+    {
+     "w": "turista",
+     "tr": "",
+     "en": "tourist"
+    },
+    {
+     "w": "postal",
+     "tr": "",
+     "en": "postcard"
+    },
+    {
+     "w": "hacer la maleta",
+     "tr": "",
+     "en": "to pack"
+    }
+   ]
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "{Ven} a la recepción, por favor.",
+     "en": "Come to reception, please."
+    },
+    {
+     "t": "Tengo una {reserva} a nombre de García.",
+     "en": "I have a booking under the name García."
+    },
+    {
+     "t": "Quiero una habitación {doble}.",
+     "en": "I'd like a double room."
+    },
+    {
+     "t": "¿A qué hora es el {desayuno}?",
+     "en": "What time is breakfast?"
+    },
+    {
+     "t": "El {ascensor} no funciona.",
+     "en": "The lift isn't working."
+    },
+    {
+     "t": "¿Me da otra {toalla}?",
+     "en": "Could I have another towel?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "recepción",
+     "tr": "",
+     "en": "reception"
+    },
+    {
+     "w": "reserva",
+     "tr": "",
+     "en": "booking"
+    },
+    {
+     "w": "ascensor",
+     "tr": "",
+     "en": "lift"
+    },
+    {
+     "w": "toalla",
+     "tr": "",
+     "en": "towel"
+    },
+    {
+     "w": "individual",
+     "tr": "",
+     "en": "single"
+    },
+    {
+     "w": "quejarse",
+     "tr": "",
+     "en": "to complain"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "¡No {pierdas} el tren!",
+     "en": "Don't miss the train!"
+    },
+    {
+     "t": "El tren sale del {andén} cuatro.",
+     "en": "The train leaves from platform four."
+    },
+    {
+     "t": "El vuelo tiene una hora de {retraso}.",
+     "en": "The flight is an hour late."
+    },
+    {
+     "t": "Un billete de {ida y vuelta}, por favor.",
+     "en": "A return ticket, please."
+    },
+    {
+     "t": "Tengo que {facturar} la maleta.",
+     "en": "I have to check in my suitcase."
+    },
+    {
+     "t": "¿Está libre este {asiento}?",
+     "en": "Is this seat free?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "andén",
+     "tr": "",
+     "en": "platform"
+    },
+    {
+     "w": "retraso",
+     "tr": "",
+     "en": "delay"
+    },
+    {
+     "w": "horario",
+     "tr": "",
+     "en": "timetable"
+    },
+    {
+     "w": "ida y vuelta",
+     "tr": "",
+     "en": "return ticket"
+    },
+    {
+     "w": "puerta de embarque",
+     "tr": "",
+     "en": "boarding gate"
+    },
+    {
+     "w": "facturar",
+     "tr": "",
+     "en": "to check in"
+    },
+    {
+     "w": "conductor",
+     "tr": "",
+     "en": "driver"
+    },
+    {
+     "w": "transbordo",
+     "tr": "",
+     "en": "change (trains)"
+    }
+   ]
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "Pasa {por} el parque, es más rápido.",
+     "en": "Go through the park, it's quicker."
+    },
+    {
+     "t": "Este libro es {para} ti.",
+     "en": "This book is for you."
+    },
+    {
+     "t": "Gira a la izquierda en el {semáforo}.",
+     "en": "Turn left at the traffic lights."
+    },
+    {
+     "t": "¿Me puede {indicar} el camino a la estación?",
+     "en": "Can you show me the way to the station?"
+    },
+    {
+     "t": "{Cruza} la calle y sigue recto.",
+     "en": "Cross the street and keep going straight."
+    },
+    {
+     "t": "Siempre me {pierdo} en esta ciudad.",
+     "en": "I always get lost in this city."
+    }
+   ],
+   "extra": [
+    {
+     "w": "girar",
+     "tr": "",
+     "en": "to turn"
+    },
+    {
+     "w": "semáforo",
+     "tr": "",
+     "en": "traffic light"
+    },
+    {
+     "w": "rotonda",
+     "tr": "",
+     "en": "roundabout"
+    },
+    {
+     "w": "pasar por",
+     "tr": "",
+     "en": "to go past"
+    },
+    {
+     "w": "perderse",
+     "tr": "",
+     "en": "to get lost"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "Vine a este pueblo {hace} diez años.",
+     "en": "I came to this village ten years ago."
+    },
+    {
+     "t": "Paseamos por el {bosque}.",
+     "en": "We walked through the forest."
+    },
+    {
+     "t": "Por la noche se ven las {estrellas}.",
+     "en": "At night you can see the stars."
+    },
+    {
+     "t": "Ayer hubo una {tormenta} muy fuerte.",
+     "en": "There was a very strong storm yesterday."
+    },
+    {
+     "t": "Hay mucha {niebla} esta mañana.",
+     "en": "It's very foggy this morning."
+    },
+    {
+     "t": "Las {hojas} cambian de color en otoño.",
+     "en": "The leaves change colour in autumn."
+    }
+   ],
+   "extra": [
+    {
+     "w": "lago",
+     "tr": "",
+     "en": "lake"
+    },
+    {
+     "w": "tormenta",
+     "tr": "",
+     "en": "storm"
+    },
+    {
+     "w": "arco iris",
+     "tr": "",
+     "en": "rainbow"
+    },
+    {
+     "w": "niebla",
+     "tr": "",
+     "en": "fog"
+    },
+    {
+     "w": "sequía",
+     "tr": "",
+     "en": "drought"
+    }
+   ]
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "El año que viene {trabajaré} en otra empresa.",
+     "en": "Next year I'll work at another company."
+    },
+    {
+     "t": "Mañana tengo una {entrevista} de trabajo.",
+     "en": "I have a job interview tomorrow."
+    },
+    {
+     "t": "La {reunión} empezará a las nueve.",
+     "en": "The meeting will start at nine."
+    },
+    {
+     "t": "Mi {jefe} es muy simpático.",
+     "en": "My boss is very nice."
+    },
+    {
+     "t": "El {sueldo} no es muy alto.",
+     "en": "The salary isn't very high."
+    },
+    {
+     "t": "Mi padre se {jubilará} el año que viene.",
+     "en": "My father will retire next year."
+    }
+   ],
+   "extra": [
+    {
+     "w": "sueldo",
+     "tr": "",
+     "en": "salary"
+    },
+    {
+     "w": "horario",
+     "tr": "",
+     "en": "working hours"
+    },
+    {
+     "w": "buscar trabajo",
+     "tr": "",
+     "en": "to look for work"
+    },
+    {
+     "w": "jubilarse",
+     "tr": "",
+     "en": "to retire"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "Me {gustaría} estudiar en el extranjero.",
+     "en": "I'd like to study abroad."
+    },
+    {
+     "t": "¿{Podrías} prestarme tus apuntes?",
+     "en": "Could you lend me your notes?"
+    },
+    {
+     "t": "He {aprobado} todas las asignaturas.",
+     "en": "I've passed all my subjects."
+    },
+    {
+     "t": "Estudio en la {biblioteca} por las tardes.",
+     "en": "I study in the library in the afternoons."
+    },
+    {
+     "t": "Mi {asignatura} favorita es la historia.",
+     "en": "My favourite subject is history."
+    },
+    {
+     "t": "Ha sacado una {nota} muy buena.",
+     "en": "She got a very good mark."
+    }
+   ],
+   "extra": [
+    {
+     "w": "asignatura",
+     "tr": "",
+     "en": "subject"
+    },
+    {
+     "w": "suspender",
+     "tr": "",
+     "en": "to fail"
+    },
+    {
+     "w": "biblioteca",
+     "tr": "",
+     "en": "library"
+    },
+    {
+     "w": "apuntes",
+     "tr": "",
+     "en": "notes"
+    },
+    {
+     "w": "beca",
+     "tr": "",
+     "en": "grant"
+    },
+    {
+     "w": "matrícula",
+     "tr": "",
+     "en": "enrolment"
+    }
+   ]
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "{Deberías} cambiar tu contraseña.",
+     "en": "You should change your password."
+    },
+    {
+     "t": "Me he quedado sin {batería}.",
+     "en": "My battery has run out."
+    },
+    {
+     "t": "¿Me pasas el {cargador}?",
+     "en": "Can you pass me the charger?"
+    },
+    {
+     "t": "{Hay} que guardar el archivo antes de salir.",
+     "en": "You have to save the file before leaving."
+    },
+    {
+     "t": "Me he descargado una {aplicación} nueva.",
+     "en": "I've downloaded a new app."
+    },
+    {
+     "t": "No {borres} las fotos.",
+     "en": "Don't delete the photos."
+    }
+   ],
+   "extra": [
+    {
+     "w": "pantalla",
+     "tr": "",
+     "en": "screen"
+    },
+    {
+     "w": "contraseña",
+     "tr": "",
+     "en": "password"
+    },
+    {
+     "w": "aplicación",
+     "tr": "",
+     "en": "app"
+    },
+    {
+     "w": "descargar",
+     "tr": "",
+     "en": "to download"
+    },
+    {
+     "w": "cargador",
+     "tr": "",
+     "en": "charger"
+    },
+    {
+     "w": "batería",
+     "tr": "",
+     "en": "battery"
+    },
+    {
+     "w": "red social",
+     "tr": "",
+     "en": "social network"
+    },
+    {
+     "w": "enlace",
+     "tr": "",
+     "en": "link"
+    },
+    {
+     "w": "borrar",
+     "tr": "",
+     "en": "to delete"
+    },
+    {
+     "w": "conectarse",
+     "tr": "",
+     "en": "to connect"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "¿{Ya} has visto la nueva serie?",
+     "en": "Have you seen the new series yet?"
+    },
+    {
+     "t": "{Todavía} no he leído la novela.",
+     "en": "I haven't read the novel yet."
+    },
+    {
+     "t": "Esta {canción} me encanta.",
+     "en": "I love this song."
+    },
+    {
+     "t": "Mi {grupo} favorito toca esta noche.",
+     "en": "My favourite band plays tonight."
+    },
+    {
+     "t": "El {actor} principal es muy bueno.",
+     "en": "The main actor is very good."
+    },
+    {
+     "t": "Mañana es el {estreno} de la película.",
+     "en": "The film premieres tomorrow."
+    }
+   ],
+   "extra": [
+    {
+     "w": "novela",
+     "tr": "",
+     "en": "novel"
+    },
+    {
+     "w": "capítulo",
+     "tr": "",
+     "en": "episode"
+    },
+    {
+     "w": "estreno",
+     "tr": "",
+     "en": "premiere"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "En Año Nuevo comemos doce {uvas}.",
+     "en": "On New Year's Eve we eat twelve grapes."
+    },
+    {
+     "t": "¿Hay {alguien} en casa?",
+     "en": "Is anyone home?"
+    },
+    {
+     "t": "No conozco a {nadie} en esta fiesta.",
+     "en": "I don't know anyone at this party."
+    },
+    {
+     "t": "Me encanta ver los {fuegos artificiales}.",
+     "en": "I love watching the fireworks."
+    },
+    {
+     "t": "El {desfile} empieza a las seis.",
+     "en": "The parade starts at six."
+    },
+    {
+     "t": "Es una {tradición} muy antigua.",
+     "en": "It's a very old tradition."
+    }
+   ],
+   "extra": [
+    {
+     "w": "desfile",
+     "tr": "",
+     "en": "parade"
+    },
+    {
+     "w": "disfraz",
+     "tr": "",
+     "en": "costume"
+    },
+    {
+     "w": "fuegos artificiales",
+     "tr": "",
+     "en": "fireworks"
+    },
+    {
+     "w": "tradición",
+     "tr": "",
+     "en": "tradition"
+    },
+    {
+     "w": "procesión",
+     "tr": "",
+     "en": "procession"
+    },
+    {
+     "w": "Navidad",
+     "tr": "",
+     "en": "Christmas"
+    },
+    {
+     "w": "Año Nuevo",
+     "tr": "",
+     "en": "New Year"
+    },
+    {
+     "w": "uvas",
+     "tr": "",
+     "en": "grapes"
+    },
+    {
+     "w": "nada",
+     "tr": "",
+     "en": "nothing"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "Me {duele} la espalda.",
+     "en": "My back hurts."
+    },
+    {
+     "t": "Me {preocupa} mi examen de mañana.",
+     "en": "I'm worried about my exam tomorrow."
+    },
+    {
+     "t": "¿Te {molesta} la música?",
+     "en": "Does the music bother you?"
+    },
+    {
+     "t": "Tengo mucho {estrés} en el trabajo.",
+     "en": "I'm very stressed at work."
+    },
+    {
+     "t": "Me duele una {muela}.",
+     "en": "I've got toothache."
+    },
+    {
+     "t": "No me {importa} esperar.",
+     "en": "I don't mind waiting."
+    }
+   ],
+   "extra": [
+    {
+     "w": "molestar",
+     "tr": "",
+     "en": "to bother"
+    },
+    {
+     "w": "muela",
+     "tr": "",
+     "en": "tooth"
+    },
+    {
+     "w": "estrés",
+     "tr": "",
+     "en": "stress"
+    },
+    {
+     "w": "dormir mal",
+     "tr": "",
+     "en": "to sleep badly"
+    },
+    {
+     "w": "nervios",
+     "tr": "",
+     "en": "nerves"
+    }
+   ]
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "{Creo} que tienes razón.",
+     "en": "I think you're right."
+    },
+    {
+     "t": "Me {parece} que va a llover.",
+     "en": "It looks like it's going to rain."
+    },
+    {
+     "t": "No estoy de {acuerdo} contigo.",
+     "en": "I don't agree with you."
+    },
+    {
+     "t": "¿Qué {piensas} de la película?",
+     "en": "What do you think of the film?"
+    },
+    {
+     "t": "Estoy muy {orgulloso} de ti.",
+     "en": "I'm very proud of you."
+    },
+    {
+     "t": "Es una buena {idea}.",
+     "en": "It's a good idea."
+    }
+   ],
+   "extra": [
+    {
+     "w": "estar de acuerdo",
+     "tr": "",
+     "en": "to agree"
+    },
+    {
+     "w": "tener razón",
+     "tr": "",
+     "en": "to be right"
+    },
+    {
+     "w": "sorprendido",
+     "tr": "",
+     "en": "surprised"
+    },
+    {
+     "w": "celoso",
+     "tr": "",
+     "en": "jealous"
+    }
+   ]
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "{Espero} que tengas un buen viaje.",
+     "en": "I hope you have a good trip."
+    },
+    {
+     "t": "{Ojalá} haga sol mañana.",
+     "en": "I hope it's sunny tomorrow."
+    },
+    {
+     "t": "Está {prohibido} fumar aquí.",
+     "en": "Smoking is forbidden here."
+    },
+    {
+     "t": "El {casco} es obligatorio.",
+     "en": "A helmet is compulsory."
+    },
+    {
+     "t": "Te doy un {consejo}: duerme más.",
+     "en": "Here's some advice: sleep more."
+    },
+    {
+     "t": "Ten {cuidado} con el perro.",
+     "en": "Be careful with the dog."
+    }
+   ],
+   "extra": [
+    {
+     "w": "prohibido",
+     "tr": "",
+     "en": "forbidden"
+    },
+    {
+     "w": "permitido",
+     "tr": "",
+     "en": "allowed"
+    },
+    {
+     "w": "cinturón",
+     "tr": "",
+     "en": "seatbelt"
+    },
+    {
+     "w": "casco",
+     "tr": "",
+     "en": "helmet"
+    },
+    {
+     "w": "fumar",
+     "tr": "",
+     "en": "to smoke"
+    },
+    {
+     "w": "recomendar",
+     "tr": "",
+     "en": "to recommend"
+    },
+    {
+     "w": "obligatorio",
+     "tr": "",
+     "en": "compulsory"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "Te llamo {cuando} llegue a casa.",
+     "en": "I'll call you when I get home."
+    },
+    {
+     "t": "Mi móvil está {roto}.",
+     "en": "My phone is broken."
+    },
+    {
+     "t": "He {perdido} las llaves.",
+     "en": "I've lost my keys."
+    },
+    {
+     "t": "Necesito {ayuda}, por favor.",
+     "en": "I need help, please."
+    },
+    {
+     "t": "¿Puedes {arreglar} la lavadora?",
+     "en": "Can you fix the washing machine?"
+    },
+    {
+     "t": "Hubo un {accidente} en la autopista.",
+     "en": "There was an accident on the motorway."
+    }
+   ],
+   "extra": [
+    {
+     "w": "avería",
+     "tr": "",
+     "en": "breakdown"
+    },
+    {
+     "w": "urgente",
+     "tr": "",
+     "en": "urgent"
+    },
+    {
+     "w": "robar",
+     "tr": "",
+     "en": "to steal"
+    },
+    {
+     "w": "accidente",
+     "tr": "",
+     "en": "accident"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "Me lo {llevo}.",
+     "en": "I'll take it."
+    },
+    {
+     "t": "¿{Cuánto} cuesta este bolso?",
+     "en": "How much is this bag?"
+    },
+    {
+     "t": "¿Me lo puede {envolver}? Es para regalo.",
+     "en": "Could you wrap it? It's a present."
+    },
+    {
+     "t": "Pague en la {caja}, por favor.",
+     "en": "Please pay at the till."
+    },
+    {
+     "t": "Vi este jersey en el {escaparate}.",
+     "en": "I saw this jumper in the shop window."
+    },
+    {
+     "t": "¿Necesita una {bolsa}?",
+     "en": "Do you need a bag?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "cuánto cuesta",
+     "tr": "",
+     "en": "how much is it"
+    },
+    {
+     "w": "llevarse",
+     "tr": "",
+     "en": "to take"
+    },
+    {
+     "w": "tarjeta regalo",
+     "tr": "",
+     "en": "gift card"
+    },
+    {
+     "w": "envolver",
+     "tr": "",
+     "en": "to wrap"
+    },
+    {
+     "w": "dependiente",
+     "tr": "",
+     "en": "shop assistant"
+    },
+    {
+     "w": "escaparate",
+     "tr": "",
+     "en": "shop window"
+    },
+    {
+     "w": "tique",
+     "tr": "",
+     "en": "receipt"
+    }
+   ]
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "Tengo fiebre {desde} ayer.",
+     "en": "I've had a fever since yesterday."
+    },
+    {
+     "t": "Me duele la {garganta}.",
+     "en": "I have a sore throat."
+    },
+    {
+     "t": "Estoy un poco {mareado}.",
+     "en": "I feel a bit dizzy."
+    },
+    {
+     "t": "Tengo {alergia} al polen.",
+     "en": "I'm allergic to pollen."
+    },
+    {
+     "t": "Creo que tengo un {resfriado}.",
+     "en": "I think I have a cold."
+    },
+    {
+     "t": "Tienes que {descansar} unos días.",
+     "en": "You have to rest for a few days."
+    }
+   ],
+   "extra": [
+    {
+     "w": "síntoma",
+     "tr": "",
+     "en": "symptom"
+    },
+    {
+     "w": "mareado",
+     "tr": "",
+     "en": "dizzy"
+    },
+    {
+     "w": "garganta",
+     "tr": "",
+     "en": "throat"
+    },
+    {
+     "w": "resfriado",
+     "tr": "",
+     "en": "cold"
+    },
+    {
+     "w": "alergia",
+     "tr": "",
+     "en": "allergy"
+    },
+    {
+     "w": "jarabe",
+     "tr": "",
+     "en": "syrup"
+    },
+    {
+     "w": "vomitar",
+     "tr": "",
+     "en": "to be sick"
+    },
+    {
+     "w": "urgencias",
+     "tr": "",
+     "en": "A&E"
+    },
+    {
+     "w": "temperatura",
+     "tr": "",
+     "en": "temperature"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "En la ciudad hay mucho {tráfico}.",
+     "en": "There's a lot of traffic in the city."
+    },
+    {
+     "t": "Vivo en las {afueras}.",
+     "en": "I live on the outskirts."
+    },
+    {
+     "t": "En el campo hay {aire puro}.",
+     "en": "There's fresh air in the countryside."
+    },
+    {
+     "t": "La {contaminación} es un gran problema.",
+     "en": "Pollution is a big problem."
+    },
+    {
+     "t": "Mis abuelos tienen un {huerto}.",
+     "en": "My grandparents have a vegetable garden."
+    },
+    {
+     "t": "{Sigue} recto y luego gira a la derecha.",
+     "en": "Go straight on and then turn right."
+    }
+   ],
+   "extra": [
+    {
+     "w": "tráfico",
+     "tr": "",
+     "en": "traffic"
+    },
+    {
+     "w": "contaminación",
+     "tr": "",
+     "en": "pollution"
+    },
+    {
+     "w": "afueras",
+     "tr": "",
+     "en": "outskirts"
+    },
+    {
+     "w": "aire puro",
+     "tr": "",
+     "en": "fresh air"
+    },
+    {
+     "w": "tranquilidad",
+     "tr": "",
+     "en": "peace"
+    },
+    {
+     "w": "vecinos",
+     "tr": "",
+     "en": "neighbours"
+    },
+    {
+     "w": "granja",
+     "tr": "",
+     "en": "farm"
+    },
+    {
+     "w": "sigue recto",
+     "tr": "",
+     "en": "go straight on"
+    },
+    {
+     "w": "huerto",
+     "tr": "",
+     "en": "vegetable garden"
+    }
+   ]
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "La ciudad {donde} nací es muy pequeña.",
+     "en": "The city where I was born is very small."
+    },
+    {
+     "t": "Mi {sueño} es viajar por el mundo.",
+     "en": "My dream is to travel the world."
+    },
+    {
+     "t": "{Algún día} quiero vivir en Japón.",
+     "en": "Someday I want to live in Japan."
+    },
+    {
+     "t": "Quiero montar mi propio {negocio}.",
+     "en": "I want to set up my own business."
+    },
+    {
+     "t": "El chico {que} vive al lado es médico.",
+     "en": "The boy who lives next door is a doctor."
+    },
+    {
+     "t": "Voy a {conseguir} mi objetivo.",
+     "en": "I'm going to achieve my goal."
+    }
+   ],
+   "extra": [
+    {
+     "w": "carrera profesional",
+     "tr": "",
+     "en": "career"
+    },
+    {
+     "w": "algún día",
+     "tr": "",
+     "en": "someday"
+    },
+    {
+     "w": "conseguir",
+     "tr": "",
+     "en": "to achieve"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "¿{Quedamos} el viernes?",
+     "en": "Shall we meet on Friday?"
+    },
+    {
+     "t": "¿Te {apetece} ir al cine?",
+     "en": "Do you fancy going to the cinema?"
+    },
+    {
+     "t": "¿Estás {libre} esta tarde?",
+     "en": "Are you free this afternoon?"
+    },
+    {
+     "t": "Lo siento, tengo que {cancelar}.",
+     "en": "Sorry, I have to cancel."
+    },
+    {
+     "t": "{Avísame} cuando llegues.",
+     "en": "Let me know when you arrive."
+    },
+    {
+     "t": "Vamos a {tomar algo} después del trabajo.",
+     "en": "Let's have a drink after work."
+    }
+   ],
+   "extra": [
+    {
+     "w": "apetecer",
+     "tr": "",
+     "en": "to feel like"
+    },
+    {
+     "w": "cancelar",
+     "tr": "",
+     "en": "to cancel"
+    },
+    {
+     "w": "tomar algo",
+     "tr": "",
+     "en": "to have a drink"
+    },
+    {
+     "w": "puntual",
+     "tr": "",
+     "en": "punctual"
+    },
+    {
+     "w": "llegar tarde",
+     "tr": "",
+     "en": "to be late"
+    }
+   ]
+  }
+ },
+ "groups": [
+  [
+   "es233",
+   "es819",
+   "es589",
+   "es494",
+   "es245",
+   "es506",
+   "es1212"
+  ],
+  [
+   "es23",
+   "es172",
+   "es800",
+   "es1042",
+   "es1028",
+   "es250",
+   "es311",
+   "es362"
+  ],
+  [
+   "es491",
+   "es560",
+   "es678",
+   "es373",
+   "es430",
+   "es70"
+  ],
+  [
+   "es114",
+   "es733"
+  ],
+  [
+   "es487",
+   "es729",
+   "es892",
+   "es1248",
+   "es1258",
+   "es1161"
+  ],
+  [
+   "es391",
+   "es87",
+   "es1034",
+   "es80"
+  ],
+  [
+   "es280",
+   "es537",
+   "es565",
+   "es86",
+   "es452",
+   "es106",
+   "es806"
+  ],
+  [
+   "es1276",
+   "es1382",
+   "es1317"
+  ],
+  [
+   "es1181",
+   "es165",
+   "es209"
+  ],
+  [
+   "es903",
+   "es744",
+   "es1305"
+  ],
+  [
+   "es875",
+   "es426",
+   "es1058",
+   "es76"
+  ],
+  [
+   "es302",
+   "es303",
+   "es925",
+   "es528",
+   "es950",
+   "es1010",
+   "es955",
+   "es927"
+  ],
+  [
+   "es926",
+   "es104",
+   "es326",
+   "es387",
+   "es127",
+   "es1362"
+  ],
+  [
+   "es936",
+   "es300",
+   "es305",
+   "es799"
+  ],
+  [
+   "es187",
+   "es1254",
+   "es561",
+   "es91",
+   "es475",
+   "es341",
+   "es1237"
+  ],
+  [
+   "es953",
+   "es956",
+   "es312",
+   "es949",
+   "es964",
+   "es318",
+   "es946"
+  ],
+  [
+   "es284",
+   "es293",
+   "es1079",
+   "es1087",
+   "es368",
+   "es905",
+   "es907",
+   "es707"
+  ],
+  [
+   "es263",
+   "es906",
+   "es879",
+   "es896",
+   "es895"
+  ],
+  [
+   "es1085",
+   "es1036"
+  ],
+  [
+   "es1000",
+   "es853",
+   "es369",
+   "es913",
+   "es859",
+   "es792",
+   "es1021",
+   "es736",
+   "es738"
+  ],
+  [
+   "es851",
+   "es363",
+   "es364"
+  ],
+  [
+   "es767",
+   "es237",
+   "es766",
+   "es240",
+   "es449",
+   "es774",
+   "es568"
+  ],
+  [
+   "es982",
+   "es203",
+   "es206",
+   "es559",
+   "es454",
+   "es333",
+   "es850",
+   "es1066"
+  ],
+  [
+   "es967",
+   "es1336",
+   "es496",
+   "es1126",
+   "es524"
+  ],
+  [
+   "es1214",
+   "es802",
+   "es604",
+   "es458",
+   "es691",
+   "es893",
+   "es345"
+  ],
+  [
+   "es974",
+   "es1225",
+   "es981",
+   "es801",
+   "es1172"
+  ],
+  [
+   "es550",
+   "es862",
+   "es762"
+  ],
+  [
+   "es170",
+   "es319",
+   "es334"
+  ],
+  [
+   "es155",
+   "es410",
+   "es977",
+   "es1386",
+   "es287",
+   "es472",
+   "es552",
+   "es365",
+   "es671"
+  ],
+  [
+   "es577",
+   "es523",
+   "es1299",
+   "es1091"
+  ]
+ ]
+}

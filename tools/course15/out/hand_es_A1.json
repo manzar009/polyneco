@@ -1,0 +1,1662 @@
+{
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "¡{Hola}, Lucía! ¿Qué tal?",
+     "en": "Hi, Lucía! How are you?"
+    },
+    {
+     "t": "{Buenos días}, señora García.",
+     "en": "Good morning, Mrs García."
+    },
+    {
+     "t": "Muchas {gracias}. —De nada.",
+     "en": "Thank you very much. —You're welcome."
+    },
+    {
+     "t": "Un café, {por favor}.",
+     "en": "A coffee, please."
+    },
+    {
+     "t": "{Perdón}, ¿es usted el señor López?",
+     "en": "Excuse me, are you Mr López?"
+    },
+    {
+     "t": "Adiós, ¡{hasta mañana}!",
+     "en": "Bye, see you tomorrow!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "hasta mañana",
+     "tr": "",
+     "en": "see you tomorrow"
+    }
+   ]
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "Me {llamo} Pablo. ¿Y tú?",
+     "en": "My name is Pablo. And you?"
+    },
+    {
+     "t": "¿Cuál es tu {nombre}?",
+     "en": "What's your name?"
+    },
+    {
+     "t": "{Yo} soy Ana, soy de Madrid.",
+     "en": "I'm Ana, I'm from Madrid."
+    },
+    {
+     "t": "Ella es {estudiante}.",
+     "en": "She's a student."
+    },
+    {
+     "t": "{Mucho gusto}, Carlos.",
+     "en": "Nice to meet you, Carlos."
+    },
+    {
+     "t": "Yo {también} soy estudiante.",
+     "en": "I'm a student too."
+    }
+   ],
+   "extra": [
+    {
+     "w": "llamarse",
+     "tr": "",
+     "en": "to be called"
+    }
+   ]
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "Soy de {España}.",
+     "en": "I'm from Spain."
+    },
+    {
+     "t": "Hablo un poco de {inglés}.",
+     "en": "I speak a little English."
+    },
+    {
+     "t": "El {español} es un idioma bonito.",
+     "en": "Spanish is a beautiful language."
+    },
+    {
+     "t": "¿De qué {país} eres?",
+     "en": "Which country are you from?"
+    },
+    {
+     "t": "Mi amiga es de una {ciudad} pequeña.",
+     "en": "My friend is from a small city."
+    },
+    {
+     "t": "Ella habla {japonés} y alemán.",
+     "en": "She speaks Japanese and German."
+    }
+   ],
+   "extra": [
+    {
+     "w": "idioma",
+     "tr": "",
+     "en": "language"
+    },
+    {
+     "w": "España",
+     "tr": "",
+     "en": "Spain"
+    },
+    {
+     "w": "México",
+     "tr": "",
+     "en": "Mexico"
+    },
+    {
+     "w": "japonés",
+     "tr": "",
+     "en": "Japanese"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "Esta es mi {familia}.",
+     "en": "This is my family."
+    },
+    {
+     "t": "Mi {madre} es profesora.",
+     "en": "My mother is a teacher."
+    },
+    {
+     "t": "Tengo dos {hermanos}.",
+     "en": "I have two siblings."
+    },
+    {
+     "t": "Mis {abuelos} viven en el campo.",
+     "en": "My grandparents live in the countryside."
+    },
+    {
+     "t": "La {hija} de Ana se llama Sofía.",
+     "en": "Ana's daughter is called Sofía."
+    },
+    {
+     "t": "Mi hermano está {casado}.",
+     "en": "My brother is married."
+    }
+   ],
+   "extra": [
+    {
+     "w": "padres",
+     "tr": "",
+     "en": "parents"
+    },
+    {
+     "w": "hermanos",
+     "tr": "",
+     "en": "siblings"
+    }
+   ]
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "Tengo veinte {años}.",
+     "en": "I'm twenty years old."
+    },
+    {
+     "t": "¿{Cuántos} años tienes?",
+     "en": "How old are you?"
+    },
+    {
+     "t": "Mi hermana tiene {diez} años.",
+     "en": "My sister is ten."
+    },
+    {
+     "t": "Mi {número} de teléfono es el seis, dos, tres...",
+     "en": "My phone number is six, two, three..."
+    },
+    {
+     "t": "Tengo {tres} hermanos.",
+     "en": "I have three siblings."
+    },
+    {
+     "t": "Mi abuelo tiene {ochenta} años.",
+     "en": "My grandfather is eighty."
+    }
+   ],
+   "extra": [
+    {
+     "w": "cuántos",
+     "tr": "",
+     "en": "how many"
+    }
+   ]
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "¿En qué {trabajas}?",
+     "en": "What do you do for work?"
+    },
+    {
+     "t": "Mi padre es {médico}.",
+     "en": "My father is a doctor."
+    },
+    {
+     "t": "Ella trabaja en un {hospital}.",
+     "en": "She works in a hospital."
+    },
+    {
+     "t": "Mi {oficina} está en el centro.",
+     "en": "My office is in the centre."
+    },
+    {
+     "t": "Juan es {camarero} en un bar.",
+     "en": "Juan is a waiter in a bar."
+    },
+    {
+     "t": "Mi madre es {enfermera}.",
+     "en": "My mother is a nurse."
+    }
+   ],
+   "extra": [
+    {
+     "w": "ingeniero",
+     "tr": "",
+     "en": "engineer"
+    }
+   ]
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "{Hoy} es lunes.",
+     "en": "Today is Monday."
+    },
+    {
+     "t": "Hay clase el {martes} y el jueves.",
+     "en": "There's class on Tuesday and Thursday."
+    },
+    {
+     "t": "El {sábado} hay un mercado en la plaza.",
+     "en": "There's a market in the square on Saturday."
+    },
+    {
+     "t": "¿Qué hay {mañana}?",
+     "en": "What's on tomorrow?"
+    },
+    {
+     "t": "No hay clase el {domingo}.",
+     "en": "There's no class on Sunday."
+    },
+    {
+     "t": "Hay siete días en una {semana}.",
+     "en": "There are seven days in a week."
+    }
+   ],
+   "extra": []
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "¿A qué hora te {levantas}?",
+     "en": "What time do you get up?"
+    },
+    {
+     "t": "Siempre {desayuno} en casa.",
+     "en": "I always have breakfast at home."
+    },
+    {
+     "t": "¿{Dónde} trabajas?",
+     "en": "Where do you work?"
+    },
+    {
+     "t": "Me levanto muy {temprano}.",
+     "en": "I get up very early."
+    },
+    {
+     "t": "¿{Cuándo} es la clase?",
+     "en": "When is the class?"
+    },
+    {
+     "t": "Por la {noche} leo un libro.",
+     "en": "At night I read a book."
+    }
+   ],
+   "extra": [
+    {
+     "w": "levantarse",
+     "tr": "",
+     "en": "to get up"
+    },
+    {
+     "w": "desayunar",
+     "tr": "",
+     "en": "to have breakfast"
+    },
+    {
+     "w": "ducharse",
+     "tr": "",
+     "en": "to shower"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "No como {carne}.",
+     "en": "I don't eat meat."
+    },
+    {
+     "t": "Me gusta el {pescado}.",
+     "en": "I like fish."
+    },
+    {
+     "t": "¿Hay {pan}?",
+     "en": "Is there any bread?"
+    },
+    {
+     "t": "Mi hijo no come {verdura}.",
+     "en": "My son doesn't eat vegetables."
+    },
+    {
+     "t": "Quiero un bocadillo de {queso}.",
+     "en": "I'd like a cheese sandwich."
+    },
+    {
+     "t": "Una {manzana} al día es buena.",
+     "en": "An apple a day is good."
+    }
+   ],
+   "extra": []
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "Tomo un {café} con leche.",
+     "en": "I'll have a white coffee."
+    },
+    {
+     "t": "Un {vaso} de agua, por favor.",
+     "en": "A glass of water, please."
+    },
+    {
+     "t": "Ella no bebe {cerveza}.",
+     "en": "She doesn't drink beer."
+    },
+    {
+     "t": "¿Quieres una {taza} de té?",
+     "en": "Would you like a cup of tea?"
+    },
+    {
+     "t": "El {zumo} de naranja está muy bueno.",
+     "en": "The orange juice is very good."
+    },
+    {
+     "t": "Hablamos en el café y {tomamos} un té.",
+     "en": "We talk in the café and have a tea."
+    }
+   ],
+   "extra": [
+    {
+     "w": "cerveza",
+     "tr": "",
+     "en": "beer"
+    },
+    {
+     "w": "vino",
+     "tr": "",
+     "en": "wine"
+    },
+    {
+     "w": "vaso",
+     "tr": "",
+     "en": "glass"
+    },
+    {
+     "w": "taza",
+     "tr": "",
+     "en": "cup"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "{Vivo} en un piso pequeño.",
+     "en": "I live in a small flat."
+    },
+    {
+     "t": "La {cocina} es muy grande.",
+     "en": "The kitchen is very big."
+    },
+    {
+     "t": "Mi {dormitorio} tiene una ventana.",
+     "en": "My bedroom has a window."
+    },
+    {
+     "t": "Comemos en la {mesa} del salón.",
+     "en": "We eat at the living-room table."
+    },
+    {
+     "t": "El {baño} está a la derecha.",
+     "en": "The bathroom is on the right."
+    },
+    {
+     "t": "¿Abres la {ventana}, por favor?",
+     "en": "Can you open the window, please?"
+    }
+   ],
+   "extra": []
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "Tengo un {supermercado} cerca de casa.",
+     "en": "I have a supermarket near home."
+    },
+    {
+     "t": "¿Hay una {farmacia} por aquí?",
+     "en": "Is there a pharmacy round here?"
+    },
+    {
+     "t": "Mi {barrio} tiene un parque muy bonito.",
+     "en": "My neighbourhood has a very nice park."
+    },
+    {
+     "t": "El {museo} tiene muchos cuadros.",
+     "en": "The museum has lots of paintings."
+    },
+    {
+     "t": "Tienes un banco en esta {calle}.",
+     "en": "There's a bank on this street."
+    },
+    {
+     "t": "La {estación} está cerca.",
+     "en": "The station is nearby."
+    }
+   ],
+   "extra": [
+    {
+     "w": "farmacia",
+     "tr": "",
+     "en": "pharmacy"
+    },
+    {
+     "w": "museo",
+     "tr": "",
+     "en": "museum"
+    }
+   ]
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "Tengo {hambre}. ¿Hay un restaurante cerca?",
+     "en": "I'm hungry. Is there a restaurant nearby?"
+    },
+    {
+     "t": "Gire a la {derecha}.",
+     "en": "Turn right."
+    },
+    {
+     "t": "Siga {recto} y está allí.",
+     "en": "Go straight on and it's there."
+    },
+    {
+     "t": "¿Está {lejos} el museo?",
+     "en": "Is the museum far?"
+    },
+    {
+     "t": "El banco está al lado de la {farmacia}.",
+     "en": "The bank is next to the pharmacy."
+    },
+    {
+     "t": "Creo que estoy {perdido}.",
+     "en": "I think I'm lost."
+    }
+   ],
+   "extra": [
+    {
+     "w": "recto",
+     "tr": "",
+     "en": "straight on"
+    },
+    {
+     "w": "mapa",
+     "tr": "",
+     "en": "map"
+    },
+    {
+     "w": "esquina",
+     "tr": "",
+     "en": "corner"
+    },
+    {
+     "w": "al lado de",
+     "tr": "",
+     "en": "next to"
+    },
+    {
+     "w": "perdido",
+     "tr": "",
+     "en": "lost"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "Voy al {mercado} los sábados.",
+     "en": "I go to the market on Saturdays."
+    },
+    {
+     "t": "¿{Cuánto} cuesta?",
+     "en": "How much is it?"
+    },
+    {
+     "t": "Es muy {caro}.",
+     "en": "It's very expensive."
+    },
+    {
+     "t": "¿Puedo pagar con {tarjeta}?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "t": "Este bolso es {barato}.",
+     "en": "This bag is cheap."
+    },
+    {
+     "t": "Vamos a la tienda a {comprar} pan.",
+     "en": "We're going to the shop to buy bread."
+    }
+   ],
+   "extra": [
+    {
+     "w": "euro",
+     "tr": "",
+     "en": "euro"
+    }
+   ]
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "Mi {camiseta} es azul.",
+     "en": "My T-shirt is blue."
+    },
+    {
+     "t": "Tus {zapatos} son muy bonitos.",
+     "en": "Your shoes are very nice."
+    },
+    {
+     "t": "Su {vestido} es rojo.",
+     "en": "Her dress is red."
+    },
+    {
+     "t": "Necesito un {abrigo} para el invierno.",
+     "en": "I need a coat for winter."
+    },
+    {
+     "t": "Me gusta la {ropa} negra.",
+     "en": "I like black clothes."
+    },
+    {
+     "t": "Mis {pantalones} son blancos.",
+     "en": "My trousers are white."
+    }
+   ],
+   "extra": [
+    {
+     "w": "pantalones",
+     "tr": "",
+     "en": "trousers"
+    },
+    {
+     "w": "zapatos",
+     "tr": "",
+     "en": "shoes"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "Este {paraguas} es de mi madre.",
+     "en": "This umbrella is my mother's."
+    },
+    {
+     "t": "Hoy hace {sol}.",
+     "en": "It's sunny today."
+    },
+    {
+     "t": "Esa {nube} es muy negra.",
+     "en": "That cloud is very dark."
+    },
+    {
+     "t": "¿Qué {tiempo} hace en Madrid?",
+     "en": "What's the weather like in Madrid?"
+    },
+    {
+     "t": "Esta semana hace mucho {viento}.",
+     "en": "It's very windy this week."
+    },
+    {
+     "t": "Hace {buen} tiempo para ir al parque.",
+     "en": "It's nice weather to go to the park."
+    }
+   ],
+   "extra": [
+    {
+     "w": "paraguas",
+     "tr": "",
+     "en": "umbrella"
+    },
+    {
+     "w": "buen",
+     "tr": "",
+     "en": "good"
+    }
+   ]
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "En mi {tiempo libre} leo mucho.",
+     "en": "In my free time I read a lot."
+    },
+    {
+     "t": "Este {libro} cuesta veinte euros.",
+     "en": "This book costs twenty euros."
+    },
+    {
+     "t": "Toco la {guitarra} con mis amigos.",
+     "en": "I play guitar with my friends."
+    },
+    {
+     "t": "Me encanta {bailar}.",
+     "en": "I love dancing."
+    },
+    {
+     "t": "Mi hermana {pinta} muy bien.",
+     "en": "My sister paints very well."
+    },
+    {
+     "t": "Vemos una {película} los viernes.",
+     "en": "We watch a film on Fridays."
+    }
+   ],
+   "extra": [
+    {
+     "w": "guitarra",
+     "tr": "",
+     "en": "guitar"
+    },
+    {
+     "w": "tiempo libre",
+     "tr": "",
+     "en": "free time"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "El {partido} es a las ocho.",
+     "en": "The match is at eight."
+    },
+    {
+     "t": "Juego al {fútbol} con mi hermano.",
+     "en": "I play football with my brother."
+    },
+    {
+     "t": "Voy a la {piscina} a las siete.",
+     "en": "I go to the pool at seven."
+    },
+    {
+     "t": "¿Cuál es tu {deporte} favorito?",
+     "en": "What's your favourite sport?"
+    },
+    {
+     "t": "Mi {equipo} gana siempre.",
+     "en": "My team always wins."
+    },
+    {
+     "t": "Voy al {gimnasio} a la una.",
+     "en": "I go to the gym at one."
+    }
+   ],
+   "extra": [
+    {
+     "w": "deporte",
+     "tr": "",
+     "en": "sport"
+    },
+    {
+     "w": "piscina",
+     "tr": "",
+     "en": "swimming pool"
+    },
+    {
+     "w": "gimnasio",
+     "tr": "",
+     "en": "gym"
+    },
+    {
+     "w": "pelota",
+     "tr": "",
+     "en": "ball"
+    }
+   ]
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "Me {duele} la cabeza.",
+     "en": "I have a headache."
+    },
+    {
+     "t": "Me gusta caminar, es bueno para el {cuerpo}.",
+     "en": "I like walking, it's good for the body."
+    },
+    {
+     "t": "Tiene los {ojos} azules.",
+     "en": "She has blue eyes."
+    },
+    {
+     "t": "Me duelen los {pies}.",
+     "en": "My feet hurt."
+    },
+    {
+     "t": "Mi hijo está {enfermo}.",
+     "en": "My son is ill."
+    },
+    {
+     "t": "Lávate las {manos}, por favor.",
+     "en": "Wash your hands, please."
+    }
+   ],
+   "extra": [
+    {
+     "w": "estómago",
+     "tr": "",
+     "en": "stomach"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "Hoy estoy muy {cansado}.",
+     "en": "I'm very tired today."
+    },
+    {
+     "t": "¿Por qué estás {triste}?",
+     "en": "Why are you sad?"
+    },
+    {
+     "t": "Quiero estar {tranquilo}.",
+     "en": "I want to be calm."
+    },
+    {
+     "t": "No {puedo} dormir, estoy nervioso.",
+     "en": "I can't sleep, I'm nervous."
+    },
+    {
+     "t": "Mi madre está {preocupada}.",
+     "en": "My mother is worried."
+    },
+    {
+     "t": "Estamos muy {contentos} con la casa.",
+     "en": "We're very happy with the house."
+    }
+   ],
+   "extra": [
+    {
+     "w": "enfadado",
+     "tr": "",
+     "en": "angry"
+    },
+    {
+     "w": "aburrido",
+     "tr": "",
+     "en": "bored"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "Mi {gato} duerme todo el día.",
+     "en": "My cat sleeps all day."
+    },
+    {
+     "t": "¿Tienes {mascota}?",
+     "en": "Do you have a pet?"
+    },
+    {
+     "t": "El {perro} de Luis es muy grande.",
+     "en": "Luis's dog is very big."
+    },
+    {
+     "t": "En la {granja} hay vacas y caballos.",
+     "en": "There are cows and horses on the farm."
+    },
+    {
+     "t": "Los {pájaros} cantan por la mañana.",
+     "en": "Birds sing in the morning."
+    },
+    {
+     "t": "Mi hermana {cuida} a los animales.",
+     "en": "My sister looks after the animals."
+    }
+   ],
+   "extra": [
+    {
+     "w": "ratón",
+     "tr": "",
+     "en": "mouse"
+    },
+    {
+     "w": "mascota",
+     "tr": "",
+     "en": "pet"
+    },
+    {
+     "w": "granja",
+     "tr": "",
+     "en": "farm"
+    },
+    {
+     "w": "cuidar",
+     "tr": "",
+     "en": "to look after"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "Me levanto a las siete para ir a la {escuela}.",
+     "en": "I get up at seven to go to school."
+    },
+    {
+     "t": "Tengo {examen} el lunes.",
+     "en": "I have an exam on Monday."
+    },
+    {
+     "t": "La {profesora} escribe en la pizarra.",
+     "en": "The teacher writes on the board."
+    },
+    {
+     "t": "Hago los {deberes} por la tarde.",
+     "en": "I do my homework in the afternoon."
+    },
+    {
+     "t": "Estudio español para {aprender} más.",
+     "en": "I study Spanish to learn more."
+    },
+    {
+     "t": "¿Tienes un {bolígrafo}?",
+     "en": "Do you have a pen?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "profesora",
+     "tr": "",
+     "en": "teacher"
+    },
+    {
+     "w": "alumno",
+     "tr": "",
+     "en": "pupil"
+    },
+    {
+     "w": "deberes",
+     "tr": "",
+     "en": "homework"
+    },
+    {
+     "w": "cuaderno",
+     "tr": "",
+     "en": "notebook"
+    },
+    {
+     "w": "bolígrafo",
+     "tr": "",
+     "en": "pen"
+    },
+    {
+     "w": "pizarra",
+     "tr": "",
+     "en": "board"
+    }
+   ]
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "Mañana voy a ir en {tren}.",
+     "en": "Tomorrow I'm going to go by train."
+    },
+    {
+     "t": "La {parada} del autobús está allí.",
+     "en": "The bus stop is over there."
+    },
+    {
+     "t": "Voy al trabajo {andando}.",
+     "en": "I walk to work."
+    },
+    {
+     "t": "¿Dónde compro el {billete}?",
+     "en": "Where do I buy the ticket?"
+    },
+    {
+     "t": "Vamos a coger un {taxi}.",
+     "en": "We're going to take a taxi."
+    },
+    {
+     "t": "El {avión} sale a las diez.",
+     "en": "The plane leaves at ten."
+    }
+   ],
+   "extra": [
+    {
+     "w": "parada",
+     "tr": "",
+     "en": "stop"
+    },
+    {
+     "w": "andando",
+     "tr": "",
+     "en": "on foot"
+    }
+   ]
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "¿Qué haces el {fin de semana}?",
+     "en": "What do you do at the weekend?"
+    },
+    {
+     "t": "El sábado vamos a la {playa}.",
+     "en": "On Saturday we're going to the beach."
+    },
+    {
+     "t": "Los domingos {descanso} en casa.",
+     "en": "On Sundays I rest at home."
+    },
+    {
+     "t": "Voy a {visitar} a mis abuelos.",
+     "en": "I'm going to visit my grandparents."
+    },
+    {
+     "t": "El gato está debajo de la {mesa}.",
+     "en": "The cat is under the table."
+    },
+    {
+     "t": "Hacemos una {excursión} a la montaña.",
+     "en": "We're going on a trip to the mountains."
+    }
+   ],
+   "extra": [
+    {
+     "w": "fin de semana",
+     "tr": "",
+     "en": "weekend"
+    },
+    {
+     "w": "excursión",
+     "tr": "",
+     "en": "trip"
+    },
+    {
+     "w": "encima de",
+     "tr": "",
+     "en": "on top of"
+    },
+    {
+     "w": "debajo de",
+     "tr": "",
+     "en": "under"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "Mi hermano es muy {alto}.",
+     "en": "My brother is very tall."
+    },
+    {
+     "t": "Tu amiga es muy {simpática}.",
+     "en": "Your friend is very nice."
+    },
+    {
+     "t": "Ella tiene el {pelo} largo.",
+     "en": "She has long hair."
+    },
+    {
+     "t": "Mi abuelo lleva {gafas}.",
+     "en": "My grandfather wears glasses."
+    },
+    {
+     "t": "El profesor es {joven}.",
+     "en": "The teacher is young."
+    },
+    {
+     "t": "Lucía es {rubia} y tiene los ojos verdes.",
+     "en": "Lucía is blonde and has green eyes."
+    }
+   ],
+   "extra": [
+    {
+     "w": "simpático",
+     "tr": "",
+     "en": "nice"
+    },
+    {
+     "w": "rubio",
+     "tr": "",
+     "en": "blond"
+    },
+    {
+     "w": "moreno",
+     "tr": "",
+     "en": "dark-haired"
+    },
+    {
+     "w": "gafas",
+     "tr": "",
+     "en": "glasses"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "Mi coche es {nuevo}.",
+     "en": "My car is new."
+    },
+    {
+     "t": "Esta casa es muy {grande}.",
+     "en": "This house is very big."
+    },
+    {
+     "t": "El examen es {difícil}.",
+     "en": "The exam is difficult."
+    },
+    {
+     "t": "Los lunes tengo un día muy {largo}.",
+     "en": "On Mondays I have a very long day."
+    },
+    {
+     "t": "La sopa está muy {caliente}.",
+     "en": "The soup is very hot."
+    },
+    {
+     "t": "El tren es muy {rápido}.",
+     "en": "The train is very fast."
+    }
+   ],
+   "extra": []
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "En {verano} hace mucho calor.",
+     "en": "It's very hot in summer."
+    },
+    {
+     "t": "Mi cumpleaños es en {abril}.",
+     "en": "My birthday is in April."
+    },
+    {
+     "t": "En {invierno} nieva en la montaña.",
+     "en": "In winter it snows in the mountains."
+    },
+    {
+     "t": "¿Cuál es tu {estación} favorita?",
+     "en": "What's your favourite season?"
+    },
+    {
+     "t": "En {otoño} llueve mucho.",
+     "en": "It rains a lot in autumn."
+    },
+    {
+     "t": "Vamos de vacaciones en {agosto}.",
+     "en": "We go on holiday in August."
+    }
+   ],
+   "extra": [
+    {
+     "w": "enero",
+     "tr": "",
+     "en": "January"
+    },
+    {
+     "w": "abril",
+     "tr": "",
+     "en": "April"
+    },
+    {
+     "w": "agosto",
+     "tr": "",
+     "en": "August"
+    },
+    {
+     "w": "diciembre",
+     "tr": "",
+     "en": "December"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "¡Feliz {cumpleaños}, Ana!",
+     "en": "Happy birthday, Ana!"
+    },
+    {
+     "t": "¿Me das un trozo de {tarta}?",
+     "en": "Can I have a piece of cake?"
+    },
+    {
+     "t": "Esta noche hay una {fiesta} en mi casa.",
+     "en": "There's a party at my house tonight."
+    },
+    {
+     "t": "Este {regalo} es para ti.",
+     "en": "This present is for you."
+    },
+    {
+     "t": "Te {invito} a mi fiesta.",
+     "en": "I'm inviting you to my party."
+    },
+    {
+     "t": "¡{Felicidades}! Tienes treinta años.",
+     "en": "Congratulations! You're thirty."
+    }
+   ],
+   "extra": [
+    {
+     "w": "tarta",
+     "tr": "",
+     "en": "cake"
+    },
+    {
+     "w": "invitado",
+     "tr": "",
+     "en": "guest"
+    },
+    {
+     "w": "globo",
+     "tr": "",
+     "en": "balloon"
+    },
+    {
+     "w": "felicidades",
+     "tr": "",
+     "en": "congratulations"
+    },
+    {
+     "w": "me das",
+     "tr": "",
+     "en": "can you give me"
+    }
+   ]
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "Te {llamo} esta tarde.",
+     "en": "I'll call you this afternoon."
+    },
+    {
+     "t": "No contesto {porque} estoy en clase.",
+     "en": "I'm not answering because I'm in class."
+    },
+    {
+     "t": "Te escribo un {mensaje}.",
+     "en": "I'll send you a message."
+    },
+    {
+     "t": "Mi {móvil} es nuevo, pero no funciona bien.",
+     "en": "My phone is new, but it doesn't work well."
+    },
+    {
+     "t": "Tengo un {correo} de mi jefe.",
+     "en": "I've got an email from my boss."
+    },
+    {
+     "t": "Uso el {ordenador} y el móvil.",
+     "en": "I use the computer and the phone."
+    }
+   ],
+   "extra": [
+    {
+     "w": "correo",
+     "tr": "",
+     "en": "email"
+    },
+    {
+     "w": "internet",
+     "tr": "",
+     "en": "internet"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "Mi {pueblo} es pequeño y tranquilo.",
+     "en": "My town is small and quiet."
+    },
+    {
+     "t": "Ahora estoy en el {centro}.",
+     "en": "I'm in the centre now."
+    },
+    {
+     "t": "Estamos cruzando el {puente}.",
+     "en": "We're crossing the bridge."
+    },
+    {
+     "t": "Hay mucho {ruido} en esta calle.",
+     "en": "There's a lot of noise in this street."
+    },
+    {
+     "t": "El {río} pasa por la ciudad.",
+     "en": "The river runs through the city."
+    },
+    {
+     "t": "Mi {vecino} está paseando al perro.",
+     "en": "My neighbour is walking the dog."
+    }
+   ],
+   "extra": [
+    {
+     "w": "iglesia",
+     "tr": "",
+     "en": "church"
+    },
+    {
+     "w": "ayuntamiento",
+     "tr": "",
+     "en": "town hall"
+    },
+    {
+     "w": "mucha gente",
+     "tr": "",
+     "en": "lots of people"
+    }
+   ]
+  },
+  "30": {
+   "sentences": [
+    {
+     "t": "Tenemos que {volver} a las seis.",
+     "en": "We have to be back at six."
+    },
+    {
+     "t": "¿Dónde compramos las {entradas}?",
+     "en": "Where do we buy the tickets?"
+    },
+    {
+     "t": "Vamos a dar un {paseo} por el parque.",
+     "en": "Let's go for a walk in the park."
+    },
+    {
+     "t": "Tengo que hacer una {foto} aquí.",
+     "en": "I have to take a photo here."
+    },
+    {
+     "t": "El concierto {empieza} a las nueve.",
+     "en": "The concert starts at nine."
+    },
+    {
+     "t": "¡Qué día tan {divertido}!",
+     "en": "What a fun day!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "tener que",
+     "tr": "",
+     "en": "to have to"
+    },
+    {
+     "w": "zoo",
+     "tr": "",
+     "en": "zoo"
+    },
+    {
+     "w": "comer fuera",
+     "tr": "",
+     "en": "to eat out"
+    },
+    {
+     "w": "mapa",
+     "tr": "",
+     "en": "map"
+    }
+   ]
+  }
+ },
+ "groups": [
+  [
+   "es4",
+   "es2",
+   "es5",
+   "es6",
+   "es7",
+   "es10",
+   "es1",
+   "es9",
+   "es8",
+   "es3",
+   "es360",
+   "es361"
+  ],
+  [
+   "es366",
+   "es194",
+   "es29",
+   "es16",
+   "es30",
+   "es15",
+   "es33",
+   "es882",
+   "es1068",
+   "es13",
+   "es350"
+  ],
+  [
+   "es169",
+   "es521",
+   "es884",
+   "es1155",
+   "es1059",
+   "es170",
+   "es471",
+   "es205"
+  ],
+  [
+   "es38",
+   "es34",
+   "es43",
+   "es37",
+   "es44",
+   "es35",
+   "es46",
+   "es41",
+   "es45",
+   "es1338"
+  ],
+  [
+   "es52",
+   "es53",
+   "es55",
+   "es57",
+   "es60",
+   "es65",
+   "es68",
+   "es125",
+   "es374",
+   "es73",
+   "es196"
+  ],
+  [
+   "es283",
+   "es277",
+   "es903",
+   "es877",
+   "es280",
+   "es278",
+   "es173",
+   "es176",
+   "es290",
+   "es281",
+   "es279"
+  ],
+  [
+   "es133",
+   "es132",
+   "es138",
+   "es142",
+   "es392",
+   "es393",
+   "es394",
+   "es140",
+   "es141",
+   "es395",
+   "es134",
+   "es123"
+  ],
+  [
+   "es756",
+   "es135",
+   "es128",
+   "es126",
+   "es127",
+   "es424",
+   "es409",
+   "es352"
+  ],
+  [
+   "es78",
+   "es85",
+   "es379",
+   "es88",
+   "es380",
+   "es381",
+   "es82",
+   "es389",
+   "es91",
+   "es90",
+   "es390",
+   "es75"
+  ],
+  [
+   "es79",
+   "es83",
+   "es76",
+   "es84",
+   "es384",
+   "es411",
+   "es77",
+   "es310"
+  ],
+  [
+   "es102",
+   "es109",
+   "es110",
+   "es113",
+   "es107",
+   "es112",
+   "es106",
+   "es111",
+   "es105",
+   "es108",
+   "es103",
+   "es418"
+  ],
+  [
+   "es174",
+   "es181",
+   "es178",
+   "es171",
+   "es1017",
+   "es298",
+   "es179",
+   "es798",
+   "es1022",
+   "es786"
+  ],
+  [
+   "es791",
+   "es790",
+   "es787",
+   "es343",
+   "es168",
+   "es495",
+   "es421"
+  ],
+  [
+   "es425",
+   "es981",
+   "es228",
+   "es229",
+   "es322",
+   "es1226",
+   "es1172",
+   "es175",
+   "es353",
+   "es423",
+   "es593"
+  ],
+  [
+   "es167",
+   "es160",
+   "es161",
+   "es163",
+   "es158",
+   "es164",
+   "es94",
+   "es95",
+   "es93",
+   "es92"
+  ],
+  [
+   "es402",
+   "es943",
+   "es945",
+   "es944",
+   "es314",
+   "es957",
+   "es313",
+   "es315",
+   "es439"
+  ],
+  [
+   "es259",
+   "es323",
+   "es252",
+   "es251",
+   "es254",
+   "es253",
+   "es87",
+   "es868",
+   "es296",
+   "es325"
+  ],
+  [
+   "es869",
+   "es250",
+   "es426",
+   "es492",
+   "es368",
+   "es258",
+   "es301",
+   "es803"
+  ],
+  [
+   "es151",
+   "es144",
+   "es143",
+   "es146",
+   "es145",
+   "es147",
+   "es148",
+   "es150",
+   "es28",
+   "es767",
+   "es235"
+  ],
+  [
+   "es234",
+   "es236",
+   "es233",
+   "es1061",
+   "es245",
+   "es846",
+   "es200",
+   "es198",
+   "es834",
+   "es431"
+  ],
+  [
+   "es1364",
+   "es121",
+   "es118",
+   "es120",
+   "es117",
+   "es122",
+   "es119"
+  ],
+  [
+   "es261",
+   "es269",
+   "es901",
+   "es262",
+   "es264",
+   "es268"
+  ],
+  [
+   "es299",
+   "es295",
+   "es930",
+   "es294",
+   "es942",
+   "es929",
+   "es304",
+   "es489",
+   "es412",
+   "es494"
+  ],
+  [
+   "es862",
+   "es20",
+   "es297",
+   "es180",
+   "es319",
+   "es523",
+   "es312"
+  ],
+  [
+   "es217",
+   "es354",
+   "es218",
+   "es446",
+   "es1211",
+   "es149",
+   "es468",
+   "es344"
+  ],
+  [
+   "es214",
+   "es216",
+   "es213",
+   "es25",
+   "es221",
+   "es224",
+   "es220",
+   "es230",
+   "es219",
+   "es222",
+   "es231",
+   "es504"
+  ],
+  [
+   "es137",
+   "es755",
+   "es397",
+   "es741",
+   "es398",
+   "es396",
+   "es316"
+  ],
+  [
+   "es851",
+   "es139",
+   "es327",
+   "es684",
+   "es860",
+   "es115",
+   "es232"
+  ],
+  [
+   "es324",
+   "es226",
+   "es602",
+   "es212",
+   "es260",
+   "es486",
+   "es330",
+   "es342",
+   "es348",
+   "es473"
+  ],
+  [
+   "es172",
+   "es188",
+   "es1020",
+   "es309",
+   "es793",
+   "es1236",
+   "es702"
+  ],
+  [
+   "es792",
+   "es255",
+   "es211",
+   "es420",
+   "es497",
+   "es819"
+  ]
+ ]
+}

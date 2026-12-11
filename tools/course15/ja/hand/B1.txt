@@ -1,0 +1,330 @@
+## 1
+W: 出身,故郷,性格,独身,親戚,知合い,姓,国籍,生まれ,身長,正直,一家,従兄弟,自身,生年月日
+E: 来年から 一人で 暮らす{ことに した}。|らいねんから ひとりで くらす{ことに した}。|I've decided to live on my own from next year.
+E: 毎朝 三十分 歩く{ことに しました}。|まいあさ さんじゅっぷん あるく{ことに しました}。|I've decided to walk thirty minutes every morning.
+E: もう 甘い 物は 食べない{ことに した}。|もう あまい ものは たべない{ことに した}。|I've decided not to eat sweets anymore.
+S: {出身}は 大阪です。|{しゅっしん}は おおさかです。|I'm from Osaka.
+S: {故郷}の 町は 海の 近くに あります。|{こきょう}の まちは うみの ちかくに あります。|My hometown is near the sea.
+S: 自分の {性格}を 一言で 言うと、明るいです。|じぶんの {せいかく}を ひとことで いうと、あかるいです。|In a word, my personality is cheerful.
+S: まだ {独身}です。|まだ {どくしん}です。|I'm still single.
+S: お正月は {親戚}が みんな 集まります。|おしょうがつは {しんせき}が みんな あつまります。|All my relatives get together at New Year.
+S: 正直に 言うと、人前で 話すのは {苦手}です。|{しょうじき}に いうと、ひとまえで はなすのは にがてです。|To be honest, I'm not good at speaking in front of people.
+## 2
+W: 睡眠,過ごす,休憩,帰宅,家事,外出,暮らし,癖,化粧,夜中,片付け,畳む,きちんと,ぐっすり,覚める
+E: 毎日 野菜を 食べる{ように して います}。|まいにち やさいを たべる{ように して います}。|I make sure to eat vegetables every day.
+E: 夜中に スマホを 見ない{ように して います}。|よなかに スマホを みない{ように して います}。|I try not to look at my phone in the middle of the night.
+E: 毎朝 六時に 起きる{ように します}。|まいあさ ろくじに おきる{ように します}。|I'll make a habit of getting up at six every morning.
+S: {睡眠}は 七時間 とる ように して います。|{すいみん}は ななじかん とる ように して います。|I try to get seven hours of sleep.
+S: 週末は 家で のんびり {過ごします}。|しゅうまつは いえで のんびり {すごします}。|I spend the weekend relaxing at home.
+S: {帰宅}は いつも 七時ごろです。|{きたく}は いつも しちじごろです。|I usually get home around seven.
+S: {家事}は 夫と 半分ずつ します。|{かじ}は おっとと はんぶんずつ します。|My husband and I split the housework half and half.
+S: 昨日は {ぐっすり} 眠れました。|きのうは {ぐっすり} ねむれました。|I slept soundly last night.
+S: 服は {きちんと} 畳んで しまいます。|ふくは {きちんと} たたんで しまいます。|I fold my clothes neatly and put them away.
+## 3
+W: 進歩,成長,成功,海外,過去,以前,以来,留学,実力,上京,一生,経つ,育つ,可能,新た
+E: 日本語の ニュースが 分かる{ように なりました}。|にほんごの ニュースが わかる{ように なりました}。|I can now understand the news in Japanese.
+E: 最近 朝 早く 起きる{ように なった}。|さいきん あさ はやく おきる{ように なった}。|Lately I've started getting up early.
+E: 子供は 一人で 自転車に 乗れる{ように なりました}。|こどもは ひとりで じてんしゃに のれる{ように なりました}。|My child can now ride a bike alone.
+S: 日本に 来て 三年が {経ちました}。|にほんに きて さんねんが {たちました}。|Three years have passed since I came to Japan.
+S: {以前}は 魚が 嫌いでした。|{いぜん}は さかなが きらいでした。|I used to dislike fish.
+S: 十八歳で {上京}しました。|じゅうはっさいで {じょうきょう}しました。|I moved to Tokyo at eighteen.
+S: {海外}で 働くのが 夢でした。|{かいがい}で はたらくのが ゆめでした。|Working abroad was my dream.
+S: 日本語が 少しずつ {進歩}して います。|にほんごが すこしずつ {しんぽ}して います。|My Japanese is improving little by little.
+S: 田舎で {育ちました}。|いなかで {そだちました}。|I grew up in the countryside.
+## 4
+W: 楽器,演奏,歌手,劇場,芸術,絵画,画家,観客,活動,気に入る,飽きる,描く,思い出,アルバム,キャンプ
+E: 弟は ゲーム{ばかり} して います。|おとうとは ゲーム{ばかり} して います。|My little brother does nothing but play games.
+E: 休みの 日は 寝て{ばかり} いる。|やすみの ひは ねて{ばかり} いる。|On my days off I do nothing but sleep.
+E: 最近 甘い 物{ばかり} 食べて います。|さいきん あまい もの{ばかり} たべて います。|Lately I've been eating nothing but sweets.
+S: 何か {楽器}が 弾けますか。|なにか {がっき}が ひけますか。|Can you play an instrument?
+S: 週末に ピアノの {演奏}を 聞きに 行きました。|しゅうまつに ピアノの {えんそう}を ききに いきました。|I went to hear a piano performance at the weekend.
+S: 好きな {歌手}は いますか。|すきな {かしゅ}は いますか。|Do you have a favourite singer?
+S: この 絵、とても {気に入りました}。|この え、とても {きにいりました}。|I really like this picture.
+S: 同じ ゲームに もう {飽きました}。|おなじ ゲームに もう {あきました}。|I'm already tired of the same game.
+S: 夏休みに 家族で {キャンプ}を しました。|なつやすみに かぞくで {キャンプ}を しました。|We went camping as a family in the summer holidays.
+## 5
+W: 参加,予定,スケジュール,延期,中止,期限,開始,集まり,誘う,申し込む,今回,曜日,時刻,案,デート
+E: 来月 大阪に 転勤する{ことに なりました}。|らいげつ おおさかに てんきんする{ことに なりました}。|It's been decided that I'll transfer to Osaka next month.
+E: 会議は 金曜日に 行う{ことに なった}。|かいぎは きんようびに おこなう{ことに なった}。|The meeting will be held on Friday.
+E: 来年 結婚する{ことに なりました}。|らいねん けっこんする{ことに なりました}。|We're getting married next year.
+S: 雨で 試合が {中止}に なりました。|あめで しあいが {ちゅうし}に なりました。|The game was called off because of rain.
+S: 旅行は 来月に {延期}しました。|りょこうは らいげつに {えんき}しました。|We postponed the trip until next month.
+S: 友達を 食事に {誘いました}。|ともだちを しょくじに {さそいました}。|I invited a friend out to eat.
+S: セミナーに {申し込み}ました。|セミナーに {もうしこみ}ました。|I signed up for the seminar.
+S: 締め切りの {期限}は 来週の 月曜日です。|しめきりの {きげん}は らいしゅうの げつようびです。|The deadline is next Monday.
+S: {今回}は 十人が 参加します。|{こんかい}は じゅうにんが さんかします。|Ten people are taking part this time.
+## 6
+W: 家賃,住宅,大家,家具,居間,屋根,床,寮,設備,地域,快適,清潔,周囲,向かい,毛布
+E: 留学の {ために} お金を ためて います。|りゅうがくの {ために} おかねを ためて います。|I'm saving money for studying abroad.
+E: 駅に 近い 部屋を 探す{ために}、不動産屋に 行きました。|えきに ちかい へやを さがす{ために}、ふどうさんやに いきました。|I went to an estate agent to look for a room near the station.
+E: 健康の {ために} 毎日 歩きます。|けんこうの {ために} まいにち あるきます。|I walk every day for my health.
+S: この 部屋の {家賃}は いくらですか。|この へやの {やちん}は いくらですか。|How much is the rent for this room?
+S: {大家}さんは とても 親切です。|{おおや}さんは とても しんせつです。|The landlord is very kind.
+S: 新しい {家具}を 買いました。|あたらしい {かぐ}を かいました。|I bought new furniture.
+S: 学生の 時は {寮}に 住んで いました。|がくせいの ときは {りょう}に すんで いました。|I lived in a dorm when I was a student.
+S: この 部屋は 広くて {快適}です。|この へやは ひろくて {かいてき}です。|This room is spacious and comfortable.
+S: 駅の {向かい}に コンビニが あります。|えきの {むかい}に コンビニが あります。|There's a convenience store across from the station.
+## 7
+W: 修理,騒音,文句,物音,煙,臭い,騒ぎ,切れる,割る,取れる,傷める,鳴らす
+E: 上の 部屋に 新しい 人が 引っ越して きた{らしい}。|うえの へやに あたらしい ひとが ひっこして きた{らしい}。|It seems a new person has moved in upstairs.
+E: エアコンが 壊れて いる{らしい}です。|エアコンが こわれて いる{らしい}です。|It seems the air conditioner is broken.
+E: 明日 水道の 工事が ある{らしい}よ。|あした すいどうの こうじが ある{らしい}よ。|I hear there's work on the water pipes tomorrow.
+S: エアコンの {修理}を お願いしたいんですが。|エアコンの {しゅうり}を おねがいしたいんですが。|I'd like to get the air conditioner repaired.
+S: 夜中の {騒音}が ひどいです。|よなかの {そうおん}が ひどいです。|The noise at night is terrible.
+S: 隣の 人に {文句}を 言われました。|となりの ひとに {もんく}を いわれました。|My neighbour complained to me.
+S: 電球が {切れて} しまいました。|でんきゅうが {きれて} しまいました。|The light bulb has burnt out.
+S: 台所から 変な {臭い}が します。|だいどころから へんな {におい}が します。|There's a strange smell from the kitchen.
+S: コップを {割って} しまいました。|コップを {わって} しまいました。|I broke a glass.
+## 8
+W: 注文,勧める,昼食,酒,ワイン,蕎麦,濃い,すっぱい,菓子,酔う,グラス,いただきます,ジュース,アイスクリーム
+E: この 店は 前の 店{ほど} おいしく ない。|この みせは まえの みせ{ほど} おいしく ない。|This restaurant isn't as good as the last one.
+E: 今日は 昨日{ほど} 混んで いません。|きょうは きのう{ほど} こんで いません。|It's not as crowded today as yesterday.
+E: 日本の ラーメンは 思った{ほど} 高く なかった。|にほんの ラーメンは おもった{ほど} たかく なかった。|Ramen in Japan wasn't as expensive as I thought.
+S: {注文}を お願いします。|{ちゅうもん}を おねがいします。|I'd like to order, please.
+S: 店員さんに {勧められた} 料理を 食べました。|てんいんさんに {すすめられた} りょうりを たべました。|I ate the dish the waiter recommended.
+S: お昼は 近くの 店で {蕎麦}を 食べます。|おひるは ちかくの みせで {そば}を たべます。|I have soba at a nearby place for lunch.
+S: この スープは 味が 少し {濃い}です。|この スープは あじが すこし {こい}です。|This soup is a bit strong.
+S: ワインを 一杯 飲んだだけで {酔って} しまった。|ワインを いっぱい のんだだけで {よって} しまった。|I got drunk on just one glass of wine.
+S: デザートに {アイスクリーム}を 頼みましょう。|デザートに {アイスクリーム}を たのみましょう。|Let's order ice cream for dessert.
+## 9
+W: 材料,栄養,新鮮,食品,油,茹でる,蒸す,揚げる,温める,冷ます,剥く,加える,胡椒,量,容器
+E: 練習すれ{ば する ほど} 料理が 上手に なる。|れんしゅうすれ{ば する ほど} りょうりが じょうずに なる。|The more you practise, the better you get at cooking.
+E: 野菜は 新しけれ{ば 新しい ほど} おいしいです。|やさいは あたらしけれ{ば あたらしい ほど} おいしいです。|The fresher the vegetables, the tastier they are.
+E: この スープは 煮れ{ば 煮る ほど} 味が よく なる。|この スープは にれ{ば にる ほど} あじが よく なる。|The longer you simmer this soup, the better it tastes.
+S: カレーの {材料}を 買いに 行きます。|カレーの {ざいりょう}を かいに いきます。|I'm going to buy the ingredients for curry.
+S: {栄養}の ある 物を 食べて ください。|{えいよう}の ある ものを たべて ください。|Please eat something nutritious.
+S: この 魚は とても {新鮮}です。|この さかなは とても {しんせん}です。|This fish is very fresh.
+S: 卵を 十分 {茹でます}。|たまごを じゅっぷん {ゆでます}。|Boil the eggs for ten minutes.
+S: 塩と {胡椒}を 少し 加えて ください。|しおと {こしょう}を すこし くわえて ください。|Please add a little salt and pepper.
+S: 電子レンジで ご飯を {温めます}。|でんしレンジで ごはんを {あたためます}。|I heat up the rice in the microwave.
+## 10
+W: 支払う,価格,税金,商品,収入,借金,贅沢,会計,計算,券,預ける,受け取る,売れる,品,価値
+E: この 店は 安い{わりに} 品物が いい。|この みせは やすい{わりに} しなものが いい。|This shop has good products for how cheap it is.
+E: 値段の{わりに} 量が 少ない。|ねだんの{わりに} りょうが すくない。|The portion is small for the price.
+E: 彼は 若い{わりに} しっかりして います。|かれは わかい{わりに} しっかりして います。|He's very responsible for someone so young.
+S: カードで {支払って}も いいですか。|カードで {しはらって}も いいですか。|Can I pay by card?
+S: {税金}が 上がって、生活が 大変です。|{ぜいきん}が あがって、せいかつが たいへんです。|Taxes went up, so life is tough.
+S: この 商品は よく {売れて} います。|この しょうひんは よく {うれて} います。|This product is selling well.
+S: たまには {贅沢}を しても いいでしょう。|たまには {ぜいたく}を しても いいでしょう。|It's fine to treat yourself once in a while.
+S: お{会計}を お願いします。|お{かいけい}を おねがいします。|The bill, please.
+S: 荷物を フロントに {預けました}。|にもつを フロントに {あずけました}。|I left my bags at the front desk.
+## 11
+W: 症状,診察,頭痛,咳,熱,検査,手術,患者,健康,予防,効く,痛み,肩,腰,見舞い
+E: 風邪の {せいで} 仕事を 休みました。|かぜの {せいで} しごとを やすみました。|I took time off work because of a cold.
+E: 寝不足の {せいで} 頭が 痛い。|ねぶそくの {せいで} あたまが いたい。|My head hurts from lack of sleep.
+E: 雨が 降った {せいで} 試合が 中止に なった。|あめが ふった {せいで} しあいが ちゅうしに なった。|The game was cancelled because it rained.
+S: どんな {症状}ですか。|どんな {しょうじょう}ですか。|What are your symptoms?
+S: 昨日から {咳}が 止まりません。|きのうから {せき}が とまりません。|I haven't stopped coughing since yesterday.
+S: 来週 病院で {検査}を 受けます。|らいしゅう びょういんで {けんさ}を うけます。|I'm having tests at the hospital next week.
+S: この 薬は よく {効きます}よ。|この くすりは よく {ききます}よ。|This medicine works really well.
+S: 長い 時間 座って いて、{腰}が 痛く なった。|ながい じかん すわって いて、{こし}が いたく なった。|My lower back hurts from sitting for a long time.
+S: 友達の お{見舞い}に 行きました。|ともだちの お{みまい}に いきました。|I went to visit a friend in hospital.
+## 12
+W: 感情,機嫌,我慢,がっかり,いらいら,羨ましい,幸せ,感動,穏やか,大人しい,印象,笑顔,自慢,気付く,恐ろしい
+E: 今日の 空は 秋{っぽい}ね。|きょうの そらは あき{っぽい}ね。|The sky feels like autumn today.
+E: あの 人は 怒り{っぽい}から 気を つけて。|あの ひとは おこり{っぽい}から きを つけて。|Be careful, that person gets angry easily.
+E: 最近 忘れ{っぽく} なった。|さいきん わすれ{っぽく} なった。|I've become forgetful lately.
+S: 今日は 部長の {機嫌}が いいです。|きょうは ぶちょうの {きげん}が いいです。|The manager is in a good mood today.
+S: 試合に 負けて {がっかり}しました。|しあいに まけて {がっかり}しました。|I was disappointed to lose the match.
+S: 電車が 来なくて {いらいら}する。|でんしゃが こなくて {いらいら}する。|The train isn't coming and I'm getting irritated.
+S: 留学できる 友達が {羨ましい}です。|りゅうがくできる ともだちが {うらやましい}です。|I'm envious of my friend who can study abroad.
+S: あの 映画に とても {感動}しました。|あの えいがに とても {かんどう}しました。|I was really moved by that film.
+S: 彼女は いつも {笑顔}です。|かのじょは いつも {えがお}です。|She's always smiling.
+## 13
+W: 親友,親しい,信頼,協力,感謝,誤解,お互い,相手,恋人,付合う,助かる,頼る,譲る,応援,味方
+E: 駅まで 迎えに 来て{ほしい}。|えきまで むかえに きて{ほしい}。|I'd like you to come and pick me up at the station.
+E: 友達には 本当の ことを 言って{ほしかった}。|ともだちには ほんとうの ことを いって{ほしかった}。|I wanted my friend to tell me the truth.
+E: 私の 話を 最後まで 聞いて{ほしい}です。|わたしの はなしを さいごまで きいて{ほしい}です。|I want you to hear me out.
+S: 彼は 小学校からの {親友}です。|かれは しょうがっこうからの {しんゆう}です。|He's been my best friend since primary school.
+S: 手伝って くれて、本当に {助かりました}。|てつだって くれて、ほんとうに {たすかりました}。|You helped me out a lot.
+S: みんなの 協力に {感謝}して います。|みんなの きょうりょくに {かんしゃ}して います。|I'm grateful for everyone's cooperation.
+S: ちょっとした {誤解}が ありました。|ちょっとした {ごかい}が ありました。|There was a small misunderstanding.
+S: 困った ときは {お互い}さまです。|こまった ときは {おたがい}さまです。|We all need help sometimes.
+S: 電車で お年寄りに 席を {譲りました}。|でんしゃで おとしよりに せきを {ゆずりました}。|I gave up my seat to an elderly person on the train.
+## 14
+W: 単語,学習,暗記,集中,上達,教科書,言語,文字,訳す,読み,レベル,ミス,名詞,動詞,試す
+E: 若い{うちに} いろいろな 国へ 行きたい。|わかい{うちに} いろいろな くにへ いきたい。|I want to visit lots of countries while I'm young.
+E: 忘れない{うちに} メモして おきます。|わすれない{うちに} メモして おきます。|I'll write it down before I forget.
+E: 日本に いる{うちに} 漢字を たくさん 覚えたい。|にほんに いる{うちに} かんじを たくさん おぼえたい。|I want to learn lots of kanji while I'm in Japan.
+S: 毎日 {単語}を 二十個 覚えます。|まいにち {たんご}を にじゅっこ おぼえます。|I learn twenty words every day.
+S: 図書館の ほうが {集中}できます。|としょかんの ほうが {しゅうちゅう}できます。|I can concentrate better in the library.
+S: 日本語が なかなか {上達}しません。|にほんごが なかなか {じょうたつ}しません。|My Japanese just isn't improving.
+S: この 文を 英語に {訳して} ください。|この ぶんを えいごに {やくして} ください。|Please translate this sentence into English.
+S: 漢字の {読み}が 難しいです。|かんじの {よみ}が むずかしいです。|Kanji readings are difficult.
+S: 自分の {レベル}に 合った 本を 選びましょう。|じぶんの {レベル}に あった ほんを えらびましょう。|Choose books that suit your level.
+## 15
+W: 成績,合格,試験,遅刻,欠席,学期,科目,専攻,奨学金,進学,単位,課題,論文,黒板,化学
+E: もっと 勉強すれ{ば よかった}。|もっと べんきょうすれ{ば よかった}。|I should have studied more.
+E: 傘を 持って くれ{ば よかった}。|かさを もって くれ{ば よかった}。|I should have brought an umbrella.
+E: あんな こと、言わなけれ{ば よかった}。|あんな こと、いわなけれ{ば よかった}。|I wish I hadn't said that.
+S: 試験に {合格}しました。|しけんに {ごうかく}しました。|I passed the exam.
+S: 今学期は {成績}が 上がりました。|こんがっきは {せいせき}が あがりました。|My grades went up this term.
+S: 寝坊して 授業に {遅刻}しました。|ねぼうして じゅぎょうに {ちこく}しました。|I overslept and was late for class.
+S: 大学での {専攻}は 経済です。|だいがくでの {せんこう}は けいざいです。|My major at university is economics.
+S: {奨学金}を もらって 留学します。|{しょうがくきん}を もらって りゅうがくします。|I'm going to study abroad on a scholarship.
+S: 来週までに {課題}を 出さなければ なりません。|らいしゅうまでに {かだい}を ださなければ なりません。|I have to hand in the assignment by next week.
+## 16
+W: 観光,宿泊,滞在,座席,土産,経由,到着,列車,鉄道,停留所,宿,旅,あちこち,あいにく,首都
+E: 地図の {とおりに} 行けば 大丈夫です。|ちずの {とおりに} いけば だいじょうぶです。|You'll be fine if you follow the map.
+E: 計画した {とおりに} 旅行が できました。|けいかくした {とおりに} りょこうが できました。|The trip went just as planned.
+E: 説明書に 書いて ある {とおりに} やって ください。|せつめいしょに かいて ある {とおりに} やって ください。|Please do it exactly as the instructions say.
+S: 京都で {観光}を する つもりです。|きょうとで {かんこう}を する つもりです。|I'm planning to go sightseeing in Kyoto.
+S: ホテルに 三泊 {宿泊}します。|ホテルに さんぱく {しゅくはく}します。|I'm staying at the hotel for three nights.
+S: 窓側の {座席}を お願いします。|まどがわの {ざせき}を おねがいします。|A window seat, please.
+S: 家族に お{土産}を 買います。|かぞくに お{みやげ}を かいます。|I'll buy souvenirs for my family.
+S: ソウル{経由}で パリに 行きます。|ソウル{けいゆ}で パリに いきます。|I'm going to Paris via Seoul.
+S: {あいにく} その 日は 満室です。|{あいにく} その ひは まんしつです。|Unfortunately, we're fully booked that day.
+## 17
+W: 渋滞,衝突,遭う,失う,奪う,転ぶ,破る,騙す,突然,うっかり,思わず,驚き,運,幸運,起こる
+E: 電車で 足を 踏ま{れました}。|でんしゃで あしを ふま{れました}。|Someone stepped on my foot on the train.
+E: 弟に ケーキを 食べ{られた}。|おとうとに ケーキを たべ{られた}。|My brother ate my cake.
+E: 雨に 降ら{れて}、びしょぬれに なった。|あめに ふら{れて}、びしょぬれに なった。|I got caught in the rain and got soaked.
+S: 高速道路で ひどい {渋滞}に 遭った。|こうそくどうろで ひどい {じゅうたい}に あった。|I got stuck in a terrible traffic jam on the motorway.
+S: 駅の 階段で {転んで} しまった。|えきの かいだんで {ころんで} しまった。|I fell on the station stairs.
+S: {うっかり} 財布を 忘れて きました。|{うっかり} さいふを わすれて きました。|I carelessly forgot my wallet.
+S: {突然} 雨が 降り出した。|{とつぜん} あめが ふりだした。|Suddenly it started to rain.
+S: 変な メールに {騙されない} ように 気を つけて。|へんな メールに {だまされない} ように きを つけて。|Be careful not to be fooled by strange emails.
+S: 今日は {運}が 悪い 日だった。|きょうは {うん}が わるい ひだった。|Today was an unlucky day.
+## 18
+W: 気温,気候,湿度,予報,梅雨,嵐,雷,霧,氷,凍る,蒸し暑い,四季,桜,太陽,積もる
+E: 外は 雨{みたい}だね。|そとは あめ{みたい}だね。|Looks like it's raining outside.
+E: 今日は 夏{みたいに} 暑い。|きょうは なつ{みたいに} あつい。|It's as hot as summer today.
+E: 明日は 雪が 降る{みたい}です。|あしたは ゆきが ふる{みたい}です。|It looks like it'll snow tomorrow.
+S: 今日の {気温}は 三十五度です。|きょうの {きおん}は さんじゅうごどです。|Today's temperature is 35 degrees.
+S: 天気{予報}に よると、明日は 晴れです。|てんき{よほう}に よると、あしたは はれです。|According to the forecast, it'll be sunny tomorrow.
+S: {梅雨}に なると 毎日 雨です。|{つゆ}に なると まいにち あめです。|In the rainy season it rains every day.
+S: 日本の 夏は {蒸し暑い}です。|にほんの なつは {むしあつい}です。|Japanese summers are hot and humid.
+S: 日本には {四季}が あります。|にほんには {しき}が あります。|Japan has four seasons.
+S: 雪が 三十センチ {積もりました}。|ゆきが さんじゅっセンチ {つもりました}。|Thirty centimetres of snow piled up.
+## 19
+W: 自然,環境,植物,生き物,資源,砂漠,岸,丘,岩,泉,芽,作物,収穫,輝く,宇宙
+E: 地域に {よって} 言葉が 違います。|ちいきに {よって} ことばが ちがいます。|The language differs from region to region.
+E: 季節に {よって} 山の 色が 変わる。|きせつに {よって} やまの いろが かわる。|The mountains change colour with the seasons.
+E: 人に {よって} 考え方は いろいろです。|ひとに {よって} かんがえかたは いろいろです。|Ways of thinking vary from person to person.
+S: この 町は {自然}が 豊かです。|この まちは {しぜん}が ゆたかです。|This town has a lot of nature.
+S: {環境}を 守る ために 何が できますか。|{かんきょう}を まもる ために なにが できますか。|What can we do to protect the environment?
+S: 川には いろいろな {生き物}が います。|かわには いろいろな {いきもの}が います。|All kinds of creatures live in the river.
+S: 春に なると 木の {芽}が 出ます。|はるに なると きの {め}が でます。|In spring, the trees start to bud.
+S: 秋は 米の {収穫}の 季節です。|あきは こめの {しゅうかく}の きせつです。|Autumn is the season for harvesting rice.
+S: 夜空に 星が {輝いて} います。|よぞらに ほしが {かがやいて} います。|Stars are shining in the night sky.
+## 20
+W: 事件,事実,記事,記者,政府,首相,国民,結果,現代,世の中,噂,インタビュー,予測,現状,一般
+E: 新聞に {よると}、また 値段が 上がる そうだ。|しんぶんに {よると}、また ねだんが あがるそうだ。|According to the paper, prices are going up again.
+E: ニュースに {よると}、台風が 来る そうです。|ニュースに {よると}、たいふうが くる そうです。|According to the news, a typhoon is coming.
+E: 先生の 話に {よると}、明日は テストが ない そうです。|せんせいの はなしに {よると}、あしたは テストが ない そうです。|According to the teacher, there's no test tomorrow.
+S: 駅の 近くで {事件}が あった そうです。|えきの ちかくで {じけん}が あった そうです。|Apparently something happened near the station.
+S: その {記事}を 読みましたか。|その {きじ}を よみましたか。|Did you read that article?
+S: 選挙の {結果}が 出ました。|せんきょの {けっか}が でました。|The election results are out.
+S: それは ただの {噂}ですよ。|それは ただの {うわさ}ですよ。|That's just a rumour.
+S: {記者}が 社長に インタビューしました。|{きしゃ}が しゃちょうに インタビューしました。|A reporter interviewed the company president.
+S: {世の中}は どんどん 変わって います。|{よのなか}は どんどん かわって います。|The world keeps changing fast.
+## 21
+W: 書類,責任,作業,工場,製品,管理,経営,会議,後輩,苦労,面倒,企業,支店,機械,印刷
+E: 部長は 新人に 資料を コピー{させた}。|ぶちょうは しんじんに しりょうを コピー{させた}。|The manager had the new employee copy the documents.
+E: 母は 子供に 野菜を 食べ{させます}。|はは は こどもに やさいを たべ{させます}。|The mother makes her child eat vegetables.
+E: 後輩に その 仕事を やら{せて} みよう。|こうはいに その しごとを やら{せて} みよう。|Let's let our junior try that job.
+S: この {書類}を 明日までに お願いします。|この {しょるい}を あしたまでに おねがいします。|Please have these documents done by tomorrow.
+S: 私が この プロジェクトの {責任}者です。|わたしが この プロジェクトの {せきにん}しゃです。|I'm the person responsible for this project.
+S: 工場で 新しい {製品}を 作って います。|こうじょうで あたらしい {せいひん}を つくって います。|They're making a new product at the factory.
+S: {後輩}に 仕事を 教えて います。|{こうはい}に しごとを おしえて います。|I'm teaching the job to a junior colleague.
+S: この {作業}は 時間が かかります。|この {さぎょう}は じかんが かかります。|This work takes time.
+S: 会社を 始めた ころは {苦労}しました。|かいしゃを はじめた ころは {くろう}しました。|It was hard when I first started the company.
+## 22
+W: 許可,確認,提出,要求,断る,許す,記入,会合,承認,命じる
+E: 明日 休ま{せて ください}。|あした やすま{せて ください}。|Please let me take tomorrow off.
+E: その 仕事は 私に やら{せて いただけませんか}。|その しごとは わたしに やら{せて いただけませんか}。|Could you let me do that job?
+E: 少し 考え{させて ください}。|すこし かんがえ{させて ください}。|Please let me think about it a little.
+S: 写真を 撮る 前に {許可}を もらいましょう。|しゃしんを とる まえに {きょか}を もらいましょう。|Let's get permission before taking photos.
+S: もう 一度 {確認}させて ください。|もう いちど {かくにん}させて ください。|Please let me check once more.
+S: レポートは 金曜日までに {提出}して ください。|レポートは きんようびまでに {ていしゅつ}して ください。|Please hand in the report by Friday.
+S: 残業を 頼まれましたが、{断りました}。|ざんぎょうを たのまれましたが、{ことわりました}。|I was asked to do overtime, but I said no.
+S: こちらに お名前を {記入}して ください。|こちらに おなまえを {きにゅう}して ください。|Please fill in your name here.
+S: 課長の {承認}が 必要です。|かちょうの {しょうにん}が ひつようです。|We need the section chief's approval.
+## 23
+W: 就職,面接,給料,職業,職,失業,契約,才能,免許,候補,求める,支給
+E: 社長は 何時に {いらっしゃいますか}。|しゃちょうは なんじに {いらっしゃいますか}。|What time will the president arrive?
+E: 先生が そう {おっしゃいました}。|せんせいが そう {おっしゃいました}。|The teacher said so.
+E: この 資料を {ご覧になりましたか}。|この しりょうを {ごらんに なりましたか}。|Have you seen this document?
+S: 来年 IT企業に {就職}したいです。|らいねん アイティーきぎょうに {しゅうしょく}したいです。|I want to get a job at an IT company next year.
+S: 明日 {面接}が あります。|あした {めんせつ}が あります。|I have an interview tomorrow.
+S: {給料}は 毎月 二十五日に 出ます。|{きゅうりょう}は まいつき にじゅうごにちに でます。|Salaries are paid on the 25th of every month.
+S: 車の {免許}を 持って いますか。|くるまの {めんきょ}を もって いますか。|Do you have a driving licence?
+S: 一年の {契約}で 働いて います。|いちねんの {けいやく}で はたらいて います。|I'm working on a one-year contract.
+S: どんな {職業}に 興味が ありますか。|どんな {しょくぎょう}に きょうみが ありますか。|What kind of job are you interested in?
+## 24
+W: 名刺,少々,お辞儀,歓迎,礼,申し訳,目上,正式,いらっしゃい,お目に掛かる,敬意
+E: 明日 三時に {まいります}。|あした さんじに {まいります}。|I'll come at three tomorrow.
+E: 山田と {申します}。|やまだと {もうします}。|My name is Yamada.
+E: 資料は 私が 準備 {いたします}。|しりょうは わたしが じゅんび {いたします}。|I'll prepare the materials.
+S: {名刺}を どうぞ。|{めいし}を どうぞ。|Here is my business card.
+S: {少々} お待ち ください。|{しょうしょう} おまち ください。|Please wait a moment.
+S: {申し訳}ございません。|{もうしわけ}ございません。|I'm terribly sorry.
+S: {目上}の 人には 敬語を 使います。|{めうえ}の ひとには けいごを つかいます。|We use polite language with people of higher status.
+S: 初めて {お目にかかります}。|はじめて {おめにかかります}。|It's a pleasure to meet you.
+S: 新しい 社員を {歓迎}します。|あたらしい しゃいんを {かんげい}します。|We welcome our new staff.
+## 25
+W: 消防,救助,救う,至急,慌てる,溺れる,火災,強盗,停電,用心,備える,避ける,捕まる,飛び出す,万一
+E: 寝坊して、飛行機に 乗り遅れる{ところだった}。|ねぼうして、ひこうきに のりおくれる{ところだった}。|I overslept and almost missed my flight.
+E: もう 少しで 車に ひかれる{ところでした}。|もう すこしで くるまに ひかれる{ところでした}。|I was almost hit by a car.
+E: 大事な 約束を 忘れる{ところだった}。|だいじな やくそくを わすれる{ところだった}。|I nearly forgot an important appointment.
+S: 火事の ときは {消防}に 電話して ください。|かじの ときは {しょうぼう}に でんわして ください。|In case of fire, please call the fire department.
+S: {至急} 救急車を お願いします。|{しきゅう} きゅうきゅうしゃを おねがいします。|Please send an ambulance right away.
+S: {慌てないで}、ゆっくり 話して ください。|{あわてないで}、ゆっくり はなして ください。|Don't panic, speak slowly.
+S: 昨日の 夜、{停電}が ありました。|きのうの よる、{ていでん}が ありました。|There was a power cut last night.
+S: 地震に {備えて} 水を 買って おきます。|じしんに {そなえて} みずを かって おきます。|I keep water in stock in case of an earthquake.
+S: 子供が 道に {飛び出して} きた。|こどもが みちに {とびだして} きた。|A child ran out into the road.
+## 26
+W: 禁止,禁煙,駐車,迷惑,常識,行儀,礼儀,作法,守る,従う,違反,列,信号,伝統,態度
+E: この 寮では 夜 十時以降は 静かに する{ことに なって いる}。|この りょうでは よる じゅうじいこうは しずかに する{ことに なって いる}。|In this dorm we're supposed to be quiet after ten.
+E: 日本では 家に 入る 時 靴を 脱ぐ{ことに なって います}。|にほんでは いえに はいる とき くつを ぬぐ{ことに なって います}。|In Japan you take off your shoes when you enter a house.
+E: ゴミは 朝 八時までに 出す{ことに なって います}。|ゴミは あさ はちじまでに だす{ことに なって います}。|Rubbish has to be put out by eight in the morning.
+S: ここは 駐車{禁止}です。|ここは ちゅうしゃ{きんし}です。|No parking here.
+S: 電車で 大声で 話すと {迷惑}です。|でんしゃで おおごえで はなすと {めいわく}です。|Talking loudly on the train bothers people.
+S: 約束の 時間を {守る}のは 大切です。|やくそくの じかんを {まもる}のは たいせつです。|It's important to be on time.
+S: みんな {列}に 並んで 待って います。|みんな {れつ}に ならんで まって います。|Everyone is waiting in line.
+S: 赤{信号}で 渡っては いけません。|あか{しんごう}で わたっては いけません。|You mustn't cross on a red light.
+S: それは 日本の {常識}です。|それは にほんの {じょうしき}です。|That's common sense in Japan.
+## 27
+W: 携帯,機能,操作,通信,繋がる,繋ぐ,スイッチ,自動,電子,カード,メモ,コード,用いる
+E: テレビを つけた{まま} 寝て しまった。|テレビを つけた{まま} ねて しまった。|I fell asleep with the TV on.
+E: 窓を 開けた{まま} 出かけないで。|まどを あけた{まま} でかけないで。|Don't go out with the window open.
+E: 靴を はいた{まま} 入って ください。|くつを はいた{まま} はいって ください。|Please come in with your shoes on.
+S: {携帯}の 電池が なくなりそうです。|{けいたい}の でんちが なくなりそうです。|My phone battery is about to run out.
+S: Wi-Fiに {繋がりません}。|ワイファイに {つながりません}。|I can't connect to the Wi-Fi.
+S: この アプリの {操作}は 簡単です。|この アプリの {そうさ}は かんたんです。|This app is easy to use.
+S: 新しい スマホは {機能}が 多いです。|あたらしい スマホは {きのう}が おおいです。|The new smartphone has lots of features.
+S: 電源の {スイッチ}を 入れて ください。|でんげんの {スイッチ}を いれて ください。|Please turn on the power switch.
+S: ドアは {自動}で 閉まります。|ドアは {じどう}で しまります。|The door closes automatically.
+## 28
+W: 祝う,祝い,贈る,おめでとう,記念,飾り,婚約,誕生,包み,似合う,クリスマス,ドレス,暮れ,見送り
+E: 母に 早く 帰る{ように 言われました}。|ははに はやく かえる{ように いわれました}。|My mother told me to come home early.
+E: 先生は 学生に 遅れない{ように 言いました}。|せんせいは がくせいに おくれない{ように いいました}。|The teacher told the students not to be late.
+E: 田中さんに 電話する{ように 言って} ください。|たなかさんに でんわする{ように いって} ください。|Please tell Mr Tanaka to call me.
+S: 誕生日 {おめでとう}！|たんじょうび {おめでとう}！|Happy birthday!
+S: 友達の 結婚を みんなで {祝いました}。|ともだちの けっこんを みんなで {いわいました}。|We all celebrated our friend's wedding.
+S: 母の 日に 花を {贈りました}。|ははの ひに はなを {おくりました}。|I gave my mother flowers on Mother's Day.
+S: 二人の {婚約}が 決まりました。|ふたりの {こんやく}が きまりました。|The two of them got engaged.
+S: 卒業の {記念}に 写真を 撮りましょう。|そつぎょうの {きねん}に しゃしんを とりましょう。|Let's take a photo to remember graduation.
+S: その ドレス、よく {似合います}ね。|その ドレス、よく {にあいます}ね。|That dress really suits you.
+## 29
+W: 賛成,反対,意見,議論,結論,解決,明らか,感想,考え,一致,表す,疑う,効果,結局,必ずしも
+E: 毎日 練習して いるから、上手な{わけだ}。|まいにち れんしゅうして いるから、じょうずな{わけだ}。|She practises every day, so no wonder she's good.
+E: 十年 住んで いたんですか。それで 詳しい{わけです}ね。|じゅうねん すんで いたんですか。それで くわしい{わけです}ね。|You lived there ten years? That's why you know it so well.
+E: 窓が 開いて いる。寒い{わけだ}。|まどが あいて いる。さむい{わけだ}。|The window is open. No wonder it's cold.
+S: その 意見に {賛成}です。|その いけんに {さんせい}です。|I agree with that opinion.
+S: みんなで {議論}して 決めましょう。|みんなで {ぎろん}して きめましょう。|Let's discuss it and decide together.
+S: まだ {結論}が 出て いません。|まだ {けつろん}が でて いません。|We haven't reached a conclusion yet.
+S: 映画の {感想}を 聞かせて ください。|えいがの {かんそう}を きかせて ください。|Please tell me what you thought of the film.
+S: {結局}、旅行は 行かない ことに した。|{けっきょく}、りょこうは いかない ことに した。|In the end, we decided not to go on the trip.
+S: 高い 物が {必ずしも} いいとは 限らない。|たかい ものが {かならずしも} いいとは かぎらない。|Expensive things aren't always good.
+## 30
+W: 将来,夢,目標,希望,期待,努力,実現,未来,決心,諦める,今後,チャンス,理想,目的
+E: 来年 日本の 大学院に 行こう{と 思って います}。|らいねん にほんの だいがくいんに いこう{と おもって います}。|I'm thinking of going to graduate school in Japan next year.
+E: 夏休みに 運転免許を 取ろう{と 思って いる}。|なつやすみに うんてんめんきょを とろう{と おもって いる}。|I'm planning to get my driving licence over the summer holidays.
+E: 今年こそ たばこを やめよう{と 思います}。|ことしこそ たばこを やめよう{と おもいます}。|This year I'm really going to quit smoking.
+S: 私の {夢}は 自分の 店を 持つ ことです。|わたしの {ゆめ}は じぶんの みせを もつ ことです。|My dream is to have my own shop.
+S: 今年の {目標}は N2に 合格する ことです。|ことしの {もくひょう}は エヌツーに ごうかくする ことです。|My goal this year is to pass N2.
+S: 努力すれば、夢は きっと {実現}します。|どりょくすれば、ゆめは きっと {じつげん}します。|If you work hard, your dream will come true.
+S: 最後まで {諦めないで} ください。|さいごまで {あきらめないで} ください。|Please don't give up until the end.
+S: {今後}も よろしく お願いします。|{こんご}も よろしく おねがいします。|I look forward to working with you from now on.
+S: これは 大きな {チャンス}です。|これは おおきな {チャンス}です。|This is a big chance.

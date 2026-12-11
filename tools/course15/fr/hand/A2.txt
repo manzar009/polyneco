@@ -1,0 +1,240 @@
+## 1
+W: week-end dernier=last weekend; concert=concert; regarder=to watch; visiter=to visit; ennuyeux=boring; génial=great; rester=to stay; ranger=to tidy; dîner=to have dinner; inviter=to invite; soirée=evening, party; passer=to spend
+Samedi, j'ai {regardé} un film avec ma sœur.|On Saturday I watched a film with my sister.
+Nous avons {dîné} chez des amis.|We had dinner at some friends' house.
+J'ai {passé} un week-end tranquille.|I had a quiet weekend.
+Le concert était {génial}.|The concert was great.
+Tu as {rangé} ta chambre ?|Did you tidy your room?
+La {soirée} était un peu ennuyeuse.|The evening was a bit boring.
+## 2
+W: enfance=childhood; naître=to be born; grandir=to grow up; jouet=toy; souvenir=memory; village=village; école primaire=primary school; tomber=to fall; partir=to leave; arriver=to arrive; voisine=neighbour; bêtise=silly thing
+Je suis {né} à Lille.|I was born in Lille.
+J'ai {grandi} à la campagne.|I grew up in the countryside.
+Nous sommes {partis} à Paris en 1999.|We left for Paris in 1999.
+Un jour, je suis {tombé} de vélo.|One day I fell off my bike.
+Elle est {arrivée} en France à six ans.|She arrived in France at six.
+J'ai de bons {souvenirs} de mon enfance.|I have good memories of my childhood.
+## 3
+W: amitié=friendship; meilleur ami=best friend; rencontrer=to meet; copain=friend, mate; confiance=trust; secret=secret; dispute=argument; voir=to see; dire=to say; prendre=to take; mettre=to put; rire=to laugh
+J'ai {rencontré} Léo au lycée.|I met Léo at secondary school.
+Il m'a {dit} un secret.|He told me a secret.
+Tu as {vu} Sarah hier ?|Did you see Sarah yesterday?
+Nous avons {pris} un café ensemble.|We had a coffee together.
+J'ai {confiance} en mon meilleur ami.|I trust my best friend.
+Nous avons beaucoup {ri}.|We laughed a lot.
+## 4
+W: meuble=piece of furniture; canapé=sofa; armoire=wardrobe; étagère=shelf; lampe=lamp; tapis=rug; miroir=mirror; frigo=fridge; déménager=to move house; louer=to rent; balcon=balcony; loyer=rent
+Je n'ai {pas} encore déménagé.|I haven't moved yet.
+Nous n'avons {jamais} eu de jardin.|We've never had a garden.
+On a acheté un {canapé} vert.|We bought a green sofa.
+Les livres sont sur l'{étagère}.|The books are on the shelf.
+Le {loyer} est trop cher.|The rent is too expensive.
+Je {loue} un appartement avec un balcon.|I rent a flat with a balcony.
+## 5
+W: ménage=housework; nettoyer=to clean; laver=to wash; repasser=to iron; vaisselle=washing up; machine à laver=washing machine; poubelle=bin; aspirateur=vacuum cleaner; sale=dirty; propre=clean; aider=to help; corvée=chore
+Quand j'étais petit, je {faisais} la vaisselle.|When I was little, I did the washing up.
+Ma mère {repassait} le dimanche.|My mother used to iron on Sundays.
+Tu peux sortir la {poubelle} ?|Can you take out the bin?
+Je passe l'{aspirateur} le samedi.|I vacuum on Saturdays.
+La cuisine est très {sale}.|The kitchen is very dirty.
+J'{aide} mon père à faire le ménage.|I help my father with the housework.
+## 6
+W: recette=recipe; couper=to cut; cuire=to cook; four=oven; poêle=frying pan; huile=oil; sel=salt; oignon=onion; ail=garlic; goût=taste; casserole=saucepan; mélanger=to mix
+Je {préparais} le dîner quand le téléphone a sonné.|I was making dinner when the phone rang.
+Il {pleuvait} quand nous sommes arrivés.|It was raining when we arrived.
+{Coupez} l'oignon en petits morceaux.|Cut the onion into small pieces.
+Mettez un peu d'{huile} dans la poêle.|Put a little oil in the pan.
+Le gâteau est dans le {four}.|The cake is in the oven.
+C'est la {recette} de ma grand-mère.|It's my grandmother's recipe.
+## 7
+W: serveur=waiter; carte=menu; commander=to order; plat=dish; dessert=dessert; addition=bill; pourboire=tip; réserver=to book; délicieux=delicious; entrée=starter; venir de=to have just; goûter=to taste
+Je {viens} de commander.|I've just ordered.
+La {carte}, s'il vous plaît.|The menu, please.
+J'ai {réservé} une table pour deux.|I've booked a table for two.
+Qu'est-ce que vous prenez en {dessert} ?|What are you having for dessert?
+L'{addition}, s'il vous plaît.|The bill, please.
+Ce plat est {délicieux}.|This dish is delicious.
+## 8
+W: soldes=sales; réduction=discount; promotion=special offer; ticket de caisse=receipt; rendre=to return; cabine=fitting room; dépenser=to spend; économiser=to save; espèces=cash; centre commercial=shopping centre; queue=queue; moins=less
+Ce manteau est {plus} cher que l'autre.|This coat is more expensive than the other one.
+Ces chaussures sont {moins} chères ici.|These shoes are cheaper here.
+C'est la période des {soldes}.|It's the sales season.
+Je peux payer en {espèces} ?|Can I pay in cash?
+J'ai trop {dépensé} ce mois-ci.|I've spent too much this month.
+Il y a une longue {queue} à la caisse.|There's a long queue at the till.
+## 9
+W: mode=fashion; style=style; taille=size; essayer=to try on; aller bien=to suit; élégant=smart; large=loose; serré=tight; veste=jacket; bottes=boots; porter=to wear; le plus=the most
+C'est la veste la {plus} chère du magasin.|It's the most expensive jacket in the shop.
+Je peux {essayer} cette robe ?|Can I try on this dress?
+Cette couleur te {va} très bien.|This colour really suits you.
+Vous avez une {taille} plus grande ?|Do you have a bigger size?
+Ce pantalon est trop {serré}.|These trousers are too tight.
+Elle {porte} toujours des bottes.|She always wears boots.
+## 10
+W: rendez-vous=appointment; ordonnance=prescription; médicament=medicine; fièvre=fever; toux=cough; grippe=flu; cabinet=surgery; guérir=to get better; santé=health; comprimé=tablet; repos=rest; pharmacien=pharmacist
+Le médicament ? Je {le} prends le matin.|The medicine? I take it in the morning.
+Les comprimés, je {les} ai oubliés.|The tablets, I forgot them.
+J'ai {rendez-vous} chez le médecin.|I have a doctor's appointment.
+J'ai de la {fièvre}.|I have a temperature.
+Le médecin m'a donné une {ordonnance}.|The doctor gave me a prescription.
+Tu as besoin de {repos}.|You need rest.
+## 11
+W: exercice=exercise; salle de sport=gym; s'entraîner=to train; courir=to run; poids=weight; régime=diet; muscle=muscle; en forme=fit; yoga=yoga; coach=coach; marcher=to walk; transpirer=to sweat
+Je {lui} ai donné mon numéro.|I gave him my number.
+Je {leur} parle tous les jours.|I talk to them every day.
+Je vais à la {salle de sport} trois fois par semaine.|I go to the gym three times a week.
+Je veux être en {forme} pour l'été.|I want to be fit for the summer.
+Elle fait du {yoga} le matin.|She does yoga in the morning.
+Je {marche} une heure par jour.|I walk an hour a day.
+## 12
+W: voyage=trip; valise=suitcase; passeport=passport; touriste=tourist; carte postale=postcard; île=island; étranger=abroad; côte=coast; vol=flight; faire la valise=to pack; y=there; en=some, of it
+La Bretagne ? J'{y} vais chaque été.|Brittany? I go there every summer.
+Des cartes postales ? J'{en} ai acheté trois.|Postcards? I bought three.
+Je ne trouve pas mon {passeport}.|I can't find my passport.
+Je n'ai pas encore fait ma {valise}.|I haven't packed my suitcase yet.
+Nous partons à l'{étranger}.|We're going abroad.
+Notre {vol} part à midi.|Our flight leaves at noon.
+## 13
+W: hôtel=hotel; chambre double=double room; réception=reception; clé=key; réservation=booking; ascenseur=lift; serviette=towel; nuit=night; se plaindre=to complain; climatisation=air conditioning; vue=view; libre=free, available
+{Montez} au deuxième étage.|Go up to the second floor.
+J'ai une {réservation} au nom de Dupont.|I have a booking under the name Dupont.
+Voici votre {clé}.|Here's your key.
+L'{ascenseur} est en panne.|The lift is out of order.
+Pourriez-vous me donner une autre {serviette} ?|Could you give me another towel?
+La chambre a une belle {vue}.|The room has a nice view.
+## 14
+W: quai=platform; retard=delay; horaire=timetable; aller-retour=return ticket; place=seat; aéroport=airport; bagages=luggage; rater=to miss; porte d'embarquement=boarding gate; correspondance=connection; contrôleur=ticket inspector; composter=to validate
+Demain, je {prendrai} le train de huit heures.|Tomorrow I'll take the eight o'clock train.
+Le train {partira} du quai trois.|The train will leave from platform three.
+Le vol a une heure de {retard}.|The flight is an hour late.
+Un {aller-retour} pour Lyon, s'il vous plaît.|A return to Lyon, please.
+J'ai {raté} le bus.|I missed the bus.
+Cette {place} est libre ?|Is this seat free?
+## 15
+W: chemin=way; traverser=to cross; continuer=to carry on; feu=traffic light; rond-point=roundabout; plan=street map; indiquer=to show; se perdre=to get lost; pourrais=could; aimerais=would like; carrefour=crossroads; trottoir=pavement
+{Pourriez}-vous m'indiquer le chemin ?|Could you show me the way?
+J'{aimerais} aller à la gare.|I'd like to go to the station.
+Tournez à droite au {feu}.|Turn right at the lights.
+{Traversez} la place et continuez tout droit.|Cross the square and keep going straight.
+Je me suis {perdu} dans le quartier.|I got lost in the neighbourhood.
+C'est au {carrefour}.|It's at the crossroads.
+## 16
+W: nature=nature; forêt=forest; lac=lake; fleur=flower; arbre=tree; orage=storm; ciel=sky; étoile=star; brouillard=fog; mer=sea; devrais=should; protéger=to protect
+Tu {devrais} prendre un parapluie.|You should take an umbrella.
+On {devrait} protéger la nature.|We should protect nature.
+Nous nous sommes promenés dans la {forêt}.|We went for a walk in the forest.
+Il y a eu un gros {orage} hier.|There was a big storm yesterday.
+La nuit, on voit les {étoiles}.|At night you can see the stars.
+Il y a du {brouillard} ce matin.|It's foggy this morning.
+## 17
+W: patron=boss; réunion=meeting; contrat=contract; salaire=salary; entretien=interview; collègue=colleague; projet=project; client=customer; déjà=already; encore=still; pas encore=not yet; retraite=retirement
+J'ai {déjà} fini mon projet.|I've already finished my project.
+Il est {encore} au bureau.|He's still at the office.
+Je n'ai {pas} encore signé le contrat.|I haven't signed the contract yet.
+J'ai un {entretien} demain.|I have an interview tomorrow.
+La {réunion} commence à neuf heures.|The meeting starts at nine.
+Mon {collègue} est très sympa.|My colleague is very nice.
+## 18
+W: université=university; matière=subject; réussir=to pass; échouer=to fail; note=mark; bibliothèque=library; notes de cours=notes; bourse=grant; diplôme=diploma; personne=nobody; rien=nothing; jamais=never
+Je ne connais {personne} dans cette classe.|I don't know anyone in this class.
+Je n'ai {rien} compris.|I didn't understand anything.
+J'ai {réussi} mon examen !|I passed my exam!
+J'étudie à la {bibliothèque}.|I study at the library.
+Ma {matière} préférée, c'est l'histoire.|My favourite subject is history.
+Il a eu une bonne {note}.|He got a good mark.
+## 19
+W: écran=screen; mot de passe=password; application=app; télécharger=to download; chargeur=charger; batterie=battery; réseau social=social network; fichier=file; enregistrer=to save; supprimer=to delete; depuis=since, for; il y a=ago
+J'ai ce portable {depuis} deux ans.|I've had this phone for two years.
+J'ai acheté l'ordinateur {il y a} un mois.|I bought the computer a month ago.
+J'ai oublié mon {mot de passe}.|I've forgotten my password.
+Ma {batterie} est vide.|My battery is flat.
+Tu as un {chargeur} ?|Do you have a charger?
+N'oublie pas d'{enregistrer} le fichier.|Don't forget to save the file.
+## 20
+W: roman=novel; auteur=author; chanson=song; groupe=band; acteur=actor; série=series; épisode=episode; scène=stage; qui=who; que=which, that; sortir=to come out; spectateur=viewer
+C'est l'acteur {qui} joue dans ma série préférée.|That's the actor who's in my favourite series.
+Le livre {que} je lis est passionnant.|The book I'm reading is gripping.
+J'adore cette {chanson}.|I love this song.
+Mon {groupe} préféré joue ce soir.|My favourite band is playing tonight.
+Le nouveau film {sort} vendredi.|The new film comes out on Friday.
+Ce {roman} est très long.|This novel is very long.
+## 21
+W: festival=festival; défilé=parade; déguisement=costume; feu d'artifice=fireworks; tradition=tradition; Noël=Christmas; Nouvel An=New Year; fête nationale=national holiday; où=where; carnaval=carnival; bal=dance; célébrer=to celebrate
+C'est la ville {où} je suis né.|It's the town where I was born.
+Le 14 juillet, il y a un {feu d'artifice}.|On 14 July there are fireworks.
+Le {défilé} passe dans la rue principale.|The parade goes along the main street.
+À {Noël}, toute la famille se retrouve.|At Christmas the whole family gets together.
+C'est une vieille {tradition}.|It's an old tradition.
+Mon fils a un {déguisement} de pirate.|My son has a pirate costume.
+## 22
+W: avoir mal=to hurt; dos=back; dent=tooth; gorge=throat; mal de tête=headache; genou=knee; épaule=shoulder; oreille=ear; stress=stress; s'inquiéter=to worry; douleur=pain; cou=neck
+J'ai {mal} au dos.|My back hurts.
+J'ai mal aux {dents}.|I've got toothache.
+J'ai mal à la {gorge}.|I have a sore throat.
+J'ai une {douleur} au genou.|I have a pain in my knee.
+Ne t'{inquiète} pas.|Don't worry.
+J'ai beaucoup de {stress} au travail.|I have a lot of stress at work.
+## 23
+W: avis=opinion; penser=to think; croire=to believe; trouver=to find, to think; d'accord=agreed; avoir raison=to be right; idée=idea; à mon avis=in my opinion; sentiment=feeling; fier=proud; surpris=surprised; jaloux=jealous
+Je {pense} que tu as raison.|I think you're right.
+À mon {avis}, c'est une bonne idée.|In my opinion it's a good idea.
+Je ne suis pas d'{accord}.|I don't agree.
+Tu {trouves} ce film intéressant ?|Do you find this film interesting?
+Je suis très {fier} de toi.|I'm very proud of you.
+J'ai été {surprise} par la nouvelle.|I was surprised by the news.
+## 24
+W: règle=rule; interdit=forbidden; permis=allowed; ceinture=seatbelt; casque=helmet; fumer=to smoke; conseil=advice; si=if; obligatoire=compulsory; attention=careful; respecter=to respect; amende=fine
+{Si} tu es fatigué, va te coucher.|If you're tired, go to bed.
+Si tu fumes ici, tu auras une {amende}.|If you smoke here, you'll get a fine.
+Il est {interdit} de fumer.|Smoking is forbidden.
+Le {casque} est obligatoire.|A helmet is compulsory.
+Je te donne un {conseil} : dors plus.|Here's some advice: sleep more.
+Fais {attention} en traversant.|Be careful when crossing.
+## 25
+W: caisse=till; vendeur=shop assistant; vitrine=shop window; marque=brand; échanger=to exchange; emballer=to wrap; sac=bag; paquet=parcel; je le prends=I'll take it; c'est combien=how much is it; cadeau=gift; reçu=receipt
+Je le {prends}.|I'll take it.
+C'est {combien}, ce pull ?|How much is this jumper?
+Vous pouvez l'{emballer} ? C'est un cadeau.|Could you wrap it? It's a present.
+Payez à la {caisse}, s'il vous plaît.|Please pay at the till.
+J'ai vu ce sac dans la {vitrine}.|I saw this bag in the shop window.
+Je voudrais {échanger} ce pantalon.|I'd like to exchange these trousers.
+## 26
+W: symptôme=symptom; vertige=dizziness; rhume=cold; allergie=allergy; sirop=syrup; urgences=A&E; température=temperature; vomir=to be sick; ausculter=to examine; tension=blood pressure; piqûre=injection; tousser=to cough
+J'ai de la fièvre {depuis} hier.|I've had a temperature since yesterday.
+J'ai un {rhume}.|I have a cold.
+J'ai une {allergie} au pollen.|I'm allergic to pollen.
+J'ai des {vertiges}.|I feel dizzy.
+Le médecin prend ma {tension}.|The doctor takes my blood pressure.
+Allez aux {urgences} tout de suite.|Go to A&E straight away.
+## 27
+W: rue=street; prendre=to take; adresse=address; direction=direction; tout près=very near; en face de=opposite; à côté de=next to; entre=between; au bout de=at the end of; panneau=sign; passant=passer-by; perdu=lost
+Prenez la deuxième {rue} à gauche.|Take the second street on the left.
+La poste est en {face} de la banque.|The post office is opposite the bank.
+C'est au {bout} de la rue.|It's at the end of the street.
+Quelle est l'{adresse} de l'hôtel ?|What's the hotel's address?
+Suivez le {panneau} « Centre-ville ».|Follow the "Town centre" sign.
+J'ai demandé mon chemin à un {passant}.|I asked a passer-by for directions.
+## 28
+W: ville=town; campagne=countryside; banlieue=suburbs; circulation=traffic; pollution=pollution; air pur=fresh air; vie=life; agriculteur=farmer; champ=field; tranquille=quiet; quelque chose=something; animé=lively
+Je cherche {quelque chose} de simple.|I'm looking for something simple.
+Il y a beaucoup de {circulation} en ville.|There's a lot of traffic in town.
+J'habite en {banlieue}.|I live in the suburbs.
+À la campagne, l'{air} est pur.|In the countryside the air is clean.
+Mon oncle est {agriculteur}.|My uncle is a farmer.
+La {vie} en ville est animée.|City life is lively.
+## 29
+W: rêve=dream; avenir=future; projet=plan; un jour=one day; réaliser=to make come true; créer=to set up; entreprise=business; espérer=to hope; souhaiter=to wish; ambition=ambition; changer=to change; métier=job, trade
+J'{espère} que tu vas réussir.|I hope you'll succeed.
+Mon {rêve} est de vivre au Japon.|My dream is to live in Japan.
+{Un jour}, je créerai mon entreprise.|One day I'll set up my own business.
+Je {souhaite} changer de métier.|I wish to change jobs.
+Je veux {réaliser} mes rêves.|I want to make my dreams come true.
+Qu'est-ce que tu veux faire dans l'{avenir} ?|What do you want to do in the future?
+## 30
+W: histoire=story; d'abord=first; ensuite=then; enfin=finally; soudain=suddenly; se passer=to happen; héros=hero; raconter=to tell; fin=end; début=beginning; en marchant=while walking; en chantant=while singing
+J'ai trouvé un chat {en} marchant dans le parc.|I found a cat while walking in the park.
+Elle cuisine en {chantant}.|She sings while she cooks.
+{Soudain}, la lumière s'est éteinte.|Suddenly the light went out.
+{D'abord}, nous avons eu peur.|At first we were scared.
+{Ensuite}, nous avons beaucoup ri.|Then we laughed a lot.
+Raconte-moi la {fin} de l'histoire !|Tell me the end of the story!
