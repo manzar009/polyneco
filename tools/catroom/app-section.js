@@ -53,11 +53,14 @@ Object.assign(IC,{
 .pr-act.on .bub{background:var(--o500)}.pr-act.on .bub svg path{fill:#fff;stroke:#fff}.pr-act.on{color:var(--o600)}
 .pr-talk{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:8px;height:48px;margin:0 4px 13px;border-radius:12px;background:var(--o500);color:#fff;font-weight:800;font-size:15px;white-space:nowrap;touch-action:none;user-select:none;-webkit-user-select:none;position:relative;transition:transform .15s,background .15s}
 .pr-talk .ico{width:24px;height:24px}
-.pr-talk:active,.pr-talk.rec{transform:scale(.97);background:var(--o600)}
-.pr-talk.rec::before,.pr-talk.rec::after{content:'';position:absolute;inset:-4px;border-radius:16px;border:3px solid var(--o300);animation:prring 1.2s ease-out infinite;pointer-events:none}
-.pr-talk.rec::after{animation-delay:.6s}
-.pr-talk.busy{background:var(--o100);color:var(--o600)}
-.pr-talk.busy .ico svg path,.pr-talk.busy .ico svg rect{fill:var(--o500);stroke:var(--o500)}
+.pr-talk:active{transform:scale(.97);background:var(--o600)}
+.pr-talk.live{background:#fff;color:var(--o600);box-shadow:inset 0 0 0 2px var(--o500)}
+.pr-talk.live .ico svg path,.pr-talk.live .ico svg rect{fill:var(--o500);stroke:var(--o500)}
+.pr-status{position:absolute;left:50%;bottom:192px;transform:translateX(-50%);z-index:4;display:flex;align-items:center;gap:10px;height:44px;padding:0 18px 0 14px;background:#fff;border-radius:999px;box-shadow:var(--sh2);font-weight:800;font-size:14px;color:var(--ink);white-space:nowrap;animation:prdrop .35s cubic-bezier(.3,1.5,.5,1)}
+.pr-status[hidden]{display:none}
+.pr-status canvas{width:56px;height:24px;display:block}
+.pr-status .pr-dots{color:var(--o500);display:none;width:56px;justify-content:center}
+.pr-status.think canvas{display:none}.pr-status.think .pr-dots{display:inline-flex}
 @keyframes prring{from{transform:scale(.96);opacity:1}to{transform:scale(1.14,1.4);opacity:0}}
 .pr-dots{display:inline-flex;gap:3px}.pr-dots i{width:5px;height:5px;border-radius:50%;background:currentColor;animation:prdot 1s infinite}.pr-dots i:nth-child(2){animation-delay:.15s}.pr-dots i:nth-child(3){animation-delay:.3s}
 @keyframes prdot{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
@@ -102,11 +105,6 @@ Object.assign(IC,{
 .pr-type{position:absolute;left:12px;right:12px;bottom:186px;z-index:4;display:flex;gap:8px;background:#fff;border-radius:22px;padding:6px;box-shadow:var(--sh2);animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
 @keyframes prdrop2{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 .pr-type input{flex:1;border:0;outline:0;font-weight:800;font-size:15px;padding:0 10px;background:transparent;min-width:0}
-.pr-talk .pr-wave{position:absolute;inset:0;width:100%;height:100%;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
-.pr-talk.rec .pr-wave{opacity:1}
-.pr-talk.rec .ico,.pr-talk.rec #prtalkl{position:relative;z-index:1}
-.pr-talk.live{background:var(--o600)}
-.pr-talk.speaking{background:var(--o400)}
 .pr-bub .tr{display:block;margin-top:4px;font-size:12px;font-weight:800;opacity:.65}
 .pr-chips{position:absolute;left:12px;right:12px;bottom:246px;z-index:4;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
 .pr-chip{background:#fff;color:var(--o600);font-weight:800;font-size:13px;border-radius:999px;padding:8px 12px;box-shadow:var(--sh1);border:1.5px solid var(--o100);transition:transform .15s}
@@ -149,10 +147,11 @@ function petView(){const sk=(()=>{const h=new Date().getHours();return h>=20||h<
    <button class="langpill" id="prlang" aria-label="Language you talk in">${petFlag(tl.k)}<span class="noi18n small">${esc(tl.name)}</span></button>
    <button class="iconbtn" id="prhelp" aria-label="What can I do here?"><b style="font-size:19px;color:var(--o500)">?</b></button></div>
   <div class="pr-bubbles" id="prbub" aria-live="polite"></div>
+  <div class="pr-status" id="prstat" hidden aria-live="polite"><canvas id="prwave"></canvas><span class="pr-dots"><i></i><i></i><i></i></span><span id="prstatl"></span></div>
   <div class="pr-dock">
    <button class="pr-act" id="prfeed" style="--bg:#FFF4EA"><span class="bub">${ic('bowl','#F07A1F')}</span><span>Food</span></button>
    <button class="pr-act" id="prplay" style="--bg:#E6F4FF"><span class="bub">${ic('feather','#3BA8F5')}</span><span>Play</span></button>
-   <button class="pr-talk" id="prtalk" aria-label="Tap to talk to Neko"><canvas class="pr-wave" id="prwave"></canvas>${ic('micw')}<span id="prtalkl">Tap to talk</span></button>
+   <button class="pr-talk" id="prtalk" aria-label="Tap to talk to Neko"><span id="prtalki">${ic('micw')}</span><span id="prtalkl">Tap to talk</span></button>
    <button class="pr-act" id="prsay" style="--bg:#F1ECFF"><span class="bub">${ic('lips','#9B7BF7')}</span><span>Speak</span></button>
    <button class="pr-act" id="prtype" style="--bg:#E3F8EC"><span class="bub">${ic('kbd','#34C77B')}</span><span>Type</span></button>
   </div></div>`}
@@ -303,37 +302,44 @@ function petJSON(t){t=String(t||'');const a=t.indexOf('{'),b=t.lastIndexOf('}');
 
 /* the talk button's waveform: real mic levels on computers, speech events on phones (phones share one mic with speech-to-text) */
 const PET_WAVE={raf:0,lv:0,target:0,an:null,ctx:null,st:null,bars:Array(22).fill(0)};
-function petWave(on,{stream}={}){const W=PET_WAVE,cv=$('#prwave');cancelAnimationFrame(W.raf);
+function petWave(on,{stream,talk}={}){const W=PET_WAVE,cv=$('#prwave');cancelAnimationFrame(W.raf);
  if(W.st){try{W.st.getTracks().forEach(t=>t.stop())}catch(e){}W.st=null}if(W.ctx){try{W.ctx.close()}catch(e){}W.ctx=null;W.an=null}
  if(!on||!cv)return;
  const useMic=async s=>{try{const AC=window.AudioContext||window.webkitAudioContext;W.ctx=new AC();W.an=W.ctx.createAnalyser();W.an.fftSize=256;W.ctx.createMediaStreamSource(s).connect(W.an)}catch(e){W.an=null}};
+ if(talk){W.talk=1}else W.talk=0;
  if(stream)useMic(stream);
+ else if(talk){}
  else if(!PET_MOBILE&&navigator.mediaDevices){navigator.mediaDevices.getUserMedia({audio:true}).then(s=>{if(!PET.live||!PET.live.on){s.getTracks().forEach(t=>t.stop());return}W.st=s;useMic(s)}).catch(()=>{})}
  const g=cv.getContext('2d'),buf=new Uint8Array(128);
  const draw=()=>{W.raf=requestAnimationFrame(draw);const r=cv.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(r.width*dpr)){cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr)}
   let level;if(W.an){W.an.getByteTimeDomainData(buf);let s=0;for(const x of buf){const d=(x-128)/128;s+=d*d}level=Math.min(1,Math.sqrt(s/buf.length)*5)}
-  else{W.target*=.94;level=W.target}
-  W.lv+=(level-W.lv)*.35;const t=performance.now()/1000,n=W.bars.length,bw=cv.width/(n*1.7),cx=cv.width/2;
-  g.clearRect(0,0,cv.width,cv.height);g.fillStyle='rgba(255,255,255,.5)';
+  else if(W.talk){level=.35+.3*Math.abs(Math.sin(performance.now()/90))}else{W.target*=.94;level=W.target}
+  W.lv+=(level-W.lv)*.35;const t=performance.now()/1000,n=9,bw=cv.width/(n*1.7),cx=cv.width/2;
+  g.clearRect(0,0,cv.width,cv.height);g.fillStyle='#F07A1F';
   for(let i=0;i<n;i++){const k=Math.abs(i-(n-1)/2)/((n-1)/2),idle=.08+.05*Math.sin(t*4+i*.9),v=idle+W.lv*(1-k*.6)*(.55+.45*Math.sin(t*11+i*1.7));
    W.bars[i]+=(v-W.bars[i])*.4;const h=Math.max(cv.height*.08,Math.min(cv.height*.86,W.bars[i]*cv.height));const x=i*bw*1.7+bw*.35;g.beginPath();g.roundRect?g.roundRect(x,(cv.height-h)/2,bw,h,bw/2):g.rect(x,(cv.height-h)/2,bw,h);g.fill()}};
  draw()}
 const petPulse=v=>{PET_WAVE.target=Math.max(PET_WAVE.target,v)};
 
 /* live conversation: tap once, talk, pause for a second and Neko answers, then listens again. Tap again to stop. */
-function petTalkLabel(s){const l=$('#prtalkl');if(l)l.textContent=s}
+/* the talk button only says Talk / Stop; what is happening shows in a small pill above it (waveform, dots, or Neko talking) */
+const PET_STOPI=`<span class="ico">${svg('0 0 40 40','<rect x="11" y="11" width="18" height="18" rx="4" fill="#fff"/>')}</span>`;
+function petTalkLabel(s,mode){const st=$('#prstat'),l=$('#prstatl'),bl=$('#prtalkl'),bi=$('#prtalki');
+ if(!mode){if(st)st.hidden=true;if(bl)bl.textContent='Tap to talk';if(bi)bi.innerHTML=ic('micw');return}
+ if(bl)bl.textContent='Stop';if(bi)bi.innerHTML=PET_STOPI;
+ if(st){st.hidden=false;st.className='pr-status '+mode}if(l)l.textContent=s}
 function petBindTalk(btn){if(!btn)return;
  btn.addEventListener('click',e=>{e.preventDefault();if(PET.live&&PET.live.on)petLiveStop(true);else petLiveStart(btn)});
  btn.addEventListener('contextmenu',e=>e.preventDefault())}
 async function petLiveStart(btn){if(PET.busy)return;petUnlockVoice();try{speechSynthesis.cancel()}catch(e){}
  const can=await petCan();
  if(!PET_SR&&!(can.audio&&navigator.mediaDevices&&window.MediaRecorder)){petSay(petLine('nomic'),{voice:false,tr:"This browser can't hear voices. Tap Type to write to Neko."});return}
- PET.live={on:true,empty:0,btn};btn.classList.add('live');Sound.t&&Sound.t(880,.06,'sine',.05);petTurn()}
+ PET.live={on:true,empty:0,btn};btn.classList.add('live');$$('.pr-type,.pr-chips').forEach(x=>x.remove());Sound.t&&Sound.t(880,.06,'sine',.05);petTurn()}
 function petLiveStop(user){const lv=PET.live;if(!lv)return;lv.on=false;try{lv.rec&&lv.rec.abort()}catch(e){}try{lv.mr&&lv.mr.abort()}catch(e){}clearTimeout(lv.sil);clearTimeout(lv.max);
- petWave(false);const b=lv.btn;if(b){b.classList.remove('live','rec','busy','speaking')}petTalkLabel('Tap to talk');PET.room&&PET.room.setListening(false);
+ petWave(false);const b=lv.btn;if(b){b.classList.remove('live','rec','busy','speaking')}petTalkLabel('',null);PET.room&&PET.room.setListening(false);
  const x=$('#prlive');x&&x.remove();if(user){try{speechSynthesis.cancel()}catch(e){}if(PET_AUD)try{PET_AUD.pause()}catch(e){}PET.room&&PET.room.setTalking(false)}PET.live=null}
 async function petTurn(){const lv=PET.live;if(!lv||!lv.on)return;const btn=lv.btn,tl=petTalkLang(),can=await petCan();
- btn.classList.remove('busy','speaking');btn.classList.add('rec');petTalkLabel('Listening…');PET.room&&PET.room.setListening(true);
+ btn.classList.remove('busy','speaking');btn.classList.add('rec');petTalkLabel('Listening…','listen');PET.room&&PET.room.setListening(true);
  let said='',audio=null,err='';
  if(PET_SR){petWave(true);
   const rec=lv.rec=petListen(tl.code,txt=>{if(!txt)return;petBubble('me',txt,{live:true,id:'prlive'});clearTimeout(lv.sil);lv.sil=setTimeout(()=>{try{rec.stop()}catch(e){}},1100)},{continuous:false,onSound:petPulse});
@@ -353,7 +359,7 @@ async function petTurn(){const lv=PET.live;if(!lv||!lv.on)return;const btn=lv.bt
   if(lv.empty>=2){petLiveStop();petHint('Tap the talk button when you want to chat again',2600);return}
   petTurn();return}
  lv.empty=0;lvb&&lvb.remove();if(said)petBubble('me',said);
- btn.classList.add('busy');petTalkLabel('Neko is thinking…');
+ btn.classList.add('busy');petTalkLabel('Neko is thinking…','think');
  await petReply(said,tl,audio,{live:true});
  if(PET.live===lv&&lv.on)petTurn()}
 function petTypeBox(){const r=$('#petroom');if(!r)return;let b=$('.pr-type',r);if(b){b.remove();$$('.pr-chips',r).forEach(x=>x.remove());return}
@@ -398,7 +404,7 @@ async function petReply(said,tl,audio,{live=false}={}){PET.busy=true;PET.room&&P
  if(said)PET.chat.push({me:1,t:said});PET.chat.push({t:out.text});if(PET.chat.length>30)PET.chat.splice(0,PET.chat.length-30);
  S.petTalks=(S.petTalks||0)+1;if(S.petTalks%3===1)petJoyUp(1);else save();
  const mood=/^(happy|laugh|love|surprised|sad|curious|wave)$/.test(out.mood||'')?out.mood:'happy';PET.room&&PET.room.react(mood);
- const lv=PET.live;if(lv&&lv.btn){lv.btn.classList.remove('busy');lv.btn.classList.add('speaking');petTalkLabel('Neko is talking…')}
+ const lv=PET.live;if(lv&&lv.btn){lv.btn.classList.remove('busy');lv.btn.classList.add('speaking');petTalkLabel('Neko is talking…','talk');petWave(true,{talk:true})}
  PET.busy=false;
  await petSay(out.text,{code:petLearn().code,tr:out.tr});
  if(lv&&lv.btn)lv.btn.classList.remove('speaking')}

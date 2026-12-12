@@ -332,7 +332,8 @@ export function mountCatRoom(host, opts = {}) {
   // ---------- expressions: hold one for a while, then ease back ----------
   const exprT = {};
   function expr(k, sec = 1.5) {
-    if (!(k in cat.P)) return; cat.P[k] = 1; clearTimeout(exprT[k]);
+    if (!(k in cat.P)) { if (k === 'love' || k === 'wave') k = 'happy'; else if (k === 'surprise' || k === 'curious') { cat.P.earFlick = 1; cat.P.tRoll = k === 'curious' ? 0.25 : 0; setTimeout(() => { cat.P.tRoll = 0; }, sec * 1000); return; } else return; }
+    cat.P[k] = 1; clearTimeout(exprT[k]);
     if (k === 'love' || k === 'surprise') { cat.P.sad = 0; }
     if (k === 'sad') { cat.P.love = 0; cat.P.happy = 0; }
     exprT[k] = setTimeout(() => { cat.P[k] = 0; }, sec * 1000);
@@ -470,7 +471,6 @@ export function mountCatRoom(host, opts = {}) {
     // sleepy at night when nothing happens for a long time
     const sleepy = skyMode === 'night' && S.idleT > 30 && !audio.musicOn;
     cat.P.sleep += ((sleepy ? 1 : 0) - cat.P.sleep) * (1 - Math.exp(-dt * 1.5));
-    if (cat.P.sleep > 0.3 && Math.random() < dt * 0.05 && !cat.P.yawn) { expr('yawn', 1.3); }
     if (!sleepy && !S.cur && S.idleT > 6 && Math.random() < dt * 0.04) expr(Math.random() < 0.5 ? 'curious' : 'wave', 1.4);
     if (sleepy && Math.random() < dt * 0.7) puff('zz', S.pos.clone().setY(S.pos.y + 0.7), 1, { size: 0.1, up: 0.3, life: 2.2 });
     renderer.render(scene, camera);
