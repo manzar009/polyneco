@@ -3469,7 +3469,7 @@ function chatReply12(raw,id){const text=chNorm(raw);if(!text)return null;
    1. Inside Claude (the artifact), the page asks Claude directly. No key is needed.
    2. On another host (GitHub Pages), set AI11_URL to a small proxy that keeps the API key secret.
    3. With neither, or if the AI fails, the v10 pre-built replies answer instead. */
-const AI11_URL=(typeof location!=='undefined'&&/github\.io$/.test(location.hostname))?'https://polyneco-ai.vercel.app/api/chat':''; /* v12: free Gemini proxy, used on GitHub Pages only */
+const AI11_URL=(typeof location!=='undefined'&&(/github\.io$/.test(location.hostname)||location.hostname==='polyneco-alpha1.vercel.app'))?'https://polyneco-ai.vercel.app/api/chat':''; /* v12: free Gemini proxy, used on GitHub Pages only */
 const AI11={fn:null,off:false,src:''};
 try{if(typeof window!=='undefined'&&window.claude&&typeof window.claude.use==='function')
  window.claude.use('sample').then(s=>{if(s){AI11.fn=s;AI11.src='claude'}}).catch(()=>{})}catch(e){}
