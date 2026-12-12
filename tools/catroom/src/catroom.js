@@ -329,6 +329,14 @@ export function mountCatRoom(host, opts = {}) {
     }
   }
 
+  // ---------- expressions: hold one for a while, then ease back ----------
+  const exprT = {};
+  function expr(k, sec = 1.5) {
+    if (!(k in cat.P)) return; cat.P[k] = 1; clearTimeout(exprT[k]);
+    if (k === 'love' || k === 'surprise') { cat.P.sad = 0; }
+    if (k === 'sad') { cat.P.love = 0; cat.P.happy = 0; }
+    exprT[k] = setTimeout(() => { cat.P[k] = 0; }, sec * 1000);
+  }
   // ---------- meow, pet, talk ----------
   function meow(kind = 'normal') {
     const d = audio.meow(kind); const P = cat.P;
@@ -339,7 +347,7 @@ export function mountCatRoom(host, opts = {}) {
   }
   function pet() {
     const now = performance.now(); if (now - S.lastPet < 900) return; S.lastPet = now;
-    cat.P.happy = 1; audio.purr(1.6); puff('heart', S.pos.clone().setY(S.pos.y + 0.7), 2, { stagger: 0.15 });
+    cat.P.happy = 1; expr('love', 1.8); audio.purr(1.6); puff('heart', S.pos.clone().setY(S.pos.y + 0.7), 2, { stagger: 0.15 });
     cat.P.tailAmp = 0.9; setTimeout(() => { cat.P.happy = 0; cat.P.tailAmp = 0.4; }, 1500);
     emit('pet');
   }
@@ -449,6 +457,7 @@ export function mountCatRoom(host, opts = {}) {
     intro = Math.min(1, intro + dt / 1.4);
     par.x += (par.tx - par.x) * (1 - Math.exp(-dt * 2)); par.y += (par.ty - par.y) * (1 - Math.exp(-dt * 2));
     placeCamera(camDist * (1 + (1 - ease.out(intro)) * 0.35));
+    if (opts.debugView) { const v = opts.debugView(S, cat); camera.position.copy(v.p); camera.lookAt(v.t.x, v.t.y, v.t.z); }
     stepCat(dt); stepBalls(dt); stepPlay(dt, now); stepRadio(dt); stepWiggle(dt); stepParts(dt);
     cat.update(dt, lookTarget(ns));
     // bowl pop in / out
@@ -461,6 +470,8 @@ export function mountCatRoom(host, opts = {}) {
     // sleepy at night when nothing happens for a long time
     const sleepy = skyMode === 'night' && S.idleT > 30 && !audio.musicOn;
     cat.P.sleep += ((sleepy ? 1 : 0) - cat.P.sleep) * (1 - Math.exp(-dt * 1.5));
+    if (cat.P.sleep > 0.3 && Math.random() < dt * 0.05 && !cat.P.yawn) { expr('yawn', 1.3); }
+    if (!sleepy && !S.cur && S.idleT > 6 && Math.random() < dt * 0.04) expr(Math.random() < 0.5 ? 'curious' : 'wave', 1.4);
     if (sleepy && Math.random() < dt * 0.7) puff('zz', S.pos.clone().setY(S.pos.y + 0.7), 1, { size: 0.1, up: 0.3, life: 2.2 });
     renderer.render(scene, camera);
   }
@@ -483,8 +494,15 @@ export function mountCatRoom(host, opts = {}) {
       const top = S.pos.clone().setY(S.pos.y + 0.75);
       if (kind === 'happy') { cat.P.happy = 1; puff('heart', top, 3, { stagger: 0.1 }); setTimeout(() => cat.P.happy = 0, 1200); }
       else if (kind === 'star') { puff('star', top, 5, { spread: 0.4, stagger: 0.06 }); audio.sparkle(); }
-      else if (kind === 'think') puff('q', top, 1, { size: 0.16, up: 0.25, life: 1.6 });
+      else if (kind === 'think') { puff('q', top, 1, { size: 0.16, up: 0.25, life: 1.6 }); expr('curious', 1.6); }
+      else if (kind === 'love') { expr('love', 2.2); puff('heart', top, 4, { stagger: 0.12 }); audio.purr(1.4); }
+      else if (kind === 'surprised') { expr('surprise', 1.1); cat.P.earFlick = 1; }
+      else if (kind === 'sad') { expr('sad', 2.4); }
+      else if (kind === 'curious') { expr('curious', 2); }
+      else if (kind === 'laugh') { cat.P.happy = 1; cat.P.tailAmp = 1; setTimeout(() => { cat.P.happy = 0; cat.P.tailAmp = 0.4; }, 1400); puff('note', top, 2, { stagger: 0.15 }); }
+      else if (kind === 'wave') { expr('wave', 1.6); }
     },
+    expr: (k, sec) => expr(k, sec),
     setSound: (on) => { audio.on = !!on; if (!on) audio.stopMusic(); },
     get radioOn() { return audio.musicOn; },
     get spot() { return S.spot; },

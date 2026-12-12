@@ -1,6 +1,8 @@
 // Polyneco Cat Section: every sound is synthesized with Web Audio (no audio files).
 // meow, purr, crunch, thud, pop, and a small lo-fi radio song with a beat clock for the visuals.
 
+import { nekoMeow } from './meow.js';
+
 export class CatAudio {
   constructor() { this.ctx = null; this.on = true; this.music = null; }
   get c() {
@@ -20,36 +22,10 @@ export class CatAudio {
     for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
     return (this._nb = b);
   }
-  // a cat "mi-aow": sawtooth through two moving formants, with a little vibrato
+  // Neko's meow (shared with the app, see meow.js)
   meow(kind = 'normal') {
     const c = this.c; if (!c || !this.on) return 0.6;
-    const t = c.currentTime + 0.01;
-    const v = { normal: [1, 0.62], short: [1.15, 0.32], long: [0.92, 0.95], happy: [1.25, 0.45], sad: [0.85, 0.9] }[kind] || [1, 0.62];
-    const p = v[0] * (0.92 + Math.random() * 0.16), dur = v[1] * (0.9 + Math.random() * 0.2);
-    const o = c.createOscillator(); o.type = 'sawtooth';
-    const f = o.frequency;
-    f.setValueAtTime(520 * p, t);
-    f.linearRampToValueAtTime(820 * p, t + dur * 0.22);
-    f.linearRampToValueAtTime(760 * p, t + dur * 0.55);
-    f.exponentialRampToValueAtTime((kind === 'sad' ? 380 : 470) * p, t + dur);
-    const lfo = c.createOscillator(), lg = c.createGain(); lfo.frequency.value = 6.5; lg.gain.value = 14 * p;
-    lfo.connect(lg).connect(f);
-    const mk = (f0, f1, f2, q, g) => {
-      const b = c.createBiquadFilter(); b.type = 'bandpass'; b.Q.value = q;
-      b.frequency.setValueAtTime(f0, t); b.frequency.linearRampToValueAtTime(f1, t + dur * 0.35); b.frequency.linearRampToValueAtTime(f2, t + dur);
-      const gg = c.createGain(); gg.gain.value = g; o.connect(b).connect(gg); return gg;
-    };
-    const env = c.createGain();
-    env.gain.setValueAtTime(0.0001, t);
-    env.gain.exponentialRampToValueAtTime(0.5, t + 0.05);
-    env.gain.setValueAtTime(0.5, t + dur * 0.6);
-    env.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-    mk(500, 950, 620, 5, 1.2).connect(env);
-    mk(2300, 1500, 1000, 7, 0.7).connect(env);
-    mk(3200, 2600, 2400, 9, 0.25).connect(env);
-    env.connect(this.master);
-    o.start(t); lfo.start(t); o.stop(t + dur + 0.05); lfo.stop(t + dur + 0.05);
-    return dur;
+    return nekoMeow(c, this.master, kind);
   }
   purr(sec = 1.6) {
     const c = this.c; if (!c || !this.on) return;

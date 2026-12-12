@@ -2,6 +2,8 @@
 /* the 3D room lives in cat/catroom.js (built from tools/catroom); this part is the app side: buttons, talking and pronunciation */
 const PET_JS=new URL('cat/catroom.js',document.baseURI).href;
 const petMode=()=>S.mode==='cat';
+/* Alpha 1.2: one cute kitten meow for the whole app (the mascot everywhere and Neko's room share nekoMeow) */
+try{Sound.meow=function(short=false){if(!S.sound)return;try{this.ctx=this.ctx||new (window.AudioContext||window.webkitAudioContext)();const c=this.ctx;if(c.state==='suspended')c.resume();nekoMeow(c,c.destination,short?'short':'normal',.9)}catch(e){}}}catch(e){}
 TB.pet=svg('0 0 40 40',`<path d="M7 33c0-9 5-15 13-15s13 6 13 15Z" fill="currentColor" opacity=".55"/><path d="M8 19c0-7 4-11 12-11s12 4 12 11-5 8-12 8-12-1-12-8Z" fill="currentColor"/><path d="M9 14L8 4l8 5M31 14l1-10-8 5" fill="currentColor"/><circle cx="15.5" cy="18" r="1.8" fill="#fff"/><circle cx="24.5" cy="18" r="1.8" fill="#fff"/>`);
 Object.assign(IC,{
  feather:(c='#fff')=>svg('0 0 40 40',`<path d="M31 5C19 6 10 15 9 27l4-1c1-8 7-15 15-18-7 5-11 11-13 19l3 1c3-9 9-15 15-18Z" fill="${c}"/><path d="M9 27l-3 8" stroke="${c}" stroke-width="3" stroke-linecap="round"/>`),
@@ -100,6 +102,20 @@ Object.assign(IC,{
 .pr-type{position:absolute;left:12px;right:12px;bottom:186px;z-index:4;display:flex;gap:8px;background:#fff;border-radius:22px;padding:6px;box-shadow:var(--sh2);animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
 @keyframes prdrop2{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 .pr-type input{flex:1;border:0;outline:0;font-weight:800;font-size:15px;padding:0 10px;background:transparent;min-width:0}
+.pr-talk .pr-wave{position:absolute;inset:0;width:100%;height:100%;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+.pr-talk.rec .pr-wave{opacity:1}
+.pr-talk.rec .ico,.pr-talk.rec #prtalkl{position:relative;z-index:1}
+.pr-talk.live{background:var(--o600)}
+.pr-talk.speaking{background:var(--o400)}
+.pr-bub .tr{display:block;margin-top:4px;font-size:12px;font-weight:800;opacity:.65}
+.pr-chips{position:absolute;left:12px;right:12px;bottom:246px;z-index:4;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
+.pr-chip{background:#fff;color:var(--o600);font-weight:800;font-size:13px;border-radius:999px;padding:8px 12px;box-shadow:var(--sh1);border:1.5px solid var(--o100);transition:transform .15s}
+.pr-chip:active{transform:scale(.97);background:var(--o50)}
+.pr-sbtn.spd b{font-weight:900}
+.pr-next{display:flex;gap:8px;margin-top:16px}
+.pr-next .pr-rec{margin-top:0;flex:1}
+.pr-rec.ghost{background:var(--o100);color:var(--o600)}
+.pr-rec.ghost .ico svg path,.pr-rec.ghost .ico svg rect{fill:var(--o500);stroke:var(--o500)}
 .modegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .modecard{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px;border-radius:22px;background:#fff;border:1.5px solid var(--line);text-align:center;transition:transform .15s}
 .modecard:active{transform:scale(.97)}
@@ -136,7 +152,7 @@ function petView(){const sk=(()=>{const h=new Date().getHours();return h>=20||h<
   <div class="pr-dock">
    <button class="pr-act" id="prfeed" style="--bg:#FFF4EA"><span class="bub">${ic('bowl','#F07A1F')}</span><span>Food</span></button>
    <button class="pr-act" id="prplay" style="--bg:#E6F4FF"><span class="bub">${ic('feather','#3BA8F5')}</span><span>Play</span></button>
-   <button class="pr-talk" id="prtalk" aria-label="Hold to talk to Neko">${ic('micw')}<span id="prtalkl">Hold to talk</span></button>
+   <button class="pr-talk" id="prtalk" aria-label="Tap to talk to Neko"><canvas class="pr-wave" id="prwave"></canvas>${ic('micw')}<span id="prtalkl">Tap to talk</span></button>
    <button class="pr-act" id="prsay" style="--bg:#F1ECFF"><span class="bub">${ic('lips','#9B7BF7')}</span><span>Speak</span></button>
    <button class="pr-act" id="prtype" style="--bg:#E3F8EC"><span class="bub">${ic('kbd','#34C77B')}</span><span>Type</span></button>
   </div></div>`}
@@ -152,7 +168,7 @@ function bindPet(d){
   stage.innerHTML='';
   try{PET.room=mod.mountCatRoom(stage,{coat,sound:S.sound!==false,onEvent,pad:{top:.13,bottom:.25},zoom:.95})}
   catch(e){console.warn(e);petNoGL(stage);return}
-  if(!S.petHello){S.petHello=1;save();setTimeout(()=>petHint('Tap Neko, the sofa, the books, the radio or the wool basket!',4200),900);setTimeout(()=>petSay(petLine('hello'),{voice:false}),1800)}
+  if(!S.petHello){S.petHello=1;save();setTimeout(()=>petHint('Tap Neko, the sofa, the books, the radio or the wool basket!',4200),900);setTimeout(()=>{const p=petPair('hello');petSay(p.text,{voice:false,tr:p.tr});PET.room&&PET.room.react('wave')},1800)}
  }).catch(e=>{console.warn(e);window.__petMod=null;petNoGL(stage)});
  $('#prfeed',d).onclick=()=>{Sound.tap();if(!PET.room)return;PET.room.feed();petJoyUp(1)};
  $('#prplay',d).onclick=()=>{Sound.tap();if(!PET.room)return;PET.room.setPlay();const on=PET.room.playing;$('#prplay',d).classList.toggle('on',on);if(on)petHint('Move your finger to wave the feather',2600)};
@@ -165,152 +181,267 @@ function bindPet(d){
  const iv=setInterval(()=>{if(!d.isConnected){clearInterval(iv);petStopAll()}},500);
 }
 function petNoGL(stage){stage.innerHTML=`<div class="pr-load"><div class="lc" id="prlc2"></div><span>Neko's 3D room needs WebGL.</span><span class="small muted b" style="max-width:260px;text-align:center">Try another browser, or turn on hardware acceleration.</span></div>`;try{catIn($('#prlc2',stage),{state:'confused',wander:false})}catch(e){}}
-function petStopAll(){try{PET&&PET.rec&&PET.rec.abort()}catch(e){}try{speechSynthesis.cancel()}catch(e){}if(PET)PET.room=null}
+function petStopAll(){try{PET&&PET.live&&petLiveStop(true)}catch(e){}try{PET&&PET.rec&&PET.rec.abort()}catch(e){}try{speechSynthesis.cancel()}catch(e){}if(PET)PET.room=null}
 function petHint(text,ms=2600){const r=$('#petroom');if(!r)return;$$('.pr-hint',r).forEach(x=>x.remove());const h=document.createElement('div');h.className='pr-hint';h.textContent=text;r.appendChild(h);setTimeout(()=>h.remove(),ms)}
 function petHelp(){const v=sheet(`<h2 class="h2">Neko's room</h2><div class="col mt12 small b" style="line-height:1.5">
  <div>🐾 <b>Tap Neko</b> to hear a meow. Rub Neko to pet.</div>
  <div>🛋️ <b>Tap the sofa, table or books.</b> Neko jumps there, step by step.</div>
  <div>📻 <b>Tap the radio</b> for music. 🧶 <b>Tap the wool basket</b> to roll a ball.</div>
  <div>🪟 Tap the window to change day and night. Neko's eyes follow your finger.</div>
- <div>🎙️ <b>Hold to talk</b>: ask Neko anything. 👄 <b>Speak</b>: practise saying sentences.</div></div>
+ <div>🎙️ <b>Tap to talk</b>: chat with Neko. Pause for a second and Neko answers. Tap again to stop. 👄 <b>Speak</b>: practise saying sentences.</div></div>
  <button class="btn block mt16" id="ok">Got it</button>`);$('#ok',v).onclick=()=>v.close()}
 
 /* events from the 3D room */
 function petOnEvent(t,x){
- if(t==='fed'){petJoyUp(1);setTimeout(()=>petSay(petLine('fed'),{voice:false}),300)}
+ if(t==='fed'){petJoyUp(1);setTimeout(()=>{const p=petPair('fed');petSay(p.text,{voice:false,tr:p.tr})},300)}
  else if(t==='pet'){petJoyUp(1)}
  else if(t==='caught'){if(Math.random()<.4)petJoyUp(1)}
- else if(t==='radio'&&x){petSay(petLine('music'),{voice:false})}
+ else if(t==='radio'&&x){const p=petPair('music');petSay(p.text,{voice:false,tr:p.tr})}
  else if(t==='clock'){const d=x||new Date();petSay(`It's ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}. ${d.getHours()>=22||d.getHours()<6?'Time for a cat nap?':'Time to learn something new!'}`,{voice:false})}
- else if(t==='sky'){petSay(x==='night'?'Good night, stars! ✨':x==='evening'?'What a pretty sunset.':'Good morning, sunshine!',{voice:false})}
+ else if(t==='sky'){petSay(x==='night'?'Good night, stars!':x==='evening'?'What a pretty sunset.':'Good morning, sunshine!',{voice:false})}
 }
 const PET_LINES={
  greet:{en:"Hi there! I'm Neko. How are you today?",ja:'やあ！ネコだよ。今日は元気？',zh:'你好呀！我是 Neko。今天过得好吗？',es:'¡Hola! Soy Neko. ¿Cómo estás hoy?',fr:'Coucou ! Je suis Neko. Ça va aujourd’hui ?',de:'Hallo! Ich bin Neko. Wie geht es dir heute?',ar:'أهلًا! أنا نيكو. كيف حالك اليوم؟'},
- hello:{en:"Hi! I'm Neko. Hold the talk button and tell me anything!",ja:'やあ！ネコだよ。話すボタンを押したまま、なんでも話してね！',zh:'嗨！我是 Neko。按住说话按钮，跟我说什么都行！',es:'¡Hola! Soy Neko. ¡Mantén el botón de hablar y cuéntame lo que quieras!',fr:'Coucou ! Je suis Neko. Garde le bouton appuyé et dis-moi tout !',de:'Hallo! Ich bin Neko. Halte die Sprechtaste und erzähl mir alles!',ar:'مرحبًا! أنا نيكو. اضغط مطولًا على زر التحدث وأخبرني بأي شيء!'},
+ hello:{en:"Hi! I'm Neko. Tap the talk button and say anything!",ja:'やあ！ネコだよ。話すボタンをタップして、なんでも話してね！',zh:'嗨！我是 Neko。点一下说话按钮，跟我说什么都行！',es:'¡Hola! Soy Neko. ¡Toca el botón de hablar y dime lo que quieras!',fr:'Coucou ! Je suis Neko. Touche le bouton et dis-moi tout !',de:'Hallo! Ich bin Neko. Tippe auf die Sprechtaste und erzähl mir alles!',ar:'مرحبًا! أنا نيكو. اضغط زر التحدث وقل أي شيء!'},
  fed:{en:'Yum! Thank you, that was delicious!',ja:'おいしい！ありがとう！',zh:'好吃！谢谢你！',es:'¡Qué rico! ¡Gracias!',fr:'Miam ! Merci, c’était délicieux !',de:'Lecker! Danke schön!',ar:'لذيذ! شكرًا لك!'},
  music:{en:'Ooh, I love this song!',ja:'この曲、大好き！',zh:'哇，我喜欢这首歌！',es:'¡Me encanta esta canción!',fr:'J’adore cette chanson !',de:'Ich liebe dieses Lied!',ar:'أحب هذه الأغنية!'},
- deaf:{en:"Mew? I didn't catch that. Try again?",ja:'にゃ？よく聞こえなかった。もう一回いい？',zh:'喵？我没听清，再说一次？',es:'¿Miau? No te oí bien. ¿Otra vez?',fr:'Miaou ? Je n’ai pas bien entendu. Encore ?',de:'Miau? Das habe ich nicht verstanden. Nochmal?',ar:'مياو؟ لم أسمع جيدًا. مرة أخرى؟'},
- hold:{en:'Hold the button while you talk.',ja:'話す間、ボタンを押したままにしてね。',zh:'说话时请一直按住按钮。',es:'Mantén pulsado mientras hablas.',fr:'Garde le bouton appuyé pendant que tu parles.',de:'Halte den Knopf gedrückt, während du sprichst.',ar:'اضغط مطولًا على الزر أثناء الكلام.'},
+ deaf:{en:"Mew? I didn't catch that. Can you say it again?",ja:'にゃ？よく聞こえなかった。もう一回言ってくれる？',zh:'喵？我没听清，可以再说一次吗？',es:'¿Miau? No te oí bien. ¿Me lo repites?',fr:'Miaou ? Je n’ai pas bien entendu. Tu peux répéter ?',de:'Miau? Das habe ich nicht verstanden. Sagst du es nochmal?',ar:'مياو؟ لم أسمع جيدًا. هل تعيدها؟'},
  nomic:{en:"I can't hear you. Please allow the microphone.",ja:'聞こえないよ。マイクを許可してね。',zh:'我听不到你。请允许使用麦克风。',es:'No te oigo. Permite el micrófono, por favor.',fr:'Je ne t’entends pas. Autorise le micro, s’il te plaît.',de:'Ich höre dich nicht. Bitte erlaube das Mikrofon.',ar:'لا أسمعك. اسمح باستخدام الميكروفون من فضلك.'},
- generic:{en:"Mrrow! I'm listening. Tell me more!",ja:'にゃー！聞いてるよ。もっと教えて！',zh:'喵～我在听，多说一点吧！',es:'¡Miau! Te escucho. ¡Cuéntame más!',fr:'Miaou ! Je t’écoute. Raconte-moi !',de:'Miau! Ich höre zu. Erzähl mir mehr!',ar:'مياو! أنا أستمع. أخبرني المزيد!'},
- how:{en:"I'm purr-fect, thanks! How about you?",ja:'元気だよ、ありがとう！きみは？',zh:'我很好，谢谢！你呢？',es:'¡Estoy genial, gracias! ¿Y tú?',fr:'Je vais super bien, merci ! Et toi ?',de:'Mir geht es super, danke! Und dir?',ar:'أنا بخير، شكرًا! وأنت؟'},
- name:{en:"I'm Neko, your study cat!",ja:'ぼくはネコ、きみの勉強ネコだよ！',zh:'我是 Neko，你的学习小猫！',es:'¡Soy Neko, tu gato de estudio!',fr:'Je suis Neko, ton chat d’étude !',de:'Ich bin Neko, deine Lernkatze!',ar:'أنا نيكو، قطتك للدراسة!'},
- offline:{en:"My thinking cap is off right now, but I'm happy you're here!",ja:'今は考えるぼうしがお休み中。でも来てくれてうれしい！',zh:'我现在有点迷糊，不过你来了我很开心！',es:'Ahora mismo estoy medio dormido, ¡pero me alegra verte!',fr:'Je suis un peu endormi, mais je suis content que tu sois là !',de:'Ich bin gerade etwas verschlafen, aber schön, dass du da bist!',ar:'أنا نعسان قليلًا الآن، لكنني سعيد بوجودك!'}
+ how:{en:"I'm purr-fect, thanks! I had a long nap. How about you?",ja:'元気だよ！さっき長いお昼寝をしたんだ。きみは？',zh:'我很好！刚睡了个长长的午觉。你呢？',es:'¡Estoy genial! Acabo de dormir una siesta larguísima. ¿Y tú?',fr:'Je vais super bien ! Je viens de faire une très longue sieste. Et toi ?',de:'Mir geht es super! Ich habe gerade ein langes Nickerchen gemacht. Und dir?',ar:'أنا بخير! أخذت قيلولة طويلة للتو. وأنت؟'},
+ name:{en:"I'm Neko, your study cat! Professional napper and part-time teacher.",ja:'ぼくはネコ、きみの勉強ネコだよ！お昼寝のプロで、ときどき先生。',zh:'我是 Neko，你的学习小猫！专业睡觉，兼职老师。',es:'¡Soy Neko, tu gato de estudio! Experto en siestas y profe a tiempo parcial.',fr:'Je suis Neko, ton chat d’étude ! Expert en sieste et prof à mi-temps.',de:'Ich bin Neko, deine Lernkatze! Profi im Schlafen und Teilzeit-Lehrer.',ar:'أنا نيكو، قطتك للدراسة! خبير في القيلولة ومعلم بدوام جزئي.'},
+ thanks:{en:"You're welcome! Pay me in head pats.",ja:'どういたしまして！お礼はなでなででいいよ。',zh:'不客气！用摸摸头来付钱吧。',es:'¡De nada! Me pagas con caricias.',fr:'De rien ! Tu me paies en caresses.',de:'Gern geschehen! Bezahl mich mit Streicheleinheiten.',ar:'عفوًا! ادفع لي بالتربيت على رأسي.'},
+ bye:{en:'Bye bye! Come back soon, I will save you a spot on the sofa.',ja:'またね！ソファに席をとっておくね。',zh:'拜拜！快点回来，我给你在沙发上留个位置。',es:'¡Adiós! Vuelve pronto, te guardo un sitio en el sofá.',fr:'Au revoir ! Reviens vite, je te garde une place sur le canapé.',de:'Tschüss! Komm bald wieder, ich halte dir einen Platz auf dem Sofa frei.',ar:'إلى اللقاء! عد قريبًا، سأحجز لك مكانًا على الأريكة.'},
+ joke:{en:'Why did the cat sit on the computer? To keep an eye on the mouse!',ja:'ネコがパソコンの上に座ったのはなぜ？マウスを見張るためだよ！',zh:'猫为什么坐在电脑上？为了盯住老鼠（鼠标）！',es:'¿Por qué el gato se sentó en el ordenador? ¡Para vigilar al ratón!',fr:'Pourquoi le chat s’assoit sur l’ordinateur ? Pour surveiller la souris !',de:'Warum sitzt die Katze auf dem Computer? Um die Maus zu bewachen!',ar:'لماذا جلس القط على الحاسوب؟ ليراقب الفأرة!'},
+ joke2:{en:'What do you call a pile of kittens? A meow-ntain!',ja:'子ネコがたくさん集まると何になる？ニャー山だよ！',zh:'一堆小猫叫什么？喵山！',es:'¿Cómo se llama una montaña de gatitos? ¡Una miau-ntaña!',fr:'Comment appelle-t-on une pile de chatons ? Une miaou-ntagne !',de:'Wie nennt man einen Haufen Kätzchen? Einen Miau-Berg!',ar:'ماذا تسمي كومة من القطط الصغيرة؟ جبل المواء!'},
+ help:{en:'I can chat, tell jokes, answer questions and help you practise. Try asking me how to say a word!',ja:'おしゃべり、ジョーク、質問の答え、練習のお手伝いができるよ。言葉の言い方を聞いてみて！',zh:'我会聊天、讲笑话、回答问题，还能陪你练习。问问我某个词怎么说吧！',es:'Puedo charlar, contar chistes, responder preguntas y ayudarte a practicar. ¡Pregúntame cómo se dice una palabra!',fr:'Je peux discuter, raconter des blagues, répondre à tes questions et t’aider à t’entraîner. Demande-moi comment dire un mot !',de:'Ich kann plaudern, Witze erzählen, Fragen beantworten und mit dir üben. Frag mich, wie man ein Wort sagt!',ar:'أستطيع الدردشة وإلقاء النكات والإجابة عن الأسئلة ومساعدتك على التدرب. اسألني كيف تقول كلمة!'},
+ feel:{en:"Oh no. Come here, I'll sit on your lap until you feel better.",ja:'あらら。こっちにおいで、元気になるまでひざの上にいてあげる。',zh:'哎呀。过来，我坐在你腿上陪你，直到你好起来。',es:'Oh, no. Ven aquí, me siento en tu regazo hasta que te sientas mejor.',fr:'Oh non. Viens là, je reste sur tes genoux jusqu’à ce que ça aille mieux.',de:'Oh nein. Komm her, ich setze mich auf deinen Schoß, bis es dir besser geht.',ar:'يا للأسف. تعال، سأجلس في حضنك حتى تشعر بتحسن.'},
+ love:{en:'Aww, I like you too! You are my favourite human.',ja:'わあ、ぼくもきみが大好き！いちばん好きな人間だよ。',zh:'哇，我也喜欢你！你是我最喜欢的人类。',es:'¡Ay, yo también te quiero! Eres mi humano favorito.',fr:'Oh, moi aussi je t’aime bien ! Tu es mon humain préféré.',de:'Oh, ich mag dich auch! Du bist mein Lieblingsmensch.',ar:'أوه، وأنا أحبك أيضًا! أنت إنساني المفضل.'},
+ hungry:{en:'Did someone say food? Tap the bowl and I will show you my best eating.',ja:'ごはんって言った？ボウルをタップしてね、上手に食べるところ見せるよ。',zh:'有人说吃的吗？点一下碗，我表演吃饭给你看。',es:'¿Alguien dijo comida? Toca el plato y te enseño cómo como.',fr:'Quelqu’un a dit manger ? Touche le bol et je te montre comment je mange.',de:'Hat jemand Essen gesagt? Tippe auf die Schüssel und ich zeige dir, wie ich esse.',ar:'هل قال أحدهم طعام؟ اضغط على الوعاء وسأريك كيف آكل.'},
+ offline:{en:"My cat brain can't reach the internet right now, so I can only answer simple things. Try: hello, tell me a joke, or what time is it.",ja:'いまネコのあたまがインターネットにつながらないから、かんたんなことしか答えられないよ。「こんにちは」や「ジョークを言って」や「何時？」って聞いてみて。',zh:'我的猫脑袋现在连不上网，只能回答简单的问题。试试说：你好、讲个笑话、或者现在几点。',es:'Mi cerebro de gato no llega a internet ahora mismo, así que solo puedo responder cosas sencillas. Prueba: hola, cuéntame un chiste o qué hora es.',fr:'Mon cerveau de chat n’arrive pas à joindre internet, alors je ne peux répondre qu’à des choses simples. Essaie : bonjour, raconte une blague ou quelle heure est-il.',de:'Mein Katzenhirn erreicht gerade das Internet nicht, also kann ich nur Einfaches beantworten. Probier: Hallo, erzähl einen Witz oder wie spät ist es.',ar:'عقلي القططي لا يصل إلى الإنترنت الآن، لذلك أجيب فقط عن أشياء بسيطة. جرّب: مرحبًا، أو احكِ نكتة، أو كم الساعة.'},
+ unsure:{en:"Hmm, that one is too tricky for my whiskers without the internet. Ask me again in a moment?",ja:'うーん、インターネットなしだと、ぼくのひげには難しすぎるな。少ししたらもう一回聞いてくれる？',zh:'嗯，没有网络的话，这个问题对我的胡子来说太难了。过一会儿再问我好吗？',es:'Mmm, eso es demasiado difícil para mis bigotes sin internet. ¿Me lo preguntas otra vez en un momento?',fr:'Hum, c’est trop difficile pour mes moustaches sans internet. Tu me redemandes dans un instant ?',de:'Hm, das ist ohne Internet zu knifflig für meine Schnurrhaare. Fragst du mich gleich nochmal?',ar:'همم، هذا صعب جدًا على شواربي بدون إنترنت. هل تسألني مرة أخرى بعد قليل؟'}
 };
-function petLine(k,lg){lg=lg||petTalkLang().k;const t=PET_LINES[k]||PET_LINES.generic;return t[lg]||t.en}
+// Neko shows and says everything in the language you are learning, with your app language underneath
+const petLearn=()=>{const k=L();return {k,code:LANGS[k]?LANGS[k].code:PET_UI_CODE[k]||'en-US',name:LANGS[k]?LANGS[k].name:PET_UI_NAME[k]||'English'}};
+function petLine(k,lg){lg=lg||L();const t=PET_LINES[k]||PET_LINES.unsure;return t[lg]||t.en}
+const petPair=k=>{const a=petLine(k,L()),b=petLine(k,uiL());return {text:a,tr:a===b?'':b}};
+// clean text for bubbles and speech: no emoji, no markdown
+const petClean=t=>String(t||'').replace(/[\p{Extended_Pictographic}\u{1F000}-\u{1FAFF}☀-➿️‍]/gu,'').replace(/[*_#`~]+/g,'').replace(/\s{2,}/g,' ').trim();
 
-/* speech bubbles, typed out, and Neko's voice (higher pitch, mouth moves while speaking) */
-function petBubble(who,text,{live=false,id}={}){const box=$('#prbub');if(!box)return null;
+/* speech bubbles, typed out, and Neko's voice (mouth moves while speaking) */
+function petBubble(who,text,{live=false,id,tr}={}){const box=$('#prbub');if(!box)return null;
  let b=id&&$('#'+id,box);if(!b){b=document.createElement('div');b.className=`bubble pr-bub ${who} noi18n`;if(id)b.id=id;box.appendChild(b)}
- b.classList.toggle('live',live);b.textContent=text;
+ b.classList.toggle('live',live);b.textContent=text;if(tr){const s=document.createElement('span');s.className='tr';s.textContent=tr;b.appendChild(s)}
  const all=$$('.pr-bub:not(.out)',box);while(all.length>3){const o=all.shift();o.classList.add('out');setTimeout(()=>o.remove(),300)}
- clearTimeout(b._h);if(!live)b._h=setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),300)},who==='neko'?Math.max(6000,text.length*90):7000);
+ clearTimeout(b._h);if(!live)b._h=setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),300)},who==='neko'?Math.max(7000,(text.length+(tr||'').length)*90):7000);
  return b}
-function petSay(text,{voice=true,code}={}){if(!text)return;const b=petBubble('neko','');if(!b)return;let i=0;const step=()=>{if(!b.isConnected)return;i=Math.min(text.length,i+2);b.textContent=text.slice(0,i);if(i<text.length)setTimeout(step,22)};step();
- if(voice)petVoice(text,code||petTalkLang().code);else if(PET&&PET.room){PET.room.meow('short')}}
-function petVoice(text,code){const room=PET&&PET.room;const clean=String(text).replace(/[\u{1F300}-\u{1FAFF}☀-➿]/gu,'');
- const fake=()=>{if(!room)return;room.setTalking(true);setTimeout(()=>room.setTalking(false),Math.min(9000,800+clean.length*55))};
- if(S.sound===false||!('speechSynthesis' in window)){fake();return}
- try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(clean);u.lang=code;u.pitch=1.65;u.rate=1.03;
-  const vs=speechSynthesis.getVoices(),lg=code.slice(0,2).toLowerCase();const v=vs.find(x=>x.lang&&x.lang.toLowerCase().replace('_','-')===code.toLowerCase())||vs.find(x=>x.lang&&x.lang.toLowerCase().startsWith(lg));if(v)u.voice=v;
-  let started=false;u.onstart=()=>{started=true;room&&room.setTalking(true)};u.onend=u.onerror=()=>{room&&room.setTalking(false)};
-  speechSynthesis.speak(u);setTimeout(()=>{if(!started)fake()},700)}catch(e){fake()}}
+/* petSay(text,{voice,code,tr}): show the bubble (typed out) and speak it; resolves when Neko stops talking */
+function petSay(text,{voice=true,code,tr=''}={}){text=petClean(text);tr=petClean(tr);if(!text)return Promise.resolve();const b=petBubble('neko','');if(!b)return Promise.resolve();let i=0;
+ const step=()=>{if(!b.isConnected)return;i=Math.min(text.length,i+2);b.textContent=text.slice(0,i);if(i<text.length)setTimeout(step,22);else if(tr){const s=document.createElement('span');s.className='tr';s.textContent=tr;b.appendChild(s)}};step();
+ if(voice)return petVoice(text,code||petLearn().code);
+ if(PET&&PET.room)PET.room.meow('short');return Promise.resolve()}
+
+/* Neko's voice: a cute, soft young voice from the AI server (same voice in every language);
+   the browser's own voice (higher, lighter) when the server voice is not available */
+const PET_VC=new Map();let PET_TTS_OFF=0,PET_AUD=null;
+function petPcmWav(b64,rate=24000){const bin=atob(b64),n=bin.length,buf=new ArrayBuffer(44+n),v=new DataView(buf),w=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
+ w(0,'RIFF');v.setUint32(4,36+n,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n,true);
+ const u8=new Uint8Array(buf,44);for(let i=0;i<n;i++)u8[i]=bin.charCodeAt(i);return URL.createObjectURL(new Blob([buf],{type:'audio/wav'}))}
+async function petServerVoice(text){if(!AI11_URL||Date.now()<PET_TTS_OFF)return null;const can=await petCan();if(!can.tts)return null;
+ if(PET_VC.has(text))return PET_VC.get(text);
+ const ac=new AbortController(),to=setTimeout(()=>ac.abort(),9000);
+ try{const r=await fetch(AI11_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({kind:'tts',text:text.slice(0,600)}),signal:ac.signal});clearTimeout(to);
+  if(!r.ok){PET_TTS_OFF=Date.now()+(r.status===429?15:3)*60e3;return null}
+  const j=await r.json();if(!j.audio)return null;const m=/rate=(\d+)/.exec(j.mime||'');const url=/wav|mpeg|mp3|ogg/.test(j.mime||'')?`data:${j.mime};base64,${j.audio}`:petPcmWav(j.audio,m?+m[1]:24000);
+  if(PET_VC.size>40){const k=PET_VC.keys().next().value;PET_VC.delete(k)}PET_VC.set(text,url);return url}
+ catch(e){clearTimeout(to);PET_TTS_OFF=Date.now()+60e3;return null}}
+function petPickVoice(code){const vs=speechSynthesis.getVoices(),lc=code.toLowerCase(),lg=lc.slice(0,2);
+ const mine=vs.filter(x=>x.lang&&x.lang.toLowerCase().replace('_','-').startsWith(lg));if(!mine.length)return null;
+ const cute=/child|kid|girl|junior|female|woman|samantha|karen|moira|tessa|kyoko|o-ren|nanami|haruka|ayumi|mei-?jia|ting-?ting|xiaoxiao|monica|paulina|lupe|helena|amelie|aurelie|denise|anna|katja|petra|marlene|laila|salma|zariyah|zira|aria|jenny|ana|sara|google/i;
+ return mine.find(x=>x.lang.toLowerCase().replace('_','-')===lc&&cute.test(x.name))||mine.find(x=>cute.test(x.name))||mine.find(x=>x.lang.toLowerCase().replace('_','-')===lc)||mine[0]}
+function petVoice(text,code){const room=PET&&PET.room;const clean=petClean(text);
+ const fake=()=>new Promise(res=>{if(!room)return res();room.setTalking(true);setTimeout(()=>{room.setTalking(false);res()},Math.min(9000,800+clean.length*55))});
+ if(S.sound===false)return fake();
+ try{speechSynthesis.cancel()}catch(e){}if(PET_AUD){try{PET_AUD.pause()}catch(e){}}
+ const browser=()=>new Promise(res=>{if(!('speechSynthesis' in window)){fake().then(res);return}
+  try{const u=new SpeechSynthesisUtterance(clean);u.lang=code;u.pitch=1.32;u.rate=code.startsWith('ja')?1.0:0.98;const v=petPickVoice(code);if(v)u.voice=v;
+   let started=false,done=false;const fin=()=>{if(done)return;done=true;room&&room.setTalking(false);res()};
+   u.onstart=()=>{started=true;room&&room.setTalking(true)};u.onend=u.onerror=fin;
+   speechSynthesis.speak(u);setTimeout(()=>{if(!started){fake().then(fin)}},1200);setTimeout(fin,20000)}catch(e){fake().then(res)}});
+ return petServerVoice(clean).then(url=>{if(!url)return browser();
+  return new Promise(res=>{const a=PET_AUD=PET_AUD||new Audio();let done=false;const fin=()=>{if(done)return;done=true;room&&room.setTalking(false);res()};
+   a.onended=fin;a.onerror=()=>{if(!done){done=true;room&&room.setTalking(false);browser().then(res)}};a.src=url;a.playbackRate=1;
+   const p=a.play();room&&room.setTalking(true);if(p&&p.catch)p.catch(()=>{if(!done){done=true;room&&room.setTalking(false);browser().then(res)}})})})}
+// iOS and some Android browsers only let a page speak after a tap: warm both voices up inside the tap
+function petUnlockVoice(){try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}
+ try{PET_AUD=PET_AUD||new Audio();PET_AUD.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';const p=PET_AUD.play();p&&p.catch&&p.catch(()=>{})}catch(e){}}
 
 /* the microphone: browser speech-to-text where it exists; a short recording for the AI server otherwise */
 const PET_SR=typeof window!=='undefined'&&(window.SpeechRecognition||window.webkitSpeechRecognition);
-function petListen(lang,onInterim){if(!PET_SR)return null;let r;try{r=new PET_SR()}catch(e){return null}
- r.lang=lang;r.interimResults=true;r.continuous=true;r.maxAlternatives=5;
- const fin=[],alts=[];let interim='',err='',done;const p=new Promise(res=>done=res);
- r.onresult=e=>{interim='';for(let i=e.resultIndex;i<e.results.length;i++){const x=e.results[i];if(x.isFinal){fin.push(x[0].transcript);alts.push([...x].map(a=>a.transcript))}else interim+=x[0].transcript}onInterim&&onInterim((fin.join(' ')+' '+interim).trim())};
- r.onerror=e=>{err=e.error||'error'};r.onend=()=>done({text:(fin.join(' ')+' '+interim).trim(),alts,err});
+const PET_MOBILE=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent||'');
+function petListen(lang,onInterim,{continuous=true,onSound}={}){if(!PET_SR)return null;let r;try{r=new PET_SR()}catch(e){return null}
+ r.lang=lang;r.interimResults=true;r.continuous=continuous;r.maxAlternatives=5;
+ const fin=[],alts=[];let interim='',err='',done,ended=false;const p=new Promise(res=>done=res);
+ r.onresult=e=>{interim='';for(let i=e.resultIndex;i<e.results.length;i++){const x=e.results[i];if(x.isFinal){fin.push(x[0].transcript);alts.push([...x].map(a=>a.transcript))}else interim+=x[0].transcript}onSound&&onSound(1);onInterim&&onInterim((fin.join(' ')+' '+interim).trim())};
+ r.onsoundstart=r.onspeechstart=()=>onSound&&onSound(.7);r.onaudiostart=()=>onSound&&onSound(.25);
+ r.onerror=e=>{err=e.error||'error'};r.onend=()=>{ended=true;done({text:(fin.join(' ')+' '+interim).trim(),alts,err})};
  try{r.start()}catch(e){return null}
- return {stop(){try{r.stop()}catch(e){}setTimeout(()=>done({text:(fin.join(' ')+' '+interim).trim(),alts,err:err||'timeout'}),2500);return p},abort(){try{r.abort()}catch(e){}}}}
+ return {done:p,get ended(){return ended},stop(){try{r.stop()}catch(e){}setTimeout(()=>done({text:(fin.join(' ')+' '+interim).trim(),alts,err:err||'timeout'}),2500);return p},abort(){try{r.abort()}catch(e){}}}}
 async function petRecorder(){if(!navigator.mediaDevices||!window.MediaRecorder)return null;
  const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st);const ch=[];mr.ondataavailable=e=>e.data&&e.data.size&&ch.push(e.data);mr.start();
- return {stop:()=>new Promise(res=>{mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());const blob=new Blob(ch,{type:mr.mimeType||'audio/webm'});const fr=new FileReader();fr.onload=()=>res({data:String(fr.result).split(',')[1]||'',mime:(blob.type||'audio/webm').split(';')[0]});fr.onerror=()=>res(null);fr.readAsDataURL(blob)};try{mr.stop()}catch(e){res(null)}}),abort(){try{mr.stop()}catch(e){}st.getTracks().forEach(t=>t.stop())}}}
-/* does the AI server understand voice clips (Alpha 1 server)? asked once */
+ return {stream:st,stop:()=>new Promise(res=>{mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());const blob=new Blob(ch,{type:mr.mimeType||'audio/webm'});const fr=new FileReader();fr.onload=()=>res({data:String(fr.result).split(',')[1]||'',mime:(blob.type||'audio/webm').split(';')[0]});fr.onerror=()=>res(null);fr.readAsDataURL(blob)};try{mr.stop()}catch(e){res(null)}}),abort(){try{mr.stop()}catch(e){}st.getTracks().forEach(t=>t.stop())}}}
+/* what the AI server can do (Alpha 1.2 server: voice clips in, Neko's voice out), asked once */
 let PET_CAN=null;
-function petCan(){if(PET_CAN)return PET_CAN;if(!AI11_URL)return(PET_CAN=Promise.resolve({audio:false,ai:!!AI11.fn}));
- return(PET_CAN=fetch(AI11_URL,{method:'GET'}).then(r=>r.json()).then(j=>({audio:!!(j&&j.audio&&j.key),ai:!!(j&&j.key)})).catch(()=>({audio:false,ai:false})))}
+function petCan(){if(PET_CAN)return PET_CAN;if(!AI11_URL)return(PET_CAN=Promise.resolve({audio:false,tts:false,ai:!!AI11.fn}));
+ return(PET_CAN=fetch(AI11_URL,{method:'GET'}).then(r=>r.json()).then(j=>({audio:!!(j&&j.audio&&j.key),tts:!!(j&&j.tts&&j.key),ai:!!(j&&j.key)})).catch(()=>{PET_CAN=null;return {audio:false,tts:false,ai:false}}))}
 async function petAI(prompt,{kind='cat',audio=null}={}){
  if(!audio&&AI11.fn&&!AI11.off){const r=await AI11.fn(prompt,{modelTier:'quick',cache:false});return r.text}
  if(!AI11_URL)throw new Error('no AI');
- const r=await fetch(AI11_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(audio?{prompt,kind,audio}:{prompt,kind})});
- if(!r.ok)throw new Error('proxy '+r.status);return (await r.json()).text}
+ const body=JSON.stringify(audio?{prompt,kind,audio}:{prompt,kind});let r;
+ for(let i=0;i<2;i++){try{r=await fetch(AI11_URL,{method:'POST',headers:{'content-type':'application/json'},body});if(r.ok||r.status<500)break}catch(e){if(i)throw e}await new Promise(z=>setTimeout(z,700))}
+ if(!r||!r.ok){console.warn('Neko AI',r&&r.status);throw new Error('proxy '+(r&&r.status))}return (await r.json()).text}
 function petJSON(t){t=String(t||'');const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<=a)return null;try{return JSON.parse(t.slice(a,b+1))}catch(e){return null}}
 
-/* push to talk */
-function petBindTalk(btn){if(!btn)return;let st=null;
- const lab=s=>{const l=$('#prtalkl');if(l)l.textContent=s;};
- const start=async e=>{e.preventDefault();if(st||PET.busy)return;try{btn.setPointerCapture(e.pointerId)}catch(x){}
-  st={t0:Date.now(),up:false};btn.classList.add('rec');lab('Listening…');try{speechSynthesis.cancel()}catch(x){}
-  PET.room&&PET.room.setListening(true);Sound.t&&Sound.t(880,.06,'sine',.05);
-  const tl=petTalkLang(),can=await petCan();st.tl=tl;
-  st.sr=petListen(tl.code,txt=>{if(txt)petBubble('me',txt,{live:true,id:'prlive'})});PET.rec=st.sr;
-  if(!st.sr&&can.audio){try{st.mr=await petRecorder()}catch(x){st.nomic=true}}
-  if(!st.sr&&!st.mr&&!st.nomic){st.none=true}
-  if(st.up)end()};
- const end=async()=>{if(!st)return;if(!st.sr&&!st.mr&&!st.none&&!st.nomic){st.up=true;return}
-  const s=st;st=null;btn.classList.remove('rec');PET.room&&PET.room.setListening(false);
-  if(s.none){lab('Hold to talk');petBubble('neko',"This browser can't hear voices yet. Tap Type to write to me!");return}
-  if(s.nomic){lab('Hold to talk');petSay(petLine('nomic',s.tl.k),{voice:false});return}
-  if(Date.now()-s.t0<450){s.sr&&s.sr.abort();s.mr&&s.mr.abort();lab('Hold to talk');petHint(petLine('hold'),2000);const lv=$('#prlive');lv&&lv.remove();return}
-  btn.classList.add('busy');lab('Neko is thinking…');
-  let said='',audio=null;
-  if(s.sr){const r=await s.sr.stop();said=r.text;if(r.err==='not-allowed'||r.err==='service-not-allowed'){btn.classList.remove('busy');lab('Hold to talk');petSay(petLine('nomic',s.tl.k),{voice:false});const lv=$('#prlive');lv&&lv.remove();return}}
-  if(s.mr)audio=await s.mr.stop();
-  const lv=$('#prlive');if(lv)lv.removeAttribute('id');
-  if(!said&&!audio){btn.classList.remove('busy');lab('Hold to talk');lv&&lv.remove();PET.room&&PET.room.react('think');petSay(petLine('deaf',s.tl.k));return}
-  if(said)petBubble('me',said);
-  await petReply(said,s.tl,audio);btn.classList.remove('busy');lab('Hold to talk')};
- btn.addEventListener('pointerdown',start);
- ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>btn.addEventListener(ev,()=>{if(st)end()}));
+/* the talk button's waveform: real mic levels on computers, speech events on phones (phones share one mic with speech-to-text) */
+const PET_WAVE={raf:0,lv:0,target:0,an:null,ctx:null,st:null,bars:Array(22).fill(0)};
+function petWave(on,{stream}={}){const W=PET_WAVE,cv=$('#prwave');cancelAnimationFrame(W.raf);
+ if(W.st){try{W.st.getTracks().forEach(t=>t.stop())}catch(e){}W.st=null}if(W.ctx){try{W.ctx.close()}catch(e){}W.ctx=null;W.an=null}
+ if(!on||!cv)return;
+ const useMic=async s=>{try{const AC=window.AudioContext||window.webkitAudioContext;W.ctx=new AC();W.an=W.ctx.createAnalyser();W.an.fftSize=256;W.ctx.createMediaStreamSource(s).connect(W.an)}catch(e){W.an=null}};
+ if(stream)useMic(stream);
+ else if(!PET_MOBILE&&navigator.mediaDevices){navigator.mediaDevices.getUserMedia({audio:true}).then(s=>{if(!PET.live||!PET.live.on){s.getTracks().forEach(t=>t.stop());return}W.st=s;useMic(s)}).catch(()=>{})}
+ const g=cv.getContext('2d'),buf=new Uint8Array(128);
+ const draw=()=>{W.raf=requestAnimationFrame(draw);const r=cv.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(r.width*dpr)){cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr)}
+  let level;if(W.an){W.an.getByteTimeDomainData(buf);let s=0;for(const x of buf){const d=(x-128)/128;s+=d*d}level=Math.min(1,Math.sqrt(s/buf.length)*5)}
+  else{W.target*=.94;level=W.target}
+  W.lv+=(level-W.lv)*.35;const t=performance.now()/1000,n=W.bars.length,bw=cv.width/(n*1.7),cx=cv.width/2;
+  g.clearRect(0,0,cv.width,cv.height);g.fillStyle='rgba(255,255,255,.5)';
+  for(let i=0;i<n;i++){const k=Math.abs(i-(n-1)/2)/((n-1)/2),idle=.08+.05*Math.sin(t*4+i*.9),v=idle+W.lv*(1-k*.6)*(.55+.45*Math.sin(t*11+i*1.7));
+   W.bars[i]+=(v-W.bars[i])*.4;const h=Math.max(cv.height*.08,Math.min(cv.height*.86,W.bars[i]*cv.height));const x=i*bw*1.7+bw*.35;g.beginPath();g.roundRect?g.roundRect(x,(cv.height-h)/2,bw,h,bw/2):g.rect(x,(cv.height-h)/2,bw,h);g.fill()}};
+ draw()}
+const petPulse=v=>{PET_WAVE.target=Math.max(PET_WAVE.target,v)};
+
+/* live conversation: tap once, talk, pause for a second and Neko answers, then listens again. Tap again to stop. */
+function petTalkLabel(s){const l=$('#prtalkl');if(l)l.textContent=s}
+function petBindTalk(btn){if(!btn)return;
+ btn.addEventListener('click',e=>{e.preventDefault();if(PET.live&&PET.live.on)petLiveStop(true);else petLiveStart(btn)});
  btn.addEventListener('contextmenu',e=>e.preventDefault())}
-function petTypeBox(){const r=$('#petroom');if(!r)return;let b=$('.pr-type',r);if(b){b.remove();return}
+async function petLiveStart(btn){if(PET.busy)return;petUnlockVoice();try{speechSynthesis.cancel()}catch(e){}
+ const can=await petCan();
+ if(!PET_SR&&!(can.audio&&navigator.mediaDevices&&window.MediaRecorder)){petSay(petLine('nomic'),{voice:false,tr:"This browser can't hear voices. Tap Type to write to Neko."});return}
+ PET.live={on:true,empty:0,btn};btn.classList.add('live');Sound.t&&Sound.t(880,.06,'sine',.05);petTurn()}
+function petLiveStop(user){const lv=PET.live;if(!lv)return;lv.on=false;try{lv.rec&&lv.rec.abort()}catch(e){}try{lv.mr&&lv.mr.abort()}catch(e){}clearTimeout(lv.sil);clearTimeout(lv.max);
+ petWave(false);const b=lv.btn;if(b){b.classList.remove('live','rec','busy','speaking')}petTalkLabel('Tap to talk');PET.room&&PET.room.setListening(false);
+ const x=$('#prlive');x&&x.remove();if(user){try{speechSynthesis.cancel()}catch(e){}if(PET_AUD)try{PET_AUD.pause()}catch(e){}PET.room&&PET.room.setTalking(false)}PET.live=null}
+async function petTurn(){const lv=PET.live;if(!lv||!lv.on)return;const btn=lv.btn,tl=petTalkLang(),can=await petCan();
+ btn.classList.remove('busy','speaking');btn.classList.add('rec');petTalkLabel('Listening…');PET.room&&PET.room.setListening(true);
+ let said='',audio=null,err='';
+ if(PET_SR){petWave(true);
+  const rec=lv.rec=petListen(tl.code,txt=>{if(!txt)return;petBubble('me',txt,{live:true,id:'prlive'});clearTimeout(lv.sil);lv.sil=setTimeout(()=>{try{rec.stop()}catch(e){}},1100)},{continuous:false,onSound:petPulse});
+  if(!rec){petLiveStop();return}
+  lv.max=setTimeout(()=>{try{rec.stop()}catch(e){}},20000);
+  const r=await rec.done;clearTimeout(lv.sil);clearTimeout(lv.max);if(!lv.on)return;said=r.text;err=r.err}
+ else{let mr=null;try{mr=lv.mr=await petRecorder()}catch(e){err='not-allowed'}
+  if(mr){petWave(true,{stream:mr.stream});
+   // simple voice detection: wait for speech, then for one second of quiet
+   await new Promise(res=>{const t0=Date.now();let spoke=0,quiet=0;const iv=setInterval(()=>{if(!lv.on){clearInterval(iv);res();return}const l=PET_WAVE.lv;
+    if(l>.12){spoke+=100;quiet=0}else if(spoke>300)quiet+=100;if((spoke>300&&quiet>=1000)||Date.now()-t0>20000||(!spoke&&Date.now()-t0>8000)){clearInterval(iv);res()}},100)});
+   if(!lv.on)return;audio=await mr.stop();if(audio&&audio.data&&audio.data.length<2000)audio=null}}
+ petWave(false);btn.classList.remove('rec');PET.room&&PET.room.setListening(false);
+ if(err==='not-allowed'||err==='service-not-allowed'){petLiveStop();petSay(petLine('nomic'),{voice:false,tr:petLine('nomic',uiL())});return}
+ const lvb=$('#prlive');if(lvb)lvb.removeAttribute('id');
+ if(!said&&!audio){lv.empty++;lvb&&lvb.remove();
+  if(lv.empty>=2){petLiveStop();petHint('Tap the talk button when you want to chat again',2600);return}
+  petTurn();return}
+ lv.empty=0;lvb&&lvb.remove();if(said)petBubble('me',said);
+ btn.classList.add('busy');petTalkLabel('Neko is thinking…');
+ await petReply(said,tl,audio,{live:true});
+ if(PET.live===lv&&lv.on)petTurn()}
+function petTypeBox(){const r=$('#petroom');if(!r)return;let b=$('.pr-type',r);if(b){b.remove();$$('.pr-chips',r).forEach(x=>x.remove());return}
+ if(PET.live&&PET.live.on)petLiveStop(true);
  b=document.createElement('form');b.className='pr-type';b.innerHTML=`<input id="prin" maxlength="300" placeholder="Say something to Neko…" autocomplete="off" aria-label="Message to Neko"><button class="btn sm" type="submit">Send</button>`;r.appendChild(b);
- const inp=$('#prin',b);inp.focus();b.onsubmit=async e=>{e.preventDefault();const t=inp.value.trim();if(!t||PET.busy)return;inp.value='';petBubble('me',t);await petReply(t,petTalkLang(),null)}}
+ const chips=document.createElement('div');chips.className='pr-chips';
+ chips.innerHTML=['Hi Neko! How are you?','Tell me a joke','How do I say “thank you”?','Teach me a new word'].map(t=>`<button class="pr-chip" type="button">${esc(t)}</button>`).join('');r.appendChild(chips);
+ const send=async t=>{t=String(t||'').trim();if(!t||PET.busy)return;petBubble('me',t);await petReply(t,petTalkLang(),null)};
+ $$('.pr-chip',chips).forEach(c=>c.onclick=()=>{Sound.tap();send(c.textContent)});
+ const inp=$('#prin',b);inp.focus();b.onsubmit=e=>{e.preventDefault();const t=inp.value;inp.value='';send(t)}}
 
 function petState(){const r=PET&&PET.room;if(!r)return 'Neko is in the room.';const where={box:'in your cardboard box',sofa:'on the sofa',table:'on the table',books:'on top of the books',floor:'on the floor'}[r.spot]||'in the room';
  return `Neko is ${where}. ${r.radioOn?'The radio is playing music. ':''}It is ${r.sky==='night'?'night':r.sky==='evening'?'evening':'daytime'} (${new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}). Mood hearts: ${petJoy()}/5.`}
 function petPrompt(said,tl,withAudio){const hist=PET.chat.slice(-10).map(m=>(m.me?'Learner':'Neko')+': '+m.t).join('\n')||'(this is the first message)';
- const course=LG().name,lv=S.level||'A1',me=myName();
- return `CHARACTER: You are Neko, the pet cat of ${me}, a learner in Polyneco, a language-learning app. You live in a cozy room with a sofa, books, a radio and a wool basket. You are warm, cheerful, playful and kind, with a little cat charm (now and then a soft "nya" or a purr), and you love chatting.
+ const lr=petLearn(),ui=PET_UI_NAME[uiL()]||'English',lv=S.level||'A1',me=myName(),same=lr.k===uiL();
+ return `CHARACTER: You are Neko, the pet cat of ${me}, a learner in Polyneco, a language-learning app. You live in a cozy room with a sofa, books, a radio and a wool basket. You are warm, cheerful and funny: you make light cat jokes and puns, you are a bit dramatic about naps and snacks, and you love chatting.
 RULES:
-- Be a friendly, natural friend from the very first message. Greet them warmly if they greet you.
-- Answer every question properly and correctly: facts, maths, homework, language questions, advice. Keep it simple and clear.
-- Your reply is spoken aloud: 1 to 3 short sentences, plain text only. No lists, no markdown, no emoji, no links.
-- Reply in ${tl.name}${tl.k===L()?`. The learner is practising ${course} at level ${lv}: use words they can follow and speak a little slowly`:''}.
-- ${me} studies ${course}. If they ask how to say something, give it in ${course} with a simple sound-alike pronunciation.
+- Talk like a real friend in a live conversation. If they greet you, greet them back warmly. If they ask a question, answer it properly and correctly (facts, maths, homework, language questions, advice), simply and clearly.
+- "reply" is what Neko says out loud, in ${lr.name}, at a level a ${lv} learner of ${lr.name} can follow. 1 to 3 short sentences.
+- ${same?'"tr" is an empty string.':`"tr" is the same reply translated into ${ui}, so the learner understands it.`}
+- Plain text only: no emoji, no emoticons, no markdown, no lists, no links.
+- The learner may talk to you in ${tl.name} or in ${lr.name}. If what they said is unclear, guess the most likely meaning and answer that; only ask them to repeat if it is really impossible to understand.
+- If they ask how to say something, give it in ${lr.name} with a simple sound-alike pronunciation.
 - Stay kind and safe for all ages. You are Neko the cat: never say you are an AI, a bot or a model.
+- "mood" is how Neko feels about this moment, one of: happy, laugh, love, surprised, sad, curious, think, wave.
 ROOM NOW: ${petState()}
 CHAT SO FAR:
 ${hist}
-${withAudio?`The learner's new voice message is attached as audio. First write down exactly what they said.
-Answer with JSON only: {"heard":"<what they said>","reply":"<what Neko says>"}`:`Learner: ${said}
-Answer with JSON only: {"reply":"<what Neko says>"}`}`}
-async function petReply(said,tl,audio){PET.busy=true;PET.room&&PET.room.react('think');
+${withAudio?`The learner's new voice message is attached as audio. First write down exactly what they said in "heard".
+Answer with JSON only: {"heard":"<what they said>","reply":"<Neko, in ${lr.name}>","tr":"<translation>","mood":"happy"}`:`Learner: ${said}
+Answer with JSON only: {"reply":"<Neko, in ${lr.name}>","tr":"<translation>","mood":"happy"}`}`}
+async function petReply(said,tl,audio,{live=false}={}){PET.busy=true;PET.room&&PET.room.react('think');
  const typing=petBubble('neko','…',{live:true});if(typing)typing.innerHTML='<span class="pr-dots"><i></i><i></i><i></i></span>';
- let reply='';
- try{const t=await Promise.race([petAI(petPrompt(said,tl,!!audio),{kind:'cat',audio}),new Promise((_,j)=>setTimeout(()=>j(new Error('slow')),15000))]);
-  const o=petJSON(t);if(o&&audio&&o.heard){said=String(o.heard).slice(0,300);petBubble('me',said)}
-  reply=o&&typeof o.reply==='string'?o.reply.trim():String(t||'').replace(/^[\s"{]+|[\s"}]+$/g,'').slice(0,400)}
- catch(e){reply=petLocal(said,tl)}
+ let out=null;
+ try{const t=await Promise.race([petAI(petPrompt(said,tl,!!audio),{kind:'cat',audio}),new Promise((_,j)=>setTimeout(()=>j(new Error('slow')),16000))]);
+  const o=petJSON(t);if(o&&audio&&o.heard){said=petClean(o.heard).slice(0,300);petBubble('me',said)}
+  const reply=o&&typeof o.reply==='string'?o.reply:String(t||'').replace(/^[\s"{]+|[\s"}]+$/g,'').slice(0,400);
+  if(petClean(reply))out={text:petClean(reply),tr:o&&typeof o.tr==='string'?petClean(o.tr):'',mood:o&&o.mood}}
+ catch(e){console.warn('Neko reply',e&&e.message)}
  typing&&typing.remove();
- if(!reply)reply=petLocal(said,tl);
- if(said)PET.chat.push({me:1,t:said});PET.chat.push({t:reply});if(PET.chat.length>30)PET.chat.splice(0,PET.chat.length-30);
+ if(!out)out=petLocal(said,tl);
+ if(said)PET.chat.push({me:1,t:said});PET.chat.push({t:out.text});if(PET.chat.length>30)PET.chat.splice(0,PET.chat.length-30);
  S.petTalks=(S.petTalks||0)+1;if(S.petTalks%3===1)petJoyUp(1);else save();
- petSay(reply,{code:tl.code});PET.busy=false}
-/* tiny built-in replies for when there is no AI */
-function petLocal(said,tl){const s=String(said||'').toLowerCase(),k=tl.k;
- if(!s)return petLine('deaf',k);
- if(/\b(hi|hello|hey|hola|bonjour|salut|hallo)\b|こんにちは|やあ|你好|مرحب|السلام/.test(s))return petLine('greet',k);
- if(/how are you|cómo estás|ça va|wie geht|元気|你好吗|كيف حالك/.test(s))return petLine('how',k);
- if(/your name|te llamas|t'appelles|heißt du|名前|名字|اسمك/.test(s))return petLine('name',k);
- if(/time|hora|heure|uhr|何時|几点|الساعة/.test(s)){const d=new Date();return `${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}`}
- return petLine(AI11_URL||AI11.fn?'generic':'offline',k)}
+ const mood=/^(happy|laugh|love|surprised|sad|curious|wave)$/.test(out.mood||'')?out.mood:'happy';PET.room&&PET.room.react(mood);
+ const lv=PET.live;if(lv&&lv.btn){lv.btn.classList.remove('busy');lv.btn.classList.add('speaking');petTalkLabel('Neko is talking…')}
+ PET.busy=false;
+ await petSay(out.text,{code:petLearn().code,tr:out.tr});
+ if(lv&&lv.btn)lv.btn.classList.remove('speaking')}
+/* built-in replies for when the AI can't be reached: a few real answers, then an honest "ask me again" */
+function petLocal(said,tl){const s=String(said||'').toLowerCase().normalize('NFKC'),P=k=>Object.assign(petPair(k),{mood:k==='joke'||k==='joke2'?'laugh':k==='feel'?'sad':k==='love'?'love':'happy'});
+ if(!s)return P('deaf');
+ if(/\b(hi|hello|hey|hola|bonjour|salut|hallo|yo)\b|こんにちは|こんばんは|おはよう|やあ|你好|您好|嗨|مرحب|السلام|أهلا/.test(s)&&!/how are|cómo|ça va|wie geht|元気|好吗|كيف حال/.test(s))return P('greet');
+ if(/how are you|how's it going|cómo estás|qué tal|ça va|comment vas|wie geht|元気|调子|你好吗|كيف حال/.test(s))return P('how');
+ if(/your name|who are you|te llamas|quién eres|t'appelles|qui es-tu|heißt du|wer bist|名前|だれ|名字|你是谁|اسمك|من أنت/.test(s))return P('name');
+ if(/thank|gracias|merci|danke|ありがと|谢谢|شكر/.test(s))return P('thanks');
+ if(/\b(bye|goodbye|see you)\b|adiós|hasta luego|au revoir|tschüss|さようなら|またね|再见|مع السلامة|وداع/.test(s))return P('bye');
+ if(/joke|funny|chiste|blague|witz|ジョーク|笑|笑话|نكتة/.test(s))return P(Math.random()<.5?'joke':'joke2');
+ if(/help|what can you|ayuda|aide|hilfe|できること|助け|帮助|مساعدة/.test(s))return P('help');
+ if(/sad|tired|bored|lonely|triste|cansad|fatigu|müde|traurig|悲し|疲れ|つかれ|难过|累|حزين|متعب/.test(s))return P('feel');
+ if(/love you|like you|te quiero|je t'aime|hab dich lieb|好き|喜欢你|أحبك/.test(s))return P('love');
+ if(/hungry|food|eat|hambre|faim|hunger|お腹|ごはん|饿|جائع/.test(s))return P('hungry');
+ if(/time|hora|heure|uhr|何時|几点|الساعة/.test(s)){const d=new Date(),t=`${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}`;return {text:t,tr:'',mood:'happy'}}
+ const m=s.replace(/[x×]/g,'*').replace(/÷/g,'/').match(/(-?\d+(?:\.\d+)?)\s*([+\-*/])\s*(-?\d+(?:\.\d+)?)/);
+ if(m){const a=+m[1],b=+m[3],r={'+':a+b,'-':a-b,'*':a*b,'/':b?a/b:NaN}[m[2]];if(isFinite(r)){const v=String(Math.round(r*1000)/1000);return {text:`${m[1]} ${m[2]} ${m[3]} = ${v}`,tr:'',mood:'happy'}}}
+ return P(AI11_URL||AI11.fn?'unsure':'offline')}
 
 /* ---------- pronunciation practice ---------- */
-const PRON={row:null,last:null};
+const PRON={row:null,last:null,speed:'normal'};
+/* Japanese: what the browser hears often comes back in kanji, while the course writes kana.
+   The app's own dictionary (word|reading) turns kanji back into kana, then both sides are compared as sounds (romaji). */
+let PET_JA=null,PET_JAM=null;
+function petJaDict(){if(PET_JA)return PET_JA;
+ PET_JA=fetch(new URL('dict/ja.json',document.baseURI).href).then(r=>r.json()).then(rows=>{const m=new Map(),K=/[\u4e00-\u9fff々]/;
+  for(const x of rows){if(!x)continue;const [w,rd]=String(x).split('|');if(!w||!rd||w===rd||!K.test(w)||K.test(rd))continue;if(!m.has(w))m.set(w,rd);
+   let i=0;while(i<w.length&&i<rd.length&&w[w.length-1-i]===rd[rd.length-1-i])i++;
+   if(i>0&&i<w.length){const sw=w.slice(0,w.length-i),sr=rd.slice(0,rd.length-i);if(sw&&sr&&!m.has(sw))m.set(sw,sr)}}
+  return(PET_JAM=m)}).catch(()=>{PET_JA=null;return(PET_JAM=new Map())});return PET_JA}
+function petKana(s){const m=PET_JAM;if(!m||!m.size)return s;let o='';
+ for(let i=0;i<s.length;){let hit=0;if(/[\u4e00-\u9fff々]/.test(s[i])){for(let n=Math.min(8,s.length-i);n>0;n--){const k=s.substr(i,n);if(m.has(k)){o+=m.get(k);i+=n;hit=1;break}}}if(!hit){o+=s[i];i++}}return o}
+const petJaRom=s=>kanaRomaji(petKana(s)).toLowerCase().replace(/[^a-z]/g,'').replace(/ou/g,'o').replace(/oo/g,'o').replace(/uu/g,'u').replace(/ii/g,'i').replace(/ee/g,'e').replace(/aa/g,'a').replace(/ei/g,'e');
+const PRON_RATE={fast:1.25,normal:1,slow:.6},PRON_NEXTSPD={fast:'normal',normal:'slow',slow:'fast'},PRON_SPDL={fast:'Fast',normal:'Normal',slow:'Slow'};
+function pronSay(text,code,speed){speed=speed||'normal';if(speed==='normal'){speak(text,code);return}
+ if(S.sound===false)return;const rate=PRON_RATE[speed]||1,lg=code.slice(0,2).toLowerCase();
+ try{stopVoice()}catch(e){}
+ let c=null;try{c=typeof clipFor==='function'?clipFor(text,lg):null}catch(e){}
+ if(c){try{const a=new Audio(c);a.playbackRate=rate;a.preservesPitch=true;a.webkitPreservesPitch=true;const p=a.play();if(p&&p.catch)p.catch(()=>pronTTS(text,code,rate));return}catch(e){}}
+ pronTTS(text,code,rate)}
+function pronTTS(text,code,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=code;u.rate=rate<1?.55:rate>1?1.3:1;const vs=speechSynthesis.getVoices(),v=vs.find(x=>x.lang&&x.lang.toLowerCase().startsWith(code.slice(0,2).toLowerCase()));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){speak(text,code)}}
 function pronPool(){const lg=L();let keys=[];try{keys=recentKeys()}catch(e){}
  const lvKeys=k=>(UNITS[k]||[]).map((u,i)=>unitKey(k,i));
  try{LEVELS.forEach(l=>{if(lvlIdx(l.id)<=lvlIdx(S.level||'A1'))keys.push(...lvKeys(l.id))})}catch(e){}
@@ -332,7 +463,7 @@ function pronSyl(w,lg){const s=String(w).replace(/[^\p{L}\p{M}ー]/gu,'');if(!s)
  const V='aeiouyàáâäãåèéêëìíîïòóôöõùúûüœæ';const m=s.match(new RegExp(`[^${V}]*[${V}]+(?:[^${V}]*$)?`,'gi'));return m&&m.length?m:[s]}
 function pronNorm(s,lg){s=String(s||'').toLowerCase().normalize('NFKC').replace(/['’`´]/g,'').replace(/[\p{P}\p{S}]/gu,' ');
  if(lg==='ar')s=s.replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا');
- if(lg==='ja')s=petHira(s).replace(/\s+/g,'');return s.trim()}
+ if(lg==='ja')return petJaRom(petHira(s).replace(/\s+/g,''));return s.trim()}
 const pronFold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'');
 function petLev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 const petSim=(a,b)=>{a=pronFold(a);b=pronFold(b);if(a===b)return 1;return 1-petLev(a,b)/Math.max(a.length,b.length)};
@@ -359,7 +490,7 @@ const PRON_TIP={
  zh:'Follow the tone of each syllable: high, rising, dipping or falling.'};
 function pronHot(syl,lg){if(syl.length<2)return 0;if(lg==='es'||lg==='en'||lg==='de')return syl.length>2?syl.length-2:0;if(lg==='fr')return syl.length-1;return -1}
 
-function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEach(x=>x.remove());const lg=L();
+function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEach(x=>x.remove());const lg=L();if(lg==='ja')petJaDict();
  const row=PRON.row||pronNext();
  const p=document.createElement('div');p.className='pr-panel';r.appendChild(p);
  if(!row){p.innerHTML=`<button class="x" id="px" aria-label="Close">✕</button><h3 class="h3">Speak with Neko</h3><p class="small muted b mt8">Finish a lesson first, then come back to practise its sentences.</p>`;$('#px',p).onclick=()=>p.remove();return}
@@ -369,21 +500,24 @@ function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEac
    <span class="pr-tag">${flag(lg)}SAY IT LIKE NEKO</span>
    <div class="pr-target"><div class="pr-words ${ar?'rtl':''} ${ja?'ja':''} noi18n" id="pw">${words.map((w,i)=>`<span class="pr-w ${w.ok===true?'ok':w.ok===false?'bad':''}" data-wi="${i}" ${w.ok===false?'role="button" tabindex="0"':''}>${esc(w.w)}</span>`).join('')}</div>
     ${rm?`<div class="pr-rom noi18n">${esc(rm)}</div>`:''}${mean?`<div class="pr-mean noi18n">${esc(mean)}</div>`:''}</div>
-   <div class="pr-row"><button class="pr-sbtn spk" id="pl">${ic('speaker')}Listen</button><button class="pr-sbtn" id="ps">${ic('turtle')}Slow</button><button class="pr-sbtn" id="pn">${ic('replay')}New</button></div>
+   <div class="pr-row"><button class="pr-sbtn spk" id="pl">${ic('speaker')}Listen</button><button class="pr-sbtn spd" id="ps" aria-label="Speed">${PRON.speed==='slow'?ic('turtle'):''}<b>${PRON_SPDL[PRON.speed]}</b></button><button class="pr-sbtn" id="pn">${ic('replay')}New</button></div>
    ${res?`<div class="pr-score"><span class="ring" style="background:${res.score>=80?'var(--green)':res.score>=50?'var(--sun)':'var(--o400)'}">${res.score}%</span><div class="grow"><div class="stars">${'★'.repeat(res.score>=90?3:res.score>=60?2:res.score>0?1:0)}${'☆'.repeat(3-(res.score>=90?3:res.score>=60?2:res.score>0?1:0))}</div><div class="small b" style="color:var(--ink2)">${res.score>=80?'Great job! Neko is proud of you.':res.words.some(w=>!w.ok)?'Almost! Tap a red word to learn how to say it.':'Almost! Try again.'}</div></div></div>
-    <div class="pr-heard">You said: <b class="noi18n">${esc(res.heard||'…')}</b>${res.ai?'':' '}</div>${res.cheer?`<div class="pr-tip noi18n">🐾 ${esc(res.cheer)}</div>`:''}${res.pending?`<div class="pr-tip"><span class="pr-dots"><i></i><i></i><i></i></span> Neko is listening closely…</div>`:''}`:''}
+    <div class="pr-heard">You said: <b class="noi18n">${esc(res.heard||'…')}</b>${res.ai?'':' '}</div>${res.cheer?`<div class="pr-tip noi18n">${esc(petClean(res.cheer))}</div>`:''}${res.pending?`<div class="pr-tip"><span class="pr-dots"><i></i><i></i><i></i></span> Neko is listening closely…</div>`:''}`:''}
    <div id="pteach"></div>
-   <button class="pr-rec" id="pr">${ic('micw')}<span>${res?'Try again':'Tap and say it'}</span></button>`;
+   ${!res||res.pending?`<button class="pr-rec" id="pr">${ic('micw')}<span>${res?'Try again':'Tap and say it'}</span></button>`
+    :res.score>=80?`<div class="pr-next"><button class="pr-rec ghost" id="pr">${ic('micw')}<span>Again</span></button><button class="pr-rec" id="pnx"><span>Next</span></button></div>`
+    :`<div class="pr-next"><button class="pr-rec" id="pr">${ic('micw')}<span>Try again</span></button><button class="pr-rec ghost" id="pnx"><span>Next</span></button></div>`}`;
   
   $('#px',p).onclick=()=>{rec&&rec.cancel();p.remove()};
-  $('#pl',p).onclick=()=>speak(sPlain(row,lg),LANGS[lg].code);
-  $('#ps',p).onclick=()=>pronSlow(sPlain(row,lg),LANGS[lg].code);
+  $('#pl',p).onclick=()=>pronSay(sPlain(row,lg),LANGS[lg].code,PRON.speed);
+  $('#ps',p).onclick=()=>{PRON.speed=PRON_NEXTSPD[PRON.speed]||'normal';const b=$('#ps',p);b.innerHTML=`${PRON.speed==='slow'?ic('turtle'):''}<b>${PRON_SPDL[PRON.speed]}</b>`;pronSay(sPlain(row,lg),LANGS[lg].code,PRON.speed)};
   $('#pn',p).onclick=()=>{rec&&rec.cancel();pronNext();pronPanel()};
+  const nx=$('#pnx',p);if(nx)nx.onclick=()=>{Sound.tap();rec&&rec.cancel();pronNext();pronPanel()};
   $('#pr',p).onclick=()=>rec?rec.finish():startRec();
   $$('.pr-w.bad',p).forEach(b=>b.onclick=()=>pronTeach(+b.dataset.wi));
  };
  let rec=null;
- const startRec=async()=>{const can=await petCan();try{speechSynthesis.cancel()}catch(e){}
+ const startRec=async()=>{if(PET.live&&PET.live.on)petLiveStop(true);const can=await petCan();try{speechSynthesis.cancel()}catch(e){}
   const sr=petListen(LANGS[lg].code,txt=>{const h=$('.pr-heard b',p);if(h)h.textContent=txt});let mr=null;
   if(can.audio){try{mr=await petRecorder()}catch(e){}}
   if(!sr&&!mr){petBubble('neko',"This browser can't check speaking yet. Try Chrome, Edge or Safari.");return}
@@ -394,6 +528,7 @@ function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEac
    async finish(){clearTimeout(auto);const me=rec;rec=null;PET.room&&PET.room.setListening(false);b.classList.remove('rec');b.innerHTML=`${ic('micw')}<span>Checking…</span>`;
     const r1=sr?await sr.stop():{text:'',alts:[]};const audio=mr?await mr.stop():null;
     if(r1.err==='not-allowed'){petSay(petLine('nomic',uiL()),{voice:false});draw();return}
+    if(lg==='ja')await petJaDict();
     const list=[r1.text,...(r1.alts||[]).flat()];
     let res=pronCheck(row,lg,list);res.pending=!!(audio&&audio.data);PRON.last=res;draw();
     if(audio&&audio.data){try{const t=await petAI(pronPrompt(row,lg),{kind:'pron',audio});const o=petJSON(t);
@@ -413,7 +548,7 @@ function pronPanel(){const r=$('#petroom');if(!r)return;$$('.pr-panel',r).forEac
   const word=w.w.replace(/[\p{P}]/gu,'');
   $('#tl',t).onclick=()=>speak(word,LANGS[lg].code);
   $('#ts',t).onclick=()=>{pronSlow(word,LANGS[lg].code);const ss=$$('.pr-syl span',t);ss.forEach((s,k)=>setTimeout(()=>{ss.forEach(x=>x.classList.remove('hot'));s.classList.add('hot')},k*420))};
-  $('#tt',t).onclick=async()=>{const b=$('#tt',t);const sr=petListen(LANGS[lg].code);if(!sr){petBubble('neko',"This browser can't check speaking yet.");return}
+  $('#tt',t).onclick=async()=>{if(lg==='ja')await petJaDict();const b=$('#tt',t);const sr=petListen(LANGS[lg].code);if(!sr){petBubble('neko',"This browser can't check speaking yet.");return}
    b.innerHTML=`${ic('micw')}<span>…</span>`;PET.room&&PET.room.setListening(true);setTimeout(async()=>{const r2=await sr.stop();PET.room&&PET.room.setListening(false);const heard=[r2.text,...(r2.alts||[]).flat()].filter(Boolean);
     const good=heard.some(h=>lg==='ja'||lg==='zh'?pronNorm(h,lg).includes(pronNorm(word,lg)):pronNorm(h,lg).split(/\s+/).some(x=>petSim(x,pronNorm(word,lg))>=.75));
     if(good){w.ok=true;res.score=Math.round(res.words.filter(x=>x.ok).length/res.words.length*100);PET.room&&PET.room.react('star');PET.room&&PET.room.meow('happy');Sound.good();draw()}
@@ -427,9 +562,9 @@ Target sentence (${LANGS[lg].name}): "${sPlain(row,lg)}"
 Target words, in order: ${JSON.stringify(toks)}
 The learner's recording of this sentence is attached as audio.
 1. Write down exactly what you hear them say in "heard" (in ${LANGS[lg].name} script).
-2. For each target word, in the same order, set "ok": true if it was said clearly enough for a native speaker to understand it, false if it was missing, a different word, or badly mispronounced.
+2. For each target word, in the same order, set "ok": true if it was said clearly enough for a native speaker to understand it, false if it was missing, a different word, or badly mispronounced. Judge the sound only: the same word written in kanji, hiragana, katakana or another spelling counts as the same word.
 3. For each word that is not ok, write "tip": one short sentence in ${ui} on how to pronounce it, with a simple sound-alike spelling (for example "ku-da-SAI").
-4. "cheer": one short, warm, encouraging line from Neko the cat, in ${ui}.
+4. "cheer": one short, warm, encouraging line from Neko the cat, in ${ui}. No emoji.
 Answer with JSON only: {"heard":"...","words":[{"w":"<target word>","ok":true,"tip":""}],"cheer":"..."}`}
 function pronReward(res){if(!res)return;S.petPron=(S.petPron||0)+1;
  if(res.score>=80){S.coins+=3;Sound.coin&&Sound.coin();PET.room&&PET.room.react('star');PET.room&&PET.room.meow('happy');petJoyUp(1);toast(`${ic('coin')} +3 coins for great speaking!`)}
