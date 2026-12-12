@@ -4096,6 +4096,8 @@ Object.assign(IC,{
 .pr-type{position:absolute;left:12px;right:12px;bottom:186px;z-index:4;display:flex;gap:8px;background:#fff;border-radius:22px;padding:6px;box-shadow:var(--sh2);animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
 @keyframes prdrop2{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 .pr-type input{flex:1;border:0;outline:0;font-weight:800;font-size:15px;padding:0 10px;background:transparent;min-width:0}
+.pr-bub .w{border-radius:6px;transition:background .12s,color .12s;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.pr-bub .w.on{background:var(--o100);color:var(--o600);box-shadow:0 0 0 2px var(--o100)}
 .pr-bub .tr{display:block;margin-top:4px;font-size:12px;font-weight:800;opacity:.65}
 .pr-chips{position:absolute;left:12px;right:12px;bottom:246px;z-index:4;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;animation:prdrop2 .45s cubic-bezier(.3,1.5,.5,1)}
 .pr-chip{background:#fff;color:var(--o600);font-weight:800;font-size:13px;border-radius:999px;padding:8px 12px;box-shadow:var(--sh1);border:1.5px solid var(--o100);transition:transform .15s}
@@ -4191,14 +4193,14 @@ function petOnEvent(t,x){
  else if(t==='sky'){petSay(x==='night'?'Good night, stars!':x==='evening'?'What a pretty sunset.':'Good morning, sunshine!',{voice:false})}
 }
 const PET_LINES={
- greet:{en:"Hi there! I'm Neko. How are you today?",ja:'やあ！ネコだよ。今日は元気？',zh:'你好呀！我是 Neko。今天过得好吗？',es:'¡Hola! Soy Neko. ¿Cómo estás hoy?',fr:'Coucou ! Je suis Neko. Ça va aujourd’hui ?',de:'Hallo! Ich bin Neko. Wie geht es dir heute?',ar:'أهلًا! أنا نيكو. كيف حالك اليوم؟'},
+ greet:{en:"Hi! How are you?",ja:'やあ！元気？',zh:'你好！你好吗？',es:'¡Hola! ¿Qué tal?',fr:'Coucou ! Ça va ?',de:'Hallo! Wie geht’s?',ar:'أهلًا! كيف حالك؟'},
  hello:{en:"Hi! I'm Neko. Tap the talk button and say anything!",ja:'やあ！ネコだよ。話すボタンをタップして、なんでも話してね！',zh:'嗨！我是 Neko。点一下说话按钮，跟我说什么都行！',es:'¡Hola! Soy Neko. ¡Toca el botón de hablar y dime lo que quieras!',fr:'Coucou ! Je suis Neko. Touche le bouton et dis-moi tout !',de:'Hallo! Ich bin Neko. Tippe auf die Sprechtaste und erzähl mir alles!',ar:'مرحبًا! أنا نيكو. اضغط زر التحدث وقل أي شيء!'},
  fed:{en:'Yum! Thank you, that was delicious!',ja:'おいしい！ありがとう！',zh:'好吃！谢谢你！',es:'¡Qué rico! ¡Gracias!',fr:'Miam ! Merci, c’était délicieux !',de:'Lecker! Danke schön!',ar:'لذيذ! شكرًا لك!'},
  music:{en:'Ooh, I love this song!',ja:'この曲、大好き！',zh:'哇，我喜欢这首歌！',es:'¡Me encanta esta canción!',fr:'J’adore cette chanson !',de:'Ich liebe dieses Lied!',ar:'أحب هذه الأغنية!'},
  deaf:{en:"Mew? I didn't catch that. Can you say it again?",ja:'にゃ？よく聞こえなかった。もう一回言ってくれる？',zh:'喵？我没听清，可以再说一次吗？',es:'¿Miau? No te oí bien. ¿Me lo repites?',fr:'Miaou ? Je n’ai pas bien entendu. Tu peux répéter ?',de:'Miau? Das habe ich nicht verstanden. Sagst du es nochmal?',ar:'مياو؟ لم أسمع جيدًا. هل تعيدها؟'},
  nomic:{en:"I can't hear you. Please allow the microphone.",ja:'聞こえないよ。マイクを許可してね。',zh:'我听不到你。请允许使用麦克风。',es:'No te oigo. Permite el micrófono, por favor.',fr:'Je ne t’entends pas. Autorise le micro, s’il te plaît.',de:'Ich höre dich nicht. Bitte erlaube das Mikrofon.',ar:'لا أسمعك. اسمح باستخدام الميكروفون من فضلك.'},
- how:{en:"I'm purr-fect, thanks! I had a long nap. How about you?",ja:'元気だよ！さっき長いお昼寝をしたんだ。きみは？',zh:'我很好！刚睡了个长长的午觉。你呢？',es:'¡Estoy genial! Acabo de dormir una siesta larguísima. ¿Y tú?',fr:'Je vais super bien ! Je viens de faire une très longue sieste. Et toi ?',de:'Mir geht es super! Ich habe gerade ein langes Nickerchen gemacht. Und dir?',ar:'أنا بخير! أخذت قيلولة طويلة للتو. وأنت؟'},
- name:{en:"I'm Neko, your study cat! Professional napper and part-time teacher.",ja:'ぼくはネコ、きみの勉強ネコだよ！お昼寝のプロで、ときどき先生。',zh:'我是 Neko，你的学习小猫！专业睡觉，兼职老师。',es:'¡Soy Neko, tu gato de estudio! Experto en siestas y profe a tiempo parcial.',fr:'Je suis Neko, ton chat d’étude ! Expert en sieste et prof à mi-temps.',de:'Ich bin Neko, deine Lernkatze! Profi im Schlafen und Teilzeit-Lehrer.',ar:'أنا نيكو، قطتك للدراسة! خبير في القيلولة ومعلم بدوام جزئي.'},
+ how:{en:"Purr-fect! And you?",ja:'元気だよ！きみは？',zh:'很好！你呢？',es:'¡Genial! ¿Y tú?',fr:'Super bien ! Et toi ?',de:'Super! Und dir?',ar:'بخير! وأنت؟'},
+ name:{en:"I'm Neko, your study cat!",ja:'ネコだよ。きみの勉強ネコ！',zh:'我是 Neko，你的学习小猫！',es:'¡Soy Neko, tu gato de estudio!',fr:'Je suis Neko, ton chat d’étude !',de:'Ich bin Neko, deine Lernkatze!',ar:'أنا نيكو، قطتك للدراسة!'},
  thanks:{en:"You're welcome! Pay me in head pats.",ja:'どういたしまして！お礼はなでなででいいよ。',zh:'不客气！用摸摸头来付钱吧。',es:'¡De nada! Me pagas con caricias.',fr:'De rien ! Tu me paies en caresses.',de:'Gern geschehen! Bezahl mich mit Streicheleinheiten.',ar:'عفوًا! ادفع لي بالتربيت على رأسي.'},
  bye:{en:'Bye bye! Come back soon, I will save you a spot on the sofa.',ja:'またね！ソファに席をとっておくね。',zh:'拜拜！快点回来，我给你在沙发上留个位置。',es:'¡Adiós! Vuelve pronto, te guardo un sitio en el sofá.',fr:'Au revoir ! Reviens vite, je te garde une place sur le canapé.',de:'Tschüss! Komm bald wieder, ich halte dir einen Platz auf dem Sofa frei.',ar:'إلى اللقاء! عد قريبًا، سأحجز لك مكانًا على الأريكة.'},
  joke:{en:'Why did the cat sit on the computer? To keep an eye on the mouse!',ja:'ネコがパソコンの上に座ったのはなぜ？マウスを見張るためだよ！',zh:'猫为什么坐在电脑上？为了盯住老鼠（鼠标）！',es:'¿Por qué el gato se sentó en el ordenador? ¡Para vigilar al ratón!',fr:'Pourquoi le chat s’assoit sur l’ordinateur ? Pour surveiller la souris !',de:'Warum sitzt die Katze auf dem Computer? Um die Maus zu bewachen!',ar:'لماذا جلس القط على الحاسوب؟ ليراقب الفأرة!'},
@@ -4225,10 +4227,18 @@ function petBubble(who,text,{live=false,id,tr}={}){const box=$('#prbub');if(!box
  clearTimeout(b._h);if(!live)b._h=setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),300)},who==='neko'?Math.max(7000,(text.length+(tr||'').length)*90):7000);
  return b}
 /* petSay(text,{voice,code,tr}): show the bubble (typed out) and speak it; resolves when Neko stops talking */
-function petSay(text,{voice=true,code,tr=''}={}){text=petClean(text);tr=petClean(tr);if(!text)return Promise.resolve();const b=petBubble('neko','');if(!b)return Promise.resolve();let i=0;
- const step=()=>{if(!b.isConnected)return;i=Math.min(text.length,i+2);b.textContent=text.slice(0,i);if(i<text.length)setTimeout(step,22);else if(tr){const s=document.createElement('span');s.className='tr';s.textContent=tr;b.appendChild(s)}};step();
- if(voice)return petVoice(text,code||petLearn().code);
- if(PET&&PET.room)PET.room.meow('short');return Promise.resolve()}
+/* petSay(text,{voice,code,tr}): show Neko's words (they stay until she finishes talking, the word she is saying lights up)
+   and speak them; resolves when Neko stops talking */
+function petWords(b,text,code){b.textContent='';const lg=(code||'en').slice(0,2);let segs=[];
+ try{if(window.Intl&&Intl.Segmenter){let i=0;for(const sg of new Intl.Segmenter(lg,{granularity:'word'}).segment(text)){segs.push({t:sg.segment,i:sg.index,w:sg.isWordLike})}}}catch(e){segs=[]}
+ if(!segs.length){let i=0;for(const t of text.split(/(\s+)/)){if(t)segs.push({t,i,w:/\S/.test(t)});i+=t.length}}
+ const spans=segs.map(sg=>{const sp=document.createElement('span');sp.textContent=sg.t;if(sg.w){sp.className='w';sp.dataset.i=sg.i}b.appendChild(sp);return {sp,i:sg.i,w:sg.w}}).filter(x=>x.w);
+ let cur=-1;return pos=>{let k=-1;for(let j=0;j<spans.length;j++)if(spans[j].i<=pos)k=j;if(pos>=text.length)k=-1;if(k===cur)return;cur=k;spans.forEach((x,j)=>{x.sp.classList.toggle('on',j===k);x.sp.classList.toggle('said',k>=0&&j<k)})}}
+function petSay(text,{voice=true,code,tr=''}={}){text=petClean(text);tr=petClean(tr);if(!text)return Promise.resolve();code=code||petLearn().code;
+ const b=petBubble('neko','',{live:voice});if(!b)return Promise.resolve();
+ const hl=petWords(b,text,code);if(tr){const s=document.createElement('span');s.className='tr';s.textContent=tr;b.appendChild(s)}
+ if(!voice){if(PET&&PET.room)PET.room.meow('short');return Promise.resolve()}
+ return petVoice(text,code,hl).then(()=>{hl(text.length);b.classList.remove('live');clearTimeout(b._h);b._h=setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),300)},4500)})}
 
 /* Neko's voice: a cute, soft young voice from the AI server (same voice in every language);
    the browser's own voice (higher, lighter) when the server voice is not available */
@@ -4248,19 +4258,25 @@ function petPickVoice(code){const vs=speechSynthesis.getVoices(),lc=code.toLower
  const mine=vs.filter(x=>x.lang&&x.lang.toLowerCase().replace('_','-').startsWith(lg));if(!mine.length)return null;
  const cute=/child|kid|girl|junior|female|woman|samantha|karen|moira|tessa|kyoko|o-ren|nanami|haruka|ayumi|mei-?jia|ting-?ting|xiaoxiao|monica|paulina|lupe|helena|amelie|aurelie|denise|anna|katja|petra|marlene|laila|salma|zariyah|zira|aria|jenny|ana|sara|google/i;
  return mine.find(x=>x.lang.toLowerCase().replace('_','-')===lc&&cute.test(x.name))||mine.find(x=>cute.test(x.name))||mine.find(x=>x.lang.toLowerCase().replace('_','-')===lc)||mine[0]}
-function petVoice(text,code){const room=PET&&PET.room;const clean=petClean(text);
- const fake=()=>new Promise(res=>{if(!room)return res();room.setTalking(true);setTimeout(()=>{room.setTalking(false);res()},Math.min(9000,800+clean.length*55))});
+function petVoice(text,code,hl){const room=PET&&PET.room;const clean=petClean(text),n=clean.length;hl=hl||(()=>{});
+ // follow along by time when the voice gives no word events
+ const byTime=(getT,getD)=>{let raf=0;const tick=()=>{const d=getD();if(d>0)hl(Math.floor(Math.min(.999,getT()/d)*n));raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick);return ()=>cancelAnimationFrame(raf)};
+ const fake=()=>new Promise(res=>{const dur=Math.min(9000,800+n*55)/1000,t0=performance.now();room&&room.setTalking(true);const stop=byTime(()=>(performance.now()-t0)/1000,()=>dur);setTimeout(()=>{stop();room&&room.setTalking(false);res()},dur*1000)});
  if(S.sound===false)return fake();
  try{speechSynthesis.cancel()}catch(e){}if(PET_AUD){try{PET_AUD.pause()}catch(e){}}
  const browser=()=>new Promise(res=>{if(!('speechSynthesis' in window)){fake().then(res);return}
   try{const u=new SpeechSynthesisUtterance(clean);u.lang=code;u.pitch=1.32;u.rate=code.startsWith('ja')?1.0:0.98;const v=petPickVoice(code);if(v)u.voice=v;
-   let started=false,done=false;const fin=()=>{if(done)return;done=true;room&&room.setTalking(false);res()};
-   u.onstart=()=>{started=true;room&&room.setTalking(true)};u.onend=u.onerror=fin;
-   speechSynthesis.speak(u);setTimeout(()=>{if(!started){fake().then(fin)}},1200);setTimeout(fin,20000)}catch(e){fake().then(res)}});
+   let started=false,done=false,gotB=false,stop=()=>{};const fin=()=>{if(done)return;done=true;stop();room&&room.setTalking(false);res()};
+   const est=n*(/^(ja|zh)/.test(code)?.16:.065)+.4;
+   u.onstart=()=>{started=true;room&&room.setTalking(true);const t0=performance.now();setTimeout(()=>{if(!gotB&&!done)stop=byTime(()=>(performance.now()-t0)/1000,()=>est)},500)};
+   u.onboundary=e=>{if(typeof e.charIndex==='number'){gotB=true;stop();hl(e.charIndex)}};
+   u.onend=u.onerror=fin;
+   speechSynthesis.speak(u);setTimeout(()=>{if(!started){fake().then(fin)}},1200);setTimeout(fin,25000)}catch(e){fake().then(res)}});
  return petServerVoice(clean).then(url=>{if(!url)return browser();
-  return new Promise(res=>{const a=PET_AUD=PET_AUD||new Audio();let done=false;const fin=()=>{if(done)return;done=true;room&&room.setTalking(false);res()};
-   a.onended=fin;a.onerror=()=>{if(!done){done=true;room&&room.setTalking(false);browser().then(res)}};a.src=url;a.playbackRate=1;
-   const p=a.play();room&&room.setTalking(true);if(p&&p.catch)p.catch(()=>{if(!done){done=true;room&&room.setTalking(false);browser().then(res)}})})})}
+  return new Promise(res=>{const a=PET_AUD=PET_AUD||new Audio();let done=false,stop=()=>{};const fin=()=>{if(done)return;done=true;stop();room&&room.setTalking(false);res()};
+   a.onended=fin;a.onerror=()=>{if(!done){done=true;stop();room&&room.setTalking(false);browser().then(res)}};a.src=url;a.playbackRate=1;
+   a.onplaying=()=>{stop();stop=byTime(()=>a.currentTime,()=>a.duration||0)};
+   const p=a.play();room&&room.setTalking(true);if(p&&p.catch)p.catch(()=>{if(!done){done=true;stop();room&&room.setTalking(false);browser().then(res)}})})})}
 // iOS and some Android browsers only let a page speak after a tap: warm both voices up inside the tap
 function petUnlockVoice(){try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}
  try{PET_AUD=PET_AUD||new Audio();PET_AUD.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';const p=PET_AUD.play();p&&p.catch&&p.catch(()=>{})}catch(e){}}
@@ -4364,12 +4380,18 @@ function petTypeBox(){const r=$('#petroom');if(!r)return;let b=$('.pr-type',r);i
 
 function petState(){const r=PET&&PET.room;if(!r)return 'Neko is in the room.';const where={box:'in your cardboard box',sofa:'on the sofa',table:'on the table',books:'on top of the books',floor:'on the floor'}[r.spot]||'in the room';
  return `Neko is ${where}. ${r.radioOn?'The radio is playing music. ':''}It is ${r.sky==='night'?'night':r.sky==='evening'?'evening':'daytime'} (${new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}). Mood hearts: ${petJoy()}/5.`}
+function petLenRule(said,withAudio){const n=String(said||'').trim().split(/\s+/).filter(Boolean).length,c=String(said||'').replace(/\s/g,'').length,cjk=/[\u3040-\u30ff\u4e00-\u9fff]/.test(said||''),w=cjk?Math.ceil(c/3):n;
+ if(withAudio&&!said)return 'Keep it about as long as what they said: if it was a short phrase, answer in one short sentence of at most 8 words.';
+ if(w<=5)return 'They wrote only a few words, so answer in ONE short sentence of at most 8 words.';
+ if(w<=15)return 'Answer in one or two short sentences, at most 20 words.';
+ return 'They said a lot, so you may answer in up to three short sentences, at most 40 words.'}
 function petPrompt(said,tl,withAudio){const hist=PET.chat.slice(-10).map(m=>(m.me?'Learner':'Neko')+': '+m.t).join('\n')||'(this is the first message)';
  const lr=petLearn(),ui=PET_UI_NAME[uiL()]||'English',lv=S.level||'A1',me=myName(),same=lr.k===uiL();
- return `CHARACTER: You are Neko, the pet cat of ${me}, a learner in Polyneco, a language-learning app. You live in a cozy room with a sofa, books, a radio and a wool basket. You are warm, cheerful and funny: you make light cat jokes and puns, you are a bit dramatic about naps and snacks, and you love chatting.
+ return `CHARACTER: You are Neko, the pet cat of ${me}, a learner in Polyneco, a language-learning app. You live in a cozy room with a sofa, books, a radio and a wool basket. You are warm, cheerful and gently funny: kind, playful cat humour (naps, snacks, chasing things), never sarcastic, mean, rude or embarrassing. A small joke only when it fits; a normal friendly answer is fine too.
 RULES:
 - Talk like a real friend in a live conversation. If they greet you, greet them back warmly. If they ask a question, answer it properly and correctly (facts, maths, homework, language questions, advice), simply and clearly.
-- "reply" is what Neko says out loud, in ${lr.name}, at a level a ${lv} learner of ${lr.name} can follow. 1 to 3 short sentences.
+- "reply" is what Neko says out loud, in ${lr.name}, at a level a ${lv} learner of ${lr.name} can follow.
+- LENGTH: match the learner. ${petLenRule(said,withAudio)} Short question, short answer: "How are you?" gets something like "Good! And you?" Never give a speech.
 - ${same?'"tr" is an empty string.':`"tr" is the same reply translated into ${ui}, so the learner understands it.`}
 - Plain text only: no emoji, no emoticons, no markdown, no lists, no links.
 - The learner may talk to you in ${tl.name} or in ${lr.name}. If what they said is unclear, guess the most likely meaning and answer that; only ask them to repeat if it is really impossible to understand.
