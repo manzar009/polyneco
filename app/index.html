@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#F07A1F"><meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>Polyneco Alpha 1.2</title>
+<title>Polyneco</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+JP:wght@500;700;900&family=Noto+Sans+Arabic:wght@500;700;900&family=M+PLUS+Rounded+1c:wght@500;700;800;900&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Chiron+GoRound+TC:wght@500..900&display=swap" rel="stylesheet">
 <style>
@@ -133,6 +133,7 @@ h1,h2,h3,h4,p{margin:0}
 .tab.on{color:var(--o500)}
 .tab.home{width:62px;height:62px;border-radius:22px;margin-top:-30px;background:var(--o500);color:#fff;justify-content:center;box-shadow:0 0 0 5px var(--cream)}
 .tab.home .ico{width:32px;height:32px}
+.tab.home{position:relative}.tab.home .hl{position:absolute;top:66px;left:50%;transform:translateX(-50%);color:var(--o600,#C85A10);font-size:11px;white-space:nowrap}
 
 /* sheets & modals */
 .veil{position:absolute;inset:0;background:rgba(58,42,32,.42);z-index:60;display:flex;align-items:flex-end;animation:fade .25s}
@@ -1392,7 +1393,7 @@ const FLAGS={
 /* ===== Flat icons: tonal shading, no dark outlines ===== */
 const svg=(vb,body)=>`<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 const IC={
- coin:()=>svg('0 0 40 40',`<circle cx="20" cy="21" r="16" fill="#E9A912"/><circle cx="20" cy="19" r="16" fill="#FFC93C"/><circle cx="20" cy="19" r="11.5" fill="#FFD966"/><g fill="#E9A912"><ellipse cx="20" cy="22" rx="4.6" ry="3.8"/><circle cx="14.6" cy="16.6" r="2.1"/><circle cx="18" cy="13.6" r="2.1"/><circle cx="22" cy="13.6" r="2.1"/><circle cx="25.4" cy="16.6" r="2.1"/></g><path d="M9 14a12 12 0 0 1 8-8" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".7"/>`),
+ coin:()=>IC.fish(), /* one currency: fish. Paw coins were merged into fish */
  fish:(c='#3BA8F5')=>svg('0 0 40 40',`<path d="M3 20C9 9 23 9 29 20C23 31 9 31 3 20Z" fill="${c}"/><path d="M29 20L38 12V28Z" fill="${c}"/><path d="M8 17C12 13 18 12 23 14" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".55"/><circle cx="10.5" cy="19" r="2.2" fill="#3A2A20"/>`),
  paw:(c='#F07A1F')=>svg('0 0 40 40',`<g fill="${c}"><ellipse cx="20" cy="26" rx="9" ry="7.6"/><ellipse cx="9.6" cy="16" rx="3.8" ry="4.6"/><ellipse cx="16" cy="9.6" rx="3.8" ry="4.6"/><ellipse cx="24" cy="9.6" rx="3.8" ry="4.6"/><ellipse cx="30.4" cy="16" rx="3.8" ry="4.6"/></g>`),
  bell:()=>svg('0 0 40 40',`<path d="M9 28C9 15 13 9 20 9s11 6 11 19Z" fill="#FFC93C"/><path d="M9 28C9 15 13 9 20 9" fill="none" stroke="#FFE38A" stroke-width="3" stroke-linecap="round"/><rect x="6" y="27" width="28" height="5" rx="2.5" fill="#F9994B"/><circle cx="20" cy="34" r="3.4" fill="#F07A1F"/><circle cx="20" cy="8" r="2.6" fill="#F9994B"/>`),
@@ -2111,9 +2112,9 @@ const STAMPS=[
  ['match','🃏','Sharp memory','Win a match game'],['tutor','🎓','Class time','Request a tutor session'],['unit','🏅','Unit done','Finish a whole unit']
 ];
 const BOX_PRIZES=[
- {type:'coins',n:60,label:'60 paw coins',em:'🪙'},{type:'boost',id:'hint',n:2,label:'2 yarn hints',em:'🧶'},
+ {type:'coins',n:60,label:'60 fish',em:'🪙'},{type:'boost',id:'hint',n:2,label:'2 yarn hints',em:'🧶'},
  {type:'boost',id:'sunbeam',n:1,label:'A sunbeam nap',em:'☀️'},{type:'boost',id:'blanket',n:1,label:'A cozy blanket',em:'🛏️'},
- {type:'coins',n:120,label:'120 paw coins',em:'💰'}
+ {type:'coins',n:120,label:'120 fish',em:'💰'}
 ];
 /* Tutors: paid sessions that also earn XP (fish) */
 const TUTORS=[
@@ -2497,7 +2498,7 @@ function avatarSheet(){let mood=S.avMood||'happy';
   $('#avcl',v).innerHTML=COAT_SHOP.map(([k,p])=>{const own=S.coats.includes(k);return `<button class="avcol ${k===S.coat?'on':''}" data-c="${k}" aria-label="${COATNAME[k]}${own?'':', '+p+' coins'}" aria-pressed="${k===S.coat}"><span class="sw" style="background:${COATSW[k]}">${own?'':`<span class="lkc">${IC.lock()}</span>`}</span><span class="tiny b">${own?COATNAME[k]:p+' coins'}</span></button>`}).join('');
   $$('[data-m]',v).forEach(b=>b.onclick=()=>{mood=b.dataset.m;S.avMood=mood;save();Sound.tap();update(b)});
   $$('[data-c]',v).forEach(b=>b.onclick=()=>{const k=b.dataset.c,p=COAT_SHOP.find(x=>x[0]===k)[1];
-   if(!S.coats.includes(k)){if(S.coins<p){b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(`${ic('coin')} Not enough paw coins yet`);return}S.coins-=p;S.coats.push(k);Sound.coin();$('#avc',v).textContent=S.coins;const cv=$('#coinv');if(cv)cv.textContent=S.coins}else Sound.tap();
+   if(!S.coats.includes(k)){if(S.coins<p){b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(`${ic('coin')} Not enough fish yet`);return}S.coins-=p;S.coats.push(k);Sound.coin();$('#avc',v).textContent=S.coins;const cv=$('#coinv');if(cv)cv.textContent=S.coins}else Sound.tap();
    S.coat=k;save();update(b)})};
  const update=b=>{const pv=$('#avp',v);pv.innerHTML=av(S.coat,mood,124);pv.classList.remove('jelly');void pv.offsetWidth;pv.classList.add('jelly');draw();
   $$('#avb').forEach(x=>x.innerHTML=meav(96));$$('.meav').forEach(x=>x.innerHTML=meav(+x.dataset.s||40))};
@@ -2538,7 +2539,7 @@ function goalSheet(){
  const tasks=()=>[['lesson','Finish a lesson',S.dayFish>0,15],['video','Watch a video',!!S.dayDone.video,15],['book','Read a story',!!S.dayDone.book,10],['chat','Send a chat message',!!S.dayDone.chat,10]];
  const top=()=>{const need=S.goal*10,p=Math.min(1,S.dayFish/need);return `<div class="bigring">${ring(p,'#FFC93C',6,'#FFF1C9')}<b>${Math.round(p*100)}%</b></div><div><b>${S.dayFish} / ${need} fish</b><div class="small muted b mt8">${S.goal} minutes a day</div></div>`};
  const right=t=>t[2]&&!S.claimed[t[0]]?`<button class="btn sm" data-cl="${t[0]}" data-n="${t[3]}">+${t[3]} ${'<span style="width:16px;height:16px;display:inline-block;vertical-align:-3px">'+IC.coin()+'</span>'}</button>`:`<span class="row small b muted" style="gap:4px">${S.claimed[t[0]]?'Claimed':'+'+t[3]}<span style="width:18px;height:18px;display:inline-block">${IC.coin()}</span></span>`;
- const v=sheet(`<div class="row"><h2 class="h2 grow">Daily goal</h2><span class="pill" id="gcoins" aria-label="Your paw coins">${ic('coin')}<span id="gcv">${S.coins}</span></span></div>
+ const v=sheet(`<div class="row"><h2 class="h2 grow">Daily goal</h2><span class="pill" id="gcoins" aria-label="Your fish">${ic('coin')}<span id="gcv">${S.coins}</span></span></div>
   <div class="goalring mt16" id="gtop">${top()}</div>
   <div class="row mt16" style="gap:8px;flex-wrap:wrap" role="radiogroup" aria-label="Daily goal">${[[5,'Catnap'],[10,'Stroll'],[15,'Play time'],[20,'Zoomies']].map(([m,n])=>`<button class="chip ${S.goal===m?'on':''}" data-g="${m}" role="radio" aria-checked="${S.goal===m}">${n} · ${m}m</button>`).join('')}</div>
   <h3 class="h3 mt24">Today's tasks</h3><div class="col mt12">${tasks().map(t=>`<div class="listrow"><span class="st" style="width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:${t[2]?'var(--green)':'var(--sand)'}">${t[2]?IC.check():''}</span><b class="grow">${t[1]}</b><span class="gr" data-t="${t[0]}">${right(t)}</span></div>`).join('')}</div>`);
@@ -3717,7 +3718,7 @@ function picHTML(w,size=52){const p=w.pic;
  return ''}
 function stamp(key){if(S.stamps[key])return;S.stamps[key]=Date.now();save();const m=STAMPS.find(x=>x[0]===key);if(m)setTimeout(()=>toast(`<span style="font-size:20px">${m[1]}</span> New paw stamp: ${esc(m[2])}`,2600),700)}
 function sunOn(){return S.sunUntil>Date.now()}
-function addFish(n){S.fish+=n;S.dayFish+=n;S.weekFish+=n;if(S.fish>=100)stamp('fish100');save()}
+function addFish(n){S.fish+=n;S.coins+=n;S.dayFish+=n;S.weekFish+=n;if(S.fish>=100)stamp('fish100');save()}
 function unitKey(lv,i){return lv+'-'+i}
 function unitOf(key){const [lv,i]=key.split('-');return Object.assign({lv,i:+i,key},UNITS[lv][+i])}
 function progOf(key,lg=L()){S.prog[lg]=S.prog[lg]||{};return S.prog[lg][key]||[0,0,0,0,0]}
@@ -4597,6 +4598,136 @@ function modeSheet(){const v=sheet(`<h2 class="h2">Change mode</h2><p class="sma
   </div>`);
  $$('[data-mode]',v).forEach(b=>b.onclick=()=>{const m=b.dataset.mode;Sound.good();S.mode=m;save();v.close();toast(`${m==='cat'?TB.pet.replace('<svg','<svg style="width:20px;height:20px"'):ic('chatI')} ${m==='cat'?'Cat Section is on!':'Community is back!'}`);go(m==='cat'?'pet':'community')})}
 
+/* ===== Alpha 1.3: the learning path is a walk through Neko's 3D house =====
+   Home shows the house (kitchen, bedroom, garden, lobby, kitchen, laundry room, common room): one room per unit,
+   one glowing paw mat per lesson, a chest after lesson 3 and a story book at the end of each room.
+   The HUD keeps what Home had: language, level, fish, Paw Trail, daily goal and the recent-lesson card.
+   Settings-free switch: the list button on the card goes back to the classic list (S.homeStyle='list'). */
+Object.assign(IC,{
+ menu:()=>svg('0 0 40 40',`<g fill="currentColor"><rect x="7" y="9" width="26" height="5" rx="2.5"/><rect x="7" y="18" width="26" height="5" rx="2.5"/><rect x="7" y="27" width="26" height="5" rx="2.5"/></g>`),
+ house:(c='currentColor')=>svg('0 0 40 40',`<path d="M5 19L20 6l15 13" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 17v15a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V17L20 9Z" fill="${c}"/><path d="M16 34v-8a4 4 0 0 1 8 0v8" fill="#fff" opacity=".9"/>`)
+});
+const HP_ROOMS=['Kitchen','Bedroom','Garden','Lobby','Kitchen','Laundry room','Common room'];
+const HP_SKC=['#F07A1F','#3BA8F5','#9B7BF7','#F5B524','#FF6FA8'];
+const HP_PER=7;
+let HP=null;
+const hpMode=()=>S.homeStyle!=='list'&&!window.__hpNoGL;
+function hpState(){
+ const key=recentKeys()[0],u0=unitOf(key),lv=u0.lv,us=UNITS[lv];
+ let ci=u0.i,cj=progOf(key).findIndex(x=>!x);
+ if(cj<0&&ci+1<us.length&&playable(us[ci+1])){ci++;cj=progOf(unitKey(lv,ci)).findIndex(x=>!x);if(cj<0)cj=0}
+ if(cj<0)cj=0;
+ const chs=Math.ceil(us.length/HP_PER),autoCh=Math.floor(ci/HP_PER);
+ const ch=S.hpCh&&S.hpCh.lv===lv&&S.hpCh.at===key?Math.min(chs-1,S.hpCh.ch):autoCh;
+ const units=us.slice(ch*HP_PER,ch*HP_PER+HP_PER).map((u,k)=>{const i=ch*HP_PER+k,kk=unitKey(lv,i);
+  return {key:kk,num:i+1,name:u.name,done:progOf(kk).map(Boolean),locked:!levelOpen(lv)||!playable(u),color:u.color,room:i%7,chest:!!(S.chests||{})[kk],
+   skills:SKILLS.map((s,j)=>({name:s.name,color:HP_SKC[j]}))}});
+ return {key,lv,us,ci,cj,ch,chs,units,cur:{u:ci-ch*HP_PER,j:cj}};
+}
+function homePathView(){
+ const st=hpState(),cl=curLevel(),lp=Math.round(levelPct(cl)*100),ck=unitKey(st.lv,st.ci),cu=unitOf(ck),lvo=LEVELS[lvlIdx(cu.lv)],pct=Math.round(unitPct(ck)*100);
+ const goal=Math.min(100,Math.round(S.dayFish/(S.goal*10)*100)),ring=`conic-gradient(var(--o500) ${goal*3.6}deg,var(--o100) 0)`;
+ const sk=SKILLS[st.cj]||SKILLS[0];
+ return `<div class="hp" id="hp">
+  <div class="hp-stage" id="hpstage"><div class="hp-load"><div id="hplc" style="width:110px;height:110px"></div><span>Opening Neko's house…</span></div></div>
+  <div class="hp-top" id="hptop">
+   <button class="langbtn" id="langbtn" aria-label="Change language">${flag(L())}<span class="car">${IC.caret()}</span></button>
+   <button class="hp-pill hp-lv" id="hplv" aria-label="Course plan"><b>${cl}</b><span class="hp-mbar"><i style="width:${lp}%"></i></span><span class="small">${lp}%</span></button>
+   <button class="hp-pill" id="coins" aria-label="Fish, open shop">${ic('fish')}<span id="coinv">${S.coins}</span></button>
+   <button class="hp-pill" id="trailbtn" aria-label="Paw Trail">${ic('paw')}<span>${trailCount()}</span></button>
+   <button class="hp-goal" id="goalbtn" aria-label="Daily goal ${goal}%" style="background:${ring}"><span>${ic('target')}</span></button>
+  </div>
+  <div class="hp-roomrow">
+   ${st.ch>0?`<button class="hp-chev" id="hpprev" aria-label="Previous rooms">${IC.caret()}</button>`:''}
+   <button class="hp-room" id="hproom"><span class="hp-rn" id="hprn">${HP_ROOMS[st.ci%7]}</span><span class="hp-ru" id="hpru">Unit ${st.ci+1} · ${esc(cu.name)}</span></button>
+   ${st.ch<st.chs-1?`<button class="hp-chev nx" id="hpnext" aria-label="Next rooms">${IC.caret()}</button>`:''}
+  </div>
+  <div class="hp-card" id="hpcard">
+   <div class="row"><span class="tag lvtag" style="background:${lvo.color}">${cu.lv} ${lvo.name}</span><span class="tiny muted b grow">Rooms ${st.ch*HP_PER+1}–${Math.min(st.us.length,st.ch*HP_PER+HP_PER)} of ${st.us.length}</span>
+    <button class="hp-ib" id="hplist" aria-label="Show lessons as a list">${IC.menu?IC.menu():'≡'}</button></div>
+   <div class="h3 mt8">Unit ${cu.i+1} · ${esc(cu.name)}</div>
+   <div class="row mt8"><span class="hp-sk" style="background:${HP_SKC[st.cj]}">${ic(sk.icon,'#fff')}</span><span class="small b grow">Lesson ${st.cj+1} · ${sk.name}</span><b class="small" style="color:var(--o600)">${pct}%</b></div>
+   <div class="bar mt8"><i style="width:${pct}%"></i></div>
+   <button class="btn block mt12" id="hpgo" data-cont="${ck}">${pct>=100?'Practice again':'Continue'}</button>
+  </div>
+ </div>`;
+}
+function bindHomePath(d){
+ const st=hpState(),stage=$('#hpstage',d);
+ d.classList.add('hpmode');
+ try{catIn($('#hplc',d),{state:'playful',wander:false})}catch(e){}
+ $('#langbtn',d).onclick=e=>{e.stopPropagation();langDrop(d)};
+ $('#coins',d).onclick=()=>shopSheet();
+ $('#trailbtn',d).onclick=()=>trailSheet();
+ $('#goalbtn',d).onclick=()=>goalSheet();
+ $('#hplv',d).onclick=()=>{Sound.tap();coursePlan(curLevel())};
+ $('#hplist',d).onclick=()=>{Sound.tap();S.homeStyle='list';save();go('home');toast(`${ic('paw')} List view. The house button takes you back.`)};
+ $('#hpgo',d).onclick=e=>{e.stopPropagation();const k=e.currentTarget.dataset.cont,p=progOf(k);let j=p.findIndex(x=>!x);if(j<0)j=3;
+  if(HP&&HP.room){HP.room.goToStation(st.ci-st.ch*HP_PER,j,()=>startSkill(k,j));setTimeout(()=>{if(TAB==='home'&&$('#hp'))startSkill(k,j)},2600)}else startSkill(k,j)};
+ const setCh=c=>{Sound.tap();S.hpCh={lv:st.lv,at:st.key,ch:c};save();go('home')};
+ $('#hpprev',d)&&($('#hpprev',d).onclick=()=>setCh(st.ch-1));
+ $('#hpnext',d)&&($('#hpnext',d).onclick=()=>setCh(st.ch+1));
+ $('#hproom',d).onclick=e=>{const u=HP&&HP.room?HP.room.roomIndex:st.cur.u,k=st.units[Math.max(0,u)]&&st.units[Math.max(0,u)].key;if(!k)return;Sound.pop();unitCard(e.currentTarget,k)};
+ const coat=(()=>{try{const k=NEKO_COATS[nkCoat()];return k?{c:k.c,t:k.t,k:k.k,b:k.b,wh:k.wh,p:k.p}:null}catch(e){return null}})();
+ const at=(x,y)=>{const f=document.createElement('div');const a=APP.getBoundingClientRect();f.style.cssText=`position:absolute;left:${x-a.left-30}px;top:${y-a.top-30}px;width:60px;height:60px;pointer-events:none`;APP.appendChild(f);setTimeout(()=>f.remove(),900);return f};
+ let lastPt={x:APP.getBoundingClientRect().left+APP.clientWidth/2,y:APP.getBoundingClientRect().top+APP.clientHeight/2};
+ stage.addEventListener('pointerdown',e=>{lastPt={x:e.clientX,y:e.clientY}},true);
+ const onEvent=(t,x)=>{
+  if(t==='room'){const U=st.units[x.u];if(!U)return;$('#hprn',d)&&($('#hprn',d).textContent=HP_ROOMS[(st.ch*HP_PER+x.u)%7]);$('#hpru',d)&&($('#hpru',d).textContent=`Unit ${U.num} · ${U.name}`);return}
+  if(t==='station'){const U=st.units[x.u];Sound.pop();unitCard(at(lastPt.x,lastPt.y),U.key);return}
+  if(t==='locked'){toast(`${ic('lock')} ${levelOpen(st.lv)?'This unit is coming soon':'Finish the level before to open this one'}`);return}
+  if(t==='chest'){const U=st.units[x.u];
+   if(x.open){S.chests=S.chests||{};S.chests[U.key]=1;addFish(30);Sound.coin&&Sound.coin();confetti&&confetti(30);toast(`${ic('fish')} +30 fish from the chest!`);const v=$('#coinv',d);v&&(v.textContent=S.coins);save();return}
+   toast(x.opened?`${ic('fish')} You already opened this chest`:`${ic('lock')} Finish lessons 1, 2 and 3 of this unit to open the chest`);return}
+  if(t==='book'){const U=st.units[x.u];if(x.done){Sound.good();toast(`${ic('star')} Unit ${U.num} done! Here is a review quiz.`);setTimeout(()=>startSkill(U.key,3),700)}else toast(`${ic('book')} Finish the 5 lessons of this room to open the story book`);return}
+  if(t==='sign'){if(x.u>=st.units.length&&st.ch<st.chs-1){S.hpCh={lv:st.lv,at:st.key,ch:st.ch+1};save();go('home')}return}
+  if(t==='cat'){return}
+ };
+ (window.__petMod||(window.__petMod=import(PET_JS))).then(mod=>{
+  if(!d.isConnected)return;
+  if(!mod.mountHousePath)throw new Error('no house');
+  stage.innerHTML='';
+  try{HP={room:mod.mountHousePath(stage,{units:st.units,current:st.cur,coat,sound:S.sound!==false,onEvent,pad:{top:.15,bottom:.37},nextLabel:st.ch<st.chs-1?'Upstairs':'The end',nextSub:st.ch<st.chs-1?`Units ${(st.ch+1)*HP_PER+1}–${Math.min(st.us.length,(st.ch+2)*HP_PER)}`:'More rooms soon'})}}
+  catch(e){console.warn(e);window.__hpNoGL=1;go('home');return}
+  if(!S.hpHello){S.hpHello=1;save();setTimeout(()=>toast(`${ic('paw')} Welcome to Neko's house! Swipe to walk through the rooms.`,3200),700)}
+ }).catch(e=>{console.warn(e);window.__petMod=null;window.__hpNoGL=1;go('home')});
+}
+(function hpCSS(){const st=document.createElement('style');st.textContent=`
+.scr.main.home.hpmode #main{overflow:hidden;padding:0}
+.hp{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#CDEBFF 0%,#FFF1E2 34%,#FFE2CC 100%)}
+.hp-stage{position:absolute;inset:0}
+.hp-load{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;font-weight:900;color:var(--o600)}
+.hp-top{position:absolute;left:14px;right:14px;top:12px;display:flex;align-items:center;gap:6px;z-index:3}
+.hp-top .langbtn{flex:none}
+.hp-pill{height:40px;display:flex;align-items:center;gap:5px;padding:0 11px;border-radius:20px;background:#fff;box-shadow:var(--sh1);font-weight:900;font-size:15px;flex:none}
+.hp-pill .ico{width:22px;height:22px}
+.hp-lv{flex:1 1 auto;min-width:0;gap:7px}
+.hp-lv b{color:var(--o600)}
+.hp-mbar{flex:1;min-width:24px;height:8px;border-radius:4px;background:var(--o100);overflow:hidden}.hp-mbar i{display:block;height:100%;background:var(--o500);border-radius:4px}
+.hp-goal{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none;box-shadow:var(--sh1)}
+.hp-goal>span{width:31px;height:31px;border-radius:50%;background:#fff;display:grid;place-items:center}.hp-goal .ico{width:20px;height:20px}
+.hp-roomrow{position:absolute;left:0;right:0;top:62px;display:flex;justify-content:center;align-items:center;gap:8px;z-index:3;pointer-events:none}
+.hp-roomrow>*{pointer-events:auto}
+.hp-room{display:flex;flex-direction:column;align-items:center;background:rgba(255,255,255,.92);border-radius:16px;padding:5px 14px;box-shadow:var(--sh1);max-width:72%}
+.hp-rn{font-weight:900;font-size:15px;color:var(--o600);line-height:1.2}.hp-ru{font-size:12px;font-weight:800;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.hp-chev{width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:var(--sh1);display:grid;place-items:center;transform:rotate(90deg)}.hp-chev.nx{transform:rotate(-90deg)}.hp-chev .ico,.hp-chev svg{width:18px;height:18px}
+.hp-card{position:absolute;left:14px;right:14px;bottom:96px;z-index:3;background:#fff;border-radius:24px;padding:14px 16px 16px;box-shadow:var(--sh2)}
+.hp-card .btn{height:50px}
+.hp-sk{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;flex:none}.hp-sk .ico{width:18px;height:18px}
+.hp-ib{width:34px;height:34px;border-radius:12px;background:var(--o50);display:grid;place-items:center;color:var(--o600);font-weight:900}.hp-ib svg{width:18px;height:18px}
+.hpback{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:var(--o500);color:#fff;font-weight:900;box-shadow:var(--sh1)}
+.hpback .ico{width:20px;height:20px}
+@media(max-height:700px){.hp-card .h3{font-size:15px}.hp-card{padding:10px 14px 12px}.hp-card .btn{height:44px}}
+`;document.head.appendChild(st)})();
+
+/* Neko's house has its own short tour: the 7-step list tour points at cards that are not on this screen */
+const HP_TOUR=[
+ {sel:null,mood:'happy',text:"Hi, I'm Neko! Welcome to my house. Every room is one unit, and every paw mat is one lesson."},
+ {sel:'#hpcard',mood:'idle',pad:6,text:'Your next lesson is here. Tap Continue, or tap a glowing paw mat in the room.'},
+ {sel:'#hptop',mood:'playful',pad:6,text:"Your fish, your Paw Trail and today's goal sit up here. Drag the house to look around."},
+ {get sel(){return typeof petMode==='function'&&petMode()?'#tab-pet':'#tab-community'},mood:'happy',pad:6,get text(){return typeof petMode==='function'&&petMode()?'Play and talk with me here. Your profile and stats are in the last tab. Have fun!':'Chat with friends here. Your profile and stats are in the last tab. Have fun!'}}
+];
+
 /* ===== Main shell with tabs (Figma: Community, Learn, Home, Library, Profile) ===== */
 let TAB='home';
 const TABS_BASE=[['community','Community'],['learn','Learn'],['home','Home'],['library','Library'],['profile','Profile']];
@@ -4606,7 +4737,7 @@ let GOFRESH=true;
 function go(tab=TAB){if(tab==='pet'&&!petMode())tab='community';GOFRESH=!APP.querySelector('.scr.main.'+tab);TAB=tab;tick();
  const views={home:homeView,learn:learnView,library:libraryView,community:communityView,profile:profileView,pet:petView};
  const d=screen(`<div class="scroll" id="main">${views[tab]()}</div>
-  <nav class="tabs" aria-label="Main">${tabsNow().map(([k,n])=>`<button class="tab ${k==='home'?'home':''} ${TAB===k?'on':''}" data-tab="${k}" id="tab-${k}" aria-label="${n}"><span class="ico">${TB[k]}</span>${k==='home'?'':n}</button>`).join('')}</nav>`,'main '+tab);
+  <nav class="tabs" aria-label="Main">${tabsNow().map(([k,n])=>`<button class="tab ${k==='home'?'home':''} ${TAB===k?'on':''}" data-tab="${k}" id="tab-${k}" aria-label="${n}"><span class="ico">${TB[k]}</span>${k==='home'?`<span class="hl">${n}</span>`:n}</button>`).join('')}</nav>`,'main '+tab);
  const pop=el=>{const i=el&&$('.ico',el);if(!i)return;i.classList.remove('popsq');void i.offsetWidth;i.classList.add('popsq')};
  $$('[data-tab]',d).forEach(b=>b.onclick=()=>{Sound.tap();if(b.dataset.tab!==TAB){const t=b.dataset.tab;go(t);pop($('#tab-'+t))}else{pop(b);const m=$('#main');m&&m.scrollTo({top:0,behavior:'smooth'})}});
  ({home:bindHome,learn:bindLearn,library:bindLibrary,community:bindCommunity,profile:bindProfile,pet:bindPet})[tab](d);
@@ -4614,12 +4745,14 @@ function go(tab=TAB){if(tab==='pet'&&!petMode())tab='community';GOFRESH=!APP.que
 
 /* ===== Home (Figma layout: flag · coins · rank · bell / Lv bar / Recent lesson / level sections) ===== */
 function homeView(){
+ if(typeof hpMode==='function'&&hpMode())return homePathView();
  const rk=myRank(),lg=LEAGUES[3],cl=curLevel(),lp=Math.round(levelPct(cl)*100);
  return `<div class="top">
    <button class="langbtn" id="langbtn" aria-label="Change language">${flag(L())}<span class="car">${IC.caret()}</span></button>
    <div class="hudpills" id="hudpills">
-   <button class="pill" id="coins" aria-label="Paw coins, open shop">${ic('coin')}<span id="coinv">${S.coins}</span></button>
-   <button class="pill rankpill" id="rankpill" aria-label="Leaderboard">${ic('trophy',lg.color)}${lg.short} · ${rk}${rk===1?'st':rk===2?'nd':rk===3?'rd':'th'}<span class="up">▲</span></button></div>
+   <button class="pill" id="coins" aria-label="Fish, open shop">${ic('coin')}<span id="coinv">${S.coins}</span></button>
+   ${trailCount()>=3?`<button class="pill rankpill" id="rankpill" aria-label="Leaderboard">${ic('trophy',lg.color)}${lg.short} · ${rk}${rk===1?'st':rk===2?'nd':rk===3?'rd':'th'}<span class="up">▲</span></button>`:''}</div>
+   <button class="iconbtn" id="hpback" aria-label="Neko's house" style="color:var(--o500)">${IC.house?IC.house():''}</button>
    <button class="iconbtn" id="bell" aria-label="Notifications">${ic('bell')}${S.notifRead?'':'<i class="dot-badge"></i>'}</button>
   </div>
   <button class="lvrow" id="lvrow" style="width:calc(100% - 40px)"><span class="lv">Lv · ${cl}</span><div class="bar"><i style="width:${lp}%"></i></div><span class="pct">${lp}%</span><span class="ico" style="width:18px;height:18px">${IC.caret()}</span></button>
@@ -4645,10 +4778,12 @@ function levelSection(l){const open=levelOpen(l.id),us=UNITS[l.id];
 function shade(hex){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;r=Math.round(r*.82);g=Math.round(g*.82);b=Math.round(b*.82);return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1)}
 function trailCount(){let n=0,k=today();const set=new Set(S.trail);if(!set.has(k))k=addDays(k,-1);while(set.has(k)){n++;k=addDays(k,-1)}return n}
 function bindHome(d){
+ if(typeof hpMode==='function'&&$('#hp',d))return bindHomePath(d);
+ const hb=$('#hpback',d);if(hb)hb.onclick=()=>{Sound.tap();S.homeStyle='house';window.__hpNoGL=0;save();go('home')};
  const hc=$('#homecat',d),hr=new Date().getHours();if(hc){const c=catIn(hc,{state:hr>=22||hr<6?'sleepy':'idle',onPet:()=>toast(`${ic('paw')} Purr… Neko likes you!`)});d._cat=c}
  $('#langbtn',d).onclick=e=>{e.stopPropagation();langDrop(d)};
  $('#coins',d).onclick=()=>shopSheet();
- $('#rankpill',d).onclick=()=>leaderboard();
+ if($('#rankpill',d))$('#rankpill',d).onclick=()=>leaderboard();
  $('#bell',d).onclick=()=>notifications();
  $('#lvrow',d).onclick=e=>{e.stopPropagation();lvDrop(d)};
  $('#goalbtn',d).onclick=()=>goalSheet();
@@ -4702,25 +4837,28 @@ function unitCard(from,key,opt={}){
  $('#startl',c).onclick=()=>{c.remove();veil.remove();opt.onStart&&opt.onStart();startSkill(key,nx<0?3:nx)};
 }
 
-/* ===== Tutorial walkthrough: 7 steps, Continue / Understood ===== */
-const TOUR=[
+/* ===== Tutorial walkthrough: 7 steps, Continue / Understood (Neko's house has its own 4 steps) ===== */
+const TOUR_LIST=[
  {sel:null,mood:'happy',text:"Hi, I'm Neko! Let me show you around. It only takes a moment."},
  {sel:'#recent .recent',mood:'idle',text:'Here are your lessons. Tap Continue to pick up right where you stopped.'},
  {sel:'.hs[data-level="A1"]',mood:'playful',text:'Every level has units. Tap a card to open its five lessons.'},
- {sel:'#hudpills',mood:'scream',pad:6,text:'Here is the leaderboard. Earn fish in lessons to climb the league. Your paw coins sit right next to it.'},
+ {sel:'#hudpills',mood:'scream',pad:6,text:'Earn fish in lessons and spend them in the shop. The league opens after your third day.'},
  {sel:'#tab-learn',mood:'love',pad:6,text:'Here you can watch videos, play word games and book a tutor.'},
  {sel:'#tab-library',mood:'idle',pad:6,text:'The library has books, flashcards and a dictionary.'},
  {get sel(){return typeof petMode==='function'&&petMode()?'#tab-pet':'#tab-community'},mood:'happy',pad:6,get text(){return typeof petMode==='function'&&petMode()?'Play and talk with Neko here. Your profile and stats are in the last tab. Have fun!':'Chat with other learners here. Your profile and stats are in the last tab. Have fun!'}}
 ];
 function tour(i=0){
+ const TOUR=(typeof hpMode==='function'&&hpMode()&&typeof HP_TOUR!=='undefined')?HP_TOUR:TOUR_LIST;
  if(TAB!=='home')go('home');
  let co=$('.coach',APP);
- if(!co){co=document.createElement('div');co.className='coach';co.innerHTML=`<div class="hole none"></div><div class="ring" style="display:none"></div><div class="panel"><div class="catbox" id="tc"></div><div class="bubble left"><div id="tt"></div><div class="ctr"><span class="tiny" id="tn"></span><button class="btn ghost sm" id="tskip">Skip</button><button class="btn sm" id="tnext">Continue</button></div></div></div>`;APP.appendChild(co);co._cat=catIn($('#tc',co),{state:'happy',wander:false})}
+ if(!co){co=document.createElement('div');co.className='coach';co.innerHTML=`<div class="hole none"></div><div class="ring" style="display:none"></div><div class="panel"><div class="catbox" id="tc"></div><div class="bubble left"><div id="tt"></div><div class="ctr"><span class="tiny" id="tn"></span><button class="btn ghost sm" id="tskip">Skip</button><button class="btn sm" id="tnext">Continue</button></div></div></div>`;APP.appendChild(co);co._cat=catIn($('#tc',co),{state:'happy',wander:false});
+  /* a tap on the highlighted button ends the tour and does what the button does */
+  co.addEventListener('click',e=>{const h=$('.hole',co);if(!co._el||h.classList.contains('none')||e.target.closest('.panel'))return;const r=h.getBoundingClientRect();if(e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom){const el=co._el;endTour(co);const b=el.matches('button')?el:$('button.btn',el)||el;setTimeout(()=>b.click(),60)}})}
  const st=TOUR[i],hole=$('.hole',co),ring=$('.ring',co),panel=$('.panel',co),a=APP.getBoundingClientRect();
  $('#tt',co).textContent=st.text;$('#tn',co).textContent=`${i+1} / ${TOUR.length}`;$('#tnext',co).textContent=i===TOUR.length-1?'Understood!':'Continue';
  $('#tskip',co).style.display=i===TOUR.length-1?'none':'';
  co._cat.set(st.mood);co._cat.bounce();
- const el=st.sel?$(st.sel,APP):null;
+ const el=st.sel?$(st.sel,APP):null;co._el=el;
  const place=()=>{
   if(el){const r=el.getBoundingClientRect(),p=st.pad||6;const x=r.left-a.left-p,y=r.top-a.top-p,w=r.width+p*2,h=r.height+p*2;
    hole.classList.remove('none');Object.assign(hole.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});ring.style.display='';Object.assign(ring.style,{left:x-4+'px',top:y-4+'px',width:w+8+'px',height:h+8+'px'});
@@ -4746,11 +4884,13 @@ function sOpts(id,type){const lg=L(),[k]=id.split('|'),row=sRow(id);
  if(type==='sMean')pool=pool.filter(x=>sMeanUI(sRow(x),lg));
  if(type==='sFill'){const used=new Set([sWord(row,lg)]);pool=pool.filter(x=>{const w=sWord(sRow(x),lg);if(!w||used.has(w))return false;used.add(w);return true})}
  return shuffle([id,...pool.slice(0,3)])}
+function sameSense(a,b){try{const A=W(a,L()),B=W(b,L());if(!A||!B)return false;const n=t=>String(t||'').toLowerCase().replace(/\([^)]*\)/g,'').split(/[;,/]/)[0].replace(/[^\p{L}\p{N} ]/gu,'').trim();
+ return !!((n(A.en)&&n(A.en)===n(B.en))||(A.word&&A.word===B.word)||(A.pic&&A.pic===B.pic))}catch(e){return false}}
 function buildQs(words,skill,n=6,key){const types=qTypes(skill),pool=shuffle(words);let qs=[];const en=L()==='en'&&!(TRX[uiL()]&&Object.keys(TRX[uiL()]).length>9);
  const sents=key&&SENT[key]?shuffle(SENT[key].map((r,i)=>key+'|'+i)):[];
  const sT=({words:['sFill'],listen:['sHear','sHear'],read:en?['sFill','sFill']:['sMean','sFill'],quiz:en?['sFill','sHear']:['sFill','sMean']}[skill]||[]).slice(0,sents.length);
- for(let i=0;i<n-sT.length;i++){const id=pool[i%pool.length];const type=types[i%types.length];const others=shuffle(words.filter(x=>x!==id)).slice(0,3);
-  while(others.length<3){const x=rnd(VOCAB)[0];if(x!==id&&!others.includes(x))others.push(x)}
+ for(let i=0;i<n-sT.length;i++){const id=pool[i%pool.length];const type=types[i%types.length];/* never a synonym (はい and ええ both mean "yes") or the same picture as a wrong answer */const others=shuffle(words.filter(x=>x!==id&&!sameSense(x,id))).slice(0,3);
+  for(let g=0;others.length<3&&g<400;g++){const x=rnd(VOCAB)[0];if(x!==id&&!others.includes(x)&&!sameSense(x,id))others.push(x)}
   qs.push({id,type,opts:shuffle([id,...others])})}
  qs=shuffle(qs);
  /* everyday sentences: one after the warm-up, one near the end */
@@ -4850,9 +4990,8 @@ function resultScreen({title,fish,coins,acc,secs,mood,newDay,gradeUp}){
  const days=Array.from({length:7},(_,i)=>addDays(today(),i-6));
  const d=screen(`<div class="catbox" id="rc"></div>
   <h1 class="h1 rise">${title}</h1>
-  <div class="stats4 rise" style="animation-delay:.1s">
-   <div class="stile">${ic('fish')}<div><div class="v">+${fish}</div><div class="tiny muted b">Fish</div></div></div>
-   <div class="stile">${ic('coin')}<div><div class="v">+${coins}</div><div class="tiny muted b">Paw coins</div></div></div>
+  <div class="stats4 rise" style="animation-delay:.1s;grid-template-columns:repeat(3,1fr)">
+   <div class="stile">${ic('fish')}<div><div class="v">+${fish+(coins||0)}</div><div class="tiny muted b">Fish</div></div></div>
    <div class="stile">${ic('target')}<div><div class="v">${acc}%</div><div class="tiny muted b">Accuracy</div></div></div>
    <div class="stile">${ic('clock')}<div><div class="v">${Math.floor(secs/60)}:${String(secs%60).padStart(2,'0')}</div><div class="tiny muted b">Time</div></div></div>
   </div>
@@ -5461,7 +5600,7 @@ function profileView(){
    <button class="stile" id="st-trail">${ic('paw')}<div><div class="v">${trailCount()}</div><div class="tiny muted b">Paw Trail days</div></div></button>
    <button class="stile" id="st-fish">${ic('fish')}<div><div class="v">${S.fish}</div><div class="tiny muted b">Total fish</div></div></button>
    <button class="stile" id="st-rank">${ic('trophy')}<div><div class="v">${LEAGUES[3].short} · ${myRank()}</div><div class="tiny muted b">League rank</div></div></button>
-   <button class="stile" id="st-coin">${ic('coin')}<div><div class="v">${S.coins}</div><div class="tiny muted b">Paw coins</div></div></button></div>
+   <button class="stile" id="st-coin">${ic('coin')}<div><div class="v">${S.coins}</div><div class="tiny muted b">Fish to spend</div></div></button></div>
   <div class="sechead"><h2 class="h2">Paw stamps</h2><span class="small muted b">${Object.keys(S.stamps).length}/${STAMPS.length}</span></div>
   <div class="stamps pad">${STAMPS.map((s,i)=>`<button class="stampc ${S.stamps[s[0]]?'':'off'}" data-stamp="${i}" aria-label="${esc(s[2])}: how to earn"><span class="s" style="background:var(--o50)">${s[1]}</span>${esc(s[2])}</button>`).join('')}</div>
   <div class="sechead"><h2 class="h2">Favorite books</h2><button class="link" id="allbooks">See library</button></div>
@@ -5621,7 +5760,7 @@ function shopSheet(coatsOnly=false){
   ${coatsOnly?'':`<div class="col mt16">${Object.entries(BOOSTS).map(([k,b])=>`<div class="shopitem">${ic(b.icon)}<div class="grow"><b>${esc(b.name)}</b><div class="small muted b">${esc(b.desc)}</div><div class="tiny b" style="color:var(--o600)"><span data-have="${k}">You have ${S.boosts[k]||0}</span>${k==='sunbeam'&&sunOn()?' · active now':''}</div></div><button class="btn sm" data-buy="${k}">${b.price}</button></div>`).join('')}</div>
    ${S.boosts.sunbeam>0&&!sunOn()?`<button class="btn soft block mt12" id="usesun">${ic('sun')} Use a sunbeam nap now</button>`:''}`}
   <h3 class="h3 mt24">Avatar</h3><button class="shopitem mt12" id="toav" style="width:100%;text-align:left">${meav(48)}<div class="grow"><b>Expressions and colors</b><div class="small muted b">${COAT_SHOP.length} coat colors · ${AVMOODS.length} faces</div></div><span class="ico">${IC.caret?IC.caret():''}</span></button>`);
- $$('[data-buy]',v).forEach(b=>b.onclick=()=>{const k=b.dataset.buy,it=BOOSTS[k];if(S.coins<it.price){b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(`${ic('coin')} Not enough paw coins yet`);return}const from=S.coins;S.coins-=it.price;S.boosts[k]=(S.boosts[k]||0)+1;save();Sound.coin();countUp($('#sc',v),from,S.coins,400);const cv=$('#coinv');if(cv)cv.textContent=S.coins;const hv=$(`[data-have="${k}"]`,v);if(hv)hv.textContent=`You have ${S.boosts[k]}`;b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(`${ic(it.icon)} ${esc(it.name)} added`)});
+ $$('[data-buy]',v).forEach(b=>b.onclick=()=>{const k=b.dataset.buy,it=BOOSTS[k];if(S.coins<it.price){b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(`${ic('coin')} Not enough fish yet`);return}const from=S.coins;S.coins-=it.price;S.boosts[k]=(S.boosts[k]||0)+1;save();Sound.coin();countUp($('#sc',v),from,S.coins,400);const cv=$('#coinv');if(cv)cv.textContent=S.coins;const hv=$(`[data-have="${k}"]`,v);if(hv)hv.textContent=`You have ${S.boosts[k]}`;b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(`${ic(it.icon)} ${esc(it.name)} added`)});
  const us=$('#usesun',v);if(us)us.onclick=()=>{S.boosts.sunbeam--;S.sunUntil=Date.now()+15*60e3;save();v.close();toast(`${ic('sun')} Double fish for 15 minutes!`)};
  $('#toav',v).onclick=()=>{v.close();avatarSheet()};
  v.addEventListener('click',e=>{if(e.target===v&&TAB==='home'&&$('#coinv'))$('#coinv').textContent=S.coins});
@@ -5700,7 +5839,7 @@ function funChest(host){const prizes=[['coins',15,'🪙'],['coins',25,'🪙'],['
  host.innerHTML=`<button class="chest" id="chest" aria-label="Mystery chest"><span class="lid">🎁</span><b>Mystery chest</b><span class="tiny b">Tap to open!</span></button>`;
  const b=$('#chest',host);b.onclick=()=>{if(b.classList.contains('open'))return;const p=rnd(prizes);b.classList.add('open');Sound.coin();confetti(50);
   if(p[0]==='coins')S.coins+=p[1];else if(p[0]==='hint')S.boosts.hint=(S.boosts.hint||0)+p[1];else addFish(p[1]);save();
-  b.innerHTML=`<span class="lid big">${p[2]}</span><b>+${p[1]} ${p[0]==='coins'?'paw coins':p[0]==='hint'?'yarn hint':'fish'}</b>`}}
+  b.innerHTML=`<span class="lid big">${p[2]}</span><b>+${p[1]} ${p[0]==='coins'?'fish':p[0]==='hint'?'yarn hint':'fish'}</b>`}}
 
 /* ===== v12 Library: Writing. Kana and kanji for Japanese, the alphabet for the other languages ===== */
 const KANA_H='あいうえお かきくけこ さしすせそ たちつてと なにぬねの はひふへほ まみむめも や ゆ よ らりるれろ わ を ん'.split(/\s+/).join('').split('');
@@ -5924,7 +6063,7 @@ Tap a skill below for details|スキルをタップすると詳細が見られ�
 Paw Trail days|肉球の道の日数|爪印天数|Días de huellas|Jours de pattes|Pfotenpfad-Tage|أيام درب المخالب
 Total fish|おさかな合計|小鱼总数|Peces en total|Poissons au total|Fische gesamt|مجموع الأسماك
 League rank|リーグ順位|联赛排名|Puesto en la liga|Rang en ligue|Liga-Rang|ترتيب الدوري
-Paw coins|肉球コイン|爪印币|Monedas de pata|Pièces patte|Pfotenmünzen|عملات المخلب
+Fish to spend|使えるおさかな|可用小鱼|Peces para gastar|Poissons à dépenser|Fische zum Ausgeben|أسماك للإنفاق
 Paw stamps|肉球スタンプ|爪印印章|Sellos de pata|Tampons patte|Pfotenstempel|طوابع المخلب
 First steps|はじめの一歩|第一步|Primeros pasos|Premiers pas|Erste Schritte|الخطوات الأولى
 No slips|ノーミス|零失误|Sin fallos|Sans faute|Fehlerfrei|بلا أخطاء
@@ -6007,7 +6146,7 @@ Hi, I'm Neko! Let me show you around. It only takes a moment.|やあ、ネコだ
 Skip|スキップ|跳过|Saltar|Passer|Überspringen|تخطّ
 Here are your lessons. Tap Continue to pick up right where you stopped.|ここがあなたのレッスン。「続ける」で前回の続きから始められます。|这是你的课程。点“继续”就能从上次停下的地方开始。|Aquí están tus lecciones. Toca Continuar para seguir donde lo dejaste.|Voici tes leçons. Touche Continuer pour reprendre où tu t’étais arrêté.|Hier sind deine Lektionen. Tippe auf Weiter, um dort weiterzumachen, wo du warst.|هذه دروسك. اضغط متابعة لتكمل من حيث توقفت.
 Every level has units. Tap a card to open its five lessons.|レベルごとにユニットがあります。カードをタップすると5つのレッスンが開きます。|每个级别都有单元，点卡片打开五节课。|Cada nivel tiene unidades. Toca una tarjeta para abrir sus cinco lecciones.|Chaque niveau a des unités. Touche une carte pour ouvrir ses cinq leçons.|Jedes Niveau hat Einheiten. Tippe auf eine Karte für ihre fünf Lektionen.|لكل مستوى وحدات. اضغط على بطاقة لفتح دروسها الخمسة.
-Here is the leaderboard. Earn fish in lessons to climb the league. Your paw coins sit right next to it.|ここがランキング。レッスンでおさかなを集めてリーグを上ろう。肉球コインはそのとなりです。|这是排行榜。在课程中赢小鱼来晋级，爪印币就在旁边。|Esta es la clasificación. Gana peces en las lecciones para subir. Tus monedas están al lado.|Voici le classement. Gagne des poissons pour monter. Tes pièces sont juste à côté.|Das ist die Rangliste. Sammle Fische in Lektionen, um aufzusteigen. Deine Münzen sind gleich daneben.|هذه لوحة الصدارة. اربح الأسماك في الدروس لتتقدّم. عملاتك بجانبها.
+Earn fish in lessons and spend them in the shop. The league opens after your third day.|レッスンでおさかなを集めて、ショップで使おう。リーグは3日目のあとに開きます。|在课程中赢小鱼，在商店里使用。联赛在第三天之后开放。|Gana peces en las lecciones y gástalos en la tienda. La liga se abre después de tu tercer día.|Gagne des poissons dans les leçons et dépense-les à la boutique. La ligue ouvre après ton troisième jour.|Sammle Fische in Lektionen und gib sie im Shop aus. Die Liga öffnet nach deinem dritten Tag.|اربح الأسماك في الدروس وأنفقها في المتجر. يفتح الدوري بعد يومك الثالث.
 Here you can watch videos, play word games and book a tutor.|ここでは動画を見たり、単語ゲームをしたり、先生を予約したりできます。|在这里可以看视频、玩单词游戏、预约老师。|Aquí puedes ver vídeos, jugar con palabras y reservar un tutor.|Ici, tu peux regarder des vidéos, jouer avec les mots et réserver un prof.|Hier kannst du Videos schauen, Wortspiele spielen und Tutoren buchen.|هنا يمكنك مشاهدة الفيديوهات ولعب ألعاب الكلمات وحجز مدرّس.
 The library has books, flashcards and a dictionary.|ライブラリには本、単語カード、辞書があります。|图书馆里有书、单词卡和词典。|La biblioteca tiene libros, tarjetas y un diccionario.|La bibliothèque a des livres, des cartes et un dictionnaire.|In der Bibliothek gibt es Bücher, Karteikarten und ein Wörterbuch.|في المكتبة كتب وبطاقات وقاموس.
 Chat with other learners here. Your profile and stats are in the last tab. Have fun!|ここでほかの学習者とチャットできます。プロフィールと記録は最後のタブに。楽しんでね！|在这里和其他学习者聊天。个人资料和统计在最后一个标签。玩得开心！|Chatea con otros aquí. Tu perfil y estadísticas están en la última pestaña. ¡Diviértete!|Discute avec d’autres ici. Ton profil et tes stats sont dans le dernier onglet. Amuse-toi !|Hier chattest du mit anderen. Profil und Statistik sind im letzten Tab. Viel Spaß!|تحدّث مع متعلّمين آخرين هنا. ملفك وإحصاءاتك في التبويب الأخير. استمتع!
@@ -6510,7 +6649,7 @@ const EMO=(()=>{
   '🌅':S(`<path d="M2 26H38V36H2Z" fill="${B}"/><path d="M8 26Q8 14 20 14 32 14 32 26Z" fill="${O}"/><path d="M6 30h10M22 31h12" stroke="#8FD0FF" stroke-width="2" stroke-linecap="round"/><path d="M20 4v5M8 9l3 3M32 9l-3 3" stroke="${Y}" stroke-width="2.4" stroke-linecap="round"/>`),
   '🌆':S(`<rect x="3" y="3" width="34" height="34" rx="8" fill="${V}"/><circle cx="28" cy="11" r="4" fill="${Y}"/><path d="M6 37V22H12V16H18V24H22V13H29V26H34V37Z" fill="#4A3F6B"/><path d="M8 26h2M14 20h2M24 17h2M24 22h2M30 29h2" stroke="${Y}" stroke-width="1.6"/>`),
   '🏝️':S(`<path d="M2 32Q20 24 38 32V36H2Z" fill="${B}"/><ellipse cx="20" cy="30" rx="11" ry="3.4" fill="#F7D9A8"/><path d="M20 30Q19 20 22 11" fill="none" stroke="${BR}" stroke-width="2.6" stroke-linecap="round"/><path d="M22 11Q14 6 9 12 15 10 22 11Q20 4 12 3M22 11Q30 5 34 11 28 9 22 11Q26 4 32 3" fill="${G}" stroke="${G}" stroke-width="2" stroke-linecap="round"/>`),
-  '🌍':S(`<circle cx="20" cy="20" r="15" fill="${B}"/><path d="M10 10Q16 9 17 14 15 18 18 21 16 26 12 24 8 19 10 10ZM24 7Q30 9 32 14 27 15 25 19 29 22 28 28 24 31 22 27 23 22 20 18 23 13Z" fill="${G}"/>${hl(13,12)}`),
+  '🌍':S(`<circle cx="20" cy="20" r="15" fill="${B}"/><path d="M10 10Q16 9 17 14 15 18 18 21 16 26 12 24 8 19 10 10ZM24 7Q30 9 32 14 27 15 25 19 29 22 28 28 24 31 22 27 23 22 20 18L23 13Z" fill="${G}"/>${hl(13,12)}`),
   '🕒':S(`<circle cx="20" cy="20" r="15" fill="#fff" stroke="${O}" stroke-width="3"/><path d="M20 11V20H28" fill="none" stroke="${K}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`),
   '⚡':S(`<path d="M23 3 8 23H19L16 37 32 16H21Z" fill="${Y}"/>`),
   '🔥':S(`<path d="M20 3Q32 13 31 24 30 35 20 35 10 35 9 25 9 18 14 13 15 20 18 20 16 10 20 3Z" fill="${O2}"/><path d="M20 18Q26 24 25 29 24 33 20 33 16 33 15 29 15 25 20 18Z" fill="${Y}"/>`),

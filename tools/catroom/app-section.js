@@ -605,3 +605,133 @@ function modeSheet(){const v=sheet(`<h2 class="h2">Change mode</h2><p class="sma
    <button class="modecard cat ${petMode()?'on':''}" data-mode="cat"><span class="mart">${TB.pet}</span><b>Cat Section</b><span class="tiny muted b">Play and talk with Neko in a 3D room</span><span class="new">NEW</span></button>
   </div>`);
  $$('[data-mode]',v).forEach(b=>b.onclick=()=>{const m=b.dataset.mode;Sound.good();S.mode=m;save();v.close();toast(`${m==='cat'?TB.pet.replace('<svg','<svg style="width:20px;height:20px"'):ic('chatI')} ${m==='cat'?'Cat Section is on!':'Community is back!'}`);go(m==='cat'?'pet':'community')})}
+
+/* ===== Alpha 1.3: the learning path is a walk through Neko's 3D house =====
+   Home shows the house (kitchen, bedroom, garden, lobby, kitchen, laundry room, common room): one room per unit,
+   one glowing paw mat per lesson, a chest after lesson 3 and a story book at the end of each room.
+   The HUD keeps what Home had: language, level, fish, Paw Trail, daily goal and the recent-lesson card.
+   Settings-free switch: the list button on the card goes back to the classic list (S.homeStyle='list'). */
+Object.assign(IC,{
+ menu:()=>svg('0 0 40 40',`<g fill="currentColor"><rect x="7" y="9" width="26" height="5" rx="2.5"/><rect x="7" y="18" width="26" height="5" rx="2.5"/><rect x="7" y="27" width="26" height="5" rx="2.5"/></g>`),
+ house:(c='currentColor')=>svg('0 0 40 40',`<path d="M5 19L20 6l15 13" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 17v15a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V17L20 9Z" fill="${c}"/><path d="M16 34v-8a4 4 0 0 1 8 0v8" fill="#fff" opacity=".9"/>`)
+});
+const HP_ROOMS=['Kitchen','Bedroom','Garden','Lobby','Kitchen','Laundry room','Common room'];
+const HP_SKC=['#F07A1F','#3BA8F5','#9B7BF7','#F5B524','#FF6FA8'];
+const HP_PER=7;
+let HP=null;
+const hpMode=()=>S.homeStyle!=='list'&&!window.__hpNoGL;
+function hpState(){
+ const key=recentKeys()[0],u0=unitOf(key),lv=u0.lv,us=UNITS[lv];
+ let ci=u0.i,cj=progOf(key).findIndex(x=>!x);
+ if(cj<0&&ci+1<us.length&&playable(us[ci+1])){ci++;cj=progOf(unitKey(lv,ci)).findIndex(x=>!x);if(cj<0)cj=0}
+ if(cj<0)cj=0;
+ const chs=Math.ceil(us.length/HP_PER),autoCh=Math.floor(ci/HP_PER);
+ const ch=S.hpCh&&S.hpCh.lv===lv&&S.hpCh.at===key?Math.min(chs-1,S.hpCh.ch):autoCh;
+ const units=us.slice(ch*HP_PER,ch*HP_PER+HP_PER).map((u,k)=>{const i=ch*HP_PER+k,kk=unitKey(lv,i);
+  return {key:kk,num:i+1,name:u.name,done:progOf(kk).map(Boolean),locked:!levelOpen(lv)||!playable(u),color:u.color,room:i%7,chest:!!(S.chests||{})[kk],
+   skills:SKILLS.map((s,j)=>({name:s.name,color:HP_SKC[j]}))}});
+ return {key,lv,us,ci,cj,ch,chs,units,cur:{u:ci-ch*HP_PER,j:cj}};
+}
+function homePathView(){
+ const st=hpState(),cl=curLevel(),lp=Math.round(levelPct(cl)*100),ck=unitKey(st.lv,st.ci),cu=unitOf(ck),lvo=LEVELS[lvlIdx(cu.lv)],pct=Math.round(unitPct(ck)*100);
+ const goal=Math.min(100,Math.round(S.dayFish/(S.goal*10)*100)),ring=`conic-gradient(var(--o500) ${goal*3.6}deg,var(--o100) 0)`;
+ const sk=SKILLS[st.cj]||SKILLS[0];
+ return `<div class="hp" id="hp">
+  <div class="hp-stage" id="hpstage"><div class="hp-load"><div id="hplc" style="width:110px;height:110px"></div><span>Opening Neko's house…</span></div></div>
+  <div class="hp-top" id="hptop">
+   <button class="langbtn" id="langbtn" aria-label="Change language">${flag(L())}<span class="car">${IC.caret()}</span></button>
+   <button class="hp-pill hp-lv" id="hplv" aria-label="Course plan"><b>${cl}</b><span class="hp-mbar"><i style="width:${lp}%"></i></span><span class="small">${lp}%</span></button>
+   <button class="hp-pill" id="coins" aria-label="Fish, open shop">${ic('fish')}<span id="coinv">${S.coins}</span></button>
+   <button class="hp-pill" id="trailbtn" aria-label="Paw Trail">${ic('paw')}<span>${trailCount()}</span></button>
+   <button class="hp-goal" id="goalbtn" aria-label="Daily goal ${goal}%" style="background:${ring}"><span>${ic('target')}</span></button>
+  </div>
+  <div class="hp-roomrow">
+   ${st.ch>0?`<button class="hp-chev" id="hpprev" aria-label="Previous rooms">${IC.caret()}</button>`:''}
+   <button class="hp-room" id="hproom"><span class="hp-rn" id="hprn">${HP_ROOMS[st.ci%7]}</span><span class="hp-ru" id="hpru">Unit ${st.ci+1} · ${esc(cu.name)}</span></button>
+   ${st.ch<st.chs-1?`<button class="hp-chev nx" id="hpnext" aria-label="Next rooms">${IC.caret()}</button>`:''}
+  </div>
+  <div class="hp-card" id="hpcard">
+   <div class="row"><span class="tag lvtag" style="background:${lvo.color}">${cu.lv} ${lvo.name}</span><span class="tiny muted b grow">Rooms ${st.ch*HP_PER+1}–${Math.min(st.us.length,st.ch*HP_PER+HP_PER)} of ${st.us.length}</span>
+    <button class="hp-ib" id="hplist" aria-label="Show lessons as a list">${IC.menu?IC.menu():'≡'}</button></div>
+   <div class="h3 mt8">Unit ${cu.i+1} · ${esc(cu.name)}</div>
+   <div class="row mt8"><span class="hp-sk" style="background:${HP_SKC[st.cj]}">${ic(sk.icon,'#fff')}</span><span class="small b grow">Lesson ${st.cj+1} · ${sk.name}</span><b class="small" style="color:var(--o600)">${pct}%</b></div>
+   <div class="bar mt8"><i style="width:${pct}%"></i></div>
+   <button class="btn block mt12" id="hpgo" data-cont="${ck}">${pct>=100?'Practice again':'Continue'}</button>
+  </div>
+ </div>`;
+}
+function bindHomePath(d){
+ const st=hpState(),stage=$('#hpstage',d);
+ d.classList.add('hpmode');
+ try{catIn($('#hplc',d),{state:'playful',wander:false})}catch(e){}
+ $('#langbtn',d).onclick=e=>{e.stopPropagation();langDrop(d)};
+ $('#coins',d).onclick=()=>shopSheet();
+ $('#trailbtn',d).onclick=()=>trailSheet();
+ $('#goalbtn',d).onclick=()=>goalSheet();
+ $('#hplv',d).onclick=()=>{Sound.tap();coursePlan(curLevel())};
+ $('#hplist',d).onclick=()=>{Sound.tap();S.homeStyle='list';save();go('home');toast(`${ic('paw')} List view. The house button takes you back.`)};
+ $('#hpgo',d).onclick=e=>{e.stopPropagation();const k=e.currentTarget.dataset.cont,p=progOf(k);let j=p.findIndex(x=>!x);if(j<0)j=3;
+  if(HP&&HP.room){HP.room.goToStation(st.ci-st.ch*HP_PER,j,()=>startSkill(k,j));setTimeout(()=>{if(TAB==='home'&&$('#hp'))startSkill(k,j)},2600)}else startSkill(k,j)};
+ const setCh=c=>{Sound.tap();S.hpCh={lv:st.lv,at:st.key,ch:c};save();go('home')};
+ $('#hpprev',d)&&($('#hpprev',d).onclick=()=>setCh(st.ch-1));
+ $('#hpnext',d)&&($('#hpnext',d).onclick=()=>setCh(st.ch+1));
+ $('#hproom',d).onclick=e=>{const u=HP&&HP.room?HP.room.roomIndex:st.cur.u,k=st.units[Math.max(0,u)]&&st.units[Math.max(0,u)].key;if(!k)return;Sound.pop();unitCard(e.currentTarget,k)};
+ const coat=(()=>{try{const k=NEKO_COATS[nkCoat()];return k?{c:k.c,t:k.t,k:k.k,b:k.b,wh:k.wh,p:k.p}:null}catch(e){return null}})();
+ const at=(x,y)=>{const f=document.createElement('div');const a=APP.getBoundingClientRect();f.style.cssText=`position:absolute;left:${x-a.left-30}px;top:${y-a.top-30}px;width:60px;height:60px;pointer-events:none`;APP.appendChild(f);setTimeout(()=>f.remove(),900);return f};
+ let lastPt={x:APP.getBoundingClientRect().left+APP.clientWidth/2,y:APP.getBoundingClientRect().top+APP.clientHeight/2};
+ stage.addEventListener('pointerdown',e=>{lastPt={x:e.clientX,y:e.clientY}},true);
+ const onEvent=(t,x)=>{
+  if(t==='room'){const U=st.units[x.u];if(!U)return;$('#hprn',d)&&($('#hprn',d).textContent=HP_ROOMS[(st.ch*HP_PER+x.u)%7]);$('#hpru',d)&&($('#hpru',d).textContent=`Unit ${U.num} · ${U.name}`);return}
+  if(t==='station'){const U=st.units[x.u];Sound.pop();unitCard(at(lastPt.x,lastPt.y),U.key);return}
+  if(t==='locked'){toast(`${ic('lock')} ${levelOpen(st.lv)?'This unit is coming soon':'Finish the level before to open this one'}`);return}
+  if(t==='chest'){const U=st.units[x.u];
+   if(x.open){S.chests=S.chests||{};S.chests[U.key]=1;addFish(30);Sound.coin&&Sound.coin();confetti&&confetti(30);toast(`${ic('fish')} +30 fish from the chest!`);const v=$('#coinv',d);v&&(v.textContent=S.coins);save();return}
+   toast(x.opened?`${ic('fish')} You already opened this chest`:`${ic('lock')} Finish lessons 1, 2 and 3 of this unit to open the chest`);return}
+  if(t==='book'){const U=st.units[x.u];if(x.done){Sound.good();toast(`${ic('star')} Unit ${U.num} done! Here is a review quiz.`);setTimeout(()=>startSkill(U.key,3),700)}else toast(`${ic('book')} Finish the 5 lessons of this room to open the story book`);return}
+  if(t==='sign'){if(x.u>=st.units.length&&st.ch<st.chs-1){S.hpCh={lv:st.lv,at:st.key,ch:st.ch+1};save();go('home')}return}
+  if(t==='cat'){return}
+ };
+ (window.__petMod||(window.__petMod=import(PET_JS))).then(mod=>{
+  if(!d.isConnected)return;
+  if(!mod.mountHousePath)throw new Error('no house');
+  stage.innerHTML='';
+  try{HP={room:mod.mountHousePath(stage,{units:st.units,current:st.cur,coat,sound:S.sound!==false,onEvent,pad:{top:.15,bottom:.37},nextLabel:st.ch<st.chs-1?'Upstairs':'The end',nextSub:st.ch<st.chs-1?`Units ${(st.ch+1)*HP_PER+1}–${Math.min(st.us.length,(st.ch+2)*HP_PER)}`:'More rooms soon'})}}
+  catch(e){console.warn(e);window.__hpNoGL=1;go('home');return}
+  if(!S.hpHello){S.hpHello=1;save();setTimeout(()=>toast(`${ic('paw')} Welcome to Neko's house! Swipe to walk through the rooms.`,3200),700)}
+ }).catch(e=>{console.warn(e);window.__petMod=null;window.__hpNoGL=1;go('home')});
+}
+(function hpCSS(){const st=document.createElement('style');st.textContent=`
+.scr.main.home.hpmode #main{overflow:hidden;padding:0}
+.hp{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#CDEBFF 0%,#FFF1E2 34%,#FFE2CC 100%)}
+.hp-stage{position:absolute;inset:0}
+.hp-load{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;font-weight:900;color:var(--o600)}
+.hp-top{position:absolute;left:14px;right:14px;top:12px;display:flex;align-items:center;gap:6px;z-index:3}
+.hp-top .langbtn{flex:none}
+.hp-pill{height:40px;display:flex;align-items:center;gap:5px;padding:0 11px;border-radius:20px;background:#fff;box-shadow:var(--sh1);font-weight:900;font-size:15px;flex:none}
+.hp-pill .ico{width:22px;height:22px}
+.hp-lv{flex:1 1 auto;min-width:0;gap:7px}
+.hp-lv b{color:var(--o600)}
+.hp-mbar{flex:1;min-width:24px;height:8px;border-radius:4px;background:var(--o100);overflow:hidden}.hp-mbar i{display:block;height:100%;background:var(--o500);border-radius:4px}
+.hp-goal{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none;box-shadow:var(--sh1)}
+.hp-goal>span{width:31px;height:31px;border-radius:50%;background:#fff;display:grid;place-items:center}.hp-goal .ico{width:20px;height:20px}
+.hp-roomrow{position:absolute;left:0;right:0;top:62px;display:flex;justify-content:center;align-items:center;gap:8px;z-index:3;pointer-events:none}
+.hp-roomrow>*{pointer-events:auto}
+.hp-room{display:flex;flex-direction:column;align-items:center;background:rgba(255,255,255,.92);border-radius:16px;padding:5px 14px;box-shadow:var(--sh1);max-width:72%}
+.hp-rn{font-weight:900;font-size:15px;color:var(--o600);line-height:1.2}.hp-ru{font-size:12px;font-weight:800;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.hp-chev{width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:var(--sh1);display:grid;place-items:center;transform:rotate(90deg)}.hp-chev.nx{transform:rotate(-90deg)}.hp-chev .ico,.hp-chev svg{width:18px;height:18px}
+.hp-card{position:absolute;left:14px;right:14px;bottom:96px;z-index:3;background:#fff;border-radius:24px;padding:14px 16px 16px;box-shadow:var(--sh2)}
+.hp-card .btn{height:50px}
+.hp-sk{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;flex:none}.hp-sk .ico{width:18px;height:18px}
+.hp-ib{width:34px;height:34px;border-radius:12px;background:var(--o50);display:grid;place-items:center;color:var(--o600);font-weight:900}.hp-ib svg{width:18px;height:18px}
+.hpback{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:var(--o500);color:#fff;font-weight:900;box-shadow:var(--sh1)}
+.hpback .ico{width:20px;height:20px}
+@media(max-height:700px){.hp-card .h3{font-size:15px}.hp-card{padding:10px 14px 12px}.hp-card .btn{height:44px}}
+`;document.head.appendChild(st)})();
+
+/* Neko's house has its own short tour: the 7-step list tour points at cards that are not on this screen */
+const HP_TOUR=[
+ {sel:null,mood:'happy',text:"Hi, I'm Neko! Welcome to my house. Every room is one unit, and every paw mat is one lesson."},
+ {sel:'#hpcard',mood:'idle',pad:6,text:'Your next lesson is here. Tap Continue, or tap a glowing paw mat in the room.'},
+ {sel:'#hptop',mood:'playful',pad:6,text:"Your fish, your Paw Trail and today's goal sit up here. Drag the house to look around."},
+ {get sel(){return typeof petMode==='function'&&petMode()?'#tab-pet':'#tab-community'},mood:'happy',pad:6,get text(){return typeof petMode==='function'&&petMode()?'Play and talk with me here. Your profile and stats are in the last tab. Have fun!':'Chat with friends here. Your profile and stats are in the last tab. Have fun!'}}
+];
