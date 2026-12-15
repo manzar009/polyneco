@@ -3710,7 +3710,10 @@ function pav(p,size=40,mood='idle'){const ph=PHOTO[p.id];const sz=`width:${size}
 function meav(size=40,mood){return PHOTO.lila?`<span class="ph av" style="width:${size}px;height:${size}px"><img src="${PHOTO.lila}" alt=""></span>`:av(S.coat,mood||S.avMood||'happy',size)}
 function stat(k){S.st[k]=S.st[k]||{q:0,ok:0};return S.st[k]}
 function word(w,cls=''){const ar=L()==='ar',ja=L()==='ja';return `<span class="tl ${ar?'ar':''} ${ja?'ja':''} ${cls}" ${ar?'dir="rtl"':''}>${esc(w.word)}</span>`}
-function rom(w){return w.rom?`<span class="small muted b" style="display:block">${esc(w.rom)}</span>`:''}
+/* From A2 on, lessons drop the helpers (romaji/transliteration and the translation line), so you read the language itself. A1 keeps them. */
+let HELP_OFF=false;
+const helpOffFor=key=>{try{const lv=key&&/^[A-C][12]-/.test(key)?key.split('-')[0]:curLevel();return lv!=='A1'}catch(e){return false}};
+function rom(w){return w.rom&&!HELP_OFF?`<span class="small muted b" style="display:block">${esc(w.rom)}</span>`:''}
 function picHTML(w,size=52){const p=w.pic;
  if(typeof p==='string')return `<span class="pic" style="font-size:${size}px;line-height:1">${p}</span>`;
  if(p.c)return `<span class="pic" style="display:block;width:${size}px;height:${size}px;border-radius:46% 54% 50% 50%;background:${p.c};box-shadow:inset -6px -8px 0 rgba(0,0,0,.08),0 0 0 ${p.c==='#FFFFFF'?2:0}px #F1E6DB"></span>`;
@@ -4927,7 +4930,7 @@ function renderQ(){const q=LS.qs[LS.i];$('.lesson')&&$('.lesson').setAttribute('
  const pics=q.type==='wordToPic'||q.type==='listen';
  const opt=(id,n)=>{const o=W(id,L());if(pics)return `<button class="opt" data-id="${id}"><span class="n">${n+1}</span>${picHTML(o)}</button>`;
   if(q.type==='meaning')return `<button class="opt wordy" data-id="${id}"><span class="n">${n+1}</span>${esc(o.en)}</button>`;
-  return `<button class="opt wordy" data-id="${id}"><span class="n">${n+1}</span>${word(o)}${o.rom?`<span class="tiny muted">${esc(o.rom)}</span>`:''}</button>`};
+  return `<button class="opt wordy" data-id="${id}"><span class="n">${n+1}</span>${word(o)}${o.rom&&!HELP_OFF?`<span class="tiny muted">${esc(o.rom)}</span>`:''}</button>`};
  const qw=$('#qw');qw.innerHTML=`<div class="qtag">${P.tag}</div><div class="qtitle">${P.title}</div>${P.p}<div class="opts">${q.opts.map(opt).join('')}</div>`;
  qw.classList.remove('rise');void qw.offsetWidth;qw.classList.add('rise');
  const sp=$('#spk',qw);if(sp)sp.onclick=()=>{speak(w.word);sp.classList.remove('jelly');void sp.offsetWidth;sp.classList.add('jelly');LS.cat.look(0,-1)};
@@ -4940,8 +4943,8 @@ function renderS(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=
  const spk=`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`;
  const gap=esc(sRaw(row,lg)).replace(/\{[^}]*\}/,'<span class="gap" aria-label="blank"></span>');
  const P={
-  sFill:{tag:'Everyday sentence',title:'Fill the gap',p:`<div class="prompt sent"><div class="grow"><span class="${tl} sline" ${dir}>${gap}</span>${sMeanUI(row,lg)?`<span class="small muted b sen noi18n">${esc(sMeanUI(row,lg))}</span>`:''}</div></div>`},
-  sMean:{tag:'Everyday sentence',title:'What does it mean?',p:`<div class="prompt sent">${spk}<div class="grow"><span class="${tl} sline" ${dir}>${esc(full)}</span>${rm?`<span class="small muted b sen">${esc(rm)}</span>`:''}</div></div>`},
+  sFill:{tag:'Everyday sentence',title:'Fill the gap',p:`<div class="prompt sent"><div class="grow"><span class="${tl} sline" ${dir}>${gap}</span>${!HELP_OFF&&sMeanUI(row,lg)?`<span class="small muted b sen noi18n">${esc(sMeanUI(row,lg))}</span>`:''}</div></div>`},
+  sMean:{tag:'Everyday sentence',title:'What does it mean?',p:`<div class="prompt sent">${spk}<div class="grow"><span class="${tl} sline" ${dir}>${esc(full)}</span>${rm&&!HELP_OFF?`<span class="small muted b sen">${esc(rm)}</span>`:''}</div></div>`},
   sHear:{tag:'Listening',title:'Which sentence did you hear?',p:`<button class="spk big" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}
  }[q.type];
  const opt=(id,n)=>{const r=sRow(id),isT=q.type!=='sMean';const txt=q.type==='sFill'?sWord(r,lg):isT?sPlain(r,lg):sMeanUI(r,lg);
@@ -4954,7 +4957,7 @@ function renderS(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=
  $('#lnext').style.display='none';
 }
 function check(b){if(LS.answered)return;LS.answered=true;const q=LS.qs[LS.i],isS=q.type[0]==='s',ok=b.dataset.id===q.id;
- const w=isS?(r=>({word:sPlain(r,L()),rom:sRom(r,L()),en:sMeanUI(r,L())}))(sRow(q.id)):W(q.id,L());if(isS){const g=$('.gap');if(g){g.textContent=sWord(sRow(q.id),L());g.classList.add('fill')}setTimeout(()=>speak(w.word),250)}
+ const w=isS?(r=>({word:sPlain(r,L()),rom:HELP_OFF?'':sRom(r,L()),en:sMeanUI(r,L())}))(sRow(q.id)):(x=>HELP_OFF?Object.assign({},x,{rom:''}):x)(W(q.id,L()));if(isS){const g=$('.gap');if(g){g.textContent=sWord(sRow(q.id),L());g.classList.add('fill')}setTimeout(()=>speak(w.word),250)}
  const say=$('#lsay');$$('.opt').forEach(x=>{if(x.dataset.id===q.id)x.classList.add('ok');else if(x!==b)x.classList.add('dim')});
  S.seen[L()]=S.seen[L()]||[];if(!isS&&!S.seen[L()].includes(q.id))S.seen[L()].push(q.id);const sk=stat(LS.skill||'quiz');sk.q++;if(ok)sk.ok++;
  if(ok){LS.right++;LS.combo++;LS.best=Math.max(LS.best,LS.combo);const f=(sunOn()?20:10)*(LS.fever?2:1);LS.fish+=f;Sound.good();
@@ -5805,7 +5808,7 @@ function renderTF(q){LS.answered=false;setTrack();const w=W(q.show,L()),p=W(q.id
  qw.classList.remove('rise');void qw.offsetWidth;qw.classList.add('rise');setTimeout(()=>speak(w.word),300);
  $('#spk',qw).onclick=()=>speak(w.word);
  $$('.tfb',qw).forEach(b=>b.onclick=()=>{if(LS.answered)return;const ok=(b.dataset.v==='1')===(q.show===q.id);b.classList.add(ok?'ok':'bad');$$('.tfb',qw).forEach(x=>x.disabled=true);
-  funScore(ok,{word:p.word,rom:p.rom,en:p.en})});
+  funScore(ok,{word:p.word,rom:HELP_OFF?'':p.rom,en:p.en})});
  $('#lnext').style.display='none'}
 /* Match the pairs: tap a word, then its picture; matched pairs pop away */
 function renderPairs(q){LS.answered=false;setTrack();const lg=L(),ids=q.ids,mist={n:0};let sel=null,left=ids.length;
@@ -5824,7 +5827,7 @@ function renderPairs(q){LS.answered=false;setTrack();const lg=L(),ids=q.ids,mist
 function renderBuild(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=lg==='ar',ja=lg==='ja',toks=funTokens(row,lg),full=sPlain(row,lg);
  const tiles=shuffle(toks.map((t,i)=>({t,i})));let pick=[];
  const qw=$('#qw');qw.innerHTML=`<div class="qtag fun-build">Everyday sentence</div><div class="qtitle">Build the sentence</div>
-  <div class="prompt sent">${`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}<div class="grow small muted b noi18n">${esc(sMeanUI(row,lg)||t15('build'))}</div></div>
+  <div class="prompt sent">${`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}<div class="grow small muted b noi18n">${esc((!HELP_OFF&&sMeanUI(row,lg))||t15('build'))}</div></div>
   <div class="bline tl ${ar?'ar':''} ${ja?'ja':''}" ${ar?'dir="rtl"':''} id="bl"></div>
   <div class="btiles tl ${ar?'ar':''} ${ja?'ja':''}" ${ar?'dir="rtl"':''}>${tiles.map((x,k)=>`<button class="bt" data-k="${k}">${esc(x.t)}</button>`).join('')}</div>
   <button class="btn block mt12" id="bchk" disabled>Check</button>`;
@@ -5836,7 +5839,7 @@ function renderBuild(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id)
  $$('.btiles .bt',qw).forEach(b=>b.onclick=()=>{if(LS.answered||pick.includes(+b.dataset.k))return;pick.push(+b.dataset.k);Sound.tap();speak(tiles[+b.dataset.k].t);draw()});
  chk.onclick=()=>{const said=pick.map(k=>tiles[k].t).join(' '),ok=said===toks.join(' ');bl.classList.add(ok?'ok':'bad');chk.style.display='none';
   if(!ok)bl.insertAdjacentHTML('afterend',`<div class="bfix tl ${ar?'ar':''} ${ja?'ja':''}" ${ar?'dir="rtl"':''}>${esc(full)}</div>`);setTimeout(()=>speak(full),200);
-  funScore(ok,{word:ok?'':full,rom:sRom(row,lg),en:''})};
+  funScore(ok,{word:ok?'':full,rom:HELP_OFF?'':sRom(row,lg),en:''})};
  draw();$('#lnext').style.display='none'}
 /* Mystery chest after an A1/A2 lesson */
 function funChest(host){const prizes=[['coins',15,'🪙'],['coins',25,'🪙'],['coins',40,'💰'],['hint',1,'🧶'],['fish',20,'🐟']];
@@ -6815,7 +6818,7 @@ function grammarScreen(gi,key){const lv=jpcLv(key)||'A1',g=JPC.grammar[lv][gi],[
   const qs=shuffle(rows).slice(0,3).map(r=>{const a=blankOf(sRaw(r,L()));return{r,a,opts:shuffle([a,...shuffle(pool.filter(x=>x!==a)).slice(0,3)])}});
   const box=$('#gq',d);
   const show=()=>{const q=qs[i];box.innerHTML=`<div class="qtag mt16">Quest ${i+1} / ${qs.length}</div><div class="qtitle" style="font-size:19px">Fill the gap</div>
-   <div class="gfill ${L()==='ja'?'ja':''} noi18n">${esc(sRaw(q.r,L())).replace(/\{[^}]*\}/,'<span class="gap"></span>')}</div>${sMeanUI(q.r,L())?`<div class="small muted b mt8 noi18n">${esc(sMeanUI(q.r,L()))}</div>`:''}
+   <div class="gfill ${L()==='ja'?'ja':''} noi18n">${esc(sRaw(q.r,L())).replace(/\{[^}]*\}/,'<span class="gap"></span>')}</div>${lv==='A1'&&sMeanUI(q.r,L())?`<div class="small muted b mt8 noi18n">${esc(sMeanUI(q.r,L()))}</div>`:''}
    <div class="opts">${q.opts.map((o,k)=>`<button class="opt wordy ${L()==='ja'?'ja':''} noi18n" data-k="${k}"><span class="n">${k+1}</span>${esc(o)}</button>`).join('')}</div>`;
    $$('.opt',box).forEach(b=>b.onclick=()=>{if(box._done)return;box._done=true;const o=q.opts[+b.dataset.k],ok=o===q.a;$$('.opt',box).forEach(x=>{if(q.opts[+x.dataset.k]===q.a)x.classList.add('ok');else if(x!==b)x.classList.add('dim')});
     const st=stat('video');st.q++;if(ok){st.ok++;right++;Sound.good();c.set('happy',1200)}else{b.classList.add('bad');Sound.bad();c.set('nervous',1400)}
@@ -6926,5 +6929,8 @@ applyUiClass();if(S.ui&&S.ui!=='en')i18nRefresh();emoStart();{const ol=S.crsOn||
 function trMerge(){const u=uiL();if(u==='en'||!TRX[u])return;try{const d=i18nDict()[u];if(!d)return;Object.entries(TRX[u]).forEach(([en,x])=>{if(en!=='_p'&&!d[en])d[en]=x});
  Object.values(COURSES).forEach(c=>Object.values(c.units).forEach(us=>us.forEach(n=>{const m=String(n.name).match(/^(.*) (\d+)$/);if(m&&TRX[u][m[1]]&&!d[n.name])d[n.name]=TRX[u][m[1]]+' '+m[2]})))}catch(e){}}
 trLoad().then(()=>{trMerge();try{i18nRefresh()}catch(e){}});
+/* helpers off from A2: set per lesson; the build game plays the sentence once since there is no translation to read */
+{const _slH=startLesson;startLesson=function(o){HELP_OFF=helpOffFor(o&&o.key);return _slH(o)};
+ const _rbH=renderBuild;renderBuild=function(q){const r=_rbH(q);if(HELP_OFF)setTimeout(()=>{try{if(LS&&LS.qs[LS.i]===q)speak(sPlain(sRow(q.id),L()))}catch(e){}},350);return r}}
 if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
