@@ -19,6 +19,10 @@ const ease = { out: t => 1 - Math.pow(1 - t, 3), back: t => { const c = 1.70158;
 
 export const RW = 5.2;          // room width (x)
 const BACK = -2.2, FRONT = 1.7, WALLH = 2.6;
+// the camera stands inside the house, so floors and ceilings run on past it (FF) and the lobby is two storeys tall
+const FF = FRONT + 8.5, LOBBY_H = 4.6;
+const DOOR_W = 1.4, DOOR_H = 2.1;
+const roomKind = (units, i) => (i >= 0 && i < units.length) ? HOUSE[(units[i].room ?? i) % HOUSE.length].id : '';
 export const HOUSE = [
   { id: 'kitchen', name: 'Kitchen' }, { id: 'bedroom', name: 'Bedroom' }, { id: 'garden', name: 'Garden' },
   { id: 'lobby', name: 'Lobby' }, { id: 'kitchen2', name: 'Kitchen' }, { id: 'laundry', name: 'Laundry room' },
@@ -180,23 +184,46 @@ function plant(p, x, z, s = 1, potCol = '#FFFFFF') {
 
 // ---------------------------------------------------------------- the rooms
 function shell(root, ox, floorMat, wallMat, opts = {}) {
-  const r = G(ox, 0, 0, root);
-  const fl = mesh(new THREE.PlaneGeometry(RW, FRONT - BACK), floorMat, RW / 2, 0, (FRONT + BACK) / 2, r); fl.rotation.x = -Math.PI / 2; fl.castShadow = false; tag(fl, 'floor');
-  // floor slab edge, so the diorama reads as a cut-away
-  mesh(new THREE.BoxGeometry(RW, 0.22, FRONT - BACK), M(opts.slab || '#E9C9A8', { roughness: 0.9 }), RW / 2, -0.112, (FRONT + BACK) / 2, r).castShadow = false;
+  const r = G(ox, 0, 0, root), h = opts.h || WALLH;
+  // the floor runs from the back wall to well behind the camera, so the screen never shows an edge
+  if (floorMat.map) floorMat.map.repeat.y *= (FF - BACK) / (FRONT - BACK);
+  const fl = mesh(new THREE.PlaneGeometry(RW, FF - BACK), floorMat, RW / 2, 0, (FF + BACK) / 2, r); fl.rotation.x = -Math.PI / 2; fl.castShadow = false; tag(fl, 'floor');
   if (wallMat) {
-    const w = mesh(new THREE.PlaneGeometry(RW, WALLH), wallMat, RW / 2, WALLH / 2, BACK, r); w.castShadow = false;
+    if (wallMat.map && h !== WALLH) wallMat.map.repeat.y *= h / WALLH;
+    const w = mesh(new THREE.PlaneGeometry(RW, h), wallMat, RW / 2, h / 2, BACK, r); w.castShadow = false;
     mesh(rbox(RW, 0.1, 0.05, 0.02), M('#FFF6EC'), RW / 2, 0.05, BACK + 0.025, r);
-    mesh(rbox(RW, 0.08, 0.12, 0.03), M('#FFF6EC'), RW / 2, WALLH - 0.02, BACK + 0.04, r);
+    mesh(rbox(RW, 0.08, 0.12, 0.03), M('#FFF6EC'), RW / 2, h - 0.02, BACK + 0.04, r).castShadow = false;
   }
+  if (opts.ceil !== false) {
+    // a ceiling with beams and a warm lamp, seen from inside
+    const cm = M(opts.ceil || '#FFF7EE', { roughness: 0.95, side: THREE.DoubleSide });
+    const c = mesh(new THREE.PlaneGeometry(RW, FF - BACK), cm, RW / 2, h, (FF + BACK) / 2, r); c.rotation.x = Math.PI / 2; c.castShadow = false; c.receiveShadow = false;
+    for (let z = BACK + 1.1; z < FF; z += 1.6) { const b = mesh(rbox(RW, 0.12, 0.16, 0.02), M(opts.beam || '#F6E2CC', { roughness: 0.85 }), RW / 2, h - 0.06, z, r); b.castShadow = false; b.receiveShadow = false; }
+    if (opts.lamp !== false) {
+      const lp = G(RW / 2, h, -0.2, r);
+      mesh(cyl(0.006, 0.006, 0.35, 4), M('#3A2A20'), 0, -0.18, 0, lp).castShadow = false;
+      mesh(sph(0.22, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), M(opts.lamp || '#FFFFFF', { side: THREE.DoubleSide, roughness: 0.5 }), 0, -0.4, 0, lp).castShadow = false;
+      mesh(sph(0.08, 12, 8), M('#FFF3C4', { emissive: '#FFD27A', emissiveIntensity: 1.4 }), 0, -0.44, 0, lp).castShadow = false;
+    }
+  }
+  r.userData.h = h;
   return r;
 }
-// partition wall between rooms: only the back half, so the path goes through the open front
-function partition(root, x, col = '#FFF1E2') {
-  const g = G(x, 0, 0, root), d = 1.25;
-  mesh(rbox(0.14, WALLH, d, 0.03), M(col, { roughness: 0.85 }), 0, WALLH / 2, BACK + d / 2, g);
-  mesh(rbox(0.18, 0.08, d + 0.02, 0.03), M('#FFF6EC'), 0, WALLH - 0.02, BACK + d / 2, g);
-  mesh(rbox(0.2, 0.12, 0.2, 0.04), M('#E9C9A8'), 0, WALLH * 0.5, BACK + d, g);
+// the wall between two rooms, with an open doorway that the path walks through.
+// end walls (solid) run all the way past the camera so the house never shows its outside.
+function partition(root, x, col = '#FFF1E2', o = {}) {
+  const g = G(x, 0, 0, root), h = o.h || WALLH, mat = M(col, { roughness: 0.85 }), trim = M('#FFF6EC', { roughness: 0.6 }), T = 0.16;
+  const seg = (z0, z1, y0, y1) => { const m = mesh(new THREE.BoxGeometry(T, y1 - y0, z1 - z0), mat, 0, (y0 + y1) / 2, (z0 + z1) / 2, g); m.castShadow = false; return m; };
+  if (o.solid) { seg(BACK, FF, 0, h); return g; }
+  const d0 = DOOR_Z - DOOR_W / 2, d1 = DOOR_Z + DOOR_W / 2;
+  seg(BACK, d0, 0, h); seg(d1, FRONT, 0, h); seg(d0, d1, DOOR_H, h);
+  [d0, d1].forEach(z => mesh(rbox(T + 0.06, DOOR_H, 0.08, 0.02), trim, 0, DOOR_H / 2, z + (z === d0 ? 0.04 : -0.04), g).castShadow = false);
+  mesh(rbox(T + 0.06, 0.1, DOOR_W, 0.03), trim, 0, DOOR_H + 0.05, DOOR_Z, g).castShadow = false;
+  // a rounded wall end facing the viewer, and a skirting board
+  mesh(rbox(T + 0.06, h, 0.12, 0.05), trim, 0, h / 2, FRONT, g).castShadow = false;
+  mesh(rbox(T + 0.04, 0.1, FRONT - BACK, 0.02), trim, 0, 0.05, (FRONT + BACK) / 2, g).castShadow = false;
+  // where the two-storey lobby meets a normal room, close the gap above the lower ceiling
+  if (o.soffit) { const m = mesh(new THREE.BoxGeometry(T, LOBBY_H - WALLH, FF - FRONT), mat, 0, (LOBBY_H + WALLH) / 2, (FF + FRONT) / 2, g); m.castShadow = false; }
   return g;
 }
 
@@ -306,10 +333,15 @@ function bedroom(root, ox, X) {
 
 function garden(root, ox, X) {
   const gt = grassTex(); gt.wrapS = gt.wrapT = THREE.RepeatWrapping; gt.repeat.set(2.5, 2);
-  const r = shell(root, ox, M('#fff', { map: gt, roughness: 0.95 }), null, { slab: '#B08055' });
-  // sky backdrop with clouds and far hills
-  const sky = mesh(new THREE.PlaneGeometry(RW + 0.02, 3.6), new THREE.MeshBasicMaterial({ map: TX.skyTex('day') }), RW / 2, 1.8, BACK - 0.02, r); sky.castShadow = false;
-  const cl = mesh(new THREE.PlaneGeometry(RW, 3.6), new THREE.MeshBasicMaterial({ map: TX.cloudTex(), transparent: true, depthWrite: false }), RW / 2, 2.0, BACK - 0.01, r); cl.castShadow = false; X.clouds.push(cl);
+  const r = shell(root, ox, M('#fff', { map: gt, roughness: 0.95 }), null, { ceil: false });
+  // sky backdrop with clouds, tall enough to fill the top of the screen
+  const sky = mesh(new THREE.PlaneGeometry(RW + 0.02, LOBBY_H + 2), new THREE.MeshBasicMaterial({ map: TX.skyTex('day') }), RW / 2, (LOBBY_H + 2) / 2, BACK - 0.02, r); sky.castShadow = false;
+  const cl = mesh(new THREE.PlaneGeometry(RW, 3.6), new THREE.MeshBasicMaterial({ map: TX.cloudTex(), transparent: true, depthWrite: false }), RW / 2, 2.6, BACK - 0.01, r); cl.castShadow = false; X.clouds.push(cl);
+  // the house wall frames the garden like a porch: a wooden pergola with hanging flowers runs overhead
+  const pw = M('#C98A5A', { roughness: 0.7 });
+  for (let z = BACK + 1.4; z < FF; z += 1.5) { const b = mesh(rbox(RW, 0.1, 0.14, 0.02), pw, RW / 2, 3.0, z, r); b.castShadow = false; }
+  [0.15, RW - 0.15].forEach(x => { for (let z = BACK + 1.4; z < FRONT + 0.1; z += 3.0) mesh(rbox(0.12, 3.0, 0.12, 0.03), pw, x, 1.5, z, r).castShadow = false; });
+  for (let i = 0; i < 7; i++) { const v = G(0.5 + i * 0.7, 3.0, BACK + 1.4 + (i % 2) * 1.5, r); X.sway.push(v); for (let k = 0; k < 7; k++) { const lf = mesh(sph(k % 3 === 2 ? 0.06 : 0.1, 10, 8), M(k % 3 === 2 ? ['#FF6FA8', '#FFC93C', '#FFFFFF'][(i + k) % 3] : (k % 2 ? '#4CBF7A' : '#3EAA6A'), { roughness: 0.85 }), Math.sin(k * 2.1 + i) * 0.09, -0.06 - k * 0.075, Math.cos(k * 1.7) * 0.05, v); lf.scale.set(1, 0.8, 0.7); lf.castShadow = false; } }
   // hedge and white picket fence
   for (let i = 0; i < 7; i++) { const h = mesh(sph(0.42, 16, 12), M(i % 2 ? '#4CBF7A' : '#3EAA6A', { roughness: 0.9 }), 0.35 + i * 0.75, 0.35, BACK + 0.2, r); h.scale.set(1.1, 0.95, 0.6); }
   const fw = M('#FFFFFF', { roughness: 0.6 });
@@ -354,7 +386,7 @@ function garden(root, ox, X) {
 function lobby(root, ox, X) {
   const wall = wallTex('#FFE3CC', '#FFCDAA', true); wall.wrapS = THREE.RepeatWrapping; wall.repeat.set(2, 1);
   const ft = plankTex('#C98A5A', '#BF7F50'); ft.wrapS = ft.wrapT = THREE.RepeatWrapping; ft.repeat.set(2, 2);
-  const r = shell(root, ox, M('#fff', { map: ft, roughness: 0.6 }), M('#fff', { map: wall }));
+  const r = shell(root, ox, M('#fff', { map: ft, roughness: 0.6 }), M('#fff', { map: wall }), { h: LOBBY_H, lamp: false });
   // front door
   const dr = G(0.95, 0, BACK + 0.02, r);
   mesh(rbox(0.95, 2.0, 0.08, 0.04), M('#FFFFFF', { roughness: 0.5 }), 0, 1.0, 0, dr);
@@ -372,6 +404,27 @@ function lobby(root, ox, X) {
   }
   const rail = mesh(rbox(2.55, 0.05, 0.06, 0.02), wood, 1.08, 1.68, 0.42, stairs); rail.rotation.z = Math.atan2(0.24, 0.27);
   mesh(cyl(0.05, 0.05, 1.0, 12), wood, -0.12, 0.5, 0.42, stairs); mesh(sph(0.07), wood, -0.12, 1.03, 0.42, stairs);
+  // the stairs lead up to a landing and the door to the next floor
+  const LY = 0.24 * 9 + 0.04, land = G(4.62, 0, BACK + 0.55, r);
+  mesh(rbox(1.0, 0.16, 1.1, 0.03), wood, 0, LY - 0.08, 0, land);
+  mesh(rbox(1.0, LY - 0.16, 0.08, 0.02), white, 0, (LY - 0.16) / 2, 0.51, land);
+  mesh(rbox(0.06, LY, 0.06, 0.02), wood, -0.47, LY / 2, 0.51, land);
+  for (let i = 0; i < 5; i++) mesh(cyl(0.015, 0.015, 0.7, 8), white, -0.4 + i * 0.2, LY + 0.35, 0.5, land);
+  mesh(rbox(1.0, 0.05, 0.06, 0.02), wood, 0, LY + 0.72, 0.5, land);
+  const ud = G(4.62, LY, BACK + 0.03, r);
+  mesh(rbox(0.9, 1.95, 0.08, 0.04), M('#FFFFFF', { roughness: 0.5 }), 0, 0.98, 0, ud);
+  mesh(rbox(0.76, 1.82, 0.06, 0.06), M('#9B7BF7', { roughness: 0.45 }), 0, 0.95, 0.04, ud);
+  mesh(sph(0.035, 10, 8), M('#FFC93C', { metalness: 0.5, roughness: 0.3 }), 0.27, 0.95, 0.1, ud);
+  const upT = TX.canvasTex(256, 96, (g, w, h) => { g.fillStyle = '#FFF6EC'; g.beginPath(); g.roundRect(4, 4, w - 8, h - 8, 18); g.fill(); g.fillStyle = '#5A3418'; g.font = '800 44px Nunito, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('Upstairs ↑', w / 2, h / 2 + 2); });
+  mesh(new THREE.PlaneGeometry(0.6, 0.22), M('#fff', { map: upT, transparent: true }), 0, 1.55, 0.08, ud).castShadow = false;
+  // a tall window on the upper wall, and a chandelier from the high ceiling
+  X.clouds.push(windowOn(r, 2.1, 3.3, TX.skyTex('day'), TX.cloudTex(), '#F2545B', 1.1, 1.1).clouds);
+  const ch = G(1.6, LOBBY_H, -0.4, r);
+  mesh(cyl(0.008, 0.008, 1.2, 4), M('#3A2A20'), 0, -0.6, 0, ch).castShadow = false;
+  mesh(new THREE.TorusGeometry(0.32, 0.025, 8, 32), M('#FFC93C', { metalness: 0.5, roughness: 0.3 }), 0, -1.25, 0, ch).rotation.x = Math.PI / 2;
+  for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; mesh(sph(0.06, 10, 8), M('#FFF3C4', { emissive: '#FFD27A', emissiveIntensity: 1.3 }), Math.cos(a) * 0.32, -1.18, Math.sin(a) * 0.32, ch).castShadow = false; }
+  // a little cupboard under the stairs
+  const cb2 = G(3.6, 0, BACK + 0.02, r); mesh(rbox(0.5, 0.8, 0.05, 0.03), M('#FFB57A', { roughness: 0.5 }), 0, 0.42, 0.9, cb2); mesh(sph(0.03, 8, 6), M('#FFC93C'), 0.16, 0.42, 0.94, cb2);
   // coat rack with a scarf, umbrella stand
   const cr = G(1.75, 0, BACK + 0.35, r);
   mesh(cyl(0.025, 0.025, 1.7, 10), wood, 0, 0.85, 0, cr); mesh(cyl(0.18, 0.2, 0.04, 16), wood, 0, 0.02, 0, cr);
@@ -381,7 +434,7 @@ function lobby(root, ox, X) {
   const us = G(0.3, 0, BACK + 0.5, r); mesh(cyl(0.12, 0.12, 0.42, 16, true), M('#3BA8F5', { side: THREE.DoubleSide }), 0, 0.21, 0, us);
   [['#F2545B', 0.03], ['#34C77B', -0.04]].forEach(([c, x]) => { const u = mesh(new THREE.ConeGeometry(0.06, 0.6, 8), M(c), x, 0.55, 0, us); u.rotation.z = x * 3; });
   // pendant light, frames, plant under the stairs, a long runner rug
-  const pl = G(1.6, WALLH, -0.6, r); mesh(cyl(0.006, 0.006, 0.5, 4), M('#3A2A20'), 0, -0.25, 0, pl);
+  const pl = G(3.2, LOBBY_H, 0.6, r); mesh(cyl(0.006, 0.006, 0.5, 4), M('#3A2A20'), 0, -0.25, 0, pl);
   mesh(sph(0.2, 18, 12, 0, Math.PI * 2, 0, Math.PI / 2), M('#FFC93C', { side: THREE.DoubleSide, roughness: 0.6 }), 0, -0.55, 0, pl).rotation.x = Math.PI;
   mesh(sph(0.07), M('#FFF3C4', { emissive: '#FFD27A', emissiveIntensity: 1.2 }), 0, -0.6, 0, pl);
   frameOn(r, 1.75, 2.15, 1, '#9B7BF7', 0.32, 0.34);
@@ -521,8 +574,8 @@ export function mountHousePath(host, opts = {}) {
   renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.08;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
   const cv = renderer.domElement; cv.style.cssText = 'display:block;width:100%;height:100%;touch-action:none;outline:none'; host.appendChild(cv);
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 80);
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#CDEBFF');
+  const camera = new THREE.PerspectiveCamera(60, 1, 0.05, 80); camera.rotation.order = 'YXZ';
   const hemi = new THREE.HemisphereLight('#FFF2E2', '#D9A27A', 1.2); scene.add(hemi);
   const sun = new THREE.DirectionalLight('#FFF1DC', 2.0); sun.castShadow = true;
   sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -4.5, right: 4.5, top: 4, bottom: -4, near: 1, far: 20 });
@@ -535,11 +588,14 @@ export function mountHousePath(host, opts = {}) {
   const rooms = [];
   for (let i = 0; i < N; i++) {
     const kind = HOUSE[(units[i].room ?? i) % HOUSE.length];
-    const rm = builders[kind.id](i * RW); rooms.push(rm); if (kind.id !== 'garden') roof(rm, RW);
-    if (i > 0) partition(root, i * RW, kind.id === 'garden' || HOUSE[(units[i - 1].room ?? i - 1) % 7].id === 'garden' ? '#FFE9D2' : '#FFF1E2');
+    const rm = builders[kind.id](i * RW); rooms.push(rm);
+    if (i > 0) {
+      const a = roomKind(units, i - 1), b = kind.id, tall = a === 'lobby' || b === 'lobby' || a === 'garden' || b === 'garden';
+      partition(root, i * RW, a === 'garden' || b === 'garden' ? '#FFE9D2' : '#FFF1E2', { h: tall ? LOBBY_H : WALLH, soffit: (a === 'lobby' || b === 'lobby') && a !== 'garden' && b !== 'garden' });
+    }
   }
-  // end caps: an entrance arch on the left, a "next floor" door on the right
-  partition(root, 0, '#FFF1E2'); partition(root, N * RW, '#FFF1E2');
+  // end walls: solid, from the back wall to behind the camera
+  partition(root, 0, '#FFF1E2', { solid: true, h: LOBBY_H }); partition(root, N * RW, '#FFF1E2', { solid: true, h: LOBBY_H });
 
   // ---- stations, chests, books, signs ----
   const pick = [], stations = [], chests = [], books = [];
@@ -641,43 +697,49 @@ export function mountHousePath(host, opts = {}) {
     }
   }
 
-  // ---- camera: side-on, a little from above, scrolling along x ----
-  const AZ = 8 * Math.PI / 180, EL = 31 * Math.PI / 180;
-  const camDir = V3(Math.sin(AZ) * Math.cos(EL), Math.sin(EL), Math.cos(AZ) * Math.cos(EL));
-  const minX = RW / 2 - 0.35, maxX = Math.max(minX, N * RW - RW / 2 + 0.35);
-  const cam = { x: clamp(pts[curIdx].x, minX, maxX), v: 0, follow: true, dist: 9, yOff: 0 };
-  const tgt = V3();
-  function placeCamera(x) { tgt.set(x, 0.85 + cam.yOff, -0.3); camera.position.copy(tgt).addScaledVector(camDir, cam.dist); camera.lookAt(tgt); camera.updateMatrixWorld(); }
+  // ---- camera: standing inside the house, looking at the back wall, sliding along x ----
+  // It sits behind the open fourth wall, under the ceiling, and is fitted so the paw mats sit in the free band
+  // between the top HUD and the lesson card, with the back wall's furniture above them.
+  const CAMZ = FRONT + 4.4;
+  const cam = { x: 0, v: 0, follow: true, y: 1.6, pitch: 0.3, dz: 0, g: null, minX: 1.4, maxX: 1.4 };
+  function placeCamera(x) { camera.position.set(x, cam.y, CAMZ + cam.dz); camera.rotation.set(-cam.pitch, 0, 0); camera.updateMatrixWorld(); }
   let W = 1, H = 1;
+  const ndcY = (p) => { const q = p.clone().project(camera); return q.y; };
   function fit() {
     const r = host.getBoundingClientRect(); W = Math.max(1, r.width); H = Math.max(1, r.height);
-    renderer.setSize(W, H, false); camera.aspect = W / H; camera.updateProjectionMatrix();
+    renderer.setSize(W, H, false); camera.aspect = W / H;
     const pad = opts.pad || { top: 0.14, bottom: 0.3 };
-    // fit about 4.2 m of the house across a phone, more on wide screens; keep the wall top and the front edge in the free band
-    const span = clamp(W / H * 5.2, 2.2, 9.5);
-    const fp = [V3(-span / 2, 0, FRONT), V3(span / 2, 0, FRONT), V3(-span / 2, WALLH, BACK), V3(span / 2, WALLH, BACK)];
-    cam.yOff = 0;
-    let lo = 3, hi = 40;
-    for (let i = 0; i < 26; i++) {
-      const mid = (lo + hi) / 2; cam.dist = mid; placeCamera(0); let ok = true;
-      for (const p of fp) { const q = p.clone().project(camera); if (Math.abs(q.x) > 1 || q.y > 1 - pad.top * 2 || q.y < -1 + pad.bottom * 2) { ok = false; break; } }
-      if (ok) hi = mid; else lo = mid;
+    // about 3.6 m of the mat line across a phone, more on wide screens, without a fish-eye look
+    const dMat = CAMZ - DOOR_Z, half = clamp(1.8 * Math.max(1, (W / H) / 0.47) ** 0.6, 1.8, 6);
+    camera.fov = clamp(2 * Math.atan(half / dMat / camera.aspect) * 180 / Math.PI, 38, 68); camera.updateProjectionMatrix();
+    // the mats' front edge sits just above the card, the top of the counters just under the HUD
+    const A = V3(0, 0, 1.0), B = V3(0, 1.9, BACK), ya = -1 + pad.bottom * 2 + 0.06, yb = 1 - pad.top * 2 - 0.02;
+    let best = 1e9, by = 1.6, bp = 0.3;
+    for (let y = 0.9; y <= 2.3; y += 0.02) for (let pdeg = 0; pdeg <= 40; pdeg += 0.25) {
+      cam.y = y; cam.pitch = pdeg * Math.PI / 180; placeCamera(0);
+      const e = (ndcY(A) - ya) ** 2 + (ndcY(B) - yb) ** 2 * 0.6 + (y - 1.6) ** 2 * 0.002;
+      if (e < best) { best = e; by = y; bp = cam.pitch; }
     }
-    cam.dist = hi; placeCamera(0);
-    let y0 = 1, y1 = -1; for (const p of fp) { const q = p.clone().project(camera); y0 = Math.min(y0, q.y); y1 = Math.max(y1, q.y); }
-    const want = ((1 - pad.top * 2) + (-1 + pad.bottom * 2)) / 2, have = (y0 + y1) / 2;
-    cam.yOff = (have - want) * Math.tan(camera.fov * Math.PI / 360) * cam.dist;
+    cam.y = by; cam.pitch = bp; placeCamera(0);
+    // keep the camera from looking past the end walls at the mat line
+    const vis = Math.tan(camera.fov * Math.PI / 360) * camera.aspect * dMat;
+    cam.minX = Math.min(RW / 2, Math.max(0.9, vis - 0.6)); cam.maxX = Math.max(cam.minX, N * RW - cam.minX);
   }
-  const ro = new ResizeObserver(() => { fit(); fit(); }); ro.observe(host); fit(); fit();
-  const worldPerPx = () => 2 * Math.tan(camera.fov * Math.PI / 360) * cam.dist * camera.aspect / W;
+  const ro = new ResizeObserver(() => { fit(); }); ro.observe(host); fit();
+  const minX = () => cam.minX, maxX = () => cam.maxX;
+  cam.x = clamp(pts[curIdx].x, minX(), maxX());
+  const worldPerPx = () => 2 * Math.tan(camera.fov * Math.PI / 360) * (CAMZ - DOOR_Z) * camera.aspect / W;
+  // a smooth, timed glide from room to room: ease in and out, and step back a little in the middle so the rooms flow into each other
+  const easeIO = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  function glideTo(x) { const to = clamp(x, minX(), maxX()), d = Math.abs(to - cam.x); if (d < 0.02) return; cam.follow = false; cam.v = 0; cam.g = { from: cam.x, to, t: 0, dur: clamp(0.9 + d * 0.18, 1.0, 2.6), back: Math.min(1.1, d * 0.16) }; }
 
   // ---- input: drag to scroll, tap to pick ----
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
   let down = null, lastRoom = -1;
-  const onDown = (e) => { audio.c; cv.setPointerCapture && cv.setPointerCapture(e.pointerId); down = { x: e.clientX, y: e.clientY, cx: cam.x, t: performance.now(), lx: e.clientX, lt: performance.now() }; cam.v = 0; cam.follow = false; };
+  const onDown = (e) => { audio.c; cv.setPointerCapture && cv.setPointerCapture(e.pointerId); down = { x: e.clientX, y: e.clientY, cx: cam.x, t: performance.now(), lx: e.clientX, lt: performance.now() }; cam.v = 0; cam.follow = false; cam.g = null; };
   const onMove = (e) => {
     if (!down) return; const now = performance.now();
-    cam.x = clamp(down.cx - (e.clientX - down.x) * worldPerPx(), minX - 0.6, maxX + 0.6);
+    cam.x = clamp(down.cx - (e.clientX - down.x) * worldPerPx(), minX() - 0.5, maxX() + 0.5);
     const dtm = Math.max(1, now - down.lt); cam.v = -(e.clientX - down.lx) * worldPerPx() / (dtm / 1000); down.lx = e.clientX; down.lt = now;
   };
   const onUp = (e) => {
@@ -687,14 +749,14 @@ export function mountHousePath(host, opts = {}) {
     const hits = ray.intersectObjects([cat.group, ...pick], true);
     for (const h of hits) { let o = h.object; while (o && !o.userData.pick) o = o.parent; if (o) { tap(o, h.point); return; } }
   };
-  const onWheel = (e) => { e.preventDefault(); cam.follow = false; cam.x = clamp(cam.x + (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * worldPerPx(), minX, maxX); };
+  const onWheel = (e) => { e.preventDefault(); cam.follow = false; cam.g = null; cam.x = clamp(cam.x + (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * worldPerPx(), minX(), maxX()); };
   cv.addEventListener('pointerdown', onDown); cv.addEventListener('pointermove', onMove); cv.addEventListener('pointerup', onUp);
   cv.addEventListener('pointercancel', () => { down = null; }); cv.addEventListener('wheel', onWheel, { passive: false });
 
   const wig = [];
   const wiggle = (o, a = 0.5) => wig.push({ o, t: 0, a, s0: o.scale.clone() });
   function walkTo(idx, then) {
-    C.target = clamp(idx, 0, pts.length - 1); C.onArrive = then || null; cam.follow = true; cat.P.sit = 0;
+    C.target = clamp(idx, 0, pts.length - 1); C.onArrive = then || null; cam.follow = true; cam.g = null; cat.P.sit = 0;
     if (Math.abs(C.target - C.idx) < 2) { C.idx = C.target; const f = C.onArrive; C.onArrive = null; f && f(); }
   }
   function tap(o, point) {
@@ -713,7 +775,7 @@ export function mountHousePath(host, opts = {}) {
       return;
     }
     if (k === 'book') { wiggle(o, 0.4); audio.chime(); emit('book', { u: d.u, done: !units[d.u].locked && units[d.u].done.every(Boolean) }); return; }
-    if (k === 'sign') { wiggle(o, 0.5); audio.click(); const u = clamp(d.u ?? 0, 0, N - 1); cam.follow = false; cam.glide = u * RW + RW / 2; emit('sign', { u: d.u }); return; }
+    if (k === 'sign') { wiggle(o, 0.5); audio.click(); const u = clamp(d.u ?? 0, 0, N - 1); glideTo(u * RW + RW / 2); emit('sign', { u: d.u }); return; }
   }
 
   // ---- loop ----
@@ -740,12 +802,15 @@ export function mountHousePath(host, opts = {}) {
       if (cat.P.walk < 0.05) { cat.P.sit += (1 - cat.P.sit) * (1 - Math.exp(-dt * 6)); C.heading += (0.35 - C.heading) * Math.min(1, dt * 4); cat.group.rotation.y = C.heading; }
     }
     // camera
-    if (cam.glide != null) { cam.x += (clamp(cam.glide, minX, maxX) - cam.x) * (1 - Math.exp(-dt * 4)); if (Math.abs(cam.glide - cam.x) < 0.02) cam.glide = null; }
-    else if (cam.follow) cam.x += (clamp(cat.group.position.x, minX, maxX) - cam.x) * (1 - Math.exp(-dt * 3));
-    else if (!down && Math.abs(cam.v) > 0.01) { cam.x = clamp(cam.x + cam.v * dt, minX, maxX); cam.v *= Math.exp(-dt * 4); }
-    if (!down) cam.x += (clamp(cam.x, minX, maxX) - cam.x) * (1 - Math.exp(-dt * 10));
-    placeCamera(cam.x + (1 - ease.out(intro)) * -1.2);
-    sun.position.set(cam.x + 3, 7, 5); sun.target.position.set(cam.x, 0, -0.3);
+    cam.dz = 0;
+    if (cam.g) { const g = cam.g; g.t = Math.min(1, g.t + dt / g.dur); cam.x = g.from + (g.to - g.from) * easeIO(g.t); cam.dz = Math.sin(Math.PI * g.t) * g.back; if (g.t >= 1) cam.g = null; }
+    else if (cam.follow) cam.x += (clamp(cat.group.position.x, minX(), maxX()) - cam.x) * (1 - Math.exp(-dt * 2.2));
+    else if (!down && Math.abs(cam.v) > 0.01) { cam.x = clamp(cam.x + cam.v * dt, minX(), maxX()); cam.v *= Math.exp(-dt * 3); }
+    if (!down && !cam.g) cam.x += (clamp(cam.x, minX(), maxX()) - cam.x) * (1 - Math.exp(-dt * 8));
+    // a gentle walk-in when the house opens, and a soft sway so the room feels alive
+    const iz = (1 - ease.out(intro)) * 1.4;
+    cam.dz += iz; placeCamera(cam.x + (1 - ease.out(intro)) * -0.8);
+    sun.position.set(cam.x + 2.5, 6, 4); sun.target.position.set(cam.x, 0, -0.5);
     const room = clamp(Math.floor(cam.x / RW), 0, N - 1); if (room !== lastRoom) { lastRoom = room; emit('room', { u: room }); }
     // living details
     X.clouds.forEach(c => { c.material.map.offset.x = (t * 0.01) % 1; });
@@ -779,8 +844,8 @@ export function mountHousePath(host, opts = {}) {
   return {
     destroy,
     goToStation: (u, j, then) => { const s = stations.find(x => x.u === u && x.j === j); if (s) walkTo(s.idx, then); },
-    showRoom: (u) => { cam.follow = false; cam.glide = clamp(u, 0, N - 1) * RW + RW / 2; },
-    focusCat: () => { cam.follow = true; cam.glide = null; },
+    showRoom: (u) => { glideTo(clamp(u, 0, N - 1) * RW + RW / 2); },
+    focusCat: () => { cam.follow = true; cam.g = null; },
     react: (kind) => { const top = cat.group.position.clone().setY(0.8); if (kind === 'star') { puff('star', top, 5, { spread: 0.5 }); audio.sparkle(); } else if (kind === 'fish') puff('fish', top, 4, { spread: 0.5 }); else { cat.P.happy = 1; puff('heart', top, 3); setTimeout(() => cat.P.happy = 0, 1000); } },
     meow: (k) => audio.meow(k),
     setSound: (on) => { audio.on = !!on; },

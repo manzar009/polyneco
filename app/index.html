@@ -4638,9 +4638,9 @@ function homePathView(){
    <button class="hp-goal" id="goalbtn" aria-label="Daily goal ${goal}%" style="background:${ring}"><span>${ic('target')}</span></button>
   </div>
   <div class="hp-roomrow">
-   ${st.ch>0?`<button class="hp-chev" id="hpprev" aria-label="Previous rooms">${IC.caret()}</button>`:''}
+   <button class="hp-chev" id="hpprev" aria-label="Previous room">${IC.caret()}</button>
    <button class="hp-room" id="hproom"><span class="hp-rn" id="hprn">${HP_ROOMS[st.ci%7]}</span><span class="hp-ru" id="hpru">Unit ${st.ci+1} · ${esc(cu.name)}</span></button>
-   ${st.ch<st.chs-1?`<button class="hp-chev nx" id="hpnext" aria-label="Next rooms">${IC.caret()}</button>`:''}
+   <button class="hp-chev nx" id="hpnext" aria-label="Next room">${IC.caret()}</button>
   </div>
   <div class="hp-card" id="hpcard">
    <div class="row"><span class="tag lvtag" style="background:${lvo.color}">${cu.lv} ${lvo.name}</span><span class="tiny muted b grow">Rooms ${st.ch*HP_PER+1}–${Math.min(st.us.length,st.ch*HP_PER+HP_PER)} of ${st.us.length}</span>
@@ -4664,9 +4664,13 @@ function bindHomePath(d){
  $('#hplist',d).onclick=()=>{Sound.tap();S.homeStyle='list';save();go('home');toast(`${ic('paw')} List view. The house button takes you back.`)};
  $('#hpgo',d).onclick=e=>{e.stopPropagation();const k=e.currentTarget.dataset.cont,p=progOf(k);let j=p.findIndex(x=>!x);if(j<0)j=3;
   if(HP&&HP.room){HP.room.goToStation(st.ci-st.ch*HP_PER,j,()=>startSkill(k,j));setTimeout(()=>{if(TAB==='home'&&$('#hp'))startSkill(k,j)},2600)}else startSkill(k,j)};
- const setCh=c=>{Sound.tap();S.hpCh={lv:st.lv,at:st.key,ch:c};save();go('home')};
- $('#hpprev',d)&&($('#hpprev',d).onclick=()=>setCh(st.ch-1));
- $('#hpnext',d)&&($('#hpnext',d).onclick=()=>setCh(st.ch+1));
+ /* the arrows glide to the next or previous room; past the last room the house fades to the next floor */
+ const setCh=c=>{Sound.tap();S.hpCh={lv:st.lv,at:st.key,ch:c};save();stage.style.transition='opacity .35s';stage.style.opacity='0';setTimeout(()=>go('home'),360)};
+ const curRoom=()=>HP&&HP.room?Math.max(0,HP.room.roomIndex):st.ci-st.ch*HP_PER;
+ const step=k=>{const u=curRoom()+k;if(u>=0&&u<st.units.length){Sound.tap();HP&&HP.room&&HP.room.showRoom(u);return}
+  if(k<0&&st.ch>0)return setCh(st.ch-1);if(k>0&&st.ch<st.chs-1)return setCh(st.ch+1);toast(`${ic('paw')} ${k<0?'This is the first room':'More rooms are coming soon'}`)};
+ $('#hpprev',d).onclick=()=>step(-1);
+ $('#hpnext',d).onclick=()=>step(1);
  $('#hproom',d).onclick=e=>{const u=HP&&HP.room?HP.room.roomIndex:st.cur.u,k=st.units[Math.max(0,u)]&&st.units[Math.max(0,u)].key;if(!k)return;Sound.pop();unitCard(e.currentTarget,k)};
  const coat=(()=>{try{const k=NEKO_COATS[nkCoat()];return k?{c:k.c,t:k.t,k:k.k,b:k.b,wh:k.wh,p:k.p}:null}catch(e){return null}})();
  const at=(x,y)=>{const f=document.createElement('div');const a=APP.getBoundingClientRect();f.style.cssText=`position:absolute;left:${x-a.left-30}px;top:${y-a.top-30}px;width:60px;height:60px;pointer-events:none`;APP.appendChild(f);setTimeout(()=>f.remove(),900);return f};
@@ -4680,7 +4684,7 @@ function bindHomePath(d){
    if(x.open){S.chests=S.chests||{};S.chests[U.key]=1;addFish(30);Sound.coin&&Sound.coin();confetti&&confetti(30);toast(`${ic('fish')} +30 fish from the chest!`);const v=$('#coinv',d);v&&(v.textContent=S.coins);save();return}
    toast(x.opened?`${ic('fish')} You already opened this chest`:`${ic('lock')} Finish lessons 1, 2 and 3 of this unit to open the chest`);return}
   if(t==='book'){const U=st.units[x.u];if(x.done){Sound.good();toast(`${ic('star')} Unit ${U.num} done! Here is a review quiz.`);setTimeout(()=>startSkill(U.key,3),700)}else toast(`${ic('book')} Finish the 5 lessons of this room to open the story book`);return}
-  if(t==='sign'){if(x.u>=st.units.length&&st.ch<st.chs-1){S.hpCh={lv:st.lv,at:st.key,ch:st.ch+1};save();go('home')}return}
+  if(t==='sign'){if(x.u>=st.units.length&&st.ch<st.chs-1)setCh(st.ch+1);return}
   if(t==='cat'){return}
  };
  (window.__petMod||(window.__petMod=import(PET_JS))).then(mod=>{
