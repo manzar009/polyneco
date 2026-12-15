@@ -562,6 +562,78 @@ function roof(p, w) {
   return r;
 }
 
+// decorations on a room's left or right wall: framed pictures, a flower shelf, a lamp, a wall clock.
+// side +1 is the wall on the room's left (it faces +x), side -1 the wall on its right. Garden walls get ivy and a window box.
+const PICS = {}; const picTex = (k) => PICS[k] || (PICS[k] = TX.pictureTex(k));
+const FRAME_COLS = ['#FFC93C', '#FF6FA8', '#3BA8F5', '#34C77B', '#9B7BF7', '#F07A1F'];
+function sideDecor(root, x, side, kind, seed) {
+  const g = G(x + side * 0.085, 0, 0, root); g.rotation.y = side * Math.PI / 2;
+  const lx = (z) => side > 0 ? -z : z;          // world z -> local x on this wall
+  const col = (k) => FRAME_COLS[(seed + k) % FRAME_COLS.length];
+  const frame = (z, y, w, h, k) => {
+    const f = G(lx(z), y, 0, g);
+    mesh(rbox(w, h, 0.04, 0.015), M(col(k), { roughness: 0.5 }), 0, 0, 0.02, f).castShadow = false;
+    mesh(new THREE.PlaneGeometry(w - 0.08, h - 0.08), M('#fff', { map: picTex((seed + k) % 4), roughness: 0.6 }), 0, 0, 0.042, f).castShadow = false;
+    return f;
+  };
+  const shelf = (z, y, cols) => {
+    const sh = G(lx(z), y, 0, g);
+    mesh(rbox(0.62, 0.04, 0.2, 0.01), M('#C98A5A', { roughness: 0.6 }), 0, 0, 0.1, sh);
+    [-0.22, 0.22].forEach(a => mesh(rbox(0.03, 0.1, 0.12, 0.01), M('#A0663C'), a, -0.06, 0.06, sh).castShadow = false);
+    flowerPot(sh, -0.14, 0.1, 0.02, 0.8, ['#F07A4F', '#3BA8F5', '#FFFFFF', '#9B7BF7'][seed % 4], cols);
+    const bk = G(0.16, 0.02, 0.1, sh); [['#FF6FA8', 0.16], ['#3BA8F5', 0.13], ['#FFC93C', 0.18]].forEach(([c, h], i) => mesh(rbox(0.035, h, 0.12, 0.006), M(c), i * 0.04, h / 2, 0, bk));
+    return sh;
+  };
+  const lamp = (z, y) => {
+    const l = G(lx(z), y, 0, g);
+    mesh(rbox(0.08, 0.14, 0.03, 0.01), M('#C9A26B', { metalness: 0.4, roughness: 0.4 }), 0, 0, 0.015, l);
+    mesh(cyl(0.012, 0.012, 0.14, 6), M('#C9A26B', { metalness: 0.4 }), 0, 0.03, 0.09, l).rotation.x = Math.PI / 2;
+    mesh(cyl(0.06, 0.1, 0.14, 18, true), M('#FFE9B8', { side: THREE.DoubleSide, emissive: '#FFC56B', emissiveIntensity: 0.6 }), 0, 0.1, 0.16, l).castShadow = false;
+  };
+  const clock = (z, y) => {
+    const c = G(lx(z), y, 0, g);
+    mesh(cyl(0.17, 0.17, 0.04, 28), M(col(2), { roughness: 0.4 }), 0, 0, 0.02, c).rotation.x = Math.PI / 2;
+    mesh(new THREE.CircleGeometry(0.14, 28), M('#FFFDF7'), 0, 0, 0.043, c).castShadow = false;
+    [[0.07, 0.4], [0.1, 2.1]].forEach(([len, a]) => { const h = mesh(rbox(0.012, len, 0.005, 0.002), M('#3A2A20'), Math.sin(a) * len / 2, Math.cos(a) * len / 2, 0.047, c); h.rotation.z = -a; h.castShadow = false; });
+    // two cat ears on top
+    [-1, 1].forEach(sd => mesh(new THREE.ConeGeometry(0.05, 0.08, 3), M(col(2)), sd * 0.1, 0.17, 0.02, c).rotation.z = -sd * 0.35);
+  };
+  const ivy = (z, y, n) => { for (let i = 0; i < n; i++) { const a = i * 2.39 + seed; const lf = mesh(sph(0.09 + (i % 3) * 0.02, 10, 8), M(i % 4 === 3 ? '#FF6FA8' : i % 2 ? '#4CBF7A' : '#3EAA6A', { roughness: 0.85 }), lx(z) + Math.cos(a) * 0.32 * Math.sqrt(i / n), y + Math.sin(a) * 0.5 * Math.sqrt(i / n), 0.05, g); lf.scale.set(1, 1, 0.45); lf.castShadow = false; } };
+
+  // a hanging planter on a bracket, with trailing leaves and flowers: it stands out from the wall, so it reads from the camera
+  const hanger = (z, y) => {
+    const hg = G(lx(z), y, 0, g);
+    mesh(rbox(0.04, 0.04, 0.4, 0.01), M('#3A2A20'), 0, 0, 0.2, hg).castShadow = false;
+    mesh(cyl(0.004, 0.004, 0.3, 4), M('#3A2A20'), 0, -0.15, 0.36, hg).castShadow = false;
+    mesh(new THREE.LatheGeometry([[0, 0], [0.12, 0.02], [0.15, 0.14], [0.14, 0.16]].map(([u, v]) => V2(u, v)), 20), M(col(3), { roughness: 0.6, side: THREE.DoubleSide }), 0, -0.45, 0.36, hg);
+    for (let i = 0; i < 14; i++) { const a = i * 2.4, r = 0.1 + (i % 3) * 0.03; const lf = mesh(sph(i % 5 === 4 ? 0.04 : 0.065, 8, 6), M(i % 5 === 4 ? ['#FF6FA8', '#FFC93C', '#FFFFFF'][i % 3] : i % 2 ? '#4CBF7A' : '#3EAA6A', { roughness: 0.8 }), Math.cos(a) * r, -0.3 - (i % 7) * 0.07 * (i % 2 ? 1.6 : 0.6), 0.36 + Math.sin(a) * r, hg); lf.scale.y = 0.7; lf.castShadow = false; }
+  };
+  if (kind === 'garden') {
+    ivy(-1.85, 1.3, 22); ivy(1.3, 1.6, 16);
+    // a window with a flower box
+    const w = G(lx(1.25), 1.15, 0, g);
+    mesh(rbox(0.62, 0.48, 0.05, 0.02), M('#FFFFFF'), 0, 0.3, 0.025, w); mesh(new THREE.PlaneGeometry(0.52, 0.38), M('#BFE8F5', { roughness: 0.15 }), 0, 0.3, 0.052, w).castShadow = false;
+    mesh(rbox(0.66, 0.14, 0.18, 0.03), M('#C98A5A', { roughness: 0.7 }), 0, 0, 0.09, w);
+    for (let i = 0; i < 7; i++) { const fl = mesh(sph(0.045, 8, 6), M(['#FF6FA8', '#FFC93C', '#FFFFFF', '#9B7BF7'][i % 4]), -0.26 + i * 0.087, 0.1, 0.09, w); fl.castShadow = false; }
+    lamp(-0.85, 1.75); hanger(0.6, 2.2);
+    return g;
+  }
+  if (kind === 'lobby') {
+    frame(-1.3, 3.3, 0.7, 0.55, 0); frame(-0.2, 3.35, 0.42, 0.5, 1);
+    if (side > 0) { frame(-1.35, 1.55, 0.5, 0.42, 3); lamp(-0.75, 1.75); }
+    shelf(1.3, 1.1, ['#FF6FA8', '#FFC93C', '#FFFFFF']); frame(1.3, 1.65, 0.42, 0.34, 4); hanger(1.0, 2.5);
+    return g;
+  }
+  // indoor rooms: a gallery of pictures towards the back, a lamp by the door, a flower shelf and a clock up front
+  frame(-1.3, 1.55, 0.56, 0.44, 0); frame(-1.55, 2.08, 0.3, 0.34, 1); frame(-1.0, 2.1, 0.3, 0.3, 2);
+  if (side > 0) lamp(-0.78, 1.72);
+  if (seed % 2) { shelf(1.28, 1.05, ['#FF6FA8', '#FFC93C', '#9B7BF7']); clock(1.28, 1.75); }
+  else { clock(1.28, 1.8); shelf(1.28, 1.1, ['#FF8F5A', '#FFFFFF', '#FF6FA8']); }
+  hanger(side > 0 ? 1.0 : -1.85, 2.3);
+  if (side < 0) plant(g, lx(1.45), 0.32, 0.9, col(4));
+  return g;
+}
+
 // ---------------------------------------------------------------- mount
 export function mountHousePath(host, opts = {}) {
   const emit = (t, d) => { try { opts.onEvent && opts.onEvent(t, d); } catch (e) { console.warn(e); } };
@@ -592,10 +664,12 @@ export function mountHousePath(host, opts = {}) {
     if (i > 0) {
       const a = roomKind(units, i - 1), b = kind.id, tall = a === 'lobby' || b === 'lobby' || a === 'garden' || b === 'garden';
       partition(root, i * RW, a === 'garden' || b === 'garden' ? '#FFE9D2' : '#FFF1E2', { h: tall ? LOBBY_H : WALLH, soffit: (a === 'lobby' || b === 'lobby') && a !== 'garden' && b !== 'garden' });
+      sideDecor(root, i * RW, -1, a, i * 2); sideDecor(root, i * RW, 1, b, i * 2 + 1);
     }
   }
   // end walls: solid, from the back wall to behind the camera
   partition(root, 0, '#FFF1E2', { solid: true, h: LOBBY_H }); partition(root, N * RW, '#FFF1E2', { solid: true, h: LOBBY_H });
+  if (N) { sideDecor(root, 0, 1, roomKind(units, 0), 1); sideDecor(root, N * RW, -1, roomKind(units, N - 1), N * 2); }
 
   // ---- stations, chests, books, signs ----
   const pick = [], stations = [], chests = [], books = [];
