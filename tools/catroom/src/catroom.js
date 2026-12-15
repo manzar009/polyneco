@@ -510,3 +510,4 @@ export function mountCatRoom(host, opts = {}) {
     audio
   };
 }
+export { mountHousePath, HOUSE as HOUSE_ROOMS } from './housepath.js';
