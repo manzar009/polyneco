@@ -1,0 +1,3342 @@
+{
+ "0": {
+  "words": [
+   [
+    "出身|しゅっしん",
+    "come from"
+   ],
+   [
+    "故郷|こきょう",
+    "hometown"
+   ],
+   [
+    "性格|せいかく",
+    "character, personality"
+   ],
+   [
+    "独身|どくしん",
+    "single, unmarried"
+   ],
+   [
+    "親戚|しんせき",
+    "relative(s)"
+   ],
+   [
+    "知合い|しりあい",
+    "acquaintance"
+   ],
+   [
+    "姓|せい",
+    "surname, family name"
+   ],
+   [
+    "国籍|こくせき",
+    "nationality"
+   ],
+   [
+    "生まれ|うまれ",
+    "birth, birth-place"
+   ],
+   [
+    "身長|しんちょう",
+    "height (of body), stature"
+   ],
+   [
+    "正直|しょうじき",
+    "honesty, integrity, frankness"
+   ],
+   [
+    "一家|いっか",
+    "family, clan"
+   ],
+   [
+    "従兄弟|いとこ",
+    "cousin (male)"
+   ],
+   [
+    "自身|じしん",
+    "oneself"
+   ],
+   [
+    "生年月日|せいねんがっぴ",
+    "birth date"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "来年から 一人で 暮らす{ことに した}。",
+    "kana": "らいねんから ひとりで くらす{ことに した}。",
+    "en": "I've decided to live on my own from next year."
+   },
+   {
+    "ja": "毎朝 三十分 歩く{ことに しました}。",
+    "kana": "まいあさ さんじゅっぷん あるく{ことに しました}。",
+    "en": "I've decided to walk thirty minutes every morning."
+   },
+   {
+    "ja": "もう 甘い 物は 食べない{ことに した}。",
+    "kana": "もう あまい ものは たべない{ことに した}。",
+    "en": "I've decided not to eat sweets anymore."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "{出身}は 大阪です。",
+    "kana": "{しゅっしん}は おおさかです。",
+    "en": "I'm from Osaka."
+   },
+   {
+    "ja": "{故郷}の 町は 海の 近くに あります。",
+    "kana": "{こきょう}の まちは うみの ちかくに あります。",
+    "en": "My hometown is near the sea."
+   },
+   {
+    "ja": "自分の {性格}を 一言で 言うと、明るいです。",
+    "kana": "じぶんの {せいかく}を ひとことで いうと、あかるいです。",
+    "en": "In a word, my personality is cheerful."
+   },
+   {
+    "ja": "まだ {独身}です。",
+    "kana": "まだ {どくしん}です。",
+    "en": "I'm still single."
+   },
+   {
+    "ja": "お正月は {親戚}が みんな 集まります。",
+    "kana": "おしょうがつは {しんせき}が みんな あつまります。",
+    "en": "All my relatives get together at New Year."
+   },
+   {
+    "ja": "正直に 言うと、人前で 話すのは {苦手}です。",
+    "kana": "{しょうじき}に いうと、ひとまえで はなすのは にがてです。",
+    "en": "To be honest, I'm not good at speaking in front of people."
+   }
+  ]
+ },
+ "1": {
+  "words": [
+   [
+    "睡眠|すいみん",
+    "sleep"
+   ],
+   [
+    "過ごす|すごす",
+    "to pass, to spend (time)"
+   ],
+   [
+    "休憩|きゅうけい",
+    "rest, break, intermission"
+   ],
+   [
+    "帰宅|きたく",
+    "returning home"
+   ],
+   [
+    "家事|かじ",
+    "household matters; housework (same as 家の仕事 (いえのしごと))"
+   ],
+   [
+    "外出|がいしゅつ",
+    "outing, going out"
+   ],
+   [
+    "暮らし|くらし",
+    "living; life style"
+   ],
+   [
+    "癖|くせ",
+    "a habit (often a bad habit), peculiarity"
+   ],
+   [
+    "化粧|けしょう",
+    "make-up (cosmetic)"
+   ],
+   [
+    "夜中|よなか",
+    "midnight, dead of night"
+   ],
+   [
+    "片付け|かたづけ",
+    "tidying up, finishing"
+   ],
+   [
+    "畳む|たたむ",
+    "to fold (clothes)"
+   ],
+   [
+    "きちんと|きちんと",
+    "precisely, accurately"
+   ],
+   [
+    "ぐっすり|ぐっすり",
+    "sound asleep, fast asleep"
+   ],
+   [
+    "覚める|さめる",
+    "to wake, to wake up"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "毎日 野菜を 食べる{ように して います}。",
+    "kana": "まいにち やさいを たべる{ように して います}。",
+    "en": "I make sure to eat vegetables every day."
+   },
+   {
+    "ja": "夜中に スマホを 見ない{ように して います}。",
+    "kana": "よなかに スマホを みない{ように して います}。",
+    "en": "I try not to look at my phone in the middle of the night."
+   },
+   {
+    "ja": "毎朝 六時に 起きる{ように します}。",
+    "kana": "まいあさ ろくじに おきる{ように します}。",
+    "en": "I'll make a habit of getting up at six every morning."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "{睡眠}は 七時間 とる ように して います。",
+    "kana": "{すいみん}は ななじかん とる ように して います。",
+    "en": "I try to get seven hours of sleep."
+   },
+   {
+    "ja": "週末は 家で のんびり {過ごします}。",
+    "kana": "しゅうまつは いえで のんびり {すごします}。",
+    "en": "I spend the weekend relaxing at home."
+   },
+   {
+    "ja": "{帰宅}は いつも 七時ごろです。",
+    "kana": "{きたく}は いつも しちじごろです。",
+    "en": "I usually get home around seven."
+   },
+   {
+    "ja": "{家事}は 夫と 半分ずつ します。",
+    "kana": "{かじ}は おっとと はんぶんずつ します。",
+    "en": "My husband and I split the housework half and half."
+   },
+   {
+    "ja": "昨日は {ぐっすり} 眠れました。",
+    "kana": "きのうは {ぐっすり} ねむれました。",
+    "en": "I slept soundly last night."
+   },
+   {
+    "ja": "服は {きちんと} 畳んで しまいます。",
+    "kana": "ふくは {きちんと} たたんで しまいます。",
+    "en": "I fold my clothes neatly and put them away."
+   }
+  ]
+ },
+ "2": {
+  "words": [
+   [
+    "進歩|しんぽ",
+    "improvement, progress, development"
+   ],
+   [
+    "成長|せいちょう",
+    "growth"
+   ],
+   [
+    "成功|せいこう",
+    "success, hit"
+   ],
+   [
+    "海外|かいがい",
+    "foreign, abroad, overseas"
+   ],
+   [
+    "過去|かこ",
+    "past"
+   ],
+   [
+    "以前|いぜん",
+    "in the past; before"
+   ],
+   [
+    "以来|いらい",
+    "since, henceforth"
+   ],
+   [
+    "留学|りゅうがく",
+    "studying abroad"
+   ],
+   [
+    "実力|じつりょく",
+    "ability; force"
+   ],
+   [
+    "上京|じょうきょう",
+    "proceeding to the capital (Tokyo)"
+   ],
+   [
+    "一生|いっしょう",
+    "throughout (one's) life"
+   ],
+   [
+    "経つ|たつ",
+    "(time) passes"
+   ],
+   [
+    "育つ|そだつ",
+    "to be brought up, to grow (up)"
+   ],
+   [
+    "可能|かのう",
+    "possible, practicable, feasible"
+   ],
+   [
+    "新た|あらた",
+    "new, fresh"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "日本語の ニュースが 分かる{ように なりました}。",
+    "kana": "にほんごの ニュースが わかる{ように なりました}。",
+    "en": "I can now understand the news in Japanese."
+   },
+   {
+    "ja": "最近 朝 早く 起きる{ように なった}。",
+    "kana": "さいきん あさ はやく おきる{ように なった}。",
+    "en": "Lately I've started getting up early."
+   },
+   {
+    "ja": "子供は 一人で 自転車に 乗れる{ように なりました}。",
+    "kana": "こどもは ひとりで じてんしゃに のれる{ように なりました}。",
+    "en": "My child can now ride a bike alone."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "日本に 来て 三年が {経ちました}。",
+    "kana": "にほんに きて さんねんが {たちました}。",
+    "en": "Three years have passed since I came to Japan."
+   },
+   {
+    "ja": "{以前}は 魚が 嫌いでした。",
+    "kana": "{いぜん}は さかなが きらいでした。",
+    "en": "I used to dislike fish."
+   },
+   {
+    "ja": "十八歳で {上京}しました。",
+    "kana": "じゅうはっさいで {じょうきょう}しました。",
+    "en": "I moved to Tokyo at eighteen."
+   },
+   {
+    "ja": "{海外}で 働くのが 夢でした。",
+    "kana": "{かいがい}で はたらくのが ゆめでした。",
+    "en": "Working abroad was my dream."
+   },
+   {
+    "ja": "日本語が 少しずつ {進歩}して います。",
+    "kana": "にほんごが すこしずつ {しんぽ}して います。",
+    "en": "My Japanese is improving little by little."
+   },
+   {
+    "ja": "田舎で {育ちました}。",
+    "kana": "いなかで {そだちました}。",
+    "en": "I grew up in the countryside."
+   }
+  ]
+ },
+ "3": {
+  "words": [
+   [
+    "楽器|がっき",
+    "musical instrument"
+   ],
+   [
+    "演奏|えんそう",
+    "musical performance"
+   ],
+   [
+    "歌手|かしゅ",
+    "singer"
+   ],
+   [
+    "劇場|げきじょう",
+    "theater, playhouse"
+   ],
+   [
+    "芸術|げいじゅつ",
+    "(fine) art, the arts"
+   ],
+   [
+    "絵画|かいが",
+    "picture, painting"
+   ],
+   [
+    "画家|がか",
+    "painter"
+   ],
+   [
+    "観客|かんきゃく",
+    "audience, spectator(s)"
+   ],
+   [
+    "活動|かつどう",
+    "action, activity"
+   ],
+   [
+    "気に入る|きにいる",
+    "to like, to be please"
+   ],
+   [
+    "飽きる|あきる",
+    "to get tired of, to lose interest in"
+   ],
+   [
+    "描く|えがく",
+    "to draw, to depict, to describe"
+   ],
+   [
+    "思い出|おもいで",
+    "memories, recollections, reminiscence"
+   ],
+   [
+    "アルバム|アルバム",
+    "album"
+   ],
+   [
+    "キャンプ|キャンプ",
+    "camp"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "弟は ゲーム{ばかり} して います。",
+    "kana": "おとうとは ゲーム{ばかり} して います。",
+    "en": "My little brother does nothing but play games."
+   },
+   {
+    "ja": "休みの 日は 寝て{ばかり} いる。",
+    "kana": "やすみの ひは ねて{ばかり} いる。",
+    "en": "On my days off I do nothing but sleep."
+   },
+   {
+    "ja": "最近 甘い 物{ばかり} 食べて います。",
+    "kana": "さいきん あまい もの{ばかり} たべて います。",
+    "en": "Lately I've been eating nothing but sweets."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "何か {楽器}が 弾けますか。",
+    "kana": "なにか {がっき}が ひけますか。",
+    "en": "Can you play an instrument?"
+   },
+   {
+    "ja": "週末に ピアノの {演奏}を 聞きに 行きました。",
+    "kana": "しゅうまつに ピアノの {えんそう}を ききに いきました。",
+    "en": "I went to hear a piano performance at the weekend."
+   },
+   {
+    "ja": "好きな {歌手}は いますか。",
+    "kana": "すきな {かしゅ}は いますか。",
+    "en": "Do you have a favourite singer?"
+   },
+   {
+    "ja": "この 絵、とても {気に入りました}。",
+    "kana": "この え、とても {きにいりました}。",
+    "en": "I really like this picture."
+   },
+   {
+    "ja": "同じ ゲームに もう {飽きました}。",
+    "kana": "おなじ ゲームに もう {あきました}。",
+    "en": "I'm already tired of the same game."
+   },
+   {
+    "ja": "夏休みに 家族で {キャンプ}を しました。",
+    "kana": "なつやすみに かぞくで {キャンプ}を しました。",
+    "en": "We went camping as a family in the summer holidays."
+   }
+  ]
+ },
+ "4": {
+  "words": [
+   [
+    "参加|さんか",
+    "participation"
+   ],
+   [
+    "予定|よてい",
+    "plans, arrangement, schedule"
+   ],
+   [
+    "スケジュール|スケジュール",
+    "schedule"
+   ],
+   [
+    "延期|えんき",
+    "postponement, adjournment"
+   ],
+   [
+    "中止|ちゅうし",
+    "suspension, stoppage, discontinuance"
+   ],
+   [
+    "期限|きげん",
+    "deadline, term"
+   ],
+   [
+    "開始|かいし",
+    "start, commencement, beginning"
+   ],
+   [
+    "集まり|あつまり",
+    "gathering, meeting, collection"
+   ],
+   [
+    "誘う|さそう",
+    "to invite (someone to do something with you); to tempt, to lure"
+   ],
+   [
+    "申し込む|もうしこむ",
+    "to apply for, to make an application"
+   ],
+   [
+    "今回|こんかい",
+    "now, this time, lately"
+   ],
+   [
+    "曜日|ようび",
+    "day of the week"
+   ],
+   [
+    "時刻|じこく",
+    "time, hour"
+   ],
+   [
+    "案|あん",
+    "plan, scheme, proposal"
+   ],
+   [
+    "デート|デート",
+    "date (in the sense of 'social engagement' only)"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "来月 大阪に 転勤する{ことに なりました}。",
+    "kana": "らいげつ おおさかに てんきんする{ことに なりました}。",
+    "en": "It's been decided that I'll transfer to Osaka next month."
+   },
+   {
+    "ja": "会議は 金曜日に 行う{ことに なった}。",
+    "kana": "かいぎは きんようびに おこなう{ことに なった}。",
+    "en": "The meeting will be held on Friday."
+   },
+   {
+    "ja": "来年 結婚する{ことに なりました}。",
+    "kana": "らいねん けっこんする{ことに なりました}。",
+    "en": "We're getting married next year."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "雨で 試合が {中止}に なりました。",
+    "kana": "あめで しあいが {ちゅうし}に なりました。",
+    "en": "The game was called off because of rain."
+   },
+   {
+    "ja": "旅行は 来月に {延期}しました。",
+    "kana": "りょこうは らいげつに {えんき}しました。",
+    "en": "We postponed the trip until next month."
+   },
+   {
+    "ja": "友達を 食事に {誘いました}。",
+    "kana": "ともだちを しょくじに {さそいました}。",
+    "en": "I invited a friend out to eat."
+   },
+   {
+    "ja": "セミナーに {申し込み}ました。",
+    "kana": "セミナーに {もうしこみ}ました。",
+    "en": "I signed up for the seminar."
+   },
+   {
+    "ja": "締め切りの {期限}は 来週の 月曜日です。",
+    "kana": "しめきりの {きげん}は らいしゅうの げつようびです。",
+    "en": "The deadline is next Monday."
+   },
+   {
+    "ja": "{今回}は 十人が 参加します。",
+    "kana": "{こんかい}は じゅうにんが さんかします。",
+    "en": "Ten people are taking part this time."
+   }
+  ]
+ },
+ "5": {
+  "words": [
+   [
+    "家賃|やちん",
+    "rent"
+   ],
+   [
+    "住宅|じゅうたく",
+    "resident, housing"
+   ],
+   [
+    "大家|おおや",
+    "landlord"
+   ],
+   [
+    "家具|かぐ",
+    "furniture"
+   ],
+   [
+    "居間|いま",
+    "living room"
+   ],
+   [
+    "屋根|やね",
+    "roof"
+   ],
+   [
+    "床|ゆか",
+    "floor"
+   ],
+   [
+    "寮|りょう",
+    "hostel, dormitory"
+   ],
+   [
+    "設備|せつび",
+    "equipment, device, facilities"
+   ],
+   [
+    "地域|ちいき",
+    "area, region"
+   ],
+   [
+    "快適|かいてき",
+    "pleasant, agreeable"
+   ],
+   [
+    "清潔|せいけつ",
+    "clean"
+   ],
+   [
+    "周囲|しゅうい",
+    "surroundings, circumference, environs"
+   ],
+   [
+    "向かい|むかい",
+    "facing, opposite, across"
+   ],
+   [
+    "毛布|もうふ",
+    "blanket"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "留学の {ために} お金を ためて います。",
+    "kana": "りゅうがくの {ために} おかねを ためて います。",
+    "en": "I'm saving money for studying abroad."
+   },
+   {
+    "ja": "駅に 近い 部屋を 探す{ために}、不動産屋に 行きました。",
+    "kana": "えきに ちかい へやを さがす{ために}、ふどうさんやに いきました。",
+    "en": "I went to an estate agent to look for a room near the station."
+   },
+   {
+    "ja": "健康の {ために} 毎日 歩きます。",
+    "kana": "けんこうの {ために} まいにち あるきます。",
+    "en": "I walk every day for my health."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "この 部屋の {家賃}は いくらですか。",
+    "kana": "この へやの {やちん}は いくらですか。",
+    "en": "How much is the rent for this room?"
+   },
+   {
+    "ja": "{大家}さんは とても 親切です。",
+    "kana": "{おおや}さんは とても しんせつです。",
+    "en": "The landlord is very kind."
+   },
+   {
+    "ja": "新しい {家具}を 買いました。",
+    "kana": "あたらしい {かぐ}を かいました。",
+    "en": "I bought new furniture."
+   },
+   {
+    "ja": "学生の 時は {寮}に 住んで いました。",
+    "kana": "がくせいの ときは {りょう}に すんで いました。",
+    "en": "I lived in a dorm when I was a student."
+   },
+   {
+    "ja": "この 部屋は 広くて {快適}です。",
+    "kana": "この へやは ひろくて {かいてき}です。",
+    "en": "This room is spacious and comfortable."
+   },
+   {
+    "ja": "駅の {向かい}に コンビニが あります。",
+    "kana": "えきの {むかい}に コンビニが あります。",
+    "en": "There's a convenience store across from the station."
+   }
+  ]
+ },
+ "6": {
+  "words": [
+   [
+    "修理|しゅうり",
+    "repairing, mending"
+   ],
+   [
+    "騒音|そうおん",
+    "noise"
+   ],
+   [
+    "文句|もんく",
+    "a complaint"
+   ],
+   [
+    "物音|ものおと",
+    "sounds"
+   ],
+   [
+    "煙|けむり",
+    "smoke, fumes"
+   ],
+   [
+    "臭い|くさい",
+    "stinky, smelly, bad-smelling"
+   ],
+   [
+    "騒ぎ|さわぎ",
+    "uproar, disturbance"
+   ],
+   [
+    "切れる|きれる",
+    "to cut well, to be sharp; to break (off)"
+   ],
+   [
+    "割る|わる",
+    "to divide, to break"
+   ],
+   [
+    "取れる|とれる",
+    "to come off, to be taken off"
+   ],
+   [
+    "傷める|いためる",
+    "to damage, to impair, to spoil"
+   ],
+   [
+    "鳴らす|ならす",
+    "to ring, to sound"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "上の 部屋に 新しい 人が 引っ越して きた{らしい}。",
+    "kana": "うえの へやに あたらしい ひとが ひっこして きた{らしい}。",
+    "en": "It seems a new person has moved in upstairs."
+   },
+   {
+    "ja": "エアコンが 壊れて いる{らしい}です。",
+    "kana": "エアコンが こわれて いる{らしい}です。",
+    "en": "It seems the air conditioner is broken."
+   },
+   {
+    "ja": "明日 水道の 工事が ある{らしい}よ。",
+    "kana": "あした すいどうの こうじが ある{らしい}よ。",
+    "en": "I hear there's work on the water pipes tomorrow."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "エアコンの {修理}を お願いしたいんですが。",
+    "kana": "エアコンの {しゅうり}を おねがいしたいんですが。",
+    "en": "I'd like to get the air conditioner repaired."
+   },
+   {
+    "ja": "夜中の {騒音}が ひどいです。",
+    "kana": "よなかの {そうおん}が ひどいです。",
+    "en": "The noise at night is terrible."
+   },
+   {
+    "ja": "隣の 人に {文句}を 言われました。",
+    "kana": "となりの ひとに {もんく}を いわれました。",
+    "en": "My neighbour complained to me."
+   },
+   {
+    "ja": "電球が {切れて} しまいました。",
+    "kana": "でんきゅうが {きれて} しまいました。",
+    "en": "The light bulb has burnt out."
+   },
+   {
+    "ja": "台所から 変な {臭い}が します。",
+    "kana": "だいどころから へんな {におい}が します。",
+    "en": "There's a strange smell from the kitchen."
+   },
+   {
+    "ja": "コップを {割って} しまいました。",
+    "kana": "コップを {わって} しまいました。",
+    "en": "I broke a glass."
+   }
+  ]
+ },
+ "7": {
+  "words": [
+   [
+    "注文|ちゅうもん",
+    "order, request"
+   ],
+   [
+    "勧める|すすめる",
+    "to urge (someone) to do (something), to recommend"
+   ],
+   [
+    "昼食|ちゅうしょく",
+    "lunch (same as 昼ご飯 (ひるごはん))"
+   ],
+   [
+    "酒|さけ",
+    "alcohol, sake"
+   ],
+   [
+    "ワイン|ワイン",
+    "wine"
+   ],
+   [
+    "蕎麦|そば",
+    "soba (buckwheat noodles)"
+   ],
+   [
+    "濃い|こい",
+    "thick (as of color, liquid), dense, strong"
+   ],
+   [
+    "すっぱい|すっぱい",
+    "sour, acid"
+   ],
+   [
+    "菓子|かし",
+    "confectionery, sweet"
+   ],
+   [
+    "酔う|よう",
+    "to get drunk"
+   ],
+   [
+    "グラス|グラス",
+    "glass; grass"
+   ],
+   [
+    "いただきます|いただきます",
+    "expression of gratitude before meals"
+   ],
+   [
+    "ジュース|ジュース",
+    "juice, soft drink; deuce"
+   ],
+   [
+    "アイスクリーム|アイスクリーム",
+    "ice cream"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "この 店は 前の 店{ほど} おいしく ない。",
+    "kana": "この みせは まえの みせ{ほど} おいしく ない。",
+    "en": "This restaurant isn't as good as the last one."
+   },
+   {
+    "ja": "今日は 昨日{ほど} 混んで いません。",
+    "kana": "きょうは きのう{ほど} こんで いません。",
+    "en": "It's not as crowded today as yesterday."
+   },
+   {
+    "ja": "日本の ラーメンは 思った{ほど} 高く なかった。",
+    "kana": "にほんの ラーメンは おもった{ほど} たかく なかった。",
+    "en": "Ramen in Japan wasn't as expensive as I thought."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "{注文}を お願いします。",
+    "kana": "{ちゅうもん}を おねがいします。",
+    "en": "I'd like to order, please."
+   },
+   {
+    "ja": "店員さんに {勧められた} 料理を 食べました。",
+    "kana": "てんいんさんに {すすめられた} りょうりを たべました。",
+    "en": "I ate the dish the waiter recommended."
+   },
+   {
+    "ja": "お昼は 近くの 店で {蕎麦}を 食べます。",
+    "kana": "おひるは ちかくの みせで {そば}を たべます。",
+    "en": "I have soba at a nearby place for lunch."
+   },
+   {
+    "ja": "この スープは 味が 少し {濃い}です。",
+    "kana": "この スープは あじが すこし {こい}です。",
+    "en": "This soup is a bit strong."
+   },
+   {
+    "ja": "ワインを 一杯 飲んだだけで {酔って} しまった。",
+    "kana": "ワインを いっぱい のんだだけで {よって} しまった。",
+    "en": "I got drunk on just one glass of wine."
+   },
+   {
+    "ja": "デザートに {アイスクリーム}を 頼みましょう。",
+    "kana": "デザートに {アイスクリーム}を たのみましょう。",
+    "en": "Let's order ice cream for dessert."
+   }
+  ]
+ },
+ "8": {
+  "words": [
+   [
+    "材料|ざいりょう",
+    "ingredients, material"
+   ],
+   [
+    "栄養|えいよう",
+    "nutrition, nourishment"
+   ],
+   [
+    "新鮮|しんせん",
+    "fresh"
+   ],
+   [
+    "食品|しょくひん",
+    "foodstuff"
+   ],
+   [
+    "油|あぶら",
+    "oil"
+   ],
+   [
+    "茹でる|ゆでる",
+    "to boil"
+   ],
+   [
+    "蒸す|むす",
+    "to steam, to poultice, to be sultry"
+   ],
+   [
+    "揚げる|あげる",
+    "to lift, to fry"
+   ],
+   [
+    "温める|あたためる",
+    "to warm, to heat"
+   ],
+   [
+    "冷ます|さます",
+    "to cool, to let cool"
+   ],
+   [
+    "剥く|むく",
+    "to peel, to skin"
+   ],
+   [
+    "加える|くわえる",
+    "to append, to sum up, to add (up)"
+   ],
+   [
+    "胡椒|こしょう",
+    "pepper"
+   ],
+   [
+    "量|りょう",
+    "quantity, amount"
+   ],
+   [
+    "容器|ようき",
+    "container, vessel"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "練習すれ{ば する ほど} 料理が 上手に なる。",
+    "kana": "れんしゅうすれ{ば する ほど} りょうりが じょうずに なる。",
+    "en": "The more you practise, the better you get at cooking."
+   },
+   {
+    "ja": "野菜は 新しけれ{ば 新しい ほど} おいしいです。",
+    "kana": "やさいは あたらしけれ{ば あたらしい ほど} おいしいです。",
+    "en": "The fresher the vegetables, the tastier they are."
+   },
+   {
+    "ja": "この スープは 煮れ{ば 煮る ほど} 味が よく なる。",
+    "kana": "この スープは にれ{ば にる ほど} あじが よく なる。",
+    "en": "The longer you simmer this soup, the better it tastes."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "カレーの {材料}を 買いに 行きます。",
+    "kana": "カレーの {ざいりょう}を かいに いきます。",
+    "en": "I'm going to buy the ingredients for curry."
+   },
+   {
+    "ja": "{栄養}の ある 物を 食べて ください。",
+    "kana": "{えいよう}の ある ものを たべて ください。",
+    "en": "Please eat something nutritious."
+   },
+   {
+    "ja": "この 魚は とても {新鮮}です。",
+    "kana": "この さかなは とても {しんせん}です。",
+    "en": "This fish is very fresh."
+   },
+   {
+    "ja": "卵を 十分 {茹でます}。",
+    "kana": "たまごを じゅっぷん {ゆでます}。",
+    "en": "Boil the eggs for ten minutes."
+   },
+   {
+    "ja": "塩と {胡椒}を 少し 加えて ください。",
+    "kana": "しおと {こしょう}を すこし くわえて ください。",
+    "en": "Please add a little salt and pepper."
+   },
+   {
+    "ja": "電子レンジで ご飯を {温めます}。",
+    "kana": "でんしレンジで ごはんを {あたためます}。",
+    "en": "I heat up the rice in the microwave."
+   }
+  ]
+ },
+ "9": {
+  "words": [
+   [
+    "支払う|しはらう",
+    "to pay"
+   ],
+   [
+    "価格|かかく",
+    "price, value"
+   ],
+   [
+    "税金|ぜいきん",
+    "tax, duty"
+   ],
+   [
+    "商品|しょうひん",
+    "commodity, merchandise"
+   ],
+   [
+    "収入|しゅうにゅう",
+    "income, revenue"
+   ],
+   [
+    "借金|しゃっきん",
+    "debt, loan, liabilities"
+   ],
+   [
+    "贅沢|ぜいたく",
+    "luxury, extravagance"
+   ],
+   [
+    "会計|かいけい",
+    "account, finance"
+   ],
+   [
+    "計算|けいさん",
+    "calculation, reckoning"
+   ],
+   [
+    "券|けん",
+    "ticket, certificate"
+   ],
+   [
+    "預ける|あずける",
+    "to give into custody, to deposit"
+   ],
+   [
+    "受け取る|うけとる",
+    "to receive, to get, to accept"
+   ],
+   [
+    "売れる|うれる",
+    "to be sold"
+   ],
+   [
+    "品|しな",
+    "thing, article, goods"
+   ],
+   [
+    "価値|かち",
+    "value, worth, merit"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "この 店は 安い{わりに} 品物が いい。",
+    "kana": "この みせは やすい{わりに} しなものが いい。",
+    "en": "This shop has good products for how cheap it is."
+   },
+   {
+    "ja": "値段の{わりに} 量が 少ない。",
+    "kana": "ねだんの{わりに} りょうが すくない。",
+    "en": "The portion is small for the price."
+   },
+   {
+    "ja": "彼は 若い{わりに} しっかりして います。",
+    "kana": "かれは わかい{わりに} しっかりして います。",
+    "en": "He's very responsible for someone so young."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "カードで {支払って}も いいですか。",
+    "kana": "カードで {しはらって}も いいですか。",
+    "en": "Can I pay by card?"
+   },
+   {
+    "ja": "{税金}が 上がって、生活が 大変です。",
+    "kana": "{ぜいきん}が あがって、せいかつが たいへんです。",
+    "en": "Taxes went up, so life is tough."
+   },
+   {
+    "ja": "この 商品は よく {売れて} います。",
+    "kana": "この しょうひんは よく {うれて} います。",
+    "en": "This product is selling well."
+   },
+   {
+    "ja": "たまには {贅沢}を しても いいでしょう。",
+    "kana": "たまには {ぜいたく}を しても いいでしょう。",
+    "en": "It's fine to treat yourself once in a while."
+   },
+   {
+    "ja": "お{会計}を お願いします。",
+    "kana": "お{かいけい}を おねがいします。",
+    "en": "The bill, please."
+   },
+   {
+    "ja": "荷物を フロントに {預けました}。",
+    "kana": "にもつを フロントに {あずけました}。",
+    "en": "I left my bags at the front desk."
+   }
+  ]
+ },
+ "10": {
+  "words": [
+   [
+    "症状|しょうじょう",
+    "symptoms, condition"
+   ],
+   [
+    "診察|しんさつ",
+    "medical examination (of a patient)"
+   ],
+   [
+    "頭痛|ずつう",
+    "headache"
+   ],
+   [
+    "咳|せき",
+    "cough"
+   ],
+   [
+    "熱|ねつ",
+    "fever, temperature"
+   ],
+   [
+    "検査|けんさ",
+    "inspection, examination"
+   ],
+   [
+    "手術|しゅじゅつ",
+    "surgical operation"
+   ],
+   [
+    "患者|かんじゃ",
+    "patient"
+   ],
+   [
+    "健康|けんこう",
+    "health(y)"
+   ],
+   [
+    "予防|よぼう",
+    "prevention, protection against"
+   ],
+   [
+    "効く|きく",
+    "to be effective"
+   ],
+   [
+    "痛み|いたみ",
+    "pain, ache, sore"
+   ],
+   [
+    "肩|かた",
+    "shoulder"
+   ],
+   [
+    "腰|こし",
+    "hip, waist"
+   ],
+   [
+    "見舞い|みまい",
+    "expression of sympathy, expression of concern"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "風邪の {せいで} 仕事を 休みました。",
+    "kana": "かぜの {せいで} しごとを やすみました。",
+    "en": "I took time off work because of a cold."
+   },
+   {
+    "ja": "寝不足の {せいで} 頭が 痛い。",
+    "kana": "ねぶそくの {せいで} あたまが いたい。",
+    "en": "My head hurts from lack of sleep."
+   },
+   {
+    "ja": "雨が 降った {せいで} 試合が 中止に なった。",
+    "kana": "あめが ふった {せいで} しあいが ちゅうしに なった。",
+    "en": "The game was cancelled because it rained."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "どんな {症状}ですか。",
+    "kana": "どんな {しょうじょう}ですか。",
+    "en": "What are your symptoms?"
+   },
+   {
+    "ja": "昨日から {咳}が 止まりません。",
+    "kana": "きのうから {せき}が とまりません。",
+    "en": "I haven't stopped coughing since yesterday."
+   },
+   {
+    "ja": "来週 病院で {検査}を 受けます。",
+    "kana": "らいしゅう びょういんで {けんさ}を うけます。",
+    "en": "I'm having tests at the hospital next week."
+   },
+   {
+    "ja": "この 薬は よく {効きます}よ。",
+    "kana": "この くすりは よく {ききます}よ。",
+    "en": "This medicine works really well."
+   },
+   {
+    "ja": "長い 時間 座って いて、{腰}が 痛く なった。",
+    "kana": "ながい じかん すわって いて、{こし}が いたく なった。",
+    "en": "My lower back hurts from sitting for a long time."
+   },
+   {
+    "ja": "友達の お{見舞い}に 行きました。",
+    "kana": "ともだちの お{みまい}に いきました。",
+    "en": "I went to visit a friend in hospital."
+   }
+  ]
+ },
+ "11": {
+  "words": [
+   [
+    "感情|かんじょう",
+    "emotion(s), feeling(s), sentiment"
+   ],
+   [
+    "機嫌|きげん",
+    "humor, temper, mood"
+   ],
+   [
+    "我慢|がまん",
+    "patience, endurance, perseverance"
+   ],
+   [
+    "がっかり|がっかり",
+    "feel disappointed, be dejected, lose heart"
+   ],
+   [
+    "いらいら|いらいら",
+    "getting nervous, irritation"
+   ],
+   [
+    "羨ましい|うらやましい",
+    "envious, enviable"
+   ],
+   [
+    "幸せ|しあわせ",
+    "happiness, blessing"
+   ],
+   [
+    "感動|かんどう",
+    "being deeply moved, excitement"
+   ],
+   [
+    "穏やか|おだやか",
+    "calm, gentle, quiet"
+   ],
+   [
+    "大人しい|おとなしい",
+    "obedient, docile, quiet"
+   ],
+   [
+    "印象|いんしょう",
+    "impression"
+   ],
+   [
+    "笑顔|えがお",
+    "smile (on one's face)"
+   ],
+   [
+    "自慢|じまん",
+    "pride, boast"
+   ],
+   [
+    "気付く|きづく",
+    "to notice, to recognize, to become aware of"
+   ],
+   [
+    "恐ろしい|おそろしい",
+    "terrible, dreadful"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "今日の 空は 秋{っぽい}ね。",
+    "kana": "きょうの そらは あき{っぽい}ね。",
+    "en": "The sky feels like autumn today."
+   },
+   {
+    "ja": "あの 人は 怒り{っぽい}から 気を つけて。",
+    "kana": "あの ひとは おこり{っぽい}から きを つけて。",
+    "en": "Be careful, that person gets angry easily."
+   },
+   {
+    "ja": "最近 忘れ{っぽく} なった。",
+    "kana": "さいきん わすれ{っぽく} なった。",
+    "en": "I've become forgetful lately."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "今日は 部長の {機嫌}が いいです。",
+    "kana": "きょうは ぶちょうの {きげん}が いいです。",
+    "en": "The manager is in a good mood today."
+   },
+   {
+    "ja": "試合に 負けて {がっかり}しました。",
+    "kana": "しあいに まけて {がっかり}しました。",
+    "en": "I was disappointed to lose the match."
+   },
+   {
+    "ja": "電車が 来なくて {いらいら}する。",
+    "kana": "でんしゃが こなくて {いらいら}する。",
+    "en": "The train isn't coming and I'm getting irritated."
+   },
+   {
+    "ja": "留学できる 友達が {羨ましい}です。",
+    "kana": "りゅうがくできる ともだちが {うらやましい}です。",
+    "en": "I'm envious of my friend who can study abroad."
+   },
+   {
+    "ja": "あの 映画に とても {感動}しました。",
+    "kana": "あの えいがに とても {かんどう}しました。",
+    "en": "I was really moved by that film."
+   },
+   {
+    "ja": "彼女は いつも {笑顔}です。",
+    "kana": "かのじょは いつも {えがお}です。",
+    "en": "She's always smiling."
+   }
+  ]
+ },
+ "12": {
+  "words": [
+   [
+    "親友|しんゆう",
+    "close friend, buddy"
+   ],
+   [
+    "親しい|したしい",
+    "intimate, close (e.g., friend)"
+   ],
+   [
+    "信頼|しんらい",
+    "reliance, trust, confidence"
+   ],
+   [
+    "協力|きょうりょく",
+    "cooperation, collaboration"
+   ],
+   [
+    "感謝|かんしゃ",
+    "thanks, gratitude"
+   ],
+   [
+    "誤解|ごかい",
+    "misunderstanding"
+   ],
+   [
+    "お互い|おたがい",
+    "mutual, reciprocal, each other"
+   ],
+   [
+    "相手|あいて",
+    "partner; addressee; the person you are talking to"
+   ],
+   [
+    "恋人|こいびと",
+    "lover; sweetheart; girlfriend"
+   ],
+   [
+    "付合う|つきあう",
+    "to associate with, to keep company with, to get on with"
+   ],
+   [
+    "助かる|たすかる",
+    "to be saved; (something) helps (v.i.)"
+   ],
+   [
+    "頼る|たよる",
+    "to rely on, to have recourse to, to depend on"
+   ],
+   [
+    "譲る|ゆずる",
+    "to turn over, to assign, to hand over"
+   ],
+   [
+    "応援|おうえん",
+    "aid, assistance, help"
+   ],
+   [
+    "味方|みかた",
+    "ally, supporter"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "駅まで 迎えに 来て{ほしい}。",
+    "kana": "えきまで むかえに きて{ほしい}。",
+    "en": "I'd like you to come and pick me up at the station."
+   },
+   {
+    "ja": "友達には 本当の ことを 言って{ほしかった}。",
+    "kana": "ともだちには ほんとうの ことを いって{ほしかった}。",
+    "en": "I wanted my friend to tell me the truth."
+   },
+   {
+    "ja": "私の 話を 最後まで 聞いて{ほしい}です。",
+    "kana": "わたしの はなしを さいごまで きいて{ほしい}です。",
+    "en": "I want you to hear me out."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "彼は 小学校からの {親友}です。",
+    "kana": "かれは しょうがっこうからの {しんゆう}です。",
+    "en": "He's been my best friend since primary school."
+   },
+   {
+    "ja": "手伝って くれて、本当に {助かりました}。",
+    "kana": "てつだって くれて、ほんとうに {たすかりました}。",
+    "en": "You helped me out a lot."
+   },
+   {
+    "ja": "みんなの 協力に {感謝}して います。",
+    "kana": "みんなの きょうりょくに {かんしゃ}して います。",
+    "en": "I'm grateful for everyone's cooperation."
+   },
+   {
+    "ja": "ちょっとした {誤解}が ありました。",
+    "kana": "ちょっとした {ごかい}が ありました。",
+    "en": "There was a small misunderstanding."
+   },
+   {
+    "ja": "困った ときは {お互い}さまです。",
+    "kana": "こまった ときは {おたがい}さまです。",
+    "en": "We all need help sometimes."
+   },
+   {
+    "ja": "電車で お年寄りに 席を {譲りました}。",
+    "kana": "でんしゃで おとしよりに せきを {ゆずりました}。",
+    "en": "I gave up my seat to an elderly person on the train."
+   }
+  ]
+ },
+ "13": {
+  "words": [
+   [
+    "単語|たんご",
+    "word; vocabulary"
+   ],
+   [
+    "学習|がくしゅう",
+    "study, learning"
+   ],
+   [
+    "暗記|あんき",
+    "memorization, learning by heart"
+   ],
+   [
+    "集中|しゅうちゅう",
+    "concentration, focusing the mind"
+   ],
+   [
+    "上達|じょうたつ",
+    "improvement, advance"
+   ],
+   [
+    "教科書|きょうかしょ",
+    "textbook"
+   ],
+   [
+    "言語|げんご",
+    "language"
+   ],
+   [
+    "文字|もじ",
+    "letter (of alphabet), character"
+   ],
+   [
+    "訳す|やくす",
+    "to translate"
+   ],
+   [
+    "読み|よみ",
+    "reading"
+   ],
+   [
+    "レベル|レベル",
+    "level"
+   ],
+   [
+    "ミス|ミス",
+    "miss (mistake, error, failure), Miss"
+   ],
+   [
+    "名詞|めいし",
+    "noun"
+   ],
+   [
+    "動詞|どうし",
+    "verb"
+   ],
+   [
+    "試す|ためす",
+    "to attempt, to test"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "若い{うちに} いろいろな 国へ 行きたい。",
+    "kana": "わかい{うちに} いろいろな くにへ いきたい。",
+    "en": "I want to visit lots of countries while I'm young."
+   },
+   {
+    "ja": "忘れない{うちに} メモして おきます。",
+    "kana": "わすれない{うちに} メモして おきます。",
+    "en": "I'll write it down before I forget."
+   },
+   {
+    "ja": "日本に いる{うちに} 漢字を たくさん 覚えたい。",
+    "kana": "にほんに いる{うちに} かんじを たくさん おぼえたい。",
+    "en": "I want to learn lots of kanji while I'm in Japan."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "毎日 {単語}を 二十個 覚えます。",
+    "kana": "まいにち {たんご}を にじゅっこ おぼえます。",
+    "en": "I learn twenty words every day."
+   },
+   {
+    "ja": "図書館の ほうが {集中}できます。",
+    "kana": "としょかんの ほうが {しゅうちゅう}できます。",
+    "en": "I can concentrate better in the library."
+   },
+   {
+    "ja": "日本語が なかなか {上達}しません。",
+    "kana": "にほんごが なかなか {じょうたつ}しません。",
+    "en": "My Japanese just isn't improving."
+   },
+   {
+    "ja": "この 文を 英語に {訳して} ください。",
+    "kana": "この ぶんを えいごに {やくして} ください。",
+    "en": "Please translate this sentence into English."
+   },
+   {
+    "ja": "漢字の {読み}が 難しいです。",
+    "kana": "かんじの {よみ}が むずかしいです。",
+    "en": "Kanji readings are difficult."
+   },
+   {
+    "ja": "自分の {レベル}に 合った 本を 選びましょう。",
+    "kana": "じぶんの {レベル}に あった ほんを えらびましょう。",
+    "en": "Choose books that suit your level."
+   }
+  ]
+ },
+ "14": {
+  "words": [
+   [
+    "成績|せいせき",
+    "grade (i.e., on a test), academic record"
+   ],
+   [
+    "合格|ごうかく",
+    "success, passing (e.g., exam)"
+   ],
+   [
+    "試験|しけん",
+    "an exam"
+   ],
+   [
+    "遅刻|ちこく",
+    "lateness, late coming"
+   ],
+   [
+    "欠席|けっせき",
+    "absence, non-attendance"
+   ],
+   [
+    "学期|がっき",
+    "term (school)"
+   ],
+   [
+    "科目|かもく",
+    "(school) subject, curriculum, course"
+   ],
+   [
+    "専攻|せんこう",
+    "major subject, special study"
+   ],
+   [
+    "奨学金|しょうがくきん",
+    "scholarship"
+   ],
+   [
+    "進学|しんがく",
+    "going on to university"
+   ],
+   [
+    "単位|たんい",
+    "credit (for a course in school); unit, denomination"
+   ],
+   [
+    "課題|かだい",
+    "subject, theme, task"
+   ],
+   [
+    "論文|ろんぶん",
+    "thesis, paper"
+   ],
+   [
+    "黒板|こくばん",
+    "blackboard"
+   ],
+   [
+    "化学|かがく",
+    "chemistry"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "もっと 勉強すれ{ば よかった}。",
+    "kana": "もっと べんきょうすれ{ば よかった}。",
+    "en": "I should have studied more."
+   },
+   {
+    "ja": "傘を 持って くれ{ば よかった}。",
+    "kana": "かさを もって くれ{ば よかった}。",
+    "en": "I should have brought an umbrella."
+   },
+   {
+    "ja": "あんな こと、言わなけれ{ば よかった}。",
+    "kana": "あんな こと、いわなけれ{ば よかった}。",
+    "en": "I wish I hadn't said that."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "試験に {合格}しました。",
+    "kana": "しけんに {ごうかく}しました。",
+    "en": "I passed the exam."
+   },
+   {
+    "ja": "今学期は {成績}が 上がりました。",
+    "kana": "こんがっきは {せいせき}が あがりました。",
+    "en": "My grades went up this term."
+   },
+   {
+    "ja": "寝坊して 授業に {遅刻}しました。",
+    "kana": "ねぼうして じゅぎょうに {ちこく}しました。",
+    "en": "I overslept and was late for class."
+   },
+   {
+    "ja": "大学での {専攻}は 経済です。",
+    "kana": "だいがくでの {せんこう}は けいざいです。",
+    "en": "My major at university is economics."
+   },
+   {
+    "ja": "{奨学金}を もらって 留学します。",
+    "kana": "{しょうがくきん}を もらって りゅうがくします。",
+    "en": "I'm going to study abroad on a scholarship."
+   },
+   {
+    "ja": "来週までに {課題}を 出さなければ なりません。",
+    "kana": "らいしゅうまでに {かだい}を ださなければ なりません。",
+    "en": "I have to hand in the assignment by next week."
+   }
+  ]
+ },
+ "15": {
+  "words": [
+   [
+    "観光|かんこう",
+    "sightseeing"
+   ],
+   [
+    "宿泊|しゅくはく",
+    "lodging"
+   ],
+   [
+    "滞在|たいざい",
+    "stay, sojourn"
+   ],
+   [
+    "座席|ざせき",
+    "seat"
+   ],
+   [
+    "土産|みやげ",
+    "souvenir"
+   ],
+   [
+    "経由|けいゆ",
+    "go by the way, via"
+   ],
+   [
+    "到着|とうちゃく",
+    "arrival"
+   ],
+   [
+    "列車|れっしゃ",
+    "train (ordinary)"
+   ],
+   [
+    "鉄道|てつどう",
+    "railway; railroad"
+   ],
+   [
+    "停留所|ていりゅうじょ",
+    "bus or tram stop"
+   ],
+   [
+    "宿|やど",
+    "inn, lodging"
+   ],
+   [
+    "旅|たび",
+    "travel, trip, journey"
+   ],
+   [
+    "あちこち|あちこち",
+    "here and there"
+   ],
+   [
+    "あいにく|あいにく",
+    "unfortunately"
+   ],
+   [
+    "首都|しゅと",
+    "capital city"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "地図の {とおりに} 行けば 大丈夫です。",
+    "kana": "ちずの {とおりに} いけば だいじょうぶです。",
+    "en": "You'll be fine if you follow the map."
+   },
+   {
+    "ja": "計画した {とおりに} 旅行が できました。",
+    "kana": "けいかくした {とおりに} りょこうが できました。",
+    "en": "The trip went just as planned."
+   },
+   {
+    "ja": "説明書に 書いて ある {とおりに} やって ください。",
+    "kana": "せつめいしょに かいて ある {とおりに} やって ください。",
+    "en": "Please do it exactly as the instructions say."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "京都で {観光}を する つもりです。",
+    "kana": "きょうとで {かんこう}を する つもりです。",
+    "en": "I'm planning to go sightseeing in Kyoto."
+   },
+   {
+    "ja": "ホテルに 三泊 {宿泊}します。",
+    "kana": "ホテルに さんぱく {しゅくはく}します。",
+    "en": "I'm staying at the hotel for three nights."
+   },
+   {
+    "ja": "窓側の {座席}を お願いします。",
+    "kana": "まどがわの {ざせき}を おねがいします。",
+    "en": "A window seat, please."
+   },
+   {
+    "ja": "家族に お{土産}を 買います。",
+    "kana": "かぞくに お{みやげ}を かいます。",
+    "en": "I'll buy souvenirs for my family."
+   },
+   {
+    "ja": "ソウル{経由}で パリに 行きます。",
+    "kana": "ソウル{けいゆ}で パリに いきます。",
+    "en": "I'm going to Paris via Seoul."
+   },
+   {
+    "ja": "{あいにく} その 日は 満室です。",
+    "kana": "{あいにく} その ひは まんしつです。",
+    "en": "Unfortunately, we're fully booked that day."
+   }
+  ]
+ },
+ "16": {
+  "words": [
+   [
+    "渋滞|じゅうたい",
+    "congestion (e.g., traffic), delay"
+   ],
+   [
+    "衝突|しょうとつ",
+    "collision, conflict"
+   ],
+   [
+    "遭う|あう",
+    "to meet, to encounter (undesirable nuance)"
+   ],
+   [
+    "失う|うしなう",
+    "to lose, to part with"
+   ],
+   [
+    "奪う|うばう",
+    "to rob, to deprive"
+   ],
+   [
+    "転ぶ|ころぶ",
+    "to fall down, to fall over"
+   ],
+   [
+    "破る|やぶる",
+    "to tear; to violate; to defeat"
+   ],
+   [
+    "騙す|だます",
+    "to trick, to cheat, to deceive"
+   ],
+   [
+    "突然|とつぜん",
+    "abruptly, suddenly, unexpectedly"
+   ],
+   [
+    "うっかり|うっかり",
+    "carelessly; inadvertently"
+   ],
+   [
+    "思わず|おもわず",
+    "unintentional, spontaneous"
+   ],
+   [
+    "驚き|おどろき",
+    "surprise, astonishment, wonder"
+   ],
+   [
+    "運|うん",
+    "fortune, luck"
+   ],
+   [
+    "幸運|こううん",
+    "good luck, fortune"
+   ],
+   [
+    "起こる|おこる",
+    "to occur, to happen"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "電車で 足を 踏ま{れました}。",
+    "kana": "でんしゃで あしを ふま{れました}。",
+    "en": "Someone stepped on my foot on the train."
+   },
+   {
+    "ja": "弟に ケーキを 食べ{られた}。",
+    "kana": "おとうとに ケーキを たべ{られた}。",
+    "en": "My brother ate my cake."
+   },
+   {
+    "ja": "雨に 降ら{れて}、びしょぬれに なった。",
+    "kana": "あめに ふら{れて}、びしょぬれに なった。",
+    "en": "I got caught in the rain and got soaked."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "高速道路で ひどい {渋滞}に 遭った。",
+    "kana": "こうそくどうろで ひどい {じゅうたい}に あった。",
+    "en": "I got stuck in a terrible traffic jam on the motorway."
+   },
+   {
+    "ja": "駅の 階段で {転んで} しまった。",
+    "kana": "えきの かいだんで {ころんで} しまった。",
+    "en": "I fell on the station stairs."
+   },
+   {
+    "ja": "{うっかり} 財布を 忘れて きました。",
+    "kana": "{うっかり} さいふを わすれて きました。",
+    "en": "I carelessly forgot my wallet."
+   },
+   {
+    "ja": "{突然} 雨が 降り出した。",
+    "kana": "{とつぜん} あめが ふりだした。",
+    "en": "Suddenly it started to rain."
+   },
+   {
+    "ja": "変な メールに {騙されない} ように 気を つけて。",
+    "kana": "へんな メールに {だまされない} ように きを つけて。",
+    "en": "Be careful not to be fooled by strange emails."
+   },
+   {
+    "ja": "今日は {運}が 悪い 日だった。",
+    "kana": "きょうは {うん}が わるい ひだった。",
+    "en": "Today was an unlucky day."
+   }
+  ]
+ },
+ "17": {
+  "words": [
+   [
+    "気温|きおん",
+    "temperature (weather - not used for things)"
+   ],
+   [
+    "気候|きこう",
+    "climate"
+   ],
+   [
+    "湿度|しつど",
+    "humidity"
+   ],
+   [
+    "予報|よほう",
+    "forecast, prediction"
+   ],
+   [
+    "梅雨|つゆ",
+    "rainy season"
+   ],
+   [
+    "嵐|あらし",
+    "storm"
+   ],
+   [
+    "雷|かみなり",
+    "thunder"
+   ],
+   [
+    "霧|きり",
+    "fog, mist"
+   ],
+   [
+    "氷|こおり",
+    "ice, hail"
+   ],
+   [
+    "凍る|こおる",
+    "to freeze, to be frozen over, to congeal"
+   ],
+   [
+    "蒸し暑い|むしあつい",
+    "humid, sultry"
+   ],
+   [
+    "四季|しき",
+    "four seasons"
+   ],
+   [
+    "桜|さくら",
+    "cherry blossom, cherry tree"
+   ],
+   [
+    "太陽|たいよう",
+    "sun"
+   ],
+   [
+    "積もる|つもる",
+    "to pile up"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "外は 雨{みたい}だね。",
+    "kana": "そとは あめ{みたい}だね。",
+    "en": "Looks like it's raining outside."
+   },
+   {
+    "ja": "今日は 夏{みたいに} 暑い。",
+    "kana": "きょうは なつ{みたいに} あつい。",
+    "en": "It's as hot as summer today."
+   },
+   {
+    "ja": "明日は 雪が 降る{みたい}です。",
+    "kana": "あしたは ゆきが ふる{みたい}です。",
+    "en": "It looks like it'll snow tomorrow."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "今日の {気温}は 三十五度です。",
+    "kana": "きょうの {きおん}は さんじゅうごどです。",
+    "en": "Today's temperature is 35 degrees."
+   },
+   {
+    "ja": "天気{予報}に よると、明日は 晴れです。",
+    "kana": "てんき{よほう}に よると、あしたは はれです。",
+    "en": "According to the forecast, it'll be sunny tomorrow."
+   },
+   {
+    "ja": "{梅雨}に なると 毎日 雨です。",
+    "kana": "{つゆ}に なると まいにち あめです。",
+    "en": "In the rainy season it rains every day."
+   },
+   {
+    "ja": "日本の 夏は {蒸し暑い}です。",
+    "kana": "にほんの なつは {むしあつい}です。",
+    "en": "Japanese summers are hot and humid."
+   },
+   {
+    "ja": "日本には {四季}が あります。",
+    "kana": "にほんには {しき}が あります。",
+    "en": "Japan has four seasons."
+   },
+   {
+    "ja": "雪が 三十センチ {積もりました}。",
+    "kana": "ゆきが さんじゅっセンチ {つもりました}。",
+    "en": "Thirty centimetres of snow piled up."
+   }
+  ]
+ },
+ "18": {
+  "words": [
+   [
+    "自然|しぜん",
+    "nature, spontaneous"
+   ],
+   [
+    "環境|かんきょう",
+    "environment, circumstance"
+   ],
+   [
+    "植物|しょくぶつ",
+    "plant, vegetation"
+   ],
+   [
+    "生き物|いきもの",
+    "living thing, creature"
+   ],
+   [
+    "資源|しげん",
+    "resources"
+   ],
+   [
+    "砂漠|さばく",
+    "desert"
+   ],
+   [
+    "岸|きし",
+    "bank, coast, shore"
+   ],
+   [
+    "丘|おか",
+    "hill, height"
+   ],
+   [
+    "岩|いわ",
+    "rock"
+   ],
+   [
+    "泉|いずみ",
+    "spring, fountain"
+   ],
+   [
+    "芽|め",
+    "sprout"
+   ],
+   [
+    "作物|さくもつ",
+    "produce (e.g., agricultural), crops"
+   ],
+   [
+    "収穫|しゅうかく",
+    "harvest, crop, ingathering"
+   ],
+   [
+    "輝く|かがやく",
+    "to shine, to glitter, to sparkle"
+   ],
+   [
+    "宇宙|うちゅう",
+    "universe, cosmos, space"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "地域に {よって} 言葉が 違います。",
+    "kana": "ちいきに {よって} ことばが ちがいます。",
+    "en": "The language differs from region to region."
+   },
+   {
+    "ja": "季節に {よって} 山の 色が 変わる。",
+    "kana": "きせつに {よって} やまの いろが かわる。",
+    "en": "The mountains change colour with the seasons."
+   },
+   {
+    "ja": "人に {よって} 考え方は いろいろです。",
+    "kana": "ひとに {よって} かんがえかたは いろいろです。",
+    "en": "Ways of thinking vary from person to person."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "この 町は {自然}が 豊かです。",
+    "kana": "この まちは {しぜん}が ゆたかです。",
+    "en": "This town has a lot of nature."
+   },
+   {
+    "ja": "{環境}を 守る ために 何が できますか。",
+    "kana": "{かんきょう}を まもる ために なにが できますか。",
+    "en": "What can we do to protect the environment?"
+   },
+   {
+    "ja": "川には いろいろな {生き物}が います。",
+    "kana": "かわには いろいろな {いきもの}が います。",
+    "en": "All kinds of creatures live in the river."
+   },
+   {
+    "ja": "春に なると 木の {芽}が 出ます。",
+    "kana": "はるに なると きの {め}が でます。",
+    "en": "In spring, the trees start to bud."
+   },
+   {
+    "ja": "秋は 米の {収穫}の 季節です。",
+    "kana": "あきは こめの {しゅうかく}の きせつです。",
+    "en": "Autumn is the season for harvesting rice."
+   },
+   {
+    "ja": "夜空に 星が {輝いて} います。",
+    "kana": "よぞらに ほしが {かがやいて} います。",
+    "en": "Stars are shining in the night sky."
+   }
+  ]
+ },
+ "19": {
+  "words": [
+   [
+    "事件|じけん",
+    "event, affair, incident"
+   ],
+   [
+    "事実|じじつ",
+    "fact, truth, reality"
+   ],
+   [
+    "記事|きじ",
+    "article, news story"
+   ],
+   [
+    "記者|きしゃ",
+    "reporter"
+   ],
+   [
+    "政府|せいふ",
+    "government, administration"
+   ],
+   [
+    "首相|しゅしょう",
+    "Prime Minister"
+   ],
+   [
+    "国民|こくみん",
+    "national, people, citizen"
+   ],
+   [
+    "結果|けっか",
+    "result, consequence"
+   ],
+   [
+    "現代|げんだい",
+    "today, present-day"
+   ],
+   [
+    "世の中|よのなか",
+    "society, the world"
+   ],
+   [
+    "噂|うわさ",
+    "rumor, gossip"
+   ],
+   [
+    "インタビュー|インタビュー",
+    "interview"
+   ],
+   [
+    "予測|よそく",
+    "prediction, estimation"
+   ],
+   [
+    "現状|げんじょう",
+    "present condition, status quo"
+   ],
+   [
+    "一般|いっぱん",
+    "general, average"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "新聞に {よると}、また 値段が 上がる そうだ。",
+    "kana": "しんぶんに {よると}、また ねだんが あがるそうだ。",
+    "en": "According to the paper, prices are going up again."
+   },
+   {
+    "ja": "ニュースに {よると}、台風が 来る そうです。",
+    "kana": "ニュースに {よると}、たいふうが くる そうです。",
+    "en": "According to the news, a typhoon is coming."
+   },
+   {
+    "ja": "先生の 話に {よると}、明日は テストが ない そうです。",
+    "kana": "せんせいの はなしに {よると}、あしたは テストが ない そうです。",
+    "en": "According to the teacher, there's no test tomorrow."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "駅の 近くで {事件}が あった そうです。",
+    "kana": "えきの ちかくで {じけん}が あった そうです。",
+    "en": "Apparently something happened near the station."
+   },
+   {
+    "ja": "その {記事}を 読みましたか。",
+    "kana": "その {きじ}を よみましたか。",
+    "en": "Did you read that article?"
+   },
+   {
+    "ja": "選挙の {結果}が 出ました。",
+    "kana": "せんきょの {けっか}が でました。",
+    "en": "The election results are out."
+   },
+   {
+    "ja": "それは ただの {噂}ですよ。",
+    "kana": "それは ただの {うわさ}ですよ。",
+    "en": "That's just a rumour."
+   },
+   {
+    "ja": "{記者}が 社長に インタビューしました。",
+    "kana": "{きしゃ}が しゃちょうに インタビューしました。",
+    "en": "A reporter interviewed the company president."
+   },
+   {
+    "ja": "{世の中}は どんどん 変わって います。",
+    "kana": "{よのなか}は どんどん かわって います。",
+    "en": "The world keeps changing fast."
+   }
+  ]
+ },
+ "20": {
+  "words": [
+   [
+    "書類|しょるい",
+    "documents, official papers"
+   ],
+   [
+    "責任|せきにん",
+    "duty, responsibility"
+   ],
+   [
+    "作業|さぎょう",
+    "work, operation, manufacturing"
+   ],
+   [
+    "工場|こうば",
+    "factory, plant"
+   ],
+   [
+    "製品|せいひん",
+    "manufactured goods, finished goods"
+   ],
+   [
+    "管理|かんり",
+    "control, management (e.g., of a business)"
+   ],
+   [
+    "経営|けいえい",
+    "management, administration"
+   ],
+   [
+    "会議|かいぎ",
+    "business meeting; conference"
+   ],
+   [
+    "後輩|こうはい",
+    "junior members of a group"
+   ],
+   [
+    "苦労|くろう",
+    "hardship; suffering"
+   ],
+   [
+    "面倒|めんどう",
+    "trouble, attention"
+   ],
+   [
+    "企業|きぎょう",
+    "industry, business, undertaking"
+   ],
+   [
+    "支店|してん",
+    "branch store (office)"
+   ],
+   [
+    "機械|きかい",
+    "machine, machinery"
+   ],
+   [
+    "印刷|いんさつ",
+    "printing"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "部長は 新人に 資料を コピー{させた}。",
+    "kana": "ぶちょうは しんじんに しりょうを コピー{させた}。",
+    "en": "The manager had the new employee copy the documents."
+   },
+   {
+    "ja": "母は 子供に 野菜を 食べ{させます}。",
+    "kana": "はは は こどもに やさいを たべ{させます}。",
+    "en": "The mother makes her child eat vegetables."
+   },
+   {
+    "ja": "後輩に その 仕事を やら{せて} みよう。",
+    "kana": "こうはいに その しごとを やら{せて} みよう。",
+    "en": "Let's let our junior try that job."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "この {書類}を 明日までに お願いします。",
+    "kana": "この {しょるい}を あしたまでに おねがいします。",
+    "en": "Please have these documents done by tomorrow."
+   },
+   {
+    "ja": "私が この プロジェクトの {責任}者です。",
+    "kana": "わたしが この プロジェクトの {せきにん}しゃです。",
+    "en": "I'm the person responsible for this project."
+   },
+   {
+    "ja": "工場で 新しい {製品}を 作って います。",
+    "kana": "こうじょうで あたらしい {せいひん}を つくって います。",
+    "en": "They're making a new product at the factory."
+   },
+   {
+    "ja": "{後輩}に 仕事を 教えて います。",
+    "kana": "{こうはい}に しごとを おしえて います。",
+    "en": "I'm teaching the job to a junior colleague."
+   },
+   {
+    "ja": "この {作業}は 時間が かかります。",
+    "kana": "この {さぎょう}は じかんが かかります。",
+    "en": "This work takes time."
+   },
+   {
+    "ja": "会社を 始めた ころは {苦労}しました。",
+    "kana": "かいしゃを はじめた ころは {くろう}しました。",
+    "en": "It was hard when I first started the company."
+   }
+  ]
+ },
+ "21": {
+  "words": [
+   [
+    "許可|きょか",
+    "permission, approval"
+   ],
+   [
+    "確認|かくにん",
+    "affirmation, confirmation"
+   ],
+   [
+    "提出|ていしゅつ",
+    "presentation, submission, filing"
+   ],
+   [
+    "要求|ようきゅう",
+    "request, demand"
+   ],
+   [
+    "断る|ことわる",
+    "to refuse, to decline, to dismiss"
+   ],
+   [
+    "許す|ゆるす",
+    "to permit, to allow, to approve"
+   ],
+   [
+    "記入|きにゅう",
+    "entry, filling in of forms"
+   ],
+   [
+    "会合|かいごう",
+    "meeting, assembly"
+   ],
+   [
+    "承認|しょうにん",
+    "recognition, approval"
+   ],
+   [
+    "命じる|めいじる",
+    "to order, to command, to appoint"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "明日 休ま{せて ください}。",
+    "kana": "あした やすま{せて ください}。",
+    "en": "Please let me take tomorrow off."
+   },
+   {
+    "ja": "その 仕事は 私に やら{せて いただけませんか}。",
+    "kana": "その しごとは わたしに やら{せて いただけませんか}。",
+    "en": "Could you let me do that job?"
+   },
+   {
+    "ja": "少し 考え{させて ください}。",
+    "kana": "すこし かんがえ{させて ください}。",
+    "en": "Please let me think about it a little."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "写真を 撮る 前に {許可}を もらいましょう。",
+    "kana": "しゃしんを とる まえに {きょか}を もらいましょう。",
+    "en": "Let's get permission before taking photos."
+   },
+   {
+    "ja": "もう 一度 {確認}させて ください。",
+    "kana": "もう いちど {かくにん}させて ください。",
+    "en": "Please let me check once more."
+   },
+   {
+    "ja": "レポートは 金曜日までに {提出}して ください。",
+    "kana": "レポートは きんようびまでに {ていしゅつ}して ください。",
+    "en": "Please hand in the report by Friday."
+   },
+   {
+    "ja": "残業を 頼まれましたが、{断りました}。",
+    "kana": "ざんぎょうを たのまれましたが、{ことわりました}。",
+    "en": "I was asked to do overtime, but I said no."
+   },
+   {
+    "ja": "こちらに お名前を {記入}して ください。",
+    "kana": "こちらに おなまえを {きにゅう}して ください。",
+    "en": "Please fill in your name here."
+   },
+   {
+    "ja": "課長の {承認}が 必要です。",
+    "kana": "かちょうの {しょうにん}が ひつようです。",
+    "en": "We need the section chief's approval."
+   }
+  ]
+ },
+ "22": {
+  "words": [
+   [
+    "就職|しゅうしょく",
+    "finding employment"
+   ],
+   [
+    "面接|めんせつ",
+    "interview"
+   ],
+   [
+    "給料|きゅうりょう",
+    "salary, wages"
+   ],
+   [
+    "職業|しょくぎょう",
+    "occupation, business"
+   ],
+   [
+    "職|しょく",
+    "employment"
+   ],
+   [
+    "失業|しつぎょう",
+    "unemployment"
+   ],
+   [
+    "契約|けいやく",
+    "contract, compact, agreement"
+   ],
+   [
+    "才能|さいのう",
+    "talent, ability"
+   ],
+   [
+    "免許|めんきょ",
+    "license, permit, certificate"
+   ],
+   [
+    "候補|こうほ",
+    "candidacy"
+   ],
+   [
+    "求める|もとめる",
+    "to request, to ask for; to seek, to search for"
+   ],
+   [
+    "支給|しきゅう",
+    "payment, allowance"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "社長は 何時に {いらっしゃいますか}。",
+    "kana": "しゃちょうは なんじに {いらっしゃいますか}。",
+    "en": "What time will the president arrive?"
+   },
+   {
+    "ja": "先生が そう {おっしゃいました}。",
+    "kana": "せんせいが そう {おっしゃいました}。",
+    "en": "The teacher said so."
+   },
+   {
+    "ja": "この 資料を {ご覧になりましたか}。",
+    "kana": "この しりょうを {ごらんに なりましたか}。",
+    "en": "Have you seen this document?"
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "来年 IT企業に {就職}したいです。",
+    "kana": "らいねん アイティーきぎょうに {しゅうしょく}したいです。",
+    "en": "I want to get a job at an IT company next year."
+   },
+   {
+    "ja": "明日 {面接}が あります。",
+    "kana": "あした {めんせつ}が あります。",
+    "en": "I have an interview tomorrow."
+   },
+   {
+    "ja": "{給料}は 毎月 二十五日に 出ます。",
+    "kana": "{きゅうりょう}は まいつき にじゅうごにちに でます。",
+    "en": "Salaries are paid on the 25th of every month."
+   },
+   {
+    "ja": "車の {免許}を 持って いますか。",
+    "kana": "くるまの {めんきょ}を もって いますか。",
+    "en": "Do you have a driving licence?"
+   },
+   {
+    "ja": "一年の {契約}で 働いて います。",
+    "kana": "いちねんの {けいやく}で はたらいて います。",
+    "en": "I'm working on a one-year contract."
+   },
+   {
+    "ja": "どんな {職業}に 興味が ありますか。",
+    "kana": "どんな {しょくぎょう}に きょうみが ありますか。",
+    "en": "What kind of job are you interested in?"
+   }
+  ]
+ },
+ "23": {
+  "words": [
+   [
+    "名刺|めいし",
+    "(name) card; business card"
+   ],
+   [
+    "少々|しょうしょう",
+    "a little; short (time) (formal for 少し (すこし))"
+   ],
+   [
+    "お辞儀|おじぎ",
+    "bow"
+   ],
+   [
+    "歓迎|かんげい",
+    "welcome, reception"
+   ],
+   [
+    "礼|れい",
+    "expression of gratitude; bow"
+   ],
+   [
+    "申し訳|もうしわけ",
+    "apology, excuse"
+   ],
+   [
+    "目上|めうえ",
+    "person of higher status; one's senior"
+   ],
+   [
+    "正式|せいしき",
+    "official, formal"
+   ],
+   [
+    "いらっしゃい|いらっしゃい",
+    "welcome"
+   ],
+   [
+    "お目に掛かる|おめにかかる",
+    "meet ~, see ~"
+   ],
+   [
+    "敬意|けいい",
+    "respect, honor"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "明日 三時に {まいります}。",
+    "kana": "あした さんじに {まいります}。",
+    "en": "I'll come at three tomorrow."
+   },
+   {
+    "ja": "山田と {申します}。",
+    "kana": "やまだと {もうします}。",
+    "en": "My name is Yamada."
+   },
+   {
+    "ja": "資料は 私が 準備 {いたします}。",
+    "kana": "しりょうは わたしが じゅんび {いたします}。",
+    "en": "I'll prepare the materials."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "{名刺}を どうぞ。",
+    "kana": "{めいし}を どうぞ。",
+    "en": "Here is my business card."
+   },
+   {
+    "ja": "{少々} お待ち ください。",
+    "kana": "{しょうしょう} おまち ください。",
+    "en": "Please wait a moment."
+   },
+   {
+    "ja": "{申し訳}ございません。",
+    "kana": "{もうしわけ}ございません。",
+    "en": "I'm terribly sorry."
+   },
+   {
+    "ja": "{目上}の 人には 敬語を 使います。",
+    "kana": "{めうえ}の ひとには けいごを つかいます。",
+    "en": "We use polite language with people of higher status."
+   },
+   {
+    "ja": "初めて {お目にかかります}。",
+    "kana": "はじめて {おめにかかります}。",
+    "en": "It's a pleasure to meet you."
+   },
+   {
+    "ja": "新しい 社員を {歓迎}します。",
+    "kana": "あたらしい しゃいんを {かんげい}します。",
+    "en": "We welcome our new staff."
+   }
+  ]
+ },
+ "24": {
+  "words": [
+   [
+    "消防|しょうぼう",
+    "fire fighting, fire department"
+   ],
+   [
+    "救助|きゅうじょ",
+    "relief, aid, rescue"
+   ],
+   [
+    "救う|すくう",
+    "to rescue from, to help out of"
+   ],
+   [
+    "至急|しきゅう",
+    "urgent, pressing"
+   ],
+   [
+    "慌てる|あわてる",
+    "to become confused、to panic"
+   ],
+   [
+    "溺れる|おぼれる",
+    "to be drowned, to indulge in"
+   ],
+   [
+    "火災|かさい",
+    "conflagration, fire"
+   ],
+   [
+    "強盗|ごうとう",
+    "robbery, burglary"
+   ],
+   [
+    "停電|ていでん",
+    "failure of electricity"
+   ],
+   [
+    "用心|ようじん",
+    "care, precaution, caution"
+   ],
+   [
+    "備える|そなえる",
+    "to prepare, to furnish, to store"
+   ],
+   [
+    "避ける|さける",
+    "to avoid (physical contact); to ward off, to avert"
+   ],
+   [
+    "捕まる|つかまる",
+    "to be arrested; to be caught"
+   ],
+   [
+    "飛び出す|とびだす",
+    "to jump out, to rush out, to fly out"
+   ],
+   [
+    "万一|まんいち",
+    "by some chance, if by any chance"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "寝坊して、飛行機に 乗り遅れる{ところだった}。",
+    "kana": "ねぼうして、ひこうきに のりおくれる{ところだった}。",
+    "en": "I overslept and almost missed my flight."
+   },
+   {
+    "ja": "もう 少しで 車に ひかれる{ところでした}。",
+    "kana": "もう すこしで くるまに ひかれる{ところでした}。",
+    "en": "I was almost hit by a car."
+   },
+   {
+    "ja": "大事な 約束を 忘れる{ところだった}。",
+    "kana": "だいじな やくそくを わすれる{ところだった}。",
+    "en": "I nearly forgot an important appointment."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "火事の ときは {消防}に 電話して ください。",
+    "kana": "かじの ときは {しょうぼう}に でんわして ください。",
+    "en": "In case of fire, please call the fire department."
+   },
+   {
+    "ja": "{至急} 救急車を お願いします。",
+    "kana": "{しきゅう} きゅうきゅうしゃを おねがいします。",
+    "en": "Please send an ambulance right away."
+   },
+   {
+    "ja": "{慌てないで}、ゆっくり 話して ください。",
+    "kana": "{あわてないで}、ゆっくり はなして ください。",
+    "en": "Don't panic, speak slowly."
+   },
+   {
+    "ja": "昨日の 夜、{停電}が ありました。",
+    "kana": "きのうの よる、{ていでん}が ありました。",
+    "en": "There was a power cut last night."
+   },
+   {
+    "ja": "地震に {備えて} 水を 買って おきます。",
+    "kana": "じしんに {そなえて} みずを かって おきます。",
+    "en": "I keep water in stock in case of an earthquake."
+   },
+   {
+    "ja": "子供が 道に {飛び出して} きた。",
+    "kana": "こどもが みちに {とびだして} きた。",
+    "en": "A child ran out into the road."
+   }
+  ]
+ },
+ "25": {
+  "words": [
+   [
+    "禁止|きんし",
+    "prohibition, ban"
+   ],
+   [
+    "禁煙|きんえん",
+    "No Smoking"
+   ],
+   [
+    "駐車|ちゅうしゃ",
+    "parking (e.g., car)"
+   ],
+   [
+    "迷惑|めいわく",
+    "trouble, bother, annoyance"
+   ],
+   [
+    "常識|じょうしき",
+    "common sense"
+   ],
+   [
+    "行儀|ぎょうぎ",
+    "manners"
+   ],
+   [
+    "礼儀|れいぎ",
+    "manners, courtesy, etiquette"
+   ],
+   [
+    "作法|さほう",
+    "manners, etiquette, propriety"
+   ],
+   [
+    "守る|まもる",
+    "to protect; to abide (by the rules)"
+   ],
+   [
+    "従う|したがう",
+    "to abide (by the rules), to obey"
+   ],
+   [
+    "違反|いはん",
+    "violation (of law), infringement"
+   ],
+   [
+    "列|れつ",
+    "queue, line, row"
+   ],
+   [
+    "信号|しんごう",
+    "traffic lights, signal, semaphore"
+   ],
+   [
+    "伝統|でんとう",
+    "tradition, convention"
+   ],
+   [
+    "態度|たいど",
+    "attitude, manner"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "この 寮では 夜 十時以降は 静かに する{ことに なって いる}。",
+    "kana": "この りょうでは よる じゅうじいこうは しずかに する{ことに なって いる}。",
+    "en": "In this dorm we're supposed to be quiet after ten."
+   },
+   {
+    "ja": "日本では 家に 入る 時 靴を 脱ぐ{ことに なって います}。",
+    "kana": "にほんでは いえに はいる とき くつを ぬぐ{ことに なって います}。",
+    "en": "In Japan you take off your shoes when you enter a house."
+   },
+   {
+    "ja": "ゴミは 朝 八時までに 出す{ことに なって います}。",
+    "kana": "ゴミは あさ はちじまでに だす{ことに なって います}。",
+    "en": "Rubbish has to be put out by eight in the morning."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "ここは 駐車{禁止}です。",
+    "kana": "ここは ちゅうしゃ{きんし}です。",
+    "en": "No parking here."
+   },
+   {
+    "ja": "電車で 大声で 話すと {迷惑}です。",
+    "kana": "でんしゃで おおごえで はなすと {めいわく}です。",
+    "en": "Talking loudly on the train bothers people."
+   },
+   {
+    "ja": "約束の 時間を {守る}のは 大切です。",
+    "kana": "やくそくの じかんを {まもる}のは たいせつです。",
+    "en": "It's important to be on time."
+   },
+   {
+    "ja": "みんな {列}に 並んで 待って います。",
+    "kana": "みんな {れつ}に ならんで まって います。",
+    "en": "Everyone is waiting in line."
+   },
+   {
+    "ja": "赤{信号}で 渡っては いけません。",
+    "kana": "あか{しんごう}で わたっては いけません。",
+    "en": "You mustn't cross on a red light."
+   },
+   {
+    "ja": "それは 日本の {常識}です。",
+    "kana": "それは にほんの {じょうしき}です。",
+    "en": "That's common sense in Japan."
+   }
+  ]
+ },
+ "26": {
+  "words": [
+   [
+    "携帯|けいたい",
+    "carrying something; mobile telephone"
+   ],
+   [
+    "機能|きのう",
+    "function, faculty"
+   ],
+   [
+    "操作|そうさ",
+    "operation, management, processing"
+   ],
+   [
+    "通信|つうしん",
+    "correspondence, communications"
+   ],
+   [
+    "繋がる|つながる",
+    "to be connected to, to be related to"
+   ],
+   [
+    "繋ぐ|つなぐ",
+    "to tie, to fasten, to connect"
+   ],
+   [
+    "スイッチ|スイッチ",
+    "switch"
+   ],
+   [
+    "自動|じどう",
+    "automatic, self-motion"
+   ],
+   [
+    "電子|でんし",
+    "electron; electronic"
+   ],
+   [
+    "カード|カード",
+    "card, curd"
+   ],
+   [
+    "メモ|メモ",
+    "memorandum, note"
+   ],
+   [
+    "コード|コード",
+    "code; cord; chord"
+   ],
+   [
+    "用いる|もちいる",
+    "to use, to make use of"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "テレビを つけた{まま} 寝て しまった。",
+    "kana": "テレビを つけた{まま} ねて しまった。",
+    "en": "I fell asleep with the TV on."
+   },
+   {
+    "ja": "窓を 開けた{まま} 出かけないで。",
+    "kana": "まどを あけた{まま} でかけないで。",
+    "en": "Don't go out with the window open."
+   },
+   {
+    "ja": "靴を はいた{まま} 入って ください。",
+    "kana": "くつを はいた{まま} はいって ください。",
+    "en": "Please come in with your shoes on."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "{携帯}の 電池が なくなりそうです。",
+    "kana": "{けいたい}の でんちが なくなりそうです。",
+    "en": "My phone battery is about to run out."
+   },
+   {
+    "ja": "Wi-Fiに {繋がりません}。",
+    "kana": "ワイファイに {つながりません}。",
+    "en": "I can't connect to the Wi-Fi."
+   },
+   {
+    "ja": "この アプリの {操作}は 簡単です。",
+    "kana": "この アプリの {そうさ}は かんたんです。",
+    "en": "This app is easy to use."
+   },
+   {
+    "ja": "新しい スマホは {機能}が 多いです。",
+    "kana": "あたらしい スマホは {きのう}が おおいです。",
+    "en": "The new smartphone has lots of features."
+   },
+   {
+    "ja": "電源の {スイッチ}を 入れて ください。",
+    "kana": "でんげんの {スイッチ}を いれて ください。",
+    "en": "Please turn on the power switch."
+   },
+   {
+    "ja": "ドアは {自動}で 閉まります。",
+    "kana": "ドアは {じどう}で しまります。",
+    "en": "The door closes automatically."
+   }
+  ]
+ },
+ "27": {
+  "words": [
+   [
+    "祝う|いわう",
+    "to congratulate, to celebrate"
+   ],
+   [
+    "祝い|いわい",
+    "celebration, festival"
+   ],
+   [
+    "贈る|おくる",
+    "to present, to give to, to award to"
+   ],
+   [
+    "おめでとう|おめでとう",
+    "Congratulations!, an auspicious occasion!"
+   ],
+   [
+    "記念|きねん",
+    "commemoration, memory"
+   ],
+   [
+    "飾り|かざり",
+    "decoration"
+   ],
+   [
+    "婚約|こんやく",
+    "engagement, betrothal"
+   ],
+   [
+    "誕生|たんじょう",
+    "birth"
+   ],
+   [
+    "包み|つつみ",
+    "bundle, package"
+   ],
+   [
+    "似合う|にあう",
+    "to suit (a person), to match (clothing), (something) becomes (someone)"
+   ],
+   [
+    "クリスマス|クリスマス",
+    "Christmas"
+   ],
+   [
+    "ドレス|ドレス",
+    "dress"
+   ],
+   [
+    "暮れ|くれ",
+    "year end,"
+   ],
+   [
+    "見送り|みおくり",
+    "seeing one off"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "母に 早く 帰る{ように 言われました}。",
+    "kana": "ははに はやく かえる{ように いわれました}。",
+    "en": "My mother told me to come home early."
+   },
+   {
+    "ja": "先生は 学生に 遅れない{ように 言いました}。",
+    "kana": "せんせいは がくせいに おくれない{ように いいました}。",
+    "en": "The teacher told the students not to be late."
+   },
+   {
+    "ja": "田中さんに 電話する{ように 言って} ください。",
+    "kana": "たなかさんに でんわする{ように いって} ください。",
+    "en": "Please tell Mr Tanaka to call me."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "誕生日 {おめでとう}！",
+    "kana": "たんじょうび {おめでとう}！",
+    "en": "Happy birthday!"
+   },
+   {
+    "ja": "友達の 結婚を みんなで {祝いました}。",
+    "kana": "ともだちの けっこんを みんなで {いわいました}。",
+    "en": "We all celebrated our friend's wedding."
+   },
+   {
+    "ja": "母の 日に 花を {贈りました}。",
+    "kana": "ははの ひに はなを {おくりました}。",
+    "en": "I gave my mother flowers on Mother's Day."
+   },
+   {
+    "ja": "二人の {婚約}が 決まりました。",
+    "kana": "ふたりの {こんやく}が きまりました。",
+    "en": "The two of them got engaged."
+   },
+   {
+    "ja": "卒業の {記念}に 写真を 撮りましょう。",
+    "kana": "そつぎょうの {きねん}に しゃしんを とりましょう。",
+    "en": "Let's take a photo to remember graduation."
+   },
+   {
+    "ja": "その ドレス、よく {似合います}ね。",
+    "kana": "その ドレス、よく {にあいます}ね。",
+    "en": "That dress really suits you."
+   }
+  ]
+ },
+ "28": {
+  "words": [
+   [
+    "賛成|さんせい",
+    "approval, agreement"
+   ],
+   [
+    "反対|はんたい",
+    "oppose, opposition, resistance"
+   ],
+   [
+    "意見|いけん",
+    "opinion, view, idea"
+   ],
+   [
+    "議論|ぎろん",
+    "argument, discussion, dispute"
+   ],
+   [
+    "結論|けつろん",
+    "conclusion"
+   ],
+   [
+    "解決|かいけつ",
+    "settlement, solution, resolution"
+   ],
+   [
+    "明らか|あきらか",
+    "obvious, clear"
+   ],
+   [
+    "感想|かんそう",
+    "(one's) impressions, (one's) thoughts"
+   ],
+   [
+    "考え|かんがえ",
+    "thinking, thought, ideas"
+   ],
+   [
+    "一致|いっち",
+    "agreement; conformity"
+   ],
+   [
+    "表す|あらわす",
+    "to express, to show"
+   ],
+   [
+    "疑う|うたがう",
+    "to doubt, to distrust"
+   ],
+   [
+    "効果|こうか",
+    "effect, result"
+   ],
+   [
+    "結局|けっきょく",
+    "after all, eventually"
+   ],
+   [
+    "必ずしも|かならずしも",
+    "(not) always, (not) necessarily"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "毎日 練習して いるから、上手な{わけだ}。",
+    "kana": "まいにち れんしゅうして いるから、じょうずな{わけだ}。",
+    "en": "She practises every day, so no wonder she's good."
+   },
+   {
+    "ja": "十年 住んで いたんですか。それで 詳しい{わけです}ね。",
+    "kana": "じゅうねん すんで いたんですか。それで くわしい{わけです}ね。",
+    "en": "You lived there ten years? That's why you know it so well."
+   },
+   {
+    "ja": "窓が 開いて いる。寒い{わけだ}。",
+    "kana": "まどが あいて いる。さむい{わけだ}。",
+    "en": "The window is open. No wonder it's cold."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "その 意見に {賛成}です。",
+    "kana": "その いけんに {さんせい}です。",
+    "en": "I agree with that opinion."
+   },
+   {
+    "ja": "みんなで {議論}して 決めましょう。",
+    "kana": "みんなで {ぎろん}して きめましょう。",
+    "en": "Let's discuss it and decide together."
+   },
+   {
+    "ja": "まだ {結論}が 出て いません。",
+    "kana": "まだ {けつろん}が でて いません。",
+    "en": "We haven't reached a conclusion yet."
+   },
+   {
+    "ja": "映画の {感想}を 聞かせて ください。",
+    "kana": "えいがの {かんそう}を きかせて ください。",
+    "en": "Please tell me what you thought of the film."
+   },
+   {
+    "ja": "{結局}、旅行は 行かない ことに した。",
+    "kana": "{けっきょく}、りょこうは いかない ことに した。",
+    "en": "In the end, we decided not to go on the trip."
+   },
+   {
+    "ja": "高い 物が {必ずしも} いいとは 限らない。",
+    "kana": "たかい ものが {かならずしも} いいとは かぎらない。",
+    "en": "Expensive things aren't always good."
+   }
+  ]
+ },
+ "29": {
+  "words": [
+   [
+    "将来|しょうらい",
+    "(in the) future; prospects"
+   ],
+   [
+    "夢|ゆめ",
+    "a dream"
+   ],
+   [
+    "目標|もくひょう",
+    "mark, objective, target"
+   ],
+   [
+    "希望|きぼう",
+    "hope, wish, aspiration"
+   ],
+   [
+    "期待|きたい",
+    "expectation, anticipation, hope"
+   ],
+   [
+    "努力|どりょく",
+    "great effort, exertion, endeavor"
+   ],
+   [
+    "実現|じつげん",
+    "implementation, materialization, realization"
+   ],
+   [
+    "未来|みらい",
+    "future (life tense)"
+   ],
+   [
+    "決心|けっしん",
+    "determination, resolution"
+   ],
+   [
+    "諦める|あきらめる",
+    "to give up, to abandon"
+   ],
+   [
+    "今後|こんご",
+    "from now on, hereafter"
+   ],
+   [
+    "チャンス|チャンス",
+    "chance, opportunity"
+   ],
+   [
+    "理想|りそう",
+    "ideal"
+   ],
+   [
+    "目的|もくてき",
+    "purpose, goal, aim"
+   ]
+  ],
+  "extra": [],
+  "examples": [
+   {
+    "ja": "来年 日本の 大学院に 行こう{と 思って います}。",
+    "kana": "らいねん にほんの だいがくいんに いこう{と おもって います}。",
+    "en": "I'm thinking of going to graduate school in Japan next year."
+   },
+   {
+    "ja": "夏休みに 運転免許を 取ろう{と 思って いる}。",
+    "kana": "なつやすみに うんてんめんきょを とろう{と おもって いる}。",
+    "en": "I'm planning to get my driving licence over the summer holidays."
+   },
+   {
+    "ja": "今年こそ たばこを やめよう{と 思います}。",
+    "kana": "ことしこそ たばこを やめよう{と おもいます}。",
+    "en": "This year I'm really going to quit smoking."
+   }
+  ],
+  "sentences": [
+   {
+    "ja": "私の {夢}は 自分の 店を 持つ ことです。",
+    "kana": "わたしの {ゆめ}は じぶんの みせを もつ ことです。",
+    "en": "My dream is to have my own shop."
+   },
+   {
+    "ja": "今年の {目標}は N2に 合格する ことです。",
+    "kana": "ことしの {もくひょう}は エヌツーに ごうかくする ことです。",
+    "en": "My goal this year is to pass N2."
+   },
+   {
+    "ja": "努力すれば、夢は きっと {実現}します。",
+    "kana": "どりょくすれば、ゆめは きっと {じつげん}します。",
+    "en": "If you work hard, your dream will come true."
+   },
+   {
+    "ja": "最後まで {諦めないで} ください。",
+    "kana": "さいごまで {あきらめないで} ください。",
+    "en": "Please don't give up until the end."
+   },
+   {
+    "ja": "{今後}も よろしく お願いします。",
+    "kana": "{こんご}も よろしく おねがいします。",
+    "en": "I look forward to working with you from now on."
+   },
+   {
+    "ja": "これは 大きな {チャンス}です。",
+    "kana": "これは おおきな {チャンス}です。",
+    "en": "This is a big chance."
+   }
+  ]
+ }
+}

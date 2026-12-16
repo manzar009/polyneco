@@ -1,0 +1,248 @@
+## 1
+W: bonjour=hello; bonsoir=good evening; salut=hi, bye; au revoir=goodbye; à bientôt=see you soon; à demain=see you tomorrow; merci=thank you; de rien=you're welcome; s'il vous plaît=please; pardon=sorry, excuse me; monsieur=sir, Mr; madame=madam, Mrs
+{Bonjour}, madame Martin !|Hello, Mrs Martin!
+{Salut} Léa, ça va ?|Hi Léa, how are you?
+Merci beaucoup ! — {De rien}.|Thank you very much! — You're welcome.
+Un café, {s'il vous plaît}.|A coffee, please.
+{Pardon}, monsieur, où est la gare ?|Excuse me, sir, where's the station?
+Au revoir, {à demain} !|Goodbye, see you tomorrow!
+## 2
+W: nom=name; s'appeler=to be called; être=to be; je=I; tu=you; il=he; elle=she; vous=you (formal); étudiant=student; enchanté=pleased to meet you; aussi=also; prénom=first name
+Je {m'appelle} Hugo. Et toi ?|My name is Hugo. And you?
+Quel est votre {nom} ?|What's your name?
+Je {suis} étudiante.|I'm a student.
+{Enchanté}, Camille.|Pleased to meet you, Camille.
+Il est {étudiant} à Lyon.|He's a student in Lyon.
+Moi {aussi}, je suis de Paris.|I'm from Paris too.
+## 3
+W: pays=country; langue=language; France=France; Canada=Canada; français=French; anglais=English; espagnol=Spanish; ville=city; parler=to speak; un peu=a little; Japon=Japan; européen=European
+Je viens du {Canada}.|I come from Canada.
+Je parle {un peu} anglais.|I speak a little English.
+Le {français} est une belle langue.|French is a beautiful language.
+De quel {pays} es-tu ?|Which country are you from?
+Marseille est une grande {ville}.|Marseille is a big city.
+Ils {parlent} espagnol et français.|They speak Spanish and French.
+## 4
+W: famille=family; père=father; mère=mother; frère=brother; sœur=sister; fils=son; fille=daughter; grand-père=grandfather; grand-mère=grandmother; parents=parents; enfant=child; oncle=uncle
+Voici ma {famille}.|This is my family.
+L'{oncle} de Paul habite à Nice.|Paul's uncle lives in Nice.
+J'ai une {sœur} et deux frères.|I have a sister and two brothers.
+Ma {grand-mère} a quatre-vingts ans.|My grandmother is eighty.
+Leur {fils} s'appelle Lucas.|Their son is called Lucas.
+Mes {parents} habitent à la campagne.|My parents live in the countryside.
+## 5
+W: un=one; deux=two; trois=three; cinq=five; dix=ten; vingt=twenty; trente=thirty; an=year; âge=age; numéro=number; combien=how many; quel=which, what
+J'ai vingt {ans}.|I'm twenty.
+Quel {âge} as-tu ?|How old are you?
+J'ai deux {enfants}.|I have two children.
+Quel est ton {numéro} de téléphone ?|What's your phone number?
+Les {trois} frères sont à l'école.|The three brothers are at school.
+{Combien} de sœurs as-tu ?|How many sisters do you have?
+## 6
+W: travail=work; travailler=to work; médecin=doctor; professeur=teacher; serveur=waiter; ingénieur=engineer; infirmière=nurse; bureau=office; hôpital=hospital; magasin=shop; entreprise=company; cuisinier=cook
+J'{ai} un travail intéressant.|I have an interesting job.
+Ma mère est {médecin}.|My mother is a doctor.
+Il {travaille} dans un hôpital.|He works in a hospital.
+Mon {bureau} est en ville.|My office is in town.
+Tu as un {magasin} ?|Do you have a shop?
+Elle est {infirmière}.|She's a nurse.
+## 7
+W: aujourd'hui=today; demain=tomorrow; hier=yesterday; lundi=Monday; mardi=Tuesday; mercredi=Wednesday; jeudi=Thursday; vendredi=Friday; samedi=Saturday; dimanche=Sunday; semaine=week; heure=hour
+{Aujourd'hui}, c'est lundi.|Today is Monday.
+Le {samedi} est mon jour préféré.|Saturday is my favourite day.
+J'ai un cours {mardi}.|I have a class on Tuesday.
+La {semaine} est longue.|The week is long.
+{Demain}, je suis libre.|Tomorrow I'm free.
+Le magasin est fermé le {dimanche}.|The shop is closed on Sundays.
+## 8
+W: se lever=to get up; petit-déjeuner=breakfast; douche=shower; tôt=early; tard=late; toujours=always; jamais=never; matin=morning; soir=evening; il y a=there is; dormir=to sleep; d'abord=first
+Il y a du {café} dans la cuisine.|There's coffee in the kitchen.
+Le {matin}, je bois un thé.|In the morning I drink a tea.
+Je prends une {douche} le soir.|I take a shower in the evening.
+Je me lève {tôt}.|I get up early.
+Je prends le {petit-déjeuner} à sept heures.|I have breakfast at seven.
+Je travaille {tard} le jeudi.|I work late on Thursdays.
+## 9
+W: nourriture=food; pain=bread; riz=rice; poulet=chicken; poisson=fish; viande=meat; œuf=egg; fromage=cheese; fruit=fruit; pomme=apple; légume=vegetable; manger=to eat
+Je ne mange pas de {viande}.|I don't eat meat.
+Le {fromage} français est très bon.|French cheese is very good.
+Il n'aime pas le {poisson}.|He doesn't like fish.
+Je mange une {pomme} tous les jours.|I eat an apple every day.
+Elle mange du {riz} avec du poulet.|She eats rice with chicken.
+Ce n'est pas du {pain} frais.|That isn't fresh bread.
+## 10
+W: café=coffee; thé=tea; eau=water; lait=milk; jus=juice; bière=beer; vin=wine; verre=glass; tasse=cup; boire=to drink; chaud=hot; froid=cold
+Est-ce que tu veux un {café} ?|Would you like a coffee?
+Un {verre} d'eau, s'il vous plaît.|A glass of water, please.
+Qu'est-ce que vous {buvez} ?|What are you drinking?
+Le thé est trop {chaud}.|The tea is too hot.
+Tu prends du {lait} ?|Do you take milk?
+Un {jus} d'orange, s'il vous plaît.|An orange juice, please.
+## 11
+W: maison=house; appartement=flat; cuisine=kitchen; chambre=bedroom; salle de bains=bathroom; salon=living room; table=table; chaise=chair; lit=bed; fenêtre=window; porte=door; habiter=to live
+J'{habite} dans un petit appartement.|I live in a small flat.
+La {cuisine} est grande.|The kitchen is big.
+Ma {chambre} est à côté du salon.|My bedroom is next to the living room.
+Nous mangeons à la {table} du salon.|We eat at the living-room table.
+Tu fermes la {fenêtre} ?|Will you close the window?
+Ils regardent la télé dans le {salon}.|They watch TV in the living room.
+## 12
+W: banque=bank; pharmacie=pharmacy; supermarché=supermarket; parc=park; rue=street; place=square; gare=station; musée=museum; restaurant=restaurant; cinéma=cinema; quartier=neighbourhood; aller=to go
+Je {vais} à la banque.|I'm going to the bank.
+Tu vas au {cinéma} ce soir ?|Are you going to the cinema tonight?
+Il y a une {pharmacie} dans la rue.|There's a pharmacy in the street.
+Mon {quartier} est calme.|My neighbourhood is quiet.
+Nous allons au {musée} le dimanche.|We go to the museum on Sundays.
+La {gare} est près d'ici.|The station is near here.
+## 13
+W: droite=right; gauche=left; tout droit=straight on; loin=far; près=near; ici=here; là-bas=over there; carte=map; coin=corner; chercher=to look for; perdu=lost; tourner=to turn
+Je vais {chercher} la poste.|I'm going to look for the post office.
+Tournez à {gauche}.|Turn left.
+Allez {tout droit}.|Go straight on.
+C'est {loin} d'ici ?|Is it far from here?
+La banque est au {coin} de la rue.|The bank is on the corner of the street.
+Je suis {perdu}.|I'm lost.
+## 14
+W: acheter=to buy; prix=price; cher=expensive; pas cher=cheap; argent=money; carte bancaire=bank card; euro=euro; sac=bag; marché=market; payer=to pay; ouvert=open; fermé=closed
+Ça coûte {combien} ?|How much is it?
+C'est trop {cher}.|It's too expensive.
+Je vais {acheter} des légumes.|I'm going to buy some vegetables.
+Je {paie} par carte.|I pay by card.
+Mon {sac} est rouge.|My bag is red.
+Le {marché} est ouvert le samedi.|The market is open on Saturdays.
+## 15
+W: vêtements=clothes; chemise=shirt; t-shirt=T-shirt; pantalon=trousers; jupe=skirt; robe=dress; chaussures=shoes; manteau=coat; rouge=red; bleu=blue; noir=black; blanc=white
+Cette {robe} est belle.|This dress is beautiful.
+Ces {chaussures} sont trop petites.|These shoes are too small.
+Ce {manteau} est noir.|This coat is black.
+J'aime ce {pantalon} bleu.|I like these blue trousers.
+Cette {chemise} est blanche.|This shirt is white.
+Ces {vêtements} sont neufs.|These clothes are new.
+## 16
+W: temps=weather; soleil=sun; pluie=rain; vent=wind; nuage=cloud; neige=snow; parapluie=umbrella; il pleut=it's raining; il fait beau=the weather's nice; degré=degree; été=summer; hiver=winter
+Quel {temps} fait-il ?|What's the weather like?
+{Il pleut} depuis ce matin.|It's been raining since this morning.
+Il fait vingt {degrés}.|It's twenty degrees.
+Prends ton {parapluie} !|Take your umbrella!
+Il y a beaucoup de {vent}.|It's very windy.
+En {hiver}, il y a de la neige.|In winter there's snow.
+## 17
+W: lire=to read; livre=book; musique=music; film=film; danser=to dance; chanter=to sing; cuisiner=to cook; dessiner=to draw; voyager=to travel; photo=photo; guitare=guitar; temps libre=free time
+Le film commence à huit {heures}.|The film starts at eight o'clock.
+Dans mon {temps libre}, je lis.|In my free time I read.
+Je joue de la {guitare}.|I play the guitar.
+Elle aime {chanter}.|She likes singing.
+Ce {livre} est passionnant.|This book is gripping.
+Il est dix heures et {demie}.|It's half past ten.
+## 18
+W: sport=sport; football=football; jouer=to play; courir=to run; nager=to swim; équipe=team; match=match; piscine=swimming pool; vélo=bike; gagner=to win; ballon=ball; aimer=to like, to love
+J'{aime} le football.|I like football.
+Il {déteste} courir.|He hates running.
+Je vais à la {piscine} le mercredi.|I go to the pool on Wednesdays.
+Notre {équipe} gagne souvent.|Our team often wins.
+Le {match} est à quinze heures.|The match is at three p.m.
+Je fais du {vélo} le week-end.|I go cycling at the weekend.
+## 19
+W: corps=body; tête=head; main=hand; pied=foot; œil=eye; yeux=eyes; bouche=mouth; bras=arm; jambe=leg; ventre=stomach; malade=ill; pouvoir=can
+Je ne {peux} pas venir, je suis malade.|I can't come, I'm ill.
+Tu {veux} un verre d'eau ?|Do you want a glass of water?
+J'ai mal à la {tête}.|I have a headache.
+Il a les {yeux} bleus.|He has blue eyes.
+Lave-toi les {mains}.|Wash your hands.
+Je suis {malade} aujourd'hui.|I'm ill today.
+## 20
+W: content=happy; triste=sad; fatigué=tired; en colère=angry; nerveux=nervous; calme=calm; inquiet=worried; heureux=happy; faire=to do, to make; peur=fear; sentir=to feel; ennui=boredom
+Qu'est-ce que tu {fais} ce soir ?|What are you doing tonight?
+Je suis {fatigué} après le travail.|I'm tired after work.
+Pourquoi es-tu {triste} ?|Why are you sad?
+Elle est très {heureuse}.|She's very happy.
+J'ai {peur} des chiens.|I'm afraid of dogs.
+Ne sois pas {inquiet}.|Don't be worried.
+## 21
+W: animal=animal; chien=dog; chat=cat; oiseau=bird; cheval=horse; vache=cow; poisson rouge=goldfish; souris=mouse; ferme=farm; lapin=rabbit; donner=to give; manger=to eat
+Je donne du {lait} au chat.|I give the cat some milk.
+Mon {chien} s'appelle Max.|My dog is called Max.
+Il y a des vaches à la {ferme}.|There are cows on the farm.
+Le {chat} dort sur le lit.|The cat is sleeping on the bed.
+Les {oiseaux} chantent le matin.|The birds sing in the morning.
+Ma sœur a un {lapin}.|My sister has a rabbit.
+## 22
+W: école=school; classe=class; élève=pupil; examen=exam; devoirs=homework; cahier=exercise book; stylo=pen; tableau=board; apprendre=to learn; étudier=to study; question=question; réponse=answer
+Je me {réveille} à sept heures pour l'école.|I wake up at seven for school.
+J'ai un {examen} demain.|I have an exam tomorrow.
+Je fais mes {devoirs} le soir.|I do my homework in the evening.
+Tu as un {stylo} ?|Do you have a pen?
+Le professeur écrit au {tableau}.|The teacher writes on the board.
+J'ai une {question}.|I have a question.
+## 23
+W: bus=bus; train=train; métro=underground; voiture=car; taxi=taxi; avion=plane; billet=ticket; arrêt=stop; à pied=on foot; arriver=to arrive; partir=to leave; devant=in front of
+Le {billet} est sur la table.|The ticket is on the table.
+L'{arrêt} de bus est devant la gare.|The bus stop is in front of the station.
+Je vais au travail {à pied}.|I walk to work.
+Je prends le {métro}.|I take the underground.
+Le {train} part à neuf heures.|The train leaves at nine.
+Ma {voiture} est derrière la maison.|My car is behind the house.
+## 24
+W: week-end=weekend; se reposer=to rest; ami=friend; sortir=to go out; visiter=to visit; plage=beach; campagne=countryside; montagne=mountain; promenade=walk; très=very; beaucoup=a lot; ensemble=together
+Ce {week-end}, je vais à la plage.|This weekend I'm going to the beach.
+J'aime {beaucoup} la montagne.|I love the mountains.
+C'est {très} joli ici.|It's very pretty here.
+Nous {sortons} avec des amis.|We're going out with friends.
+On fait une {promenade} ?|Shall we go for a walk?
+Le dimanche, je me {repose}.|On Sundays I rest.
+## 25
+W: grand=tall, big; petit=small, short; jeune=young; vieux=old; beau=good-looking; gentil=kind; cheveux=hair; blond=blond; brun=dark-haired; lunettes=glasses; sympa=nice; sérieux=serious
+Mon frère est {grand}.|My brother is tall.
+Elle a les {cheveux} longs.|She has long hair.
+Mon grand-père porte des {lunettes}.|My grandfather wears glasses.
+Ton ami est très {sympa}.|Your friend is very nice.
+Notre professeur est {jeune}.|Our teacher is young.
+Elle est {blonde} et elle a les yeux verts.|She's blonde and has green eyes.
+## 26
+W: nouveau=new; ancien=old; joli=pretty; facile=easy; difficile=difficult; long=long; court=short; rapide=fast; lent=slow; lourd=heavy; léger=light; confortable=comfortable
+Ma voiture est {nouvelle}.|My car is new.
+Cet exercice est {facile}.|This exercise is easy.
+Ce sac est très {lourd}.|This bag is very heavy.
+Le canapé est {confortable}.|The sofa is comfortable.
+Le train est plus {rapide}.|The train is faster.
+La journée est {longue}.|The day is long.
+## 27
+W: mois=month; janvier=January; mai=May; juillet=July; août=August; décembre=December; printemps=spring; automne=autumn; saison=season; vacances=holidays; je voudrais=I would like; pourriez-vous=could you
+{Je voudrais} partir en vacances en mai.|I'd like to go on holiday in May.
+{Pourriez-vous} répéter, s'il vous plaît ?|Could you repeat that, please?
+Mon anniversaire est en {juillet}.|My birthday is in July.
+Ma {saison} préférée est l'automne.|My favourite season is autumn.
+Au {printemps}, il fait doux.|In spring it's mild.
+Nous partons en {août}.|We're leaving in August.
+## 28
+W: fête=party; anniversaire=birthday; cadeau=present; gâteau=cake; bougie=candle; inviter=to invite; fêter=to celebrate; invité=guest; joyeux=happy; et=and; mais=but; parce que=because
+Joyeux {anniversaire}, Marie !|Happy birthday, Marie!
+Ce {cadeau} est pour toi.|This present is for you.
+Je t'{invite} à ma fête samedi.|I'm inviting you to my party on Saturday.
+Le {gâteau} est délicieux.|The cake is delicious.
+Je ne viens pas {parce que} je suis malade.|I'm not coming because I'm ill.
+Il y a des bougies {mais} pas de gâteau !|There are candles but no cake!
+## 29
+W: téléphone=phone; portable=mobile; message=message; appeler=to call; écrire=to write; répondre=to answer; ordinateur=computer; mail=email; internet=internet; attendre=to wait; finir=to finish; choisir=to choose
+Je t'{appelle} ce soir.|I'll call you tonight.
+Je {réponds} à ton message.|I'm answering your message.
+J'{attends} le bus.|I'm waiting for the bus.
+Mon {portable} est cassé.|My mobile is broken.
+Il {finit} son travail à six heures.|He finishes work at six.
+Tu {choisis} quel film ?|Which film are you choosing?
+## 30
+W: village=village; centre-ville=town centre; église=church; mairie=town hall; pont=bridge; rivière=river; bâtiment=building; bruit=noise; voisin=neighbour; il faut=you must; devoir=to have to; calme=quiet
+{Il faut} prendre le bus pour aller au centre-ville.|You have to take the bus to get to the town centre.
+Je {dois} rentrer avant dix heures.|I have to be home before ten.
+Il y a beaucoup de {bruit} dans ma rue.|There's a lot of noise in my street.
+L'{église} est sur la place.|The church is on the square.
+Mon {voisin} est très gentil.|My neighbour is very kind.
+Il y a un vieux {pont} sur la rivière.|There's an old bridge over the river.
+## 31
+W: venir=to come; sortie=outing; zoo=zoo; château=castle; billet d'entrée=entry ticket; pique-nique=picnic; revenir=to come back; commencer=to start; amusant=fun; d'où=where from; journée=day; souvenir=souvenir
+D'où {viens}-tu ?|Where are you from?
+Je {viens} de Belgique.|I come from Belgium.
+On fait un {pique-nique} au parc ?|Shall we have a picnic in the park?
+Nous visitons un {château}.|We're visiting a castle.
+C'était une {journée} super !|It was a great day!
+J'achète un {souvenir} pour ma sœur.|I'm buying a souvenir for my sister.

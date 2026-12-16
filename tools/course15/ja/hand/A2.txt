@@ -1,0 +1,302 @@
+## 1
+W: 空港,特急,急行,乗り換える,寄る,帰り,遠く,向かう,下りる,通る,過ぎる,ピアノ
+しゅうまつ、ともだちと {ピアノ}の コンサートに いった。|週末、友達と {ピアノ}の コンサートに 行った。|At the weekend I went to a piano concert with a friend.
+かえりに ほんやに {よった}。|帰りに 本屋に {寄った}。|On the way back I stopped by a bookshop.
+どようびは {とっきゅう}で きょうとへ いった。|土曜日は {特急}で 京都へ 行った。|On Saturday I went to Kyoto by limited express.
+とうきょうえきで でんしゃを {のりかえた}。|東京駅で 電車を {乗り換えた}。|I changed trains at Tokyo Station.
+{かえり}の でんしゃは とても こんで いた。|{帰り}の 電車は とても 込んで いた。|The train home was really crowded.
+にちようびは あねを {くうこう}まで おくった。|日曜日は 姉を {空港}まで 送った。|On Sunday I took my sister to the airport.
+## 2
+W: 赤ちゃん,祖母,祖父,昔,思い出す,育てる,小学校,おもちゃ,遊び,人形,泣く,怖い
+むかしの ことは あまり おぼえて {いない}。|昔の ことは あまり 覚えて {いない}。|I don't really remember the old days.
+{そふ}は つりが すきでした。|{祖父}は 釣りが 好きでした。|My grandfather liked fishing.
+{むかし}の しゃしんを みると、いろいろ おもいだす。|{昔}の 写真を 見ると、いろいろ 思い出す。|When I look at old photos, lots of memories come back.
+いもうとは よく {にんぎょう}で あそんで いた。|妹は よく {人形}で 遊んで いた。|My little sister often played with dolls.
+おとうとは {あかちゃん}の とき、よく ないて いた。|弟は {赤ちゃん}の 時、よく 泣いて いた。|My little brother cried a lot when he was a baby.
+{そぼ}の いえは いなかに ある。|{祖母}の 家は 田舎に ある。|My grandmother's house is in the countryside.
+## 3
+W: 僕,彼,彼女,君,皆,優しい,久しぶり,紹介,別れる,迎える,連れる
+X: けんか|けんか|quarrel, fight
+きのう {ひさしぶり}に たなかさんに あった。|昨日 {久しぶり}に 田中さんに 会った。|Yesterday I saw Tanaka-san for the first time in ages.
+{かのじょ}は いつも やさしい。|{彼女}は いつも 優しい。|She's always kind.
+ともだちに あたらしい ルームメイトを {しょうかい}した。|友達に 新しい ルームメイトを {紹介}した。|I introduced my new roommate to my friend.
+えきまで ともだちを {むかえに} いった。|駅まで 友達を {迎えに} 行った。|I went to the station to pick up my friend.
+{ぼく}は ケンと おなじ クラスだった。|{僕}は ケンと 同じ クラスだった。|I was in the same class as Ken.
+{みんな}で カラオケに いった。|{皆}で カラオケに 行った。|We all went to karaoke.
+## 4
+W: 引っ越す,下宿,住所,近所,棚,布団,カーテン,暖房,屋上,隅,留守
+X: 家具|かぐ|furniture
+らいげつ おおさかに {ひっこす}と おもいます。|来月 大阪に {引っ越す}と 思います。|I think I'll move to Osaka next month.
+へやの {すみ}に ほんだなが あります。|部屋の {隅}に 本棚が あります。|There's a bookshelf in the corner of the room.
+にほんでは よる {ふとん}で ねる ひとが おおい。|日本では 夜 {布団}で 寝る 人が 多い。|In Japan, many people sleep on a futon at night.
+あたらしい {カーテン}を かいました。|新しい {カーテン}を 買いました。|I bought new curtains.
+さむいから {だんぼう}を つけましょう。|寒いから {暖房}を つけましょう。|It's cold, so let's turn on the heating.
+きのう いえに いったけど、{るす}だった。|昨日 家に 行ったけど、{留守}だった。|I went to the house yesterday, but nobody was home.
+## 5
+W: 手伝う,世話,ごみ,片付ける,乾く,洗濯,掃除,押し入れ,汚れる,壊れる,捨てる,水道
+ははが {かたづけて}と いいました。|母が {片付けて}と 言いました。|My mother told me to tidy up.
+まいあさ {ごみ}を だします。|毎朝 {ごみ}を 出します。|I take out the rubbish every morning.
+せんたくものが もう {かわきました}。|洗濯物が もう {乾きました}。|The laundry is already dry.
+ふとんを {おしいれ}に いれて ください。|布団を {押し入れ}に 入れて ください。|Please put the futon in the closet.
+しゅうまつは ちちの そうじを {てつだいます}。|週末は 父の 掃除を {手伝います}。|At weekends I help my dad clean.
+いぬの {せわ}は わたしの しごとです。|犬の {世話}は 私の 仕事です。|Looking after the dog is my job.
+## 6
+W: 米,沸かす,焼く,焼ける,漬ける,味,うまい,一杯,ケーキ,ステーキ,食料品,味噌
+こんばん {ステーキ}を やく つもりです。|今晩 {ステーキ}を 焼く つもりです。|I'm planning to grill steak tonight.
+まず おゆを {わかして} ください。|まず お湯を {沸かして} ください。|First, please boil some water.
+にほんの {こめ}は おいしいと おもいます。|日本の {米}は おいしいと 思います。|I think Japanese rice is delicious.
+はは は きゅうりを {つけます}。|母は きゅうりを {漬けます}。|My mother pickles cucumbers.
+{みそ}しるの つくりかたを ならいたいです。|{味噌}汁の 作り方を 習いたいです。|I want to learn how to make miso soup.
+いもうとの たんじょうびに {ケーキ}を やく つもりです。|妹の 誕生日に {ケーキ}を 焼く つもりです。|I plan to bake a cake for my sister's birthday.
+## 7
+W: 食事,ごちそう,苦い,普通,サンドイッチ,アルコール,予約,席,店員,召し上がる,お腹
+X: 注文|ちゅうもん|order (food)
+こんど いっしょに {しょくじ}しようと おもって います。|今度 一緒に {食事}しようと 思って います。|I'm thinking of having a meal together sometime.
+この コーヒーは ちょっと {にがい}です。|この コーヒーは ちょっと {苦い}です。|This coffee is a bit bitter.
+まどの そばの {せき}が いいです。|窓の そばの {席}が いいです。|A seat by the window would be good.
+きょうは {アルコール}は のまない つもりです。|今日は {アルコール}は 飲まない つもりです。|I don't plan to drink alcohol today.
+レストランを {よやく}しようと おもって います。|レストランを {予約}しようと 思って います。|I'm thinking of booking a restaurant.
+きのうは せんぱいに {ごちそう}に なりました。|昨日は 先輩に {ごちそう}に なりました。|Yesterday my senior treated me to a meal.
+## 8
+W: 値段,払う,おつり,選ぶ,比べる,包む,売り場,細かい,お金持ち,品物,億
+X: スーパー|スーパー|supermarket
+カードで {はらわなければ} なりません。|カードで {払わなければ} なりません。|I have to pay by card.
+すみません、くつの {うりば}は どこですか。|すみません、靴の {売り場}は どこですか。|Excuse me, where's the shoe department?
+{ねだん}を くらべてから かいます。|{値段}を 比べてから 買います。|I buy after comparing prices.
+プレゼントなので、{つつんで} ください。|プレゼントなので、{包んで} ください。|It's a present, so please wrap it.
+{おつり}を わすれないで ください。|{おつり}を 忘れないで ください。|Don't forget your change.
+いろが たくさん あって、{えらぶ}のが たいへんです。|色が たくさん あって、{選ぶ}のが 大変です。|There are so many colours, it's hard to choose.
+## 9
+W: 着物,格好,柔らかい,木綿,絹,ひげ,アクセサリー,合う
+X: 似合う|にあう|to suit, look good on
+X: サイズ|サイズ|size
+X: 地味|じみ|plain, sober
+X: 派手|はで|flashy, showy
+この シャツは {もめん}で、やわらかいです。|この シャツは {木綿}で、柔らかいです。|This shirt is cotton and soft.
+くつを ぬがなくても {いいです}よ。|靴を 脱がなくても {いいです}よ。|You don't have to take off your shoes.
+その ぼうし、よく {にあいます}ね。|その 帽子、よく {似合います}ね。|That hat really suits you.
+せいじんしきで {きもの}を きました。|成人式で {着物}を 着ました。|I wore a kimono at the coming-of-age ceremony.
+この ズボンは {サイズ}が あいません。|この ズボンは {サイズ}が 合いません。|These trousers aren't my size.
+ちちは さいきん {ひげ}を のばして います。|父は 最近 {ひげ}を 伸ばして います。|My dad has been growing a beard lately.
+## 10
+W: 具合,治る,入院,退院,お見舞い,看護婦,注射,熱,薬,眠い,無理
+X: 怪我|けが|injury
+きょうは {ぐあい}が わるいです。|今日は {具合}が 悪いです。|I'm not feeling well today.
+はやく {なおる}と いいですね。|早く {治る}と いいですね。|I hope you get better soon.
+ともだちの {おみまい}に いきました。|友達の {お見舞い}に 行きました。|I went to visit my sick friend.
+この くすりを のむと {ねむく} なります。|この 薬を 飲むと {眠く} なります。|This medicine makes you sleepy.
+{むり}を しないで ください。|{無理}を しないで ください。|Please don't overdo it.
+そふは らいしゅう {たいいん}する ことが できます。|祖父は 来週 {退院}する ことが できます。|My grandfather can leave hospital next week.
+## 11
+W: 運動,水泳,テニス,勝つ,負ける,痩せる,太る,力,試合,競争,釣る,打つ
+やすみの ひは {すいえい}を したり はしったり します。|休みの 日は {水泳}を したり 走ったり します。|On my days off I do things like swimming and running.
+まいにち {うんどう}して、ごキロ やせました。|毎日 {運動}して、五キロ 痩せました。|I exercised every day and lost five kilos.
+きのうの {しあい}は かちました。|昨日の {試合}は 勝ちました。|We won yesterday's match.
+さいきん すこし {ふとりました}。|最近 少し {太りました}。|I've put on a bit of weight lately.
+ちちは うみで さかなを {つる}のが すきです。|父は 海で 魚を {釣る}のが 好きです。|My dad likes fishing in the sea.
+しゅうまつは {テニス}を したり、えいがを みたり します。|週末は {テニス}を したり、映画を 見たり します。|At weekends I play tennis, watch films and so on.
+## 12
+W: 見物,訪ねる,お土産,スーツケース,景色,湖,島,砂,アジア,再来週,写真,旅行
+{さらいしゅう} ほっかいどうへ いきます。|{再来週} 北海道へ 行きます。|I'm going to Hokkaido the week after next.
+けしきを みながら {おべんとう}を たべました。|景色を 見ながら {お弁当}を 食べました。|We ate our packed lunch while looking at the view.
+きょうとで おてらを {けんぶつ}しました。|京都で お寺を {見物}しました。|I went sightseeing at temples in Kyoto.
+ともだちに {おみやげ}を かいました。|友達に {お土産}を 買いました。|I bought souvenirs for my friends.
+{みずうみ}の まわりを あるきながら はなしました。|{湖}の 周りを 歩きながら 話しました。|We talked while walking around the lake.
+むかしの せんせいを {たずねました}。|昔の 先生を {訪ねました}。|I visited my old teacher.
+## 13
+W: 泊まる,受付,忘れ物,支度,鍵,部屋,荷物,不便,残念,やっと
+X: フロント|フロント|front desk
+X: 朝食|ちょうしょく|breakfast
+ホテルに ついたら {うけつけ}に いって ください。|ホテルに 着いたら {受付}に 行って ください。|When you get to the hotel, please go to reception.
+こんやは えきの ちかくに {とまります}。|今夜は 駅の 近くに {泊まります}。|Tonight I'm staying near the station.
+へやに {わすれもの}を しました。|部屋に {忘れ物}を しました。|I left something behind in the room.
+{ちょうしょく}は なんじからですか。|{朝食}は 何時からですか。|What time does breakfast start?
+したくが できたら、{にもつ}を フロントに あずけましょう。|支度が できたら、{荷物}を フロントに 預けましょう。|When we're ready, let's leave our bags at the front desk.
+へやが みずうみの ほうじゃなくて {ざんねん}でした。|部屋が 湖の 方じゃなくて {残念}でした。|It was a shame the room didn't face the lake.
+## 14
+W: 間に合う,急ぐ,込む,出発,途中,故障,遅れる,届ける,ガソリン,オートバイ,急,なるべく
+いそげば、でんしゃに {まにあいます}。|急げば、電車に {間に合います}。|If you hurry, you'll make the train.
+ひこうきは じゅうじに {しゅっぱつ}します。|飛行機は 十時に {出発}します。|The plane departs at ten.
+あさの でんしゃは いつも {こんで} います。|朝の 電車は いつも {込んで} います。|Morning trains are always crowded.
+バスが {こしょう}して、おくれました。|バスが {故障}して、遅れました。|The bus broke down and I was late.
+{とちゅう}で ガソリンを いれましょう。|{途中}で ガソリンを 入れましょう。|Let's get petrol on the way.
+{なるべく} はやく きて ください。|{なるべく} 早く 来て ください。|Please come as soon as you can.
+## 15
+W: 戻る,探す,見つける,通り,場所,案内,角,交差点,地図,渡る
+X: 真っ直ぐ|まっすぐ|straight ahead
+X: 信号|しんごう|traffic light
+この {とおり}を まっすぐ いくと、えきが あります。|この {通り}を まっすぐ 行くと、駅が あります。|If you go straight along this street, you'll find the station.
+ゆうびんきょくを {さがして} います。|郵便局を {探して} います。|I'm looking for the post office.
+しんごうを {わたる}と、みぎに ぎんこうが あります。|信号を {渡る}と、右に 銀行が あります。|Cross at the lights and the bank is on the right.
+みちが わからないので、{あんない}して くれませんか。|道が 分からないので、{案内}して くれませんか。|I don't know the way. Could you show me?
+つぎの {かど}を ひだりに まがって ください。|次の {角}を 左に 曲がって ください。|Please turn left at the next corner.
+みちを まちがえて、えきに {もどりました}。|道を 間違えて、駅に {戻りました}。|I took the wrong way and went back to the station.
+## 16
+W: 季節,葉,虫,草,地震,台風,濡れる,光る,植える,深い,冷える,晴れる
+あめが ふっても、{たいふう}でも、がっこうに いきます。|雨が 降っても、{台風}でも、学校に 行きます。|I go to school even in rain or a typhoon.
+あきに なると、{は}が あかく なります。|秋に なると、{葉}が 赤く なります。|In autumn the leaves turn red.
+かさが なくて、{ぬれて} しまった。|傘が なくて、{濡れて} しまった。|I had no umbrella and got soaked.
+にわに はなを {うえました}。|庭に 花を {植えました}。|I planted flowers in the garden.
+いちばん すきな {きせつ}は はるです。|一番 好きな {季節}は 春です。|My favourite season is spring.
+よるは {ひえる}ので、コートを きて ください。|夜は {冷える}ので、コートを 着て ください。|It gets cold at night, so wear a coat.
+## 17
+W: 頑張る,男性,女性,昼休み,会議,部長,社長,事務所,忙しい
+X: パート|パート|part-time job
+X: 給料|きゅうりょう|salary
+X: 残業|ざんぎょう|overtime work
+きょうは {かいぎ}が おおくて、いそがしそうです。|今日は {会議}が 多くて、忙しそうです。|You look busy with all the meetings today.
+{ひるやすみ}は いちじかんです。|{昼休み}は 一時間です。|Lunch break is an hour.
+ははは スーパーで {パート}を して います。|母は スーパーで {パート}を して います。|My mother works part-time at a supermarket.
+{ぶちょう}は きょう いらいらして いるようです。|{部長}は 今日 いらいらして いるようです。|The manager seems irritated today.
+あたらしい しごと、{がんばって} ください。|新しい 仕事、{頑張って} ください。|Good luck with your new job.
+{じむしょ}は えきの まえに あります。|{事務所}は 駅の 前に あります。|The office is in front of the station.
+## 18
+W: 通う,受ける,試験,続ける,慣れる,写す,翻訳,復習,予習,発音,文法,辞書
+らいげつ {しけん}を うける そうです。|来月 {試験}を 受ける そうです。|I hear she's taking an exam next month.
+まいにち じゅくに {かよって} います。|毎日 塾に {通って} います。|I go to cram school every day.
+にほんごの べんきょうを {つづけて} います。|日本語の 勉強を {続けて} います。|I'm keeping up my Japanese studies.
+{はつおん}は むずかしいですが、もう なれました。|{発音}は 難しいですが、もう 慣れました。|Pronunciation is hard, but I'm used to it now.
+ねる まえに きょうの {ふくしゅう}を します。|寝る 前に 今日の {復習}を します。|I review today's lesson before bed.
+わからない ことばは {じしょ}で しらべます。|分からない 言葉は {辞書}で 調べます。|I look up words I don't know in the dictionary.
+## 19
+W: 調べる,パソコン,送る,番号,放送,打つ
+X: 保存|ほぞん|saving (a file)
+X: ファイル|ファイル|file
+X: 電池|でんち|battery
+X: 画面|がめん|screen
+X: メール|メール|email
+X: インターネット|インターネット|internet
+だれか {メール}を おくった みたいです。|誰か {メール}を 送った みたいです。|It seems someone sent an email.
+インターネットで みちを {しらべました}。|インターネットで 道を {調べました}。|I looked up the way on the internet.
+スマホの {でんち}が もう ない ようです。|スマホの {電池}が もう ない ようです。|It looks like my phone battery's about dead.
+{パソコン}の がめんが くらいです。|{パソコン}の 画面が 暗いです。|The computer screen is dark.
+でんわ {ばんごう}を おしえて ください。|電話 {番号}を 教えて ください。|Please tell me your phone number.
+ファイルを {ほぞん}するのを わすれた みたい。|ファイルを {保存}するのを 忘れた みたい。|Looks like I forgot to save the file.
+## 20
+W: 漫画,小説,番組,楽しみ,集める,気持ち,有名,映画館,最後
+X: 感動|かんどう|being moved
+X: 主人公|しゅじんこう|main character
+X: 歌手|かしゅ|singer
+らいしゅう あたらしい えいがが はじまるかも {しれません}。|来週 新しい 映画が 始まるかも {しれません}。|A new film might be starting next week.
+おとうとは {まんが}を あつめて います。|弟は {漫画}を 集めて います。|My younger brother collects manga.
+この {しょうせつ}は さいごが かなしいです。|この {小説}は 最後が 悲しいです。|This novel has a sad ending.
+すきな テレビ {ばんぐみ}は なんですか。|好きな テレビ {番組}は 何ですか。|What's your favourite TV programme?
+コンサートが とても {たのしみ}です。|コンサートが とても {楽しみ}です。|I'm really looking forward to the concert.
+あの {かしゅ}は にほんで ゆうめいです。|あの {歌手}は 日本で 有名です。|That singer is famous in Japan.
+## 21
+W: 正月,飾る,寺,神社,花見,お祭り,文化,特別,旅館,着る
+X: 浴衣|ゆかた|summer kimono
+X: 花火|はなび|fireworks
+はなびを みに いって、さいふを {おとして} しまった。|花火を 見に 行って、財布を {落として} しまった。|I went to see the fireworks and lost my wallet.
+おしょうがつには {じんじゃ}に いきます。|お正月には {神社}に 行きます。|At New Year we go to a shrine.
+はるには こうえんで {はなみ}を します。|春には 公園で {花見}を します。|In spring we have cherry-blossom viewing in the park.
+なつまつりで {ゆかた}を きました。|夏祭りで {浴衣}を 着ました。|I wore a yukata at the summer festival.
+げんかんに はなを {かざりました}。|玄関に 花を {飾りました}。|I decorated the entrance with flowers.
+でんしゃに かさを {わすれちゃった}。|電車に 傘を {忘れちゃった}。|I left my umbrella on the train.
+## 22
+W: 今度,今夜,そろそろ,返事,決める,決まる,約束,機会,都合,予定,準備,用意
+りょこうの まえに ホテルを {よやく}して おきます。|旅行の 前に ホテルを {予約}して おきます。|I'll book the hotel before the trip.
+{こんど}の にちようび、あいて いますか。|{今度}の 日曜日、空いて いますか。|Are you free this coming Sunday?
+{そろそろ} かえりましょう。|{そろそろ} 帰りましょう。|Shall we get going soon?
+メールの {へんじ}を まって います。|メールの {返事}を 待って います。|I'm waiting for a reply to my email.
+りょこうの ひが やっと {きまりました}。|旅行の 日が やっと {決まりました}。|The date of the trip has finally been decided.
+あしたの {つごう}は どうですか。|明日の {都合}は どうですか。|How does tomorrow suit you?
+## 23
+W: 両方,以外,大体,足りる,増える,最も,比べる,違う,同じ,似る,複雑,簡単
+この くつを はいて {みても} いいですか。|この 靴を 履いて {みても} いいですか。|May I try these shoes on?
+{りょうほう} たべて みたけど、こっちの ほうが おいしい。|{両方} 食べて みたけど、こっちの 方が おいしい。|I tried both, and this one is tastier.
+あにと わたしは かおが {にて} います。|兄と 私は 顔が {似て} います。|My brother and I look alike.
+おかねが {たりない}ので、やすい ほうに します。|お金が {足りない}ので、安い 方に します。|I don't have enough money, so I'll go for the cheaper one.
+とうきょうは ひとが どんどん {ふえて} います。|東京は 人が どんどん {増えて} います。|Tokyo's population keeps growing.
+にほんで {もっとも} たかい やまは ふじさんです。|日本で {最も} 高い 山は 富士山です。|The highest mountain in Japan is Mount Fuji.
+## 24
+W: 規則,注意,大事,必要,安全,厳しい,危ない,もし,教える,貸す
+X: 禁止|きんし|prohibition
+X: 守る|まもる|to keep, protect
+ともだちが にもつを もって {くれました}。|友達が 荷物を 持って {くれました}。|My friend carried my bags for me.
+がっこうの {きそく}は きびしいです。|学校の {規則}は 厳しいです。|The school rules are strict.
+ここで たばこを すうのは {きんし}です。|ここで たばこを 吸うのは {禁止}です。|Smoking is not allowed here.
+くるまに {ちゅうい}して ください。|車に {注意}して ください。|Please watch out for cars.
+{もし} わからなかったら、おしえて あげます。|{もし} 分からなかったら、教えて あげます。|If you don't understand, I'll teach you.
+やくそくは {まもらなければ} なりません。|約束は {守らなければ} なりません。|You have to keep your promises.
+## 25
+W: 失敗,間違える,割れる,無くす,見つかる,滑る,倒れる,直す,仕方,代わり,困る
+X: 落とす|おとす|to drop, lose
+この ペンは {かきやすい}です。|この ペンは {書きやすい}です。|This pen is easy to write with.
+さらを おとして、{われて} しまった。|皿を 落として、{割れて} しまった。|I dropped a plate and it broke.
+なくした かぎが やっと {みつかりました}。|無くした 鍵が やっと {見つかりました}。|I finally found the key I'd lost.
+みちが こおって いて、{すべり}やすいです。|道が 凍って いて、{滑り}やすいです。|The road is icy and easy to slip on.
+じぶんで パソコンを {なおしました}。|自分で パソコンを {直しました}。|I fixed the computer myself.
+{しかた}が ないから、あした また きます。|{仕方}が ないから、明日 また 来ます。|It can't be helped, so I'll come again tomorrow.
+## 26
+W: 驚く,笑う,心配,安心,意見,相談,気分,嬉しい,寂しい,恥ずかしい,びっくりする,なるほど
+きのうは {のみすぎ}ました。|昨日は {飲みすぎ}ました。|I drank too much yesterday.
+けっかを きいて {あんしん}しました。|結果を 聞いて {安心}しました。|I was relieved to hear the result.
+ははに {そうだん}して から きめます。|母に {相談}して から 決めます。|I'll decide after talking it over with my mother.
+みんなの まえで ころんで、{はずかしかった}です。|皆の 前で 転んで、{恥ずかしかった}です。|I fell over in front of everyone, and it was embarrassing.
+ひとりで くらすのは ちょっと {さびしい}です。|一人で 暮らすのは ちょっと {寂しい}です。|Living alone is a bit lonely.
+あなたの {いけん}を きかせて ください。|あなたの {意見}を 聞かせて ください。|Please let me hear your opinion.
+## 27
+W: 社会,空気,世界,汚れる,大切,捨てる,夢,正しい
+X: 環境|かんきょう|environment
+X: 資源|しげん|resources
+X: 自然|しぜん|nature
+ごみを ひろうと {やくそく}したのに、だれも こなかった。|ごみを 拾うと {約束}したのに、誰も 来なかった。|Everyone promised to pick up litter, but nobody came.
+とかいの {くうき}は きたないです。|都会の {空気}は 汚いです。|The air in cities is dirty.
+しぜんを {たいせつ}に しましょう。|自然を {大切}に しましょう。|Let's take care of nature.
+ペットボトルを ちゃんと {わけて} すてましょう。|ペットボトルを ちゃんと {分けて} 捨てましょう。|Let's sort plastic bottles properly when we throw them away.
+うみが {よごれて} いて、およげなかった。|海が {汚れて} いて、泳げなかった。|The sea was polluted, so we couldn't swim.
+{せかい}には いろいろな もんだいが あります。|{世界}には いろいろな 問題が あります。|There are all kinds of problems in the world.
+## 28
+W: 田舎,郊外,人口,生活,自由,市,町,区,変わる,交通,不便,静か
+{いなか}は しずかなので、すきです。|{田舎}は 静かなので、好きです。|I like the countryside because it's quiet.
+この まちは {じんこう}が すくないです。|この 町は {人口}が 少ないです。|This town has a small population.
+こうがいは {こうつう}が ふべんです。|郊外は {交通}が 不便です。|Transport is inconvenient in the suburbs.
+まちが すっかり {かわりました}ね。|町が すっかり {変わりました}ね。|The town has completely changed, hasn't it?
+とうきょうの {せいかつ}は たのしいですが、つかれます。|東京の {生活}は 楽しいですが、疲れます。|Life in Tokyo is fun but tiring.
+しゅうまつは {じゆう}な じかんが おおいので、いなかに いきます。|週末は {自由}な 時間が 多いので、田舎に 行きます。|I have plenty of free time at weekends, so I go to the countryside.
+## 29
+W: 将来,夢,興味,関係,きっと,これから,会社,医者,先生,形,しっかり
+X: 留学|りゅうがく|studying abroad
+こどもの {とき}、いしゃに なりたかった。|子供の {時}、医者に なりたかった。|When I was a child, I wanted to be a doctor.
+{しょうらい}は がいこくで はたらきたいです。|{将来}は 外国で 働きたいです。|In the future I want to work abroad.
+れきしに {きょうみ}が あります。|歴史に {興味}が あります。|I'm interested in history.
+らいねん にほんに {りゅうがく}する つもりです。|来年 日本に {留学}する つもりです。|I plan to study in Japan next year.
+あなたなら {きっと} できますよ。|あなたなら {きっと} できますよ。|You can definitely do it.
+{これから}も がんばります。|{これから}も 頑張ります。|I'll keep doing my best from now on.
+## 30
+W: 最初,まず,一度,さっき,とうとう,捕まえる,泥棒,警察,盗む,叱る,噛む,場合
+さいふを {ぬすまれました}。|財布を {盗まれました}。|My wallet was stolen.
+{まず} けいさつに でんわしました。|{まず} 警察に 電話しました。|First, I called the police.
+{さいしょ}は だれも しんじて くれなかった。|{最初}は 誰も 信じて くれなかった。|At first nobody believed me.
+けいさつが {どろぼう}を つかまえました。|警察が {泥棒}を 捕まえました。|The police caught the thief.
+せんせいに {しかられました}。|先生に {叱られました}。|I was told off by the teacher.
+{とうとう} さいふが もどって きました。|{とうとう} 財布が 戻って きました。|In the end, my wallet came back.
+## 31
+W: 最近,この間,知らせる,亡くなる,結婚,珍しい,特に,気分,遅れる,熱心,つもり,習う
+ははは わたしに ピアノを {ならわせました}。|母は 私に ピアノを {習わせました}。|My mother made me take piano lessons.
+{さいきん} あねが けっこんしました。|{最近} 姉が 結婚しました。|My older sister recently got married.
+{このあいだ} ひさしぶりに そふに あいました。|{この間} 久しぶりに 祖父に 会いました。|The other day I saw my grandfather for the first time in a while.
+うれしい ニュースを {しらせます}。|嬉しい ニュースを {知らせます}。|Let me share some happy news.
+きょねん、そぼが {なくなりました}。|去年、祖母が {亡くなりました}。|My grandmother passed away last year.
+{とくに} かわった ことは ありません。|{特に} 変わった ことは ありません。|Nothing much has changed.
+## 32
+W: 習慣,失礼,謝る,褒める,挨拶,遠慮,お礼,丁寧,箸
+X: お辞儀|おじぎ|bow
+X: 迷惑|めいわく|trouble, nuisance
+X: 気をつける|きをつける|to be careful
+やっと {はし}を じょうずに つかえるように なりました。|やっと {箸}を 上手に 使えるように なりました。|At last I can use chopsticks well.
+にほんでは {おじぎ}を して あいさつします。|日本では {お辞儀}を して 挨拶します。|In Japan people bow when they greet each other.
+おくれて {しつれい}しました。|遅れて {失礼}しました。|Sorry for being late.
+ちゃんと {あやまった} ほうが いいですよ。|ちゃんと {謝った} 方が いいですよ。|You'd better apologise properly.
+でんしゃの なかで でんわするのは {めいわく}です。|電車の 中で 電話するのは {迷惑}です。|Talking on the phone on the train bothers people.
+てがみで {おれい}を いいました。|手紙で {お礼}を 言いました。|I said thank you in a letter.
+## 33
+W: 経験,最後,理由,恥ずかしい,親切,危険,しばらく,大学生,十分,まま,中々
+X: 思い出|おもいで|memory
+{おかけ}ください。|{おかけ}ください。|Please take a seat.
+にほんで いろいろな {けいけん}を しました。|日本で いろいろな {経験}を しました。|I had all kinds of experiences in Japan.
+みんな とても {しんせつ}でした。|皆 とても {親切}でした。|Everyone was very kind.
+{しばらく} にほんに いませんでした。|{しばらく} 日本に いませんでした。|I wasn't in Japan for a while.
+りゅうがくの {おもいで}は わすれません。|留学の {思い出}は 忘れません。|I'll never forget my memories of studying abroad.
+にほんごは {なかなか} じょうずに なりませんでしたが、たのしかったです。|日本語は {中々} 上手に なりませんでしたが、楽しかったです。|My Japanese was slow to improve, but it was fun.

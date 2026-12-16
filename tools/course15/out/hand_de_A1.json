@@ -1,0 +1,1807 @@
+{
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "{Hallo}, Anna! Wie geht's?",
+     "en": "Hi, Anna! How are you?"
+    },
+    {
+     "t": "{Guten Morgen}, Frau Schmidt.",
+     "en": "Good morning, Mrs Schmidt."
+    },
+    {
+     "t": "Vielen {Dank}! — Bitte.",
+     "en": "Thank you very much! — You're welcome."
+    },
+    {
+     "t": "{Entschuldigung}, wo ist der Bahnhof?",
+     "en": "Excuse me, where's the station?"
+    },
+    {
+     "t": "Tschüss, {bis morgen}!",
+     "en": "Bye, see you tomorrow!"
+    },
+    {
+     "t": "{Gute Nacht}, schlaf gut!",
+     "en": "Good night, sleep well!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "bis morgen",
+     "tr": "",
+     "en": "see you tomorrow"
+    }
+   ]
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "Ich {heiße} Jonas. Und du?",
+     "en": "My name is Jonas. And you?"
+    },
+    {
+     "t": "Wie ist Ihr {Name}?",
+     "en": "What's your name?"
+    },
+    {
+     "t": "Ich {bin} Studentin.",
+     "en": "I'm a student."
+    },
+    {
+     "t": "{Freut mich}, Lena.",
+     "en": "Nice to meet you, Lena."
+    },
+    {
+     "t": "Er ist {auch} aus Berlin.",
+     "en": "He's from Berlin too."
+    },
+    {
+     "t": "{Woher} kommst du?",
+     "en": "Where are you from?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "Student",
+     "tr": "",
+     "en": "student"
+    },
+    {
+     "w": "freut mich",
+     "tr": "",
+     "en": "nice to meet you"
+    }
+   ]
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "Ich komme aus {Österreich}.",
+     "en": "I'm from Austria."
+    },
+    {
+     "t": "Ich spreche {ein bisschen} Deutsch.",
+     "en": "I speak a little German."
+    },
+    {
+     "t": "Das {Land} ist sehr schön.",
+     "en": "The country is very beautiful."
+    },
+    {
+     "t": "Die {Sprache} ist nicht leicht.",
+     "en": "The language isn't easy."
+    },
+    {
+     "t": "München ist eine große {Stadt}.",
+     "en": "Munich is a big city."
+    },
+    {
+     "t": "Sie {spricht} Englisch und Japanisch.",
+     "en": "She speaks English and Japanese."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Sprache",
+     "tr": "",
+     "en": "language"
+    },
+    {
+     "w": "Deutschland",
+     "tr": "",
+     "en": "Germany"
+    },
+    {
+     "w": "Österreich",
+     "tr": "",
+     "en": "Austria"
+    },
+    {
+     "w": "die Schweiz",
+     "tr": "",
+     "en": "Switzerland"
+    },
+    {
+     "w": "Deutsch",
+     "tr": "",
+     "en": "German"
+    },
+    {
+     "w": "Englisch",
+     "tr": "",
+     "en": "English"
+    },
+    {
+     "w": "Japan",
+     "tr": "",
+     "en": "Japan"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "Das ist meine {Familie}.",
+     "en": "This is my family."
+    },
+    {
+     "t": "Ich habe einen {Bruder} und eine Schwester.",
+     "en": "I have a brother and a sister."
+    },
+    {
+     "t": "Meine {Oma} wohnt in Hamburg.",
+     "en": "My grandma lives in Hamburg."
+    },
+    {
+     "t": "Sie hat eine {Tochter}.",
+     "en": "She has a daughter."
+    },
+    {
+     "t": "Meine {Eltern} sind sehr nett.",
+     "en": "My parents are very nice."
+    },
+    {
+     "t": "Mein Bruder ist {verheiratet}.",
+     "en": "My brother is married."
+    }
+   ],
+   "extra": []
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "Ich bin zwanzig {Jahre} alt.",
+     "en": "I'm twenty years old."
+    },
+    {
+     "t": "Wie {alt} bist du?",
+     "en": "How old are you?"
+    },
+    {
+     "t": "Ich habe zwei {Kinder}.",
+     "en": "I have two children."
+    },
+    {
+     "t": "Wie ist deine {Nummer}?",
+     "en": "What's your number?"
+    },
+    {
+     "t": "{Wie viele} Geschwister hast du?",
+     "en": "How many siblings do you have?"
+    },
+    {
+     "t": "Meine Tochter ist {zehn}.",
+     "en": "My daughter is ten."
+    }
+   ],
+   "extra": [
+    {
+     "w": "wie viele",
+     "tr": "",
+     "en": "how many"
+    },
+    {
+     "w": "Kinder",
+     "tr": "",
+     "en": "children"
+    }
+   ]
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "Ich {habe} eine neue Arbeit.",
+     "en": "I have a new job."
+    },
+    {
+     "t": "Meine Mutter ist {Ärztin}.",
+     "en": "My mother is a doctor."
+    },
+    {
+     "t": "Er {arbeitet} in einem Krankenhaus.",
+     "en": "He works in a hospital."
+    },
+    {
+     "t": "Hast du ein {Büro}?",
+     "en": "Do you have an office?"
+    },
+    {
+     "t": "Mein Vater ist {Koch}.",
+     "en": "My father is a cook."
+    },
+    {
+     "t": "Sie arbeitet bei einer großen {Firma}.",
+     "en": "She works for a big company."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Ingenieur",
+     "tr": "",
+     "en": "engineer"
+    },
+    {
+     "w": "Krankenschwester",
+     "tr": "",
+     "en": "nurse"
+    },
+    {
+     "w": "Firma",
+     "tr": "",
+     "en": "company"
+    }
+   ]
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "{Heute} ist Montag.",
+     "en": "Today is Monday."
+    },
+    {
+     "t": "Am {Samstag} spiele ich Fußball.",
+     "en": "On Saturday I play football."
+    },
+    {
+     "t": "Wir {lernen} am Dienstag Deutsch.",
+     "en": "We study German on Tuesday."
+    },
+    {
+     "t": "Die {Woche} ist lang.",
+     "en": "The week is long."
+    },
+    {
+     "t": "{Morgen} habe ich frei.",
+     "en": "I'm off tomorrow."
+    },
+    {
+     "t": "Am {Sonntag} schlafe ich lange.",
+     "en": "On Sunday I sleep in."
+    }
+   ],
+   "extra": []
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "Um sieben Uhr {stehe} ich auf.",
+     "en": "I get up at seven."
+    },
+    {
+     "t": "Zuerst {dusche} ich, dann frühstücke ich.",
+     "en": "First I shower, then I have breakfast."
+    },
+    {
+     "t": "Am {Abend} lese ich ein Buch.",
+     "en": "In the evening I read a book."
+    },
+    {
+     "t": "Morgens trinke ich {immer} Kaffee.",
+     "en": "In the mornings I always drink coffee."
+    },
+    {
+     "t": "Ich gehe {spät} ins Bett.",
+     "en": "I go to bed late."
+    },
+    {
+     "t": "Das {Frühstück} ist fertig.",
+     "en": "Breakfast is ready."
+    }
+   ],
+   "extra": [
+    {
+     "w": "duschen",
+     "tr": "",
+     "en": "to shower"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "Was {isst} du gern?",
+     "en": "What do you like to eat?"
+    },
+    {
+     "t": "Isst du {Fleisch}?",
+     "en": "Do you eat meat?"
+    },
+    {
+     "t": "Wo ist das {Brot}?",
+     "en": "Where's the bread?"
+    },
+    {
+     "t": "Möchtest du einen {Apfel}?",
+     "en": "Would you like an apple?"
+    },
+    {
+     "t": "Isst du {Fisch}?",
+     "en": "Do you eat fish?"
+    },
+    {
+     "t": "Ich esse viel {Gemüse}.",
+     "en": "I eat a lot of vegetables."
+    }
+   ],
+   "extra": []
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "Ich trinke {keinen} Kaffee.",
+     "en": "I don't drink coffee."
+    },
+    {
+     "t": "Ich trinke {nicht} gern Bier.",
+     "en": "I don't like drinking beer."
+    },
+    {
+     "t": "Ein {Glas} Wasser, bitte.",
+     "en": "A glass of water, please."
+    },
+    {
+     "t": "Eine {Tasse} Tee, bitte.",
+     "en": "A cup of tea, please."
+    },
+    {
+     "t": "Der {Saft} ist kalt.",
+     "en": "The juice is cold."
+    },
+    {
+     "t": "Möchtest du {Milch}?",
+     "en": "Would you like milk?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "Wein",
+     "tr": "",
+     "en": "wine"
+    },
+    {
+     "w": "Glas",
+     "tr": "",
+     "en": "glass"
+    },
+    {
+     "w": "Tasse",
+     "tr": "",
+     "en": "cup"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "Ich {wohne} in einer kleinen Wohnung.",
+     "en": "I live in a small flat."
+    },
+    {
+     "t": "Die {Küche} ist groß und hell.",
+     "en": "The kitchen is big and bright."
+    },
+    {
+     "t": "Das {Bad} ist neu.",
+     "en": "The bathroom is new."
+    },
+    {
+     "t": "Der {Tisch} ist alt.",
+     "en": "The table is old."
+    },
+    {
+     "t": "Das {Schlafzimmer} ist ruhig.",
+     "en": "The bedroom is quiet."
+    },
+    {
+     "t": "Mach bitte das {Fenster} zu.",
+     "en": "Please close the window."
+    }
+   ],
+   "extra": []
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "Ich {suche} den Bahnhof.",
+     "en": "I'm looking for the station."
+    },
+    {
+     "t": "Siehst du den {Park}?",
+     "en": "Can you see the park?"
+    },
+    {
+     "t": "Ich brauche einen {Supermarkt}.",
+     "en": "I need a supermarket."
+    },
+    {
+     "t": "Die {Apotheke} ist neben der Bank.",
+     "en": "The pharmacy is next to the bank."
+    },
+    {
+     "t": "Wir gehen heute ins {Kino}.",
+     "en": "We're going to the cinema today."
+    },
+    {
+     "t": "Die {Post} ist am Marktplatz.",
+     "en": "The post office is on the market square."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Apotheke",
+     "tr": "",
+     "en": "pharmacy"
+    },
+    {
+     "w": "Museum",
+     "tr": "",
+     "en": "museum"
+    },
+    {
+     "w": "Kino",
+     "tr": "",
+     "en": "cinema"
+    },
+    {
+     "w": "Post",
+     "tr": "",
+     "en": "post office"
+    }
+   ]
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "Gehen Sie {geradeaus}.",
+     "en": "Go straight on."
+    },
+    {
+     "t": "Dann biegen Sie {links} ab.",
+     "en": "Then turn left."
+    },
+    {
+     "t": "Ist das {weit}?",
+     "en": "Is it far?"
+    },
+    {
+     "t": "Wo ist {mein} Handy?",
+     "en": "Where's my phone?"
+    },
+    {
+     "t": "Ist das {dein} Fahrrad?",
+     "en": "Is that your bike?"
+    },
+    {
+     "t": "Die Bank ist an der {Ecke}.",
+     "en": "The bank is on the corner."
+    }
+   ],
+   "extra": [
+    {
+     "w": "rechts",
+     "tr": "",
+     "en": "right"
+    },
+    {
+     "w": "links",
+     "tr": "",
+     "en": "left"
+    },
+    {
+     "w": "geradeaus",
+     "tr": "",
+     "en": "straight on"
+    },
+    {
+     "w": "Karte",
+     "tr": "",
+     "en": "map"
+    },
+    {
+     "w": "Ecke",
+     "tr": "",
+     "en": "corner"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "Was {kostet} das?",
+     "en": "How much does that cost?"
+    },
+    {
+     "t": "Das ist zu {teuer}.",
+     "en": "That's too expensive."
+    },
+    {
+     "t": "Das kostet zwanzig {Euro}.",
+     "en": "That costs twenty euros."
+    },
+    {
+     "t": "Kann ich mit {Karte} bezahlen?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "t": "Ich {kaufe} Brot und Käse.",
+     "en": "I'm buying bread and cheese."
+    },
+    {
+     "t": "Der {Markt} ist am Samstag offen.",
+     "en": "The market is open on Saturday."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Preis",
+     "tr": "",
+     "en": "price"
+    },
+    {
+     "w": "Karte",
+     "tr": "",
+     "en": "card"
+    },
+    {
+     "w": "Euro",
+     "tr": "",
+     "en": "euro"
+    },
+    {
+     "w": "kosten",
+     "tr": "",
+     "en": "to cost"
+    }
+   ]
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "Das Geschäft öffnet um neun {Uhr}.",
+     "en": "The shop opens at nine o'clock."
+    },
+    {
+     "t": "Ich brauche eine neue {Hose}.",
+     "en": "I need new trousers."
+    },
+    {
+     "t": "Das {Kleid} ist rot.",
+     "en": "The dress is red."
+    },
+    {
+     "t": "Meine {Schuhe} sind schwarz.",
+     "en": "My shoes are black."
+    },
+    {
+     "t": "Die {Jacke} ist warm.",
+     "en": "The jacket is warm."
+    },
+    {
+     "t": "Ich trage gern {blau}.",
+     "en": "I like wearing blue."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Kleidung",
+     "tr": "",
+     "en": "clothes"
+    },
+    {
+     "w": "T-Shirt",
+     "tr": "",
+     "en": "T-shirt"
+    },
+    {
+     "w": "Schuhe",
+     "tr": "",
+     "en": "shoes"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "Wie ist das {Wetter} heute?",
+     "en": "What's the weather like today?"
+    },
+    {
+     "t": "Ich mag die {Sonne}.",
+     "en": "I like the sun."
+    },
+    {
+     "t": "Es {regnet} schon wieder.",
+     "en": "It's raining again."
+    },
+    {
+     "t": "Ich gehe {gern} spazieren.",
+     "en": "I like going for walks."
+    },
+    {
+     "t": "Nimm deinen {Regenschirm} mit.",
+     "en": "Take your umbrella."
+    },
+    {
+     "t": "Im Winter ist es {kalt}.",
+     "en": "It's cold in winter."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Wetter",
+     "tr": "",
+     "en": "weather"
+    },
+    {
+     "w": "Regenschirm",
+     "tr": "",
+     "en": "umbrella"
+    }
+   ]
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "Ich {kann} Gitarre spielen.",
+     "en": "I can play the guitar."
+    },
+    {
+     "t": "Ich {will} mehr lesen.",
+     "en": "I want to read more."
+    },
+    {
+     "t": "In meiner {Freizeit} höre ich Musik.",
+     "en": "In my free time I listen to music."
+    },
+    {
+     "t": "Sie {tanzt} sehr gut.",
+     "en": "She dances very well."
+    },
+    {
+     "t": "Das {Buch} ist spannend.",
+     "en": "The book is exciting."
+    },
+    {
+     "t": "Wir {kochen} am Wochenende zusammen.",
+     "en": "We cook together at the weekend."
+    }
+   ],
+   "extra": [
+    {
+     "w": "malen",
+     "tr": "",
+     "en": "to paint"
+    },
+    {
+     "w": "Gitarre",
+     "tr": "",
+     "en": "guitar"
+    },
+    {
+     "w": "Freizeit",
+     "tr": "",
+     "en": "free time"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "Ich {muss} heute trainieren.",
+     "en": "I have to train today."
+    },
+    {
+     "t": "Wir {spielen} jeden Samstag Fußball.",
+     "en": "We play football every Saturday."
+    },
+    {
+     "t": "Unsere {Mannschaft} gewinnt oft.",
+     "en": "Our team often wins."
+    },
+    {
+     "t": "Ich gehe ins {Schwimmbad}.",
+     "en": "I'm going to the swimming pool."
+    },
+    {
+     "t": "Das {Spiel} beginnt um drei.",
+     "en": "The match starts at three."
+    },
+    {
+     "t": "Ich fahre mit dem {Fahrrad}.",
+     "en": "I go by bike."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Sport",
+     "tr": "",
+     "en": "sport"
+    },
+    {
+     "w": "Fußball",
+     "tr": "",
+     "en": "football"
+    },
+    {
+     "w": "Mannschaft",
+     "tr": "",
+     "en": "team"
+    },
+    {
+     "w": "Schwimmbad",
+     "tr": "",
+     "en": "swimming pool"
+    },
+    {
+     "w": "Ball",
+     "tr": "",
+     "en": "ball"
+    }
+   ]
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "Ich {rufe} den Arzt an.",
+     "en": "I'm calling the doctor."
+    },
+    {
+     "t": "Mein {Kopf} tut weh.",
+     "en": "My head hurts."
+    },
+    {
+     "t": "Ich bin heute {krank}.",
+     "en": "I'm ill today."
+    },
+    {
+     "t": "Wasch dir die {Hände}.",
+     "en": "Wash your hands."
+    },
+    {
+     "t": "Sie hat blaue {Augen}.",
+     "en": "She has blue eyes."
+    },
+    {
+     "t": "Mein {Bein} tut weh.",
+     "en": "My leg hurts."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Bauch",
+     "tr": "",
+     "en": "stomach"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "Du {siehst} müde aus.",
+     "en": "You look tired."
+    },
+    {
+     "t": "Er {fährt} morgen nach Berlin.",
+     "en": "He's going to Berlin tomorrow."
+    },
+    {
+     "t": "Ich bin sehr {glücklich}.",
+     "en": "I'm very happy."
+    },
+    {
+     "t": "Warum bist du {traurig}?",
+     "en": "Why are you sad?"
+    },
+    {
+     "t": "Ich habe {Angst} vor Hunden.",
+     "en": "I'm afraid of dogs."
+    },
+    {
+     "t": "Sie {nimmt} den Bus.",
+     "en": "She takes the bus."
+    }
+   ],
+   "extra": [
+    {
+     "w": "nervös",
+     "tr": "",
+     "en": "nervous"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "Die Katze liegt {auf} dem Sofa.",
+     "en": "The cat is lying on the sofa."
+    },
+    {
+     "t": "Der Hund schläft {unter} dem Tisch.",
+     "en": "The dog sleeps under the table."
+    },
+    {
+     "t": "Hast du ein {Haustier}?",
+     "en": "Do you have a pet?"
+    },
+    {
+     "t": "Auf dem {Bauernhof} gibt es Kühe.",
+     "en": "There are cows on the farm."
+    },
+    {
+     "t": "Mein {Hund} heißt Bello.",
+     "en": "My dog is called Bello."
+    },
+    {
+     "t": "Die {Vögel} singen am Morgen.",
+     "en": "The birds sing in the morning."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Tier",
+     "tr": "",
+     "en": "animal"
+    },
+    {
+     "w": "Maus",
+     "tr": "",
+     "en": "mouse"
+    },
+    {
+     "w": "Bauernhof",
+     "tr": "",
+     "en": "farm"
+    },
+    {
+     "w": "neben",
+     "tr": "",
+     "en": "next to"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "Ich gehe zur {Schule}.",
+     "en": "I go to school."
+    },
+    {
+     "t": "Morgen habe ich eine {Prüfung}.",
+     "en": "I have an exam tomorrow."
+    },
+    {
+     "t": "Ich mache meine {Hausaufgaben}.",
+     "en": "I'm doing my homework."
+    },
+    {
+     "t": "Hast du einen {Kuli}?",
+     "en": "Do you have a pen?"
+    },
+    {
+     "t": "Die Lehrerin schreibt an die {Tafel}.",
+     "en": "The teacher writes on the board."
+    },
+    {
+     "t": "Ich habe eine {Frage}.",
+     "en": "I have a question."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Schüler",
+     "tr": "",
+     "en": "pupil"
+    },
+    {
+     "w": "Prüfung",
+     "tr": "",
+     "en": "exam"
+    },
+    {
+     "w": "Hausaufgaben",
+     "tr": "",
+     "en": "homework"
+    },
+    {
+     "w": "Heft",
+     "tr": "",
+     "en": "exercise book"
+    },
+    {
+     "w": "Kuli",
+     "tr": "",
+     "en": "pen"
+    },
+    {
+     "w": "Tafel",
+     "tr": "",
+     "en": "board"
+    },
+    {
+     "w": "Lehrerin",
+     "tr": "",
+     "en": "teacher (f)"
+    }
+   ]
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "Ich fahre mit dem {Zug}.",
+     "en": "I'm going by train."
+    },
+    {
+     "t": "Wo ist die {Haltestelle}?",
+     "en": "Where's the stop?"
+    },
+    {
+     "t": "Ich gehe {zu Fuß}.",
+     "en": "I'm walking."
+    },
+    {
+     "t": "Ich brauche eine {Fahrkarte}.",
+     "en": "I need a ticket."
+    },
+    {
+     "t": "Im {Juli} fliegen wir nach Spanien.",
+     "en": "In July we're flying to Spain."
+    },
+    {
+     "t": "Wir nehmen ein {Taxi}.",
+     "en": "We're taking a taxi."
+    }
+   ],
+   "extra": [
+    {
+     "w": "U-Bahn",
+     "tr": "",
+     "en": "underground"
+    },
+    {
+     "w": "Taxi",
+     "tr": "",
+     "en": "taxi"
+    },
+    {
+     "w": "Flugzeug",
+     "tr": "",
+     "en": "plane"
+    },
+    {
+     "w": "Haltestelle",
+     "tr": "",
+     "en": "stop"
+    },
+    {
+     "w": "zu Fuß",
+     "tr": "",
+     "en": "on foot"
+    },
+    {
+     "w": "Januar",
+     "tr": "",
+     "en": "January"
+    },
+    {
+     "w": "Juli",
+     "tr": "",
+     "en": "July"
+    },
+    {
+     "w": "Dezember",
+     "tr": "",
+     "en": "December"
+    }
+   ]
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "Am {Wochenende} besuche ich meine Oma.",
+     "en": "At the weekend I visit my grandma."
+    },
+    {
+     "t": "Wir machen einen {Ausflug} in die Berge.",
+     "en": "We're going on a trip to the mountains."
+    },
+    {
+     "t": "Bei {Sonnenschein} gehen wir an den Strand.",
+     "en": "When it's sunny we go to the beach."
+    },
+    {
+     "t": "Am Samstag {gehe} ich mit Freunden aus.",
+     "en": "On Saturday I'm going out with friends."
+    },
+    {
+     "t": "Am Sonntag {ruhe} ich mich aus.",
+     "en": "On Sunday I rest."
+    },
+    {
+     "t": "Wir {gehen} im Park spazieren.",
+     "en": "We go for a walk in the park."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Wochenende",
+     "tr": "",
+     "en": "weekend"
+    },
+    {
+     "w": "ausruhen",
+     "tr": "",
+     "en": "to rest"
+    },
+    {
+     "w": "ausgehen",
+     "tr": "",
+     "en": "to go out"
+    },
+    {
+     "w": "Ausflug",
+     "tr": "",
+     "en": "trip"
+    },
+    {
+     "w": "Sonnenschein",
+     "tr": "",
+     "en": "sunshine"
+    },
+    {
+     "w": "Gewitter",
+     "tr": "",
+     "en": "thunderstorm"
+    },
+    {
+     "w": "spazieren gehen",
+     "tr": "",
+     "en": "to go for a walk"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "{Könnten} Sie mir helfen?",
+     "en": "Could you help me?"
+    },
+    {
+     "t": "Ich {möchte} einen Kaffee, bitte.",
+     "en": "I'd like a coffee, please."
+    },
+    {
+     "t": "Mein Bruder ist sehr {groß}.",
+     "en": "My brother is very tall."
+    },
+    {
+     "t": "Sie hat lange {Haare}.",
+     "en": "She has long hair."
+    },
+    {
+     "t": "Mein Opa trägt eine {Brille}.",
+     "en": "My grandpa wears glasses."
+    },
+    {
+     "t": "Die neue Lehrerin ist sehr {nett}.",
+     "en": "The new teacher is very nice."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Haare",
+     "tr": "",
+     "en": "hair"
+    },
+    {
+     "w": "blond",
+     "tr": "",
+     "en": "blond"
+    },
+    {
+     "w": "Brille",
+     "tr": "",
+     "en": "glasses"
+    },
+    {
+     "w": "freundlich",
+     "tr": "",
+     "en": "friendly"
+    },
+    {
+     "w": "könnten",
+     "tr": "",
+     "en": "could"
+    },
+    {
+     "w": "möchte",
+     "tr": "",
+     "en": "would like"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "Das Auto ist alt, {aber} schnell.",
+     "en": "The car is old but fast."
+    },
+    {
+     "t": "Möchtest du Tee {oder} Kaffee?",
+     "en": "Would you like tea or coffee?"
+    },
+    {
+     "t": "Die Aufgabe ist {leicht}.",
+     "en": "The exercise is easy."
+    },
+    {
+     "t": "Die Tasche ist sehr {schwer}.",
+     "en": "The bag is very heavy."
+    },
+    {
+     "t": "Das Sofa ist {bequem}.",
+     "en": "The sofa is comfortable."
+    },
+    {
+     "t": "Der Zug ist {langsam}.",
+     "en": "The train is slow."
+    }
+   ],
+   "extra": [
+    {
+     "w": "bequem",
+     "tr": "",
+     "en": "comfortable"
+    }
+   ]
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "Im {Sommer} ist es sehr heiß.",
+     "en": "It's very hot in summer."
+    },
+    {
+     "t": "Meine {Lieblingsjahreszeit} ist der Herbst.",
+     "en": "My favourite season is autumn."
+    },
+    {
+     "t": "Mein Geburtstag ist im {Mai}.",
+     "en": "My birthday is in May."
+    },
+    {
+     "t": "Im Winter schneit es {viel}.",
+     "en": "It snows a lot in winter."
+    },
+    {
+     "t": "Wir machen im {August} Urlaub.",
+     "en": "We're going on holiday in August."
+    },
+    {
+     "t": "Der Frühling ist {sehr} schön.",
+     "en": "Spring is very beautiful."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Jahreszeit",
+     "tr": "",
+     "en": "season"
+    },
+    {
+     "w": "Mai",
+     "tr": "",
+     "en": "May"
+    },
+    {
+     "w": "August",
+     "tr": "",
+     "en": "August"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "{Herzlichen Glückwunsch} zum Geburtstag!",
+     "en": "Happy birthday!"
+    },
+    {
+     "t": "Das {Geschenk} ist für dich.",
+     "en": "The present is for you."
+    },
+    {
+     "t": "Ich {lade} dich zu meiner Party ein.",
+     "en": "I'm inviting you to my party."
+    },
+    {
+     "t": "Der {Kuchen} schmeckt super.",
+     "en": "The cake tastes great."
+    },
+    {
+     "t": "{Wessen} Jacke ist das?",
+     "en": "Whose jacket is this?"
+    },
+    {
+     "t": "Wir {feiern} am Samstag.",
+     "en": "We're celebrating on Saturday."
+    }
+   ],
+   "extra": [
+    {
+     "w": "einladen",
+     "tr": "",
+     "en": "to invite"
+    },
+    {
+     "w": "feiern",
+     "tr": "",
+     "en": "to celebrate"
+    },
+    {
+     "w": "Gast",
+     "tr": "",
+     "en": "guest"
+    },
+    {
+     "w": "Alles Gute",
+     "tr": "",
+     "en": "all the best"
+    },
+    {
+     "w": "herzlichen Glückwunsch",
+     "tr": "",
+     "en": "congratulations"
+    },
+    {
+     "w": "wessen",
+     "tr": "",
+     "en": "whose"
+    },
+    {
+     "w": "Luftballon",
+     "tr": "",
+     "en": "balloon"
+    },
+    {
+     "w": "Feier",
+     "tr": "",
+     "en": "celebration"
+    }
+   ]
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "Hier {gibt} es kein WLAN.",
+     "en": "There's no Wi-Fi here."
+    },
+    {
+     "t": "Ich {schreibe} dir eine Nachricht.",
+     "en": "I'll write you a message."
+    },
+    {
+     "t": "Mein {Handy} ist kaputt.",
+     "en": "My phone is broken."
+    },
+    {
+     "t": "Hast du meine {E-Mail} bekommen?",
+     "en": "Did you get my email?"
+    },
+    {
+     "t": "Wie ist das {Passwort}?",
+     "en": "What's the password?"
+    },
+    {
+     "t": "Er {antwortet} nicht.",
+     "en": "He isn't answering."
+    }
+   ],
+   "extra": [
+    {
+     "w": "E-Mail",
+     "tr": "",
+     "en": "email"
+    },
+    {
+     "w": "Internet",
+     "tr": "",
+     "en": "internet"
+    },
+    {
+     "w": "es gibt",
+     "tr": "",
+     "en": "there is"
+    },
+    {
+     "w": "WLAN",
+     "tr": "",
+     "en": "Wi-Fi"
+    },
+    {
+     "w": "Passwort",
+     "tr": "",
+     "en": "password"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "{Komm} schnell!",
+     "en": "Come quickly!"
+    },
+    {
+     "t": "{Warte} hier auf mich.",
+     "en": "Wait here for me."
+    },
+    {
+     "t": "Die {Kirche} ist sehr alt.",
+     "en": "The church is very old."
+    },
+    {
+     "t": "In meiner Straße gibt es viel {Lärm}.",
+     "en": "There's a lot of noise in my street."
+    },
+    {
+     "t": "Mein {Nachbar} ist sehr freundlich.",
+     "en": "My neighbour is very friendly."
+    },
+    {
+     "t": "Die {Brücke} geht über den Fluss.",
+     "en": "The bridge goes over the river."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Zentrum",
+     "tr": "",
+     "en": "centre"
+    },
+    {
+     "w": "Kirche",
+     "tr": "",
+     "en": "church"
+    },
+    {
+     "w": "Rathaus",
+     "tr": "",
+     "en": "town hall"
+    },
+    {
+     "w": "Brücke",
+     "tr": "",
+     "en": "bridge"
+    },
+    {
+     "w": "Gebäude",
+     "tr": "",
+     "en": "building"
+    },
+    {
+     "w": "Lärm",
+     "tr": "",
+     "en": "noise"
+    },
+    {
+     "w": "komm",
+     "tr": "",
+     "en": "come"
+    },
+    {
+     "w": "warte",
+     "tr": "",
+     "en": "wait"
+    },
+    {
+     "w": "geh",
+     "tr": "",
+     "en": "go"
+    }
+   ]
+  },
+  "30": {
+   "sentences": [
+    {
+     "t": "Kannst du {mir} helfen?",
+     "en": "Can you help me?"
+    },
+    {
+     "t": "Der Ausflug {gefällt} mir.",
+     "en": "I like the trip."
+    },
+    {
+     "t": "Ich zeige {dir} das Schloss.",
+     "en": "I'll show you the castle."
+    },
+    {
+     "t": "Der {Eintritt} kostet zehn Euro.",
+     "en": "Admission costs ten euros."
+    },
+    {
+     "t": "Wir machen ein {Picknick} im Park.",
+     "en": "We're having a picnic in the park."
+    },
+    {
+     "t": "Das war ein {lustiger} Tag!",
+     "en": "That was a fun day!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "Zoo",
+     "tr": "",
+     "en": "zoo"
+    },
+    {
+     "w": "Schloss",
+     "tr": "",
+     "en": "castle"
+    },
+    {
+     "w": "Eintritt",
+     "tr": "",
+     "en": "admission"
+    },
+    {
+     "w": "Picknick",
+     "tr": "",
+     "en": "picnic"
+    },
+    {
+     "w": "zurückkommen",
+     "tr": "",
+     "en": "to come back"
+    },
+    {
+     "w": "mir",
+     "tr": "",
+     "en": "me, to me"
+    },
+    {
+     "w": "dir",
+     "tr": "",
+     "en": "you, to you"
+    }
+   ]
+  }
+ },
+ "groups": [
+  [
+   "de1",
+   "de2",
+   "de701",
+   "de702",
+   "de703",
+   "de704",
+   "de705",
+   "de3",
+   "de4",
+   "de5",
+   "de26"
+  ],
+  [
+   "de323",
+   "de510",
+   "de173",
+   "de12",
+   "de13",
+   "de14",
+   "de15",
+   "de306",
+   "de663"
+  ],
+  [
+   "de160",
+   "de158",
+   "de184",
+   "de655",
+   "de177"
+  ],
+  [
+   "de43",
+   "de28",
+   "de29",
+   "de32",
+   "de33",
+   "de38",
+   "de39",
+   "de34",
+   "de35",
+   "de45",
+   "de23",
+   "de48"
+  ],
+  [
+   "de49",
+   "de50",
+   "de51",
+   "de53",
+   "de58",
+   "de61",
+   "de62",
+   "de117",
+   "de195",
+   "de69"
+  ],
+  [
+   "de246",
+   "de244",
+   "de771",
+   "de773",
+   "de770",
+   "de245",
+   "de168",
+   "de162",
+   "de769"
+  ],
+  [
+   "de118",
+   "de119",
+   "de120",
+   "de125",
+   "de126",
+   "de127",
+   "de128",
+   "de129",
+   "de130",
+   "de131",
+   "de115",
+   "de124"
+  ],
+  [
+   "de387",
+   "de344",
+   "de481",
+   "de368",
+   "de351",
+   "de352",
+   "de133",
+   "de386",
+   "de482",
+   "de353"
+  ],
+  [
+   "de71",
+   "de74",
+   "de85",
+   "de83",
+   "de84",
+   "de82",
+   "de80",
+   "de81",
+   "de332",
+   "de333",
+   "de339"
+  ],
+  [
+   "de77",
+   "de78",
+   "de76",
+   "de75",
+   "de79",
+   "de348",
+   "de72",
+   "de539",
+   "de463"
+  ],
+  [
+   "de100",
+   "de101",
+   "de102",
+   "de104",
+   "de103",
+   "de105",
+   "de107",
+   "de108",
+   "de109",
+   "de111",
+   "de112",
+   "de99"
+  ],
+  [
+   "de169",
+   "de165",
+   "de161",
+   "de157",
+   "de374",
+   "de259",
+   "de166",
+   "de389"
+  ],
+  [
+   "de752",
+   "de751",
+   "de301",
+   "de302",
+   "de170",
+   "de535",
+   "de590"
+  ],
+  [
+   "de277",
+   "de200",
+   "de201",
+   "de285",
+   "de281",
+   "de164",
+   "de278",
+   "de585"
+  ],
+  [
+   "de149",
+   "de150",
+   "de151",
+   "de152",
+   "de155",
+   "de89",
+   "de90",
+   "de94",
+   "de93"
+  ],
+  [
+   "de789",
+   "de787",
+   "de790",
+   "de791",
+   "de788",
+   "de792",
+   "de205",
+   "de204",
+   "de219",
+   "de211"
+  ],
+  [
+   "de235",
+   "de280",
+   "de229",
+   "de230",
+   "de226",
+   "de227",
+   "de73",
+   "de258",
+   "de287"
+  ],
+  [
+   "de225",
+   "de385",
+   "de228",
+   "de232",
+   "de264",
+   "de747",
+   "de499"
+  ],
+  [
+   "de146",
+   "de134",
+   "de135",
+   "de136",
+   "de137",
+   "de138",
+   "de140",
+   "de141",
+   "de142",
+   "de614"
+  ],
+  [
+   "de213",
+   "de215",
+   "de216",
+   "de765",
+   "de418",
+   "de214",
+   "de218",
+   "de257",
+   "de187",
+   "de393",
+   "de394"
+  ],
+  [
+   "de453",
+   "de454",
+   "de455",
+   "de456",
+   "de457",
+   "de458",
+   "de459",
+   "de461"
+  ],
+  [
+   "de237",
+   "de241",
+   "de233",
+   "de239",
+   "de242"
+  ],
+  [
+   "de262",
+   "de263",
+   "de261",
+   "de780"
+  ],
+  [
+   "de19",
+   "de497",
+   "de269",
+   "de270"
+  ],
+  [
+   "de190",
+   "de191",
+   "de196",
+   "de758",
+   "de420"
+  ],
+  [
+   "de194",
+   "de197",
+   "de202",
+   "de203",
+   "de198",
+   "de199",
+   "de406",
+   "de519",
+   "de307",
+   "de540",
+   "de465"
+  ],
+  [
+   "de116",
+   "de715",
+   "de714",
+   "de716",
+   "de713",
+   "de784",
+   "de303",
+   "de304",
+   "de722"
+  ],
+  [
+   "de804",
+   "de286",
+   "de343",
+   "de794"
+  ],
+  [
+   "de283",
+   "de282",
+   "de447",
+   "de236",
+   "de399",
+   "de284"
+  ],
+  [
+   "de159",
+   "de271",
+   "de706"
+  ],
+  [
+   "de495",
+   "de572",
+   "de400",
+   "de224",
+   "de561"
+  ]
+ ]
+}

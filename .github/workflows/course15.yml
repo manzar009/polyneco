@@ -1,0 +1,36 @@
+# Polyneco v15 course tools with Gemini: meanings in every app language, course research, new units.
+# Runs when tools/course15/run.json changes on a claude/ branch, or by hand. Needs the GEMINI_API_KEY secret.
+name: Course v15 tools
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/course15/run.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: [0, 1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run the tasks in tools/course15/run.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LANE: ${{ matrix.lane }}
+        run: node tools/course15/run.mjs
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "polyneco-course-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A tools/course15; if [ -d app/tr ]; then git add -A app/tr; fi
+          git diff --cached --quiet || git commit -m "Course v15 tools: results"
+          for i in 1 2 3; do git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep 5; done

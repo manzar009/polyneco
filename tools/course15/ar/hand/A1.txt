@@ -1,0 +1,240 @@
+## 1
+W: مَرْحَبًا=hello=marḥaban; السَّلَامُ عَلَيْكُمْ=peace be upon you=as-salāmu ʿalaykum; مَعَ السَّلَامَة=goodbye=maʿa s-salāma; صَبَاح الخَيْر=good morning=ṣabāḥ al-khayr; مَسَاء الخَيْر=good evening=masāʾ al-khayr; شُكْرًا=thank you=šukran; عَفْوًا=you're welcome=ʿafwan; مِنْ فَضْلِك=please=min faḍlik; آسِف=sorry=āsif; كَيْفَ حَالُك=how are you=kayfa ḥāluk; بِخَيْر=fine=bi-khayr; إِلَى اللِّقَاء=see you=ilā l-liqāʾ
+{مرحبا} يا سارة!|Hello, Sara!
+صباح الخير، {كيف} حالك؟|Good morning, how are you?
+أنا {بخير}، شكرا.|I'm fine, thank you.
+{شكرا} جزيلا. — عفوا.|Thank you very much. — You're welcome.
+{مع} السلامة، إلى اللقاء!|Goodbye, see you!
+{آسف}، لا أفهم.|Sorry, I don't understand.
+## 2
+W: اِسْم=name=ism; أَنَا=I=anā; أَنْتَ=you (m)=anta; أَنْتِ=you (f)=anti; هُوَ=he=huwa; هِيَ=she=hiya; طَالِب=student (m)=ṭālib; طَالِبَة=student (f)=ṭāliba; تَشَرَّفْنَا=pleased to meet you=tašarrafnā; أَيْضًا=also=ayḍan; مُعَلِّم=teacher=muʿallim; صَدِيق=friend=ṣadīq
+{اسمي} أحمد. وأنت؟|My name is Ahmad. And you?
+{أنا} طالبة.|I'm a student.
+هو {معلم} في مدرسة.|He's a teacher at a school.
+{تشرفنا} يا ليلى.|Pleased to meet you, Layla.
+هي {صديقتي}.|She's my friend.
+أنا طالب {أيضا}.|I'm a student too.
+## 3
+W: بَلَد=country=balad; لُغَة=language=luġa; مِصْر=Egypt=miṣr; المَغْرِب=Morocco=al-maġrib; اليَابَان=Japan=al-yābān; العَرَبِيَّة=Arabic=al-ʿarabiyya; الإِنْجِلِيزِيَّة=English=al-ingilīziyya; مَدِينَة=city=madīna; عَرَبِيّ=Arab, Arabic=ʿarabiyy; يَتَكَلَّم=to speak=yatakallam; قَلِيلًا=a little=qalīlan; كَبِير=big=kabīr
+أنا من {مصر}.|I'm from Egypt.
+أتكلم {العربية} قليلا.|I speak a little Arabic.
+القاهرة {مدينة} كبيرة.|Cairo is a big city.
+{اللغة} اليابانية صعبة.|Japanese is a difficult language.
+هل تتكلم {الإنجليزية}؟|Do you speak English?
+صديقي من {المغرب}.|My friend is from Morocco.
+## 4
+W: عَائِلَة=family=ʿāʾila; أَب=father=ab; أُمّ=mother=umm; أَخ=brother=akh; أُخْت=sister=ukht; اِبْن=son=ibn; بِنْت=daughter, girl=bint; جَدّ=grandfather=jadd; جَدَّة=grandmother=jadda; زَوْج=husband=zawj; زَوْجَة=wife=zawja; طِفْل=child=ṭifl
+هذه {عائلتي}.|This is my family.
+{أبي} طبيب.|My father is a doctor.
+عندي {أخت} واحدة.|I have one sister.
+{جدتي} تسكن في القرية.|My grandmother lives in the village.
+هذا {ابني} سامي.|This is my son, Sami.
+{زوجتي} معلمة.|My wife is a teacher.
+## 5
+W: وَاحِد=one=wāḥid; اِثْنَان=two=iṯnān; ثَلَاثَة=three=ṯalāṯa; خَمْسَة=five=khamsa; عَشَرَة=ten=ʿašara; عِشْرُون=twenty=ʿišrūn; عُمْر=age=ʿumr; سَنَة=year=sana; رَقْم=number=raqm; كَمْ=how many=kam; هَذَا=this (m)=hāḏā; هَذِهِ=this (f)=hāḏihi
+{كم} عمرك؟|How old are you?
+عمري {عشرون} سنة.|I'm twenty years old.
+{هذا} أخي، عمره عشر سنوات.|This is my brother, he's ten.
+{هذه} أختي الصغيرة.|This is my little sister.
+ما {رقم} هاتفك؟|What's your phone number?
+عندي {ثلاثة} أطفال.|I have three children.
+## 6
+W: عَمَل=work=ʿamal; طَبِيب=doctor=ṭabīb; مُهَنْدِس=engineer=muhandis; مُمَرِّضَة=nurse=mumarriḍa; شُرْطِيّ=police officer=šurṭiyy; طَبَّاخ=cook=ṭabbākh; مَكْتَب=office=maktab; مُسْتَشْفَى=hospital=mustašfā; شَرِكَة=company=šarika; يَعْمَل=to work=yaʿmal; تَاجِر=merchant=tājir; سَائِق=driver=sāʾiq
+أبي {مهندس} كبير.|My father is a senior engineer.
+أمي {ممرضة} ماهرة.|My mother is a skilled nurse.
+أعمل في {شركة} كبيرة.|I work at a big company.
+أخي {طبيب} جديد في المستشفى.|My brother is a new doctor at the hospital.
+{مكتبي} قريب من البيت.|My office is close to home.
+خالد {سائق} تاكسي.|Khalid is a taxi driver.
+## 7
+W: اليَوْم=today=al-yawm; غَدًا=tomorrow=ġadan; أَمْس=yesterday=ams; أُسْبُوع=week=usbūʿ; سَاعَة=hour, clock=sāʿa; صَبَاح=morning=ṣabāḥ; مَسَاء=evening=masāʾ; وَقْت=time=waqt; عِنْدِي=I have=ʿindī; مَوْعِد=appointment=mawʿid; دَرْس=lesson=dars; يَوْم=day=yawm
+{عندي} درس اليوم.|I have a lesson today.
+عندي موعد {غدا} صباحا.|I have an appointment tomorrow morning.
+ليس عندي {وقت} الآن.|I don't have time now.
+في {الأسبوع} سبعة أيام.|There are seven days in a week.
+هل عندك {موعد} مع الطبيب؟|Do you have an appointment with the doctor?
+عنده درس في {المساء}.|He has a lesson in the evening.
+## 8
+W: يَسْتَيْقِظ=to wake up=yastayqiẓ; فُطُور=breakfast=fuṭūr; يَنَام=to sleep=yanām; مُبَكِّرًا=early=mubakkiran; دَائِمًا=always=dāʾiman; أَحْيَانًا=sometimes=aḥyānan; سَرِير=bed=sarīr; حَمَّام=bathroom=ḥammām; يَوْمِيًّا=every day=yawmiyyan; غُرْفَة=room=ġurfa; كِتَاب=book=kitāb; سَيَّارَة=car=sayyāra
+أستيقظ {مبكرا} كل يوم.|I wake up early every day.
+آكل {الفطور} مع عائلتي.|I eat breakfast with my family.
+{غرفتي} صغيرة وجميلة.|My room is small and nice.
+{كتابي} على السرير.|My book is on the bed.
+{دائما} أشرب القهوة صباحا.|I always drink coffee in the morning.
+أذهب إلى العمل في {سيارتي}.|I go to work in my car.
+## 9
+W: طَعَام=food=ṭaʿām; خُبْز=bread=khubz; أَرُزّ=rice=aruzz; لَحْم=meat=laḥm; دَجَاج=chicken=dajāj; سَمَك=fish=samak; بَيْض=eggs=bayḍ; فَاكِهَة=fruit=fākiha; تُفَّاح=apples=tuffāḥ; خُضَار=vegetables=khuḍār; جُبْن=cheese=jubn; هُنَاكَ=there is=hunāka
+{هناك} خبز على الطاولة.|There's bread on the table.
+في الثلاجة {جبن} وبيض.|There's cheese and eggs in the fridge.
+أحب {الدجاج} مع الأرز.|I like chicken with rice.
+هل هناك {سمك} اليوم؟|Is there fish today?
+{الفاكهة} مفيدة للصحة.|Fruit is good for your health.
+لا آكل {اللحم}.|I don't eat meat.
+## 10
+W: قَهْوَة=coffee=qahwa; شَاي=tea=šāy; مَاء=water=māʾ; حَلِيب=milk=ḥalīb; عَصِير=juice=ʿaṣīr; سُكَّر=sugar=sukkar; كُوب=glass, cup=kūb; مَقْهَى=café=maqhā; يَشْرَب=to drink=yašrab; سَاخِن=hot=sākhin; بَارِد=cold=bārid; هَلْ=question word=hal
+{هل} تشرب القهوة؟|Do you drink coffee?
+{ماذا} تريد أن تشرب؟|What would you like to drink?
+كوب {ماء} من فضلك.|A glass of water, please.
+أين {المقهى}؟|Where's the café?
+الشاي {ساخن} جدا.|The tea is very hot.
+أشرب القهوة بدون {سكر}.|I drink coffee without sugar.
+## 11
+W: بَيْت=house=bayt; شَقَّة=flat=šaqqa; مَطْبَخ=kitchen=maṭbakh; غُرْفَة النَّوْم=bedroom=ġurfat an-nawm; بَاب=door=bāb; نَافِذَة=window=nāfiḏa; طَاوِلَة=table=ṭāwila; كُرْسِيّ=chair=kursiyy; ثَلَّاجَة=fridge=ṯallāja; يَسْكُن=to live=yaskun; لَيْسَ=is not=laysa; لَا=no, not=lā
+{بيتي} ليس كبيرا.|My house isn't big.
+{المطبخ} صغير لكنه جميل.|The kitchen is small but nice.
+{لا} أسكن في شقة.|I don't live in a flat.
+الكرسي بجانب {النافذة}.|The chair is next to the window.
+{ليس} عندنا ثلاجة جديدة.|We don't have a new fridge.
+افتح {الباب} من فضلك.|Open the door, please.
+## 12
+W: شَارِع=street=šāriʿ; سُوق=market=sūq; مَسْجِد=mosque=masjid; بَنْك=bank=bank; صَيْدَلِيَّة=pharmacy=ṣaydaliyya; مَطْعَم=restaurant=maṭʿam; حَدِيقَة=park, garden=ḥadīqa; مَدْرَسَة=school=madrasa; مَحَطَّة=station=maḥaṭṭa; قَرِيب=near=qarīb; يَذْهَب=to go=yaḏhab; أَكْتُب=I write=aktub
+{أذهب} إلى السوق كل يوم.|I go to the market every day.
+هل {تذهب} إلى المسجد يوم الجمعة؟|Do you go to the mosque on Friday?
+{الصيدلية} قريبة من البنك.|The pharmacy is near the bank.
+المطعم في هذا {الشارع}.|The restaurant is on this street.
+أكتب {رسالة} لصديقي.|I'm writing a letter to my friend.
+نلعب في {الحديقة}.|We play in the park.
+## 13
+W: يَمِين=right=yamīn; يَسَار=left=yasār; أَمَام=in front of=amāma; خَلْف=behind=khalfa; بَعِيد=far=baʿīd; هُنَا=here=hunā; هُنَاك=there=hunāk; طَرِيق=road, way=ṭarīq; خَرِيطَة=map=kharīṭa; نَسْأَل=we ask=nasʾal; يَبْحَثُونَ=they look for=yabḥaṯūn; تَعْرِف=you know=taʿrif
+البنك على {اليمين}.|The bank is on the right.
+المحطة {بعيدة} من هنا.|The station is far from here.
+هي {تعرف} الطريق.|She knows the way.
+{نسأل} الشرطي عن الطريق.|We ask the police officer the way.
+هم {يبحثون} عن الفندق.|They're looking for the hotel.
+المطعم {أمام} المسجد.|The restaurant is in front of the mosque.
+## 14
+W: يَشْتَرِي=to buy=yaštarī; سِعْر=price=siʿr; غَالٍ=expensive=ġālin; رَخِيص=cheap=rakhīṣ; نُقُود=money=nuqūd; دُكَّان=shop=dukkān; بِكَمْ=how much=bikam; أُرِيد=I want=urīd; أَسْتَطِيع=I can=astaṭīʿ; يَدْفَع=to pay=yadfaʿ; كِيس=bag=kīs; بَطَاقَة=card=biṭāqa
+{أريد} هذا القميص.|I want this shirt.
+{بكم} هذا؟|How much is this?
+هذا {غال} جدا!|This is too expensive!
+هل {أستطيع} أن أدفع بالبطاقة؟|Can I pay by card?
+السعر {رخيص} في هذا الدكان.|Prices are cheap in this shop.
+ليس معي {نقود}.|I don't have any money on me.
+## 15
+W: مَلَابِس=clothes=malābis; قَمِيص=shirt=qamīṣ; فُسْتَان=dress=fustān; بِنْطَال=trousers=binṭāl; حِذَاء=shoes=ḥiḏāʾ; مِعْطَف=coat=miʿṭaf; أَحْمَر=red=aḥmar; أَزْرَق=blue=azraq; أَسْوَد=black=aswad; أَبْيَض=white=abyaḍ; أُحِبّ=I like, I love=uḥibb; لَوْن=colour=lawn
+{أحب} اللون الأزرق.|I like the colour blue.
+لا أحب هذا {الفستان}.|I don't like this dress.
+قميصي {أبيض}.|My shirt is white.
+أريد {حذاء} جديدا.|I want new shoes.
+ما {لونك} المفضل؟|What's your favourite colour?
+{المعطف} الأسود جميل.|The black coat is nice.
+## 16
+W: الجَوّ=the weather=al-jaww; شَمْس=sun=šams; مَطَر=rain=maṭar; رِيح=wind=rīḥ; غُيُوم=clouds=ġuyūm; حَارّ=hot=ḥārr; ثَلْج=snow=ṯalj; مِظَلَّة=umbrella=miẓalla; صَيْف=summer=ṣayf; شِتَاء=winter=šitāʾ; دَرَجَة=degree=daraja; جَمِيل=nice, beautiful=jamīl
+{الجو} جميل اليوم.|The weather is nice today.
+الشمس {حارة} في الصيف.|The sun is hot in summer.
+خذ {المظلة}، هناك مطر.|Take the umbrella, it's raining.
+الحرارة ثلاثون {درجة}.|It's thirty degrees.
+في {الشتاء} الجو بارد.|It's cold in winter.
+لا يوجد {ثلج} في مدينتي.|There's no snow in my city.
+## 17
+W: هِوَايَة=hobby=hiwāya; يَقْرَأ=to read=yaqraʾ; مُوسِيقَى=music=mūsīqā; فِيلْم=film=film; يَرْسُم=to draw=yarsum; يَطْبُخ=to cook=yaṭbukh; يُسَافِر=to travel=yusāfir; يَسْبَح=to swim=yasbaḥ; الرَّسْم=drawing=ar-rasm; وَقْت الفَرَاغ=free time=waqt al-farāġ; السَّاعَة=o'clock=as-sāʿa; النِّصْف=half=an-niṣf
+ما {هوايتك}؟|What's your hobby?
+أحب {القراءة} في وقت الفراغ.|I like reading in my free time.
+أستمع إلى {الموسيقى} كل مساء.|I listen to music every evening.
+يبدأ الفيلم {الساعة} الثامنة.|The film starts at eight o'clock.
+أطبخ مع أمي الساعة السابعة {والنصف}.|I cook with my mother at half past seven.
+أحب {السفر} كثيرا.|I love travelling.
+## 18
+W: رِيَاضَة=sport=riyāḍa; كُرَة القَدَم=football=kurat al-qadam; يَلْعَب=to play=yalʿab; فَرِيق=team=farīq; مُبَارَاة=match=mubārāh; مَلْعَب=pitch, stadium=malʿab; يَجْرِي=to run=yajrī; سِبَاحَة=swimming=sibāḥa; كُرَة=ball=kura; يَفُوز=to win=yafūz; عَلَى=on=ʿalā; تَحْتَ=under=taḥta
+ألعب {كرة} القدم مع أصدقائي.|I play football with my friends.
+{المباراة} يوم الجمعة.|The match is on Friday.
+الكرة {تحت} الطاولة.|The ball is under the table.
+{فريقي} يفوز دائما.|My team always wins.
+{السباحة} رياضة مفيدة.|Swimming is a healthy sport.
+الملعب {أمام} المدرسة.|The stadium is in front of the school.
+## 19
+W: جِسْم=body=jism; رَأْس=head=raʾs; يَد=hand=yad; رِجْل=leg, foot=rijl; عَيْن=eye=ʿayn; بَطْن=stomach=baṭn; ظَهْر=back=ẓahr; مَرِيض=ill=marīḍ; دَوَاء=medicine=dawāʾ; طَبِيبَة=doctor (f)=ṭabība; صِحَّة=health=ṣiḥḥa; أَذْهَب=I go=aḏhab
+أنا {مريض} اليوم.|I'm ill today.
+{أذهب} إلى الطبيب.|I'm going to the doctor.
+{رأسي} يؤلمني.|My head hurts.
+خذ هذا {الدواء} بعد الأكل.|Take this medicine after eating.
+اغسل {يديك} قبل الأكل.|Wash your hands before eating.
+الرياضة مفيدة {للصحة}.|Sport is good for your health.
+## 20
+W: سَعِيد=happy=saʿīd; حَزِين=sad=ḥazīn; تَعْبَان=tired=taʿbān; غَضْبَان=angry=ġaḍbān; خَائِف=afraid=khāʾif; مَشْغُول=busy=mašġūl; جَائِع=hungry=jāʾiʿ; عَطْشَان=thirsty=ʿaṭšān; يَوْم الجُمُعَة=Friday=yawm al-jumuʿa; يَوْم السَّبْت=Saturday=yawm as-sabt; قَلِق=worried=qaliq; مَبْسُوط=pleased=mabsūṭ
+أنا {سعيد} جدا اليوم.|I'm very happy today.
+لماذا أنت {حزين}؟|Why are you sad?
+أنا {تعبان} بعد العمل.|I'm tired after work.
+هل أنت {جائع}؟|Are you hungry?
+أنا {مشغول} يوم السبت.|I'm busy on Saturday.
+لا تكن {قلقا}.|Don't be worried.
+## 21
+W: حَيَوَان=animal=ḥayawān; قِطَّة=cat=qiṭṭa; كَلْب=dog=kalb; حِصَان=horse=ḥiṣān; جَمَل=camel=jamal; طَائِر=bird=ṭāʾir; بَقَرَة=cow=baqara; أَسَد=lion=asad; مَزْرَعَة=farm=mazraʿa; حَدِيقَة الحَيَوَان=zoo=ḥadīqat al-ḥayawān; بَارِد=cold=bārid; صَغِير=small=ṣaġīr
+عندي {قطة} صغيرة.|I have a little cat.
+{الجمل} حيوان صبور.|The camel is a patient animal.
+في {المزرعة} أبقار وخيول.|There are cows and horses on the farm.
+الجو {بارد}، والقطة في البيت.|It's cold, and the cat is in the house.
+رأينا {الأسد} في حديقة الحيوان.|We saw the lion at the zoo.
+{الطيور} تغني في الصباح.|Birds sing in the morning.
+## 22
+W: صَفّ=class=ṣaff; أُسْتَاذ=teacher=ustāḏ; امْتِحَان=exam=imtiḥān; وَاجِب=homework=wājib; دَفْتَر=notebook=daftar; قَلَم=pen=qalam; سُؤَال=question=suʾāl; جَوَاب=answer=jawāb; يَدْرُس=to study=yadrus; لَوْ سَمَحْت=excuse me, please=law samaḥt; يَفْهَم=to understand=yafham; سَبُّورَة=board=sabbūra
+{لو} سمحت، عندي سؤال.|Excuse me, I have a question.
+عندي {امتحان} غدا.|I have an exam tomorrow.
+هل عندك {قلم} من فضلك؟|Do you have a pen, please?
+الأستاذ يكتب على {السبورة}.|The teacher writes on the board.
+أكتب {الواجب} في دفتري.|I write my homework in my notebook.
+لا {أفهم} هذا السؤال.|I don't understand this question.
+## 23
+W: حَافِلَة=bus=ḥāfila; قِطَار=train=qiṭār; طَائِرَة=plane=ṭāʾira; تَاكْسِي=taxi=tāksī; تَذْكِرَة=ticket=taḏkira; مِتْرُو=metro=mitrū; دَرَّاجَة=bicycle=darrāja; مَشْيًا=on foot=mašyan; يَصِل=to arrive=yaṣil; لَكِنْ=but=lākin; لِأَنَّ=because=li-anna; مَطَار=airport=maṭār
+أذهب إلى العمل {بالحافلة}.|I go to work by bus.
+أحب القطار {لأن} الرحلة مريحة.|I like the train because the trip is comfortable.
+الطائرة سريعة {لكن} التذكرة غالية.|The plane is fast but the ticket is expensive.
+أين {أشتري} التذكرة؟|Where do I buy the ticket?
+أذهب إلى المدرسة {مشيا}.|I walk to school.
+نصل إلى {المطار} الساعة العاشرة.|We get to the airport at ten.
+## 24
+W: عُطْلَة نِهَايَة الأُسْبُوع=weekend=ʿuṭlat nihāyat al-usbūʿ; يَزُور=to visit=yazūr; بَحْر=sea=baḥr; شَاطِئ=beach=šāṭiʾ; رِحْلَة=trip=riḥla; يَرْتَاح=to rest=yartāḥ; جِدًّا=very=jiddan; كَثِيرًا=a lot=kaṯīran; أَصْدِقَاء=friends=aṣdiqāʾ; جَبَل=mountain=jabal; سُوق=market=sūq; مُمْتِع=fun=mumtiʿ
+في عطلة نهاية الأسبوع {أزور} جدتي.|At the weekend I visit my grandmother.
+أحب {البحر} كثيرا.|I love the sea very much.
+الرحلة كانت {ممتعة} جدا.|The trip was a lot of fun.
+أرتاح في البيت يوم {الجمعة}.|I rest at home on Friday.
+نذهب إلى {الشاطئ} مع الأصدقاء.|We go to the beach with friends.
+الجبل جميل {جدا}.|The mountain is very beautiful.
+## 25
+W: طَوِيل=tall, long=ṭawīl; قَصِير=short=qaṣīr; شَابّ=young man=šābb; كَبِير فِي السِّنّ=elderly=kabīr fī s-sinn; شَعْر=hair=šaʿr; نَظَّارَة=glasses=naẓẓāra; لَطِيف=nice, kind=laṭīf; ذَكِيّ=clever=ḏakiyy; نَحِيف=thin=naḥīf; جَمِيلَة=beautiful (f)=jamīla; أَيْنَ=where=ayna; مِنْ=from=min
+{من} أين أنت؟|Where are you from?
+أخي {طويل} جدا.|My brother is very tall.
+شعرها {أسود} وطويل.|Her hair is black and long.
+جدي يلبس {نظارة}.|My grandfather wears glasses.
+صديقتي {لطيفة} وذكية.|My friend is kind and clever.
+الأستاذ {شاب} من الأردن.|The teacher is a young man from Jordan.
+## 26
+W: جَدِيد=new=jadīd; قَدِيم=old=qadīm; صَغِير=small=ṣaġīr; سَهْل=easy=sahl; صَعْب=difficult=ṣaʿb; سَرِيع=fast=sarīʿ; بَطِيء=slow=baṭīʾ; نَظِيف=clean=naẓīf; ثَقِيل=heavy=ṯaqīl; خَفِيف=light=khafīf; مُرِيح=comfortable=murīḥ; غَالِي=expensive=ġālī
+سيارة أبي {قديمة}.|My father's car is old.
+هذا الدرس {سهل}.|This lesson is easy.
+الحقيبة {ثقيلة} جدا.|The bag is very heavy.
+هذا الكرسي {مريح}.|This chair is comfortable.
+بيت أخي {جديد} ونظيف.|My brother's house is new and clean.
+القطار {سريع} لكن الحافلة بطيئة.|The train is fast but the bus is slow.
+## 27
+W: شَهْر=month=šahr; رَبِيع=spring=rabīʿ; خَرِيف=autumn=kharīf; فَصْل=season=faṣl; يَنَايِر=January=yanāyir; رَمَضَان=Ramadan=ramaḍān; أَشْهُر=months=ašhur; سَنَوَات=years=sanawāt; كُتُب=books=kutub; عِيد=holiday, festival=ʿīd; إِجَازَة=holiday, leave=ijāza; تَقْوِيم=calendar=taqwīm
+في السنة اثنا عشر {شهرا}.|There are twelve months in a year.
+{الربيع} فصلي المفضل.|Spring is my favourite season.
+عيد ميلادي في {يناير}.|My birthday is in January.
+نصوم في شهر {رمضان}.|We fast in the month of Ramadan.
+عندي {كتب} كثيرة.|I have lots of books.
+عندنا {إجازة} في الصيف.|We have a holiday in summer.
+## 28
+W: حَفْلَة=party=ḥafla; عِيد مِيلَاد=birthday=ʿīd mīlād; هَدِيَّة=present=hadiyya; كَعْكَة=cake=kaʿka; شَمْعَة=candle=šamʿa; يَدْعُو=to invite=yadʿū; يَحْتَفِل=to celebrate=yaḥtafil; ضُيُوف=guests=ḍuyūf; مَبْرُوك=congratulations=mabrūk; كُلْ=eat!=kul; تَعَالَ=come!=taʿāla; اِجْلِسْ=sit down!=ijlis
+عيد {ميلاد} سعيد!|Happy birthday!
+هذه {هدية} لك.|This is a present for you.
+{تعال} إلى حفلتي يوم الخميس.|Come to my party on Thursday.
+{اجلس} هنا من فضلك.|Sit here, please.
+{كل} قطعة من الكعكة!|Have a piece of the cake!
+{مبروك} على النجاح!|Congratulations on passing!
+## 29
+W: هَاتِف=phone=hātif; رِسَالَة=message=risāla; يَتَّصِل=to call=yattaṣil; جَوَّال=mobile=jawwāl; بَرِيد إِلِكْتْرُونِيّ=email=barīd iliktrūniyy; يَرُدّ=to answer=yarudd; حَاسُوب=computer=ḥāsūb; إِنْتَرْنِت=internet=intarnit; كَانَ=was=kāna; كَانَتْ=was (f)=kānat; مَشْغُولَة=busy (f)=mašġūla; صُورَة=photo=ṣūra
+{اتصلت} بك أمس.|I called you yesterday.
+{كان} هاتفي في البيت.|My phone was at home.
+كانت {مشغولة} في العمل.|She was busy at work.
+أرسلت لك {رسالة}.|I sent you a message.
+{الإنترنت} بطيء اليوم.|The internet is slow today.
+هذه {صورة} عائلتي.|This is a photo of my family.
+## 30
+W: حَيّ=neighbourhood=ḥayy; مَبْنَى=building=mabnā; جِسْر=bridge=jisr; نَهْر=river=nahr; مَيْدَان=square=maydān; جَار=neighbour=jār; هَادِئ=quiet=hādiʾ; مُزْدَحِم=crowded=muzdaḥim; سَوْفَ=will=sawfa; مُتْحَف=museum=matḥaf; سَيَنْتَقِل=will move=sayantaqil; قَرْيَة=village=qarya
+{سوف} أزور المتحف غدا.|I'll visit the museum tomorrow.
+{سأذهب} إلى السوق بعد العمل.|I'll go to the market after work.
+حيّنا {هادئ} وجميل.|Our neighbourhood is quiet and nice.
+وسط المدينة {مزدحم} دائما.|The city centre is always crowded.
+{جارنا} رجل لطيف.|Our neighbour is a kind man.
+النهر يمر تحت {الجسر}.|The river flows under the bridge.

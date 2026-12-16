@@ -1,0 +1,248 @@
+## 1
+W: hola=hello; adiós=goodbye; buenos días=good morning; buenas tardes=good afternoon; buenas noches=good night; hasta luego=see you later; hasta mañana=see you tomorrow; gracias=thank you; de nada=you're welcome; por favor=please; perdón=sorry, excuse me; señor=Mr, sir; señora=Mrs, madam
+¡{Hola}, Lucía! ¿Qué tal?|Hi, Lucía! How are you?
+{Buenos días}, señora García.|Good morning, Mrs García.
+Muchas {gracias}. —De nada.|Thank you very much. —You're welcome.
+Un café, {por favor}.|A coffee, please.
+{Perdón}, ¿es usted el señor López?|Excuse me, are you Mr López?
+Adiós, ¡{hasta mañana}!|Bye, see you tomorrow!
+## 2
+W: nombre=name; llamarse=to be called; ser=to be; yo=I; tú=you; él=he; ella=she; usted=you (formal); estudiante=student; encantado=pleased to meet you; mucho gusto=nice to meet you; también=also, too
+Me {llamo} Pablo. ¿Y tú?|My name is Pablo. And you?
+¿Cuál es tu {nombre}?|What's your name?
+{Yo} soy Ana, soy de Madrid.|I'm Ana, I'm from Madrid.
+Ella es {estudiante}.|She's a student.
+{Mucho gusto}, Carlos.|Nice to meet you, Carlos.
+Yo {también} soy estudiante.|I'm a student too.
+## 3
+W: país=country; idioma=language; España=Spain; México=Mexico; español=Spanish; inglés=English; francés=French; alemán=German; japonés=Japanese; ciudad=city; de=from, of; hablar=to speak
+Soy de {España}.|I'm from Spain.
+Hablo un poco de {inglés}.|I speak a little English.
+El {español} es un idioma bonito.|Spanish is a beautiful language.
+¿De qué {país} eres?|Which country are you from?
+Mi amiga es de una {ciudad} pequeña.|My friend is from a small city.
+Ella habla {japonés} y alemán.|She speaks Japanese and German.
+## 4
+W: familia=family; padre=father; madre=mother; hermano=brother; hermana=sister; hijo=son; hija=daughter; abuelo=grandfather; abuela=grandmother; padres=parents; hermanos=siblings; casado=married
+Esta es mi {familia}.|This is my family.
+Mi {madre} es profesora.|My mother is a teacher.
+Tengo dos {hermanos}.|I have two siblings.
+Mis {abuelos} viven en el campo.|My grandparents live in the countryside.
+La {hija} de Ana se llama Sofía.|Ana's daughter is called Sofía.
+Mi hermano está {casado}.|My brother is married.
+## 5
+W: uno=one; dos=two; tres=three; cinco=five; diez=ten; veinte=twenty; treinta=thirty; año=year; edad=age; número=number; tener=to have; cuántos=how many
+Tengo veinte {años}.|I'm twenty years old.
+¿{Cuántos} años tienes?|How old are you?
+Mi hermana tiene {diez} años.|My sister is ten.
+Mi {número} de teléfono es el seis, dos, tres...|My phone number is six, two, three...
+Tengo {tres} hermanos.|I have three siblings.
+Mi abuelo tiene {ochenta} años.|My grandfather is eighty.
+## 6
+W: trabajo=work, job; trabajar=to work; médico=doctor; profesor=teacher; camarero=waiter; ingeniero=engineer; oficina=office; hospital=hospital; tienda=shop; empresa=company; enfermera=nurse; cocinero=cook
+¿En qué {trabajas}?|What do you do for work?
+Mi padre es {médico}.|My father is a doctor.
+Ella trabaja en un {hospital}.|She works in a hospital.
+Mi {oficina} está en el centro.|My office is in the centre.
+Juan es {camarero} en un bar.|Juan is a waiter in a bar.
+Mi madre es {enfermera}.|My mother is a nurse.
+## 7
+W: hoy=today; mañana=tomorrow; ayer=yesterday; lunes=Monday; martes=Tuesday; miércoles=Wednesday; jueves=Thursday; viernes=Friday; sábado=Saturday; domingo=Sunday; semana=week; hora=hour, time
+{Hoy} es lunes.|Today is Monday.
+Hay clase el {martes} y el jueves.|There's class on Tuesday and Thursday.
+El {sábado} hay un mercado en la plaza.|There's a market in the square on Saturday.
+¿Qué hay {mañana}?|What's on tomorrow?
+No hay clase el {domingo}.|There's no class on Sunday.
+Hay siete días en una {semana}.|There are seven days in a week.
+## 8
+W: levantarse=to get up; desayunar=to have breakfast; ducharse=to shower; temprano=early; tarde=late; siempre=always; nunca=never; mañana=morning; noche=night; dormir=to sleep; cuándo=when; dónde=where
+¿A qué hora te {levantas}?|What time do you get up?
+Siempre {desayuno} en casa.|I always have breakfast at home.
+¿{Dónde} trabajas?|Where do you work?
+Me levanto muy {temprano}.|I get up very early.
+¿{Cuándo} es la clase?|When is the class?
+Por la {noche} leo un libro.|At night I read a book.
+## 9
+W: comida=food; pan=bread; arroz=rice; pollo=chicken; pescado=fish; carne=meat; huevo=egg; fruta=fruit; manzana=apple; queso=cheese; verdura=vegetable; comer=to eat
+No como {carne}.|I don't eat meat.
+Me gusta el {pescado}.|I like fish.
+¿Hay {pan}?|Is there any bread?
+Mi hijo no come {verdura}.|My son doesn't eat vegetables.
+Quiero un bocadillo de {queso}.|I'd like a cheese sandwich.
+Una {manzana} al día es buena.|An apple a day is good.
+## 10
+W: café=coffee; té=tea; agua=water; leche=milk; zumo=juice; cerveza=beer; vino=wine; vaso=glass; taza=cup; tomar=to have (a drink); beber=to drink; frío=cold
+Tomo un {café} con leche.|I'll have a white coffee.
+Un {vaso} de agua, por favor.|A glass of water, please.
+Ella no bebe {cerveza}.|She doesn't drink beer.
+¿Quieres una {taza} de té?|Would you like a cup of tea?
+El {zumo} de naranja está muy bueno.|The orange juice is very good.
+Hablamos en el café y {tomamos} un té.|We talk in the café and have a tea.
+## 11
+W: casa=house; piso=flat; cocina=kitchen; dormitorio=bedroom; baño=bathroom; salón=living room; mesa=table; silla=chair; cama=bed; ventana=window; puerta=door; vivir=to live
+{Vivo} en un piso pequeño.|I live in a small flat.
+La {cocina} es muy grande.|The kitchen is very big.
+Mi {dormitorio} tiene una ventana.|My bedroom has a window.
+Comemos en la {mesa} del salón.|We eat at the living-room table.
+El {baño} está a la derecha.|The bathroom is on the right.
+¿Abres la {ventana}, por favor?|Can you open the window, please?
+## 12
+W: banco=bank; farmacia=pharmacy; supermercado=supermarket; parque=park; calle=street; plaza=square; estación=station; museo=museum; restaurante=restaurant; cine=cinema; barrio=neighbourhood; cerca=near
+Tengo un {supermercado} cerca de casa.|I have a supermarket near home.
+¿Hay una {farmacia} por aquí?|Is there a pharmacy round here?
+Mi {barrio} tiene un parque muy bonito.|My neighbourhood has a very nice park.
+El {museo} tiene muchos cuadros.|The museum has lots of paintings.
+Tienes un banco en esta {calle}.|There's a bank on this street.
+La {estación} está cerca.|The station is nearby.
+## 13
+W: derecha=right; izquierda=left; recto=straight on; lejos=far; aquí=here; allí=there; mapa=map; esquina=corner; al lado de=next to; perdido=lost; buscar=to look for; preguntar=to ask
+Tengo {hambre}. ¿Hay un restaurante cerca?|I'm hungry. Is there a restaurant nearby?
+Gire a la {derecha}.|Turn right.
+Siga {recto} y está allí.|Go straight on and it's there.
+¿Está {lejos} el museo?|Is the museum far?
+El banco está al lado de la {farmacia}.|The bank is next to the pharmacy.
+Creo que estoy {perdido}.|I think I'm lost.
+## 14
+W: comprar=to buy; precio=price; caro=expensive; barato=cheap; dinero=money; tarjeta=card; euro=euro; bolsa=bag; mercado=market; cuánto=how much; pagar=to pay; abierto=open
+Voy al {mercado} los sábados.|I go to the market on Saturdays.
+¿{Cuánto} cuesta?|How much is it?
+Es muy {caro}.|It's very expensive.
+¿Puedo pagar con {tarjeta}?|Can I pay by card?
+Este bolso es {barato}.|This bag is cheap.
+Vamos a la tienda a {comprar} pan.|We're going to the shop to buy bread.
+## 15
+W: ropa=clothes; camisa=shirt; camiseta=T-shirt; pantalones=trousers; falda=skirt; vestido=dress; zapatos=shoes; abrigo=coat; rojo=red; azul=blue; negro=black; blanco=white
+Mi {camiseta} es azul.|My T-shirt is blue.
+Tus {zapatos} son muy bonitos.|Your shoes are very nice.
+Su {vestido} es rojo.|Her dress is red.
+Necesito un {abrigo} para el invierno.|I need a coat for winter.
+Me gusta la {ropa} negra.|I like black clothes.
+Mis {pantalones} son blancos.|My trousers are white.
+## 16
+W: tiempo=weather; sol=sun; lluvia=rain; viento=wind; nube=cloud; calor=heat; frío=cold; nieve=snow; paraguas=umbrella; llover=to rain; buen=good; mal=bad
+Este {paraguas} es de mi madre.|This umbrella is my mother's.
+Hoy hace {sol}.|It's sunny today.
+Esa {nube} es muy negra.|That cloud is very dark.
+¿Qué {tiempo} hace en Madrid?|What's the weather like in Madrid?
+Esta semana hace mucho {viento}.|It's very windy this week.
+Hace {buen} tiempo para ir al parque.|It's nice weather to go to the park.
+## 17
+W: leer=to read; libro=book; música=music; película=film; bailar=to dance; cantar=to sing; cocinar=to cook; pintar=to paint; viajar=to travel; foto=photo; guitarra=guitar; tiempo libre=free time
+En mi {tiempo libre} leo mucho.|In my free time I read a lot.
+Este {libro} cuesta veinte euros.|This book costs twenty euros.
+Toco la {guitarra} con mis amigos.|I play guitar with my friends.
+Me encanta {bailar}.|I love dancing.
+Mi hermana {pinta} muy bien.|My sister paints very well.
+Vemos una {película} los viernes.|We watch a film on Fridays.
+## 18
+W: fútbol=football; deporte=sport; jugar=to play; correr=to run; nadar=to swim; equipo=team; partido=match; piscina=swimming pool; gimnasio=gym; bicicleta=bicycle; ganar=to win; pelota=ball
+El {partido} es a las ocho.|The match is at eight.
+Juego al {fútbol} con mi hermano.|I play football with my brother.
+Voy a la {piscina} a las siete.|I go to the pool at seven.
+¿Cuál es tu {deporte} favorito?|What's your favourite sport?
+Mi {equipo} gana siempre.|My team always wins.
+Voy al {gimnasio} a la una.|I go to the gym at one.
+## 19
+W: cuerpo=body; cabeza=head; mano=hand; pie=foot; ojo=eye; boca=mouth; brazo=arm; pierna=leg; estómago=stomach; enfermo=ill; doler=to hurt; gustar=to like
+Me {duele} la cabeza.|I have a headache.
+Me gusta caminar, es bueno para el {cuerpo}.|I like walking, it's good for the body.
+Tiene los {ojos} azules.|She has blue eyes.
+Me duelen los {pies}.|My feet hurt.
+Mi hijo está {enfermo}.|My son is ill.
+Lávate las {manos}, por favor.|Wash your hands, please.
+## 20
+W: contento=happy; triste=sad; cansado=tired; enfadado=angry; nervioso=nervous; tranquilo=calm; aburrido=bored; preocupado=worried; querer=to want; poder=can, to be able; sentir=to feel; bien=well
+Hoy estoy muy {cansado}.|I'm very tired today.
+¿Por qué estás {triste}?|Why are you sad?
+Quiero estar {tranquilo}.|I want to be calm.
+No {puedo} dormir, estoy nervioso.|I can't sleep, I'm nervous.
+Mi madre está {preocupada}.|My mother is worried.
+Estamos muy {contentos} con la casa.|We're very happy with the house.
+## 21
+W: animal=animal; perro=dog; gato=cat; pájaro=bird; caballo=horse; vaca=cow; pez=fish; ratón=mouse; mascota=pet; dormir=to sleep; granja=farm; cuidar=to look after
+Mi {gato} duerme todo el día.|My cat sleeps all day.
+¿Tienes {mascota}?|Do you have a pet?
+El {perro} de Luis es muy grande.|Luis's dog is very big.
+En la {granja} hay vacas y caballos.|There are cows and horses on the farm.
+Los {pájaros} cantan por la mañana.|Birds sing in the morning.
+Mi hermana {cuida} a los animales.|My sister looks after the animals.
+## 22
+W: escuela=school; clase=class; profesora=teacher; alumno=pupil; examen=exam; deberes=homework; cuaderno=notebook; bolígrafo=pen; pizarra=board; aprender=to learn; estudiar=to study; pregunta=question
+Me levanto a las siete para ir a la {escuela}.|I get up at seven to go to school.
+Tengo {examen} el lunes.|I have an exam on Monday.
+La {profesora} escribe en la pizarra.|The teacher writes on the board.
+Hago los {deberes} por la tarde.|I do my homework in the afternoon.
+Estudio español para {aprender} más.|I study Spanish to learn more.
+¿Tienes un {bolígrafo}?|Do you have a pen?
+## 23
+W: autobús=bus; tren=train; metro=underground; coche=car; taxi=taxi; avión=plane; billete=ticket; parada=stop; andando=on foot; ir=to go; llegar=to arrive; salir=to leave
+Mañana voy a ir en {tren}.|Tomorrow I'm going to go by train.
+La {parada} del autobús está allí.|The bus stop is over there.
+Voy al trabajo {andando}.|I walk to work.
+¿Dónde compro el {billete}?|Where do I buy the ticket?
+Vamos a coger un {taxi}.|We're going to take a taxi.
+El {avión} sale a las diez.|The plane leaves at ten.
+## 24
+W: fin de semana=weekend; descansar=to rest; amigo=friend; salir=to go out; visitar=to visit; playa=beach; campo=countryside; excursión=trip; plan=plan; montaña=mountain; encima de=on top of; debajo de=under
+¿Qué haces el {fin de semana}?|What do you do at the weekend?
+El sábado vamos a la {playa}.|On Saturday we're going to the beach.
+Los domingos {descanso} en casa.|On Sundays I rest at home.
+Voy a {visitar} a mis abuelos.|I'm going to visit my grandparents.
+El gato está debajo de la {mesa}.|The cat is under the table.
+Hacemos una {excursión} a la montaña.|We're going on a trip to the mountains.
+## 25
+W: alto=tall; bajo=short; joven=young; mayor=old; guapo=good-looking; simpático=nice; pelo=hair; rubio=blond; moreno=dark-haired; gafas=glasses; muy=very; mucho=a lot
+Mi hermano es muy {alto}.|My brother is very tall.
+Tu amiga es muy {simpática}.|Your friend is very nice.
+Ella tiene el {pelo} largo.|She has long hair.
+Mi abuelo lleva {gafas}.|My grandfather wears glasses.
+El profesor es {joven}.|The teacher is young.
+Lucía es {rubia} y tiene los ojos verdes.|Lucía is blonde and has green eyes.
+## 26
+W: grande=big; pequeño=small; nuevo=new; viejo=old; bonito=pretty; feo=ugly; fácil=easy; difícil=difficult; largo=long; corto=short; caliente=hot; rápido=fast
+Mi coche es {nuevo}.|My car is new.
+Esta casa es muy {grande}.|This house is very big.
+El examen es {difícil}.|The exam is difficult.
+Los lunes tengo un día muy {largo}.|On Mondays I have a very long day.
+La sopa está muy {caliente}.|The soup is very hot.
+El tren es muy {rápido}.|The train is very fast.
+## 27
+W: mes=month; enero=January; abril=April; julio=July; agosto=August; diciembre=December; primavera=spring; verano=summer; otoño=autumn; invierno=winter; estación=season; nevar=to snow
+En {verano} hace mucho calor.|It's very hot in summer.
+Mi cumpleaños es en {abril}.|My birthday is in April.
+En {invierno} nieva en la montaña.|In winter it snows in the mountains.
+¿Cuál es tu {estación} favorita?|What's your favourite season?
+En {otoño} llueve mucho.|It rains a lot in autumn.
+Vamos de vacaciones en {agosto}.|We go on holiday in August.
+## 28
+W: fiesta=party; cumpleaños=birthday; regalo=present; tarta=cake; invitar=to invite; celebrar=to celebrate; vela=candle; feliz=happy; invitado=guest; globo=balloon; felicidades=congratulations; me das=can you give me
+¡Feliz {cumpleaños}, Ana!|Happy birthday, Ana!
+¿Me das un trozo de {tarta}?|Can I have a piece of cake?
+Esta noche hay una {fiesta} en mi casa.|There's a party at my house tonight.
+Este {regalo} es para ti.|This present is for you.
+Te {invito} a mi fiesta.|I'm inviting you to my party.
+¡{Felicidades}! Tienes treinta años.|Congratulations! You're thirty.
+## 29
+W: teléfono=phone; móvil=mobile phone; mensaje=message; llamar=to call; escribir=to write; correo=email; contestar=to answer; ordenador=computer; internet=internet; pero=but; porque=because; y=and
+Te {llamo} esta tarde.|I'll call you this afternoon.
+No contesto {porque} estoy en clase.|I'm not answering because I'm in class.
+Te escribo un {mensaje}.|I'll send you a message.
+Mi {móvil} es nuevo, pero no funciona bien.|My phone is new, but it doesn't work well.
+Tengo un {correo} de mi jefe.|I've got an email from my boss.
+Uso el {ordenador} y el móvil.|I use the computer and the phone.
+## 30
+W: pueblo=town, village; centro=centre; iglesia=church; ayuntamiento=town hall; puente=bridge; río=river; edificio=building; mucha gente=lots of people; ahora=now; tranquilo=quiet; ruido=noise; vecino=neighbour
+Mi {pueblo} es pequeño y tranquilo.|My town is small and quiet.
+Ahora estoy en el {centro}.|I'm in the centre now.
+Estamos cruzando el {puente}.|We're crossing the bridge.
+Hay mucho {ruido} en esta calle.|There's a lot of noise in this street.
+El {río} pasa por la ciudad.|The river runs through the city.
+Mi {vecino} está paseando al perro.|My neighbour is walking the dog.
+## 31
+W: tener que=to have to; entrada=ticket (entry); zoo=zoo; paseo=walk; comer fuera=to eat out; foto=photo; mapa=map; volver=to go back; empezar=to start; terminar=to finish; temprano=early; divertido=fun
+Tenemos que {volver} a las seis.|We have to be back at six.
+¿Dónde compramos las {entradas}?|Where do we buy the tickets?
+Vamos a dar un {paseo} por el parque.|Let's go for a walk in the park.
+Tengo que hacer una {foto} aquí.|I have to take a photo here.
+El concierto {empieza} a las nueve.|The concert starts at nine.
+¡Qué día tan {divertido}!|What a fun day!

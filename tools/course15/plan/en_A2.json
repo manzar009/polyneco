@@ -1,0 +1,1486 @@
+{
+ "lang": "en",
+ "level": "A2",
+ "units": [
+  {
+   "topic": "Last weekend",
+   "em": "🗓️",
+   "about": "what you did, past events, weekend",
+   "g": 0,
+   "grammar": [
+    "Past simple: regular",
+    "worked · played · lived",
+    "Add -ed for finished actions in the past."
+   ]
+  },
+  {
+   "topic": "When I was a child",
+   "em": "🧒",
+   "about": "childhood, memories, used to",
+   "g": 1,
+   "grammar": [
+    "Past simple: irregular",
+    "went · saw · ate · had",
+    "Many common verbs have their own past form."
+   ]
+  },
+  {
+   "topic": "Friends",
+   "em": "🤝",
+   "about": "friends, meeting people, relationships",
+   "g": 2,
+   "grammar": [
+    "Past questions and no",
+    "Did you …? · I didn't …",
+    "Use did and didn't, and the verb goes back to its basic form."
+   ]
+  },
+  {
+   "topic": "Home and furniture",
+   "em": "🛋️",
+   "about": "flat, house, furniture, moving",
+   "g": 3,
+   "grammar": [
+    "Was doing: past continuous",
+    "I was reading when …",
+    "Was/were + -ing for an action in progress in the past."
+   ]
+  },
+  {
+   "topic": "Housework",
+   "em": "🧹",
+   "about": "cleaning, washing, chores, helping at home",
+   "g": 4,
+   "grammar": [
+    "Present perfect",
+    "I have seen · she has been",
+    "Have + past participle links the past to now."
+   ]
+  },
+  {
+   "topic": "Cooking",
+   "em": "🍳",
+   "about": "cooking, recipes, ingredients, kitchen",
+   "g": 5,
+   "grammar": [
+    "Ever, never, already, yet",
+    "already · yet · ever · never",
+    "Already in positive sentences, yet in questions and negatives."
+   ]
+  },
+  {
+   "topic": "Eating out",
+   "em": "🍝",
+   "about": "restaurants, ordering, tastes, recommendations",
+   "g": 6,
+   "grammar": [
+    "Since and for",
+    "for two years · since 2020",
+    "For with a length of time, since with a starting point."
+   ]
+  },
+  {
+   "topic": "Shopping and prices",
+   "em": "🛍️",
+   "about": "shopping, prices, sales, cheap, expensive",
+   "g": 7,
+   "grammar": [
+    "Comparing",
+    "bigger than · more beautiful than",
+    "Short words add -er, long words use more. Good becomes better."
+   ]
+  },
+  {
+   "topic": "Clothes and fashion",
+   "em": "👗",
+   "about": "fashion, trying on, sizes, style",
+   "g": 8,
+   "grammar": [
+    "The most",
+    "the biggest · the most beautiful",
+    "Short words add -est, long words use the most."
+   ]
+  },
+  {
+   "topic": "At the doctor's",
+   "em": "🩺",
+   "about": "illness, symptoms, medicine, advice",
+   "g": 9,
+   "grammar": [
+    "As … as",
+    "as tall as · not as cold as",
+    "As … as says two things are equal."
+   ]
+  },
+  {
+   "topic": "Keeping fit",
+   "em": "🏃",
+   "about": "exercise, sport, healthy habits",
+   "g": 10,
+   "grammar": [
+    "The future: will",
+    "I'll call you · It will rain",
+    "Will for decisions now, promises and predictions."
+   ]
+  },
+  {
+   "topic": "Holidays",
+   "em": "🏖️",
+   "about": "holidays, travel, beach, mountains",
+   "g": 11,
+   "grammar": [
+    "Should",
+    "You should …",
+    "Should gives advice."
+   ]
+  },
+  {
+   "topic": "At the hotel",
+   "em": "🏨",
+   "about": "booking, rooms, reception, problems",
+   "g": 12,
+   "grammar": [
+    "Would like and would",
+    "I'd love to · Would you …?",
+    "Would is polite and talks about wishes."
+   ]
+  },
+  {
+   "topic": "Trains, buses and planes",
+   "em": "✈️",
+   "about": "tickets, timetables, airport, station",
+   "g": 13,
+   "grammar": [
+    "Some and any",
+    "some · any",
+    "Some in positive sentences, any in questions and negatives."
+   ]
+  },
+  {
+   "topic": "Asking the way",
+   "em": "🗺️",
+   "about": "directions, maps, landmarks",
+   "g": 14,
+   "grammar": [
+    "Much, many, a lot of",
+    "much · many · a lot of",
+    "Many for counted things, much for uncounted, a lot of for both."
+   ]
+  },
+  {
+   "topic": "Nature and weather",
+   "em": "🌦️",
+   "about": "nature, seasons, weather forecast",
+   "g": 15,
+   "grammar": [
+    "Nobody, nothing, nowhere",
+    "nobody · nothing · nowhere",
+    "These make a sentence negative on their own."
+   ]
+  },
+  {
+   "topic": "Work",
+   "em": "💼",
+   "about": "jobs, workplace, colleagues, meetings",
+   "g": 16,
+   "grammar": [
+    "Who, which, that",
+    "the man who … · the book that …",
+    "Who for people, which or that for things."
+   ]
+  },
+  {
+   "topic": "Studying",
+   "em": "📚",
+   "about": "school, exams, studying, languages",
+   "g": 17,
+   "grammar": [
+    "If: first conditional",
+    "If it rains, I'll …",
+    "If + present, then will + verb."
+   ]
+  },
+  {
+   "topic": "Phones and computers",
+   "em": "💻",
+   "about": "technology, internet, apps, messages",
+   "g": 18,
+   "grammar": [
+    "Used to",
+    "I used to …",
+    "Used to talks about past habits that have stopped."
+   ]
+  },
+  {
+   "topic": "Films, music and books",
+   "em": "🎬",
+   "about": "entertainment, likes, recommendations",
+   "g": 19,
+   "grammar": [
+    "Going places: to, at, in",
+    "go to · at home · in town",
+    "To for movement, at for a point, in for inside."
+   ]
+  },
+  {
+   "topic": "Aches and pains",
+   "em": "🤕",
+   "about": "festivals, holidays, traditions",
+   "g": 20,
+   "grammar": [
+    "It hurts",
+    "My … hurts · I have a …ache",
+    "Ache for headache, stomach ache, toothache."
+   ]
+  },
+  {
+   "topic": "Giving opinions",
+   "em": "💭",
+   "about": "invitations, accepting, declining, arranging to meet",
+   "g": 21,
+   "grammar": [
+    "Opinions",
+    "I think · In my opinion",
+    "I think and I find give your opinion."
+   ]
+  },
+  {
+   "topic": "At the shops",
+   "em": "🛍️",
+   "about": "comparisons, better, the best, more, less",
+   "g": 22,
+   "grammar": [
+    "In the shop",
+    "How much …? · I'll take …",
+    "Useful words for buying things."
+   ]
+  },
+  {
+   "topic": "Feeling unwell",
+   "em": "🤒",
+   "about": "must, should, rules, advice",
+   "g": 23,
+   "grammar": [
+    "At the doctor",
+    "I've got a temperature · since yesterday",
+    "Telling the doctor how you feel."
+   ]
+  },
+  {
+   "topic": "Finding your way",
+   "em": "🧭",
+   "about": "things going wrong, complaints, help",
+   "g": 24,
+   "grammar": [
+    "Asking the way",
+    "straight on · turn left · on the right",
+    "Directions in the street."
+   ]
+  },
+  {
+   "topic": "Feelings and opinions",
+   "em": "💭",
+   "about": "opinions, agreeing, feelings, reasons",
+   "g": 25,
+   "grammar": [
+    "To and for: purpose",
+    "to + verb · for + noun",
+    "To + verb says why you do something."
+   ]
+  },
+  {
+   "topic": "Our planet",
+   "em": "🌍",
+   "about": "environment, recycling, nature",
+   "g": 26,
+   "grammar": [
+    "Too and enough",
+    "too big · not big enough",
+    "Too means more than OK, enough means OK."
+   ]
+  },
+  {
+   "topic": "City and countryside",
+   "em": "🌾",
+   "about": "city life, country life, differences",
+   "g": 27,
+   "grammar": [
+    "Phrasal verbs",
+    "get up · turn off · look for",
+    "A verb + a little word often has its own meaning."
+   ]
+  },
+  {
+   "topic": "Dreams and plans",
+   "em": "🌠",
+   "about": "future, dreams, plans, hopes",
+   "g": 28,
+   "grammar": [
+    "Feelings: -ed and -ing",
+    "bored · boring",
+    "-ed for how you feel, -ing for what causes it."
+   ]
+  },
+  {
+   "topic": "Telling a story",
+   "em": "📖",
+   "about": "stories, sequence, then, after that",
+   "g": 29,
+   "grammar": [
+    "Questions with like",
+    "What's it like? · What does she look like?",
+    "What's … like asks for a description."
+   ]
+  }
+ ],
+ "words": [
+  [
+   "en701",
+   "winter",
+   "",
+   "",
+   "the coldest season of the year"
+  ],
+  [
+   "en702",
+   "summer",
+   "",
+   "",
+   "the warmest season of the year"
+  ],
+  [
+   "en703",
+   "spring",
+   "",
+   "",
+   "the season between winter and summer"
+  ],
+  [
+   "en704",
+   "autumn",
+   "",
+   "",
+   "the season between summer and winter"
+  ],
+  [
+   "en705",
+   "then",
+   "",
+   "",
+   "after that or at that time"
+  ],
+  [
+   "en706",
+   "soon",
+   "",
+   "",
+   "in a short time from now"
+  ],
+  [
+   "en707",
+   "suddenly",
+   "",
+   "",
+   "quickly and unexpectedly"
+  ],
+  [
+   "en708",
+   "finally",
+   "",
+   "",
+   "after a long time"
+  ],
+  [
+   "en709",
+   "midnight",
+   "",
+   "",
+   "twelve o'clock at night"
+  ],
+  [
+   "en710",
+   "midday",
+   "",
+   "",
+   "twelve o'clock in the middle of the day"
+  ],
+  [
+   "en711",
+   "often",
+   "",
+   "",
+   "many times or frequently"
+  ],
+  [
+   "en712",
+   "outside",
+   "",
+   "",
+   "not inside a building"
+  ],
+  [
+   "en713",
+   "inside",
+   "",
+   "",
+   "in a building or room"
+  ],
+  [
+   "en714",
+   "American",
+   "",
+   "",
+   "from or related to the USA"
+  ],
+  [
+   "en715",
+   "area",
+   "",
+   "",
+   "a part of a place or region"
+  ],
+  [
+   "en716",
+   "bar",
+   "",
+   "",
+   "a place to buy drinks"
+  ],
+  [
+   "en717",
+   "prison",
+   "",
+   "",
+   "a place where criminals are kept"
+  ],
+  [
+   "en718",
+   "America",
+   "",
+   "",
+   "the United States of America"
+  ],
+  [
+   "en719",
+   "public",
+   "",
+   "",
+   "open for everyone to use"
+  ],
+  [
+   "en720",
+   "position",
+   "",
+   "",
+   "the location or place of something"
+  ],
+  [
+   "en721",
+   "pick",
+   "",
+   "",
+   "to choose or take something"
+  ],
+  [
+   "en722",
+   "turn",
+   "",
+   "",
+   "to move in a different direction"
+  ],
+  [
+   "en723",
+   "disappear",
+   "",
+   "",
+   "to go away so you cannot see it"
+  ],
+  [
+   "en724",
+   "jump",
+   "",
+   "",
+   "to push yourself into the air with your legs"
+  ],
+  [
+   "en725",
+   "laugh",
+   "",
+   "",
+   "to make happy sounds when something is funny"
+  ],
+  [
+   "en726",
+   "smile",
+   "",
+   "",
+   "to make a happy face"
+  ],
+  [
+   "en727",
+   "cry",
+   "",
+   "",
+   "to produce tears because you are sad"
+  ],
+  [
+   "en728",
+   "feel",
+   "",
+   "",
+   "to experience an emotion or physical sensation"
+  ],
+  [
+   "en729",
+   "sit",
+   "",
+   "",
+   "to rest on your bottom"
+  ],
+  [
+   "en730",
+   "forget",
+   "",
+   "",
+   "to not remember something"
+  ],
+  [
+   "en731",
+   "remember",
+   "",
+   "",
+   "to keep something in your mind"
+  ],
+  [
+   "en732",
+   "lose",
+   "",
+   "",
+   "to not win or to misplace something"
+  ],
+  [
+   "en733",
+   "win",
+   "",
+   "",
+   "to be the best in a game or competition"
+  ],
+  [
+   "en734",
+   "send",
+   "",
+   "",
+   "to make something go to a place"
+  ],
+  [
+   "en735",
+   "change",
+   "",
+   "",
+   "to make or become different"
+  ],
+  [
+   "en736",
+   "choose",
+   "",
+   "",
+   "to pick what you want"
+  ],
+  [
+   "en737",
+   "try",
+   "",
+   "",
+   "to attempt to do something"
+  ],
+  [
+   "en738",
+   "alone",
+   "",
+   "",
+   "without other people"
+  ],
+  [
+   "en739",
+   "near",
+   "",
+   "",
+   "not far away"
+  ],
+  [
+   "en740",
+   "far",
+   "",
+   "",
+   "a long distance away"
+  ],
+  [
+   "en741",
+   "simple",
+   "",
+   "",
+   "easy to do or understand"
+  ],
+  [
+   "en742",
+   "interesting",
+   "",
+   "",
+   "keeping your attention"
+  ],
+  [
+   "en743",
+   "single",
+   "",
+   "",
+   "only one"
+  ],
+  [
+   "en744",
+   "normal",
+   "",
+   "",
+   "usual or typical"
+  ],
+  [
+   "en745",
+   "quickly",
+   "",
+   "",
+   "fast or in a short time"
+  ],
+  [
+   "en746",
+   "certain",
+   "",
+   "",
+   "sure about something"
+  ],
+  [
+   "en747",
+   "deep",
+   "",
+   "",
+   "going far down from the top"
+  ],
+  [
+   "en748",
+   "major",
+   "",
+   "",
+   "very important or large"
+  ],
+  [
+   "en749",
+   "smart",
+   "",
+   "",
+   "clever or intelligent"
+  ],
+  [
+   "en750",
+   "personal",
+   "",
+   "",
+   "belonging to one particular person"
+  ],
+  [
+   "en751",
+   "rich",
+   "",
+   "",
+   "having a lot of money"
+  ],
+  [
+   "en752",
+   "tough",
+   "",
+   "",
+   "strong or difficult to deal with"
+  ],
+  [
+   "en753",
+   "broken",
+   "",
+   "",
+   "damaged and not working"
+  ],
+  [
+   "en754",
+   "honest",
+   "",
+   "",
+   "telling the truth and not stealing"
+  ],
+  [
+   "en755",
+   "private",
+   "",
+   "",
+   "for one person or group only"
+  ],
+  [
+   "en756",
+   "attention",
+   "",
+   "",
+   "listening or looking carefully"
+  ],
+  [
+   "en757",
+   "fear",
+   "",
+   "",
+   "the feeling of being scared"
+  ],
+  [
+   "en758",
+   "peace",
+   "",
+   "",
+   "calmness and quiet without war"
+  ],
+  [
+   "en759",
+   "enjoy",
+   "",
+   "",
+   "to like doing something"
+  ],
+  [
+   "en760",
+   "honor",
+   "",
+   "",
+   "high respect or praise"
+  ],
+  [
+   "en761",
+   "surprise",
+   "",
+   "",
+   "an unexpected event"
+  ],
+  [
+   "en762",
+   "interested",
+   "",
+   "",
+   "wanting to know or learn more"
+  ],
+  [
+   "en763",
+   "proud",
+   "",
+   "",
+   "feeling happy about your or someone's success"
+  ],
+  [
+   "en764",
+   "angry",
+   "",
+   "",
+   "feeling mad or upset about something"
+  ],
+  [
+   "en765",
+   "soul",
+   "",
+   "",
+   "the inner spirit or mind of a person"
+  ],
+  [
+   "en766",
+   "respect",
+   "",
+   "",
+   "admiration for someone because of their qualities"
+  ],
+  [
+   "en767",
+   "hungry",
+   "",
+   "",
+   "needing or wanting food"
+  ],
+  [
+   "en768",
+   "pleasure",
+   "",
+   "",
+   "a feeling of happiness or enjoyment"
+  ],
+  [
+   "en769",
+   "birthday",
+   "",
+   "",
+   "the day you were born"
+  ],
+  [
+   "en770",
+   "party",
+   "",
+   "",
+   "a fun event with music and friends"
+  ],
+  [
+   "en771",
+   "holiday",
+   "",
+   "",
+   "a day of rest or travel"
+  ],
+  [
+   "en772",
+   "club",
+   "",
+   "",
+   "a group of people who meet for an activity"
+  ],
+  [
+   "en773",
+   "ball",
+   "",
+   "",
+   "a round object used in games"
+  ],
+  [
+   "en774",
+   "relax",
+   "",
+   "",
+   "to rest and become calm"
+  ],
+  [
+   "en775",
+   "scene",
+   "",
+   "",
+   "a short part of a film, play, or show"
+  ],
+  [
+   "en776",
+   "art",
+   "",
+   "",
+   "paintings, drawings, or statues"
+  ],
+  [
+   "en777",
+   "waiter",
+   "",
+   "",
+   "a person who serves food in a restaurant"
+  ],
+  [
+   "en778",
+   "doctor",
+   "",
+   "",
+   "a person who helps sick people"
+  ],
+  [
+   "en779",
+   "nurse",
+   "",
+   "",
+   "a person who cares for sick people"
+  ],
+  [
+   "en780",
+   "teacher",
+   "",
+   "",
+   "a person who helps students learn"
+  ],
+  [
+   "en781",
+   "police",
+   "",
+   "",
+   "the official group that keeps people safe"
+  ],
+  [
+   "en782",
+   "officer",
+   "",
+   "",
+   "a person with a position of authority"
+  ],
+  [
+   "en783",
+   "crime",
+   "",
+   "",
+   "an act against the law"
+  ],
+  [
+   "en784",
+   "government",
+   "",
+   "",
+   "the group of people ruling a country"
+  ],
+  [
+   "en785",
+   "detective",
+   "",
+   "",
+   "a person who investigates crimes"
+  ],
+  [
+   "en786",
+   "service",
+   "",
+   "",
+   "work or help provided to customers or the public"
+  ],
+  [
+   "en787",
+   "agent",
+   "",
+   "",
+   "a person who does business for someone else"
+  ],
+  [
+   "en788",
+   "judge",
+   "",
+   "",
+   "a person who decides cases in law"
+  ],
+  [
+   "en789",
+   "suitcase",
+   "",
+   "",
+   "a bag used for packing clothes for travel"
+  ],
+  [
+   "en790",
+   "passport",
+   "",
+   "",
+   "an official document for international travel"
+  ],
+  [
+   "en791",
+   "ticket",
+   "",
+   "",
+   "a paper showing you paid for a travel seat"
+  ],
+  [
+   "en792",
+   "hotel",
+   "",
+   "",
+   "a place to sleep when traveling"
+  ],
+  [
+   "en793",
+   "trip",
+   "",
+   "",
+   "a journey to another place"
+  ],
+  [
+   "en794",
+   "journey",
+   "",
+   "",
+   "a long trip from one place to another"
+  ],
+  [
+   "en795",
+   "flight",
+   "",
+   "",
+   "a trip in an airplane"
+  ],
+  [
+   "en796",
+   "mile",
+   "",
+   "",
+   "a unit for measuring distance"
+  ],
+  [
+   "en797",
+   "boat",
+   "",
+   "",
+   "a vehicle used for traveling on water"
+  ],
+  [
+   "en798",
+   "accident",
+   "",
+   "",
+   "an harmful event that happens by chance"
+  ],
+  [
+   "en799",
+   "forward",
+   "",
+   "",
+   "towards the front direction"
+  ],
+  [
+   "en800",
+   "rain",
+   "",
+   "",
+   "water falling from clouds"
+  ],
+  [
+   "en801",
+   "snow",
+   "",
+   "",
+   "white frozen water falling from the sky"
+  ],
+  [
+   "en802",
+   "sun",
+   "",
+   "",
+   "the bright star that gives light to Earth"
+  ],
+  [
+   "en803",
+   "wind",
+   "",
+   "",
+   "moving air outside"
+  ],
+  [
+   "en804",
+   "cloud",
+   "",
+   "",
+   "a white or gray shape in the sky"
+  ],
+  [
+   "en805",
+   "space",
+   "",
+   "",
+   "an empty area or the universe"
+  ],
+  [
+   "en806",
+   "ground",
+   "",
+   "",
+   "the surface of the earth"
+  ],
+  [
+   "en807",
+   "star",
+   "",
+   "",
+   "a bright point of light in the night sky"
+  ],
+  [
+   "en808",
+   "candle",
+   "",
+   "",
+   "a stick of wax that gives light when lit"
+  ],
+  [
+   "en809",
+   "torch",
+   "",
+   "",
+   "a small light you carry in your hand"
+  ],
+  [
+   "en810",
+   "light",
+   "",
+   "",
+   "something that lets you see in the dark"
+  ],
+  [
+   "en811",
+   "box",
+   "",
+   "",
+   "a container with flat sides"
+  ],
+  [
+   "en812",
+   "radio",
+   "",
+   "",
+   "a machine that plays sound and music"
+  ],
+  [
+   "en813",
+   "gold",
+   "",
+   "",
+   "a valuable yellow metal"
+  ],
+  [
+   "en814",
+   "mark",
+   "",
+   "",
+   "a visible sign or spot"
+  ],
+  [
+   "en815",
+   "stick",
+   "",
+   "",
+   "a thin piece of wood"
+  ],
+  [
+   "en816",
+   "record",
+   "",
+   "",
+   "information stored on paper, computer, or audio"
+  ],
+  [
+   "en817",
+   "list",
+   "",
+   "",
+   "a series of names or items written down"
+  ],
+  [
+   "en818",
+   "camera",
+   "",
+   "",
+   "a device used to take photos"
+  ],
+  [
+   "en819",
+   "card",
+   "",
+   "",
+   "a small piece of paper or plastic"
+  ],
+  [
+   "en820",
+   "machine",
+   "",
+   "",
+   "a piece of equipment with moving parts"
+  ],
+  [
+   "en821",
+   "neighbour",
+   "",
+   "",
+   "a person who lives near you"
+  ],
+  [
+   "en822",
+   "group",
+   "",
+   "",
+   "a number of people or things together"
+  ],
+  [
+   "en823",
+   "relationship",
+   "",
+   "",
+   "the connection between two people"
+  ],
+  [
+   "en824",
+   "together",
+   "",
+   "",
+   "with each other"
+  ],
+  [
+   "en825",
+   "still",
+   "",
+   "",
+   "continuing until now"
+  ],
+  [
+   "en826",
+   "already",
+   "",
+   "",
+   "before now or earlier than expected"
+  ],
+  [
+   "en827",
+   "off",
+   "",
+   "",
+   "away from or not active"
+  ],
+  [
+   "en828",
+   "down",
+   "",
+   "",
+   "towards a lower place"
+  ],
+  [
+   "en829",
+   "whether",
+   "",
+   "",
+   "used to express a choice between options"
+  ],
+  [
+   "en830",
+   "within",
+   "",
+   "",
+   "inside a certain period or space"
+  ],
+  [
+   "en831",
+   "especially",
+   "",
+   "",
+   "more than usual or for one special purpose"
+  ],
+  [
+   "en832",
+   "end",
+   "",
+   "",
+   "the final part or stop"
+  ],
+  [
+   "en833",
+   "join",
+   "",
+   "",
+   "to become part of a group"
+  ],
+  [
+   "en834",
+   "force",
+   "",
+   "",
+   "strength or power used to move something"
+  ],
+  [
+   "en835",
+   "charge",
+   "",
+   "",
+   "to ask for money as a price"
+  ],
+  [
+   "en836",
+   "cover",
+   "",
+   "",
+   "to put something over an object"
+  ],
+  [
+   "en837",
+   "agree",
+   "",
+   "",
+   "to think the same as someone else"
+  ],
+  [
+   "en838",
+   "offer",
+   "",
+   "",
+   "to say you will give something to someone"
+  ],
+  [
+   "en839",
+   "hide",
+   "",
+   "",
+   "to go where no one can see you"
+  ],
+  [
+   "en840",
+   "fix",
+   "",
+   "",
+   "to repair something that is broken"
+  ],
+  [
+   "en841",
+   "scream",
+   "",
+   "",
+   "making a loud high voice sound"
+  ],
+  [
+   "en842",
+   "blow",
+   "",
+   "",
+   "to send air out through your mouth"
+  ],
+  [
+   "en843",
+   "share",
+   "",
+   "",
+   "to give part of something to others"
+  ],
+  [
+   "en844",
+   "fly",
+   "",
+   "",
+   "to move through the air"
+  ],
+  [
+   "en845",
+   "smell",
+   "",
+   "",
+   "to notice a scent with your nose"
+  ],
+  [
+   "en846",
+   "dare",
+   "",
+   "",
+   "to be brave enough to do something"
+  ],
+  [
+   "en847",
+   "prove",
+   "",
+   "",
+   "to show that something is true"
+  ],
+  [
+   "en848",
+   "realize",
+   "",
+   "",
+   "to understand or notice something clearly"
+  ],
+  [
+   "en849",
+   "recipe",
+   "",
+   "",
+   "instructions for cooking a meal"
+  ],
+  [
+   "en850",
+   "wedding",
+   "",
+   "",
+   "a marriage ceremony"
+  ],
+  [
+   "en851",
+   "marriage",
+   "",
+   "",
+   "the legal state of being married"
+  ],
+  [
+   "en852",
+   "mama",
+   "",
+   "",
+   "mother or mom"
+  ],
+  [
+   "en853",
+   "test",
+   "",
+   "",
+   "questions to check what you know"
+  ],
+  [
+   "en854",
+   "paper",
+   "",
+   "",
+   "thin material used for writing"
+  ],
+  [
+   "en855",
+   "English",
+   "",
+   "",
+   "the language spoken in the UK, US, etc."
+  ],
+  [
+   "en856",
+   "college",
+   "",
+   "",
+   "a university or school for higher education"
+  ],
+  [
+   "en857",
+   "French",
+   "",
+   "",
+   "the language or people of France"
+  ],
+  [
+   "en858",
+   "count",
+   "",
+   "",
+   "to say numbers in order"
+  ],
+  [
+   "en859",
+   "third",
+   "",
+   "",
+   "number 3 in a sequence"
+  ],
+  [
+   "en860",
+   "brain",
+   "",
+   "",
+   "the organ inside your head used for thinking"
+  ],
+  [
+   "en861",
+   "cell",
+   "",
+   "",
+   "the smallest basic unit of a living thing"
+  ],
+  [
+   "en862",
+   "mess",
+   "",
+   "",
+   "an untidy or dirty state"
+  ],
+  [
+   "en863",
+   "wall",
+   "",
+   "",
+   "a side of a room or building"
+  ],
+  [
+   "en864",
+   "seat",
+   "",
+   "",
+   "a place to sit"
+  ]
+ ]
+}

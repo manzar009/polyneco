@@ -1,0 +1,2429 @@
+{
+ "units": {
+  "0": {
+   "sentences": [
+    {
+     "t": "Am Samstag habe ich Fußball {gespielt}.",
+     "en": "On Saturday I played football."
+    },
+    {
+     "t": "Was hast du am Wochenende {gemacht}?",
+     "en": "What did you do at the weekend?"
+    },
+    {
+     "t": "Ich habe für meine Freunde {gekocht}.",
+     "en": "I cooked for my friends."
+    },
+    {
+     "t": "Das Konzert war {toll}.",
+     "en": "The concert was great."
+    },
+    {
+     "t": "Ich habe ein neues Buch {gekauft}.",
+     "en": "I bought a new book."
+    },
+    {
+     "t": "Der Film war ein bisschen {langweilig}.",
+     "en": "The film was a bit boring."
+    }
+   ],
+   "extra": [
+    {
+     "w": "letztes Wochenende",
+     "tr": "",
+     "en": "last weekend"
+    },
+    {
+     "w": "Konzert",
+     "tr": "",
+     "en": "concert"
+    },
+    {
+     "w": "langweilig",
+     "tr": "",
+     "en": "boring"
+    },
+    {
+     "w": "aufräumen",
+     "tr": "",
+     "en": "to tidy up"
+    },
+    {
+     "w": "gekocht",
+     "tr": "",
+     "en": "cooked"
+    },
+    {
+     "w": "gespielt",
+     "tr": "",
+     "en": "played"
+    },
+    {
+     "w": "gemacht",
+     "tr": "",
+     "en": "done"
+    },
+    {
+     "w": "gekauft",
+     "tr": "",
+     "en": "bought"
+    }
+   ]
+  },
+  "1": {
+   "sentences": [
+    {
+     "t": "Ich bin in Köln {geboren}.",
+     "en": "I was born in Cologne."
+    },
+    {
+     "t": "Ich bin auf dem Land {aufgewachsen}.",
+     "en": "I grew up in the countryside."
+    },
+    {
+     "t": "Wir sind jeden Sommer ans Meer {gefahren}.",
+     "en": "We went to the sea every summer."
+    },
+    {
+     "t": "Ich bin zu Fuß zur Schule {gegangen}.",
+     "en": "I walked to school."
+    },
+    {
+     "t": "{Damals} gab es keine Handys.",
+     "en": "Back then there were no mobile phones."
+    },
+    {
+     "t": "Ich habe schöne {Erinnerungen} an meine Kindheit.",
+     "en": "I have lovely memories of my childhood."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Kindheit",
+     "tr": "",
+     "en": "childhood"
+    },
+    {
+     "w": "geboren",
+     "tr": "",
+     "en": "born"
+    },
+    {
+     "w": "aufwachsen",
+     "tr": "",
+     "en": "to grow up"
+    },
+    {
+     "w": "Spielzeug",
+     "tr": "",
+     "en": "toy"
+    },
+    {
+     "w": "Erinnerung",
+     "tr": "",
+     "en": "memory"
+    },
+    {
+     "w": "Grundschule",
+     "tr": "",
+     "en": "primary school"
+    },
+    {
+     "w": "gegangen",
+     "tr": "",
+     "en": "gone"
+    },
+    {
+     "w": "gefahren",
+     "tr": "",
+     "en": "driven, gone"
+    },
+    {
+     "w": "gekommen",
+     "tr": "",
+     "en": "come"
+    },
+    {
+     "w": "geblieben",
+     "tr": "",
+     "en": "stayed"
+    },
+    {
+     "w": "umziehen",
+     "tr": "",
+     "en": "to move house"
+    }
+   ]
+  },
+  "2": {
+   "sentences": [
+    {
+     "t": "Ich habe Max an der Uni {kennengelernt}.",
+     "en": "I got to know Max at university."
+    },
+    {
+     "t": "Gestern habe ich Lisa {getroffen}.",
+     "en": "I met Lisa yesterday."
+    },
+    {
+     "t": "Hast du den Film {gesehen}?",
+     "en": "Have you seen the film?"
+    },
+    {
+     "t": "Er hat mir einen Brief {geschrieben}.",
+     "en": "He wrote me a letter."
+    },
+    {
+     "t": "Wir haben lange {gesprochen}.",
+     "en": "We talked for a long time."
+    },
+    {
+     "t": "Wir machen alles {zusammen}.",
+     "en": "We do everything together."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Freundschaft",
+     "tr": "",
+     "en": "friendship"
+    },
+    {
+     "w": "bester Freund",
+     "tr": "",
+     "en": "best friend"
+    },
+    {
+     "w": "kennenlernen",
+     "tr": "",
+     "en": "to get to know"
+    },
+    {
+     "w": "getroffen",
+     "tr": "",
+     "en": "met"
+    },
+    {
+     "w": "gesehen",
+     "tr": "",
+     "en": "seen"
+    },
+    {
+     "w": "geschrieben",
+     "tr": "",
+     "en": "written"
+    },
+    {
+     "w": "gesprochen",
+     "tr": "",
+     "en": "spoken"
+    },
+    {
+     "w": "Geheimnis",
+     "tr": "",
+     "en": "secret"
+    },
+    {
+     "w": "Streit",
+     "tr": "",
+     "en": "argument"
+    }
+   ]
+  },
+  "3": {
+   "sentences": [
+    {
+     "t": "Die Wohnung {war} sehr klein.",
+     "en": "The flat was very small."
+    },
+    {
+     "t": "Wir {hatten} keinen Balkon.",
+     "en": "We didn't have a balcony."
+    },
+    {
+     "t": "Wir haben ein neues {Sofa} gekauft.",
+     "en": "We bought a new sofa."
+    },
+    {
+     "t": "Die Bücher stehen im {Regal}.",
+     "en": "The books are on the shelf."
+    },
+    {
+     "t": "Die {Miete} ist zu hoch.",
+     "en": "The rent is too high."
+    },
+    {
+     "t": "Der {Spiegel} hängt im Flur.",
+     "en": "The mirror hangs in the hall."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Möbel",
+     "tr": "",
+     "en": "furniture"
+    },
+    {
+     "w": "Schrank",
+     "tr": "",
+     "en": "wardrobe"
+    },
+    {
+     "w": "Regal",
+     "tr": "",
+     "en": "shelf"
+    },
+    {
+     "w": "Lampe",
+     "tr": "",
+     "en": "lamp"
+    },
+    {
+     "w": "Teppich",
+     "tr": "",
+     "en": "carpet"
+    },
+    {
+     "w": "Spiegel",
+     "tr": "",
+     "en": "mirror"
+    },
+    {
+     "w": "Kühlschrank",
+     "tr": "",
+     "en": "fridge"
+    },
+    {
+     "w": "mieten",
+     "tr": "",
+     "en": "to rent"
+    },
+    {
+     "w": "Balkon",
+     "tr": "",
+     "en": "balcony"
+    },
+    {
+     "w": "Miete",
+     "tr": "",
+     "en": "rent"
+    },
+    {
+     "w": "war",
+     "tr": "",
+     "en": "was"
+    }
+   ]
+  },
+  "4": {
+   "sentences": [
+    {
+     "t": "Gestern {musste} ich die Küche putzen.",
+     "en": "Yesterday I had to clean the kitchen."
+    },
+    {
+     "t": "Ich {wollte} nicht bügeln.",
+     "en": "I didn't want to iron."
+    },
+    {
+     "t": "Kannst du den {Müll} rausbringen?",
+     "en": "Can you take out the rubbish?"
+    },
+    {
+     "t": "Die Wäsche ist in der {Waschmaschine}.",
+     "en": "The washing is in the washing machine."
+    },
+    {
+     "t": "Das Bad ist sehr {schmutzig}.",
+     "en": "The bathroom is very dirty."
+    },
+    {
+     "t": "Wer {spült} heute?",
+     "en": "Who's doing the washing up today?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "Hausarbeit",
+     "tr": "",
+     "en": "housework"
+    },
+    {
+     "w": "putzen",
+     "tr": "",
+     "en": "to clean"
+    },
+    {
+     "w": "waschen",
+     "tr": "",
+     "en": "to wash"
+    },
+    {
+     "w": "bügeln",
+     "tr": "",
+     "en": "to iron"
+    },
+    {
+     "w": "spülen",
+     "tr": "",
+     "en": "to wash up"
+    },
+    {
+     "w": "Waschmaschine",
+     "tr": "",
+     "en": "washing machine"
+    },
+    {
+     "w": "Müll",
+     "tr": "",
+     "en": "rubbish"
+    },
+    {
+     "w": "Staubsauger",
+     "tr": "",
+     "en": "vacuum cleaner"
+    },
+    {
+     "w": "schmutzig",
+     "tr": "",
+     "en": "dirty"
+    },
+    {
+     "w": "sauber",
+     "tr": "",
+     "en": "clean"
+    },
+    {
+     "w": "wollte",
+     "tr": "",
+     "en": "wanted"
+    },
+    {
+     "w": "musste",
+     "tr": "",
+     "en": "had to"
+    }
+   ]
+  },
+  "5": {
+   "sentences": [
+    {
+     "t": "Ich koche gern, {weil} es entspannt.",
+     "en": "I like cooking because it's relaxing."
+    },
+    {
+     "t": "{Schneide} die Zwiebel klein.",
+     "en": "Chop the onion finely."
+    },
+    {
+     "t": "Gib etwas {Öl} in die Pfanne.",
+     "en": "Put some oil in the pan."
+    },
+    {
+     "t": "Der Kuchen ist im {Ofen}.",
+     "en": "The cake is in the oven."
+    },
+    {
+     "t": "Das ist das {Rezept} von meiner Oma.",
+     "en": "That's my grandma's recipe."
+    },
+    {
+     "t": "Die Suppe braucht mehr {Salz}.",
+     "en": "The soup needs more salt."
+    }
+   ],
+   "extra": [
+    {
+     "w": "schneiden",
+     "tr": "",
+     "en": "to cut"
+    },
+    {
+     "w": "braten",
+     "tr": "",
+     "en": "to fry"
+    },
+    {
+     "w": "Ofen",
+     "tr": "",
+     "en": "oven"
+    },
+    {
+     "w": "Pfanne",
+     "tr": "",
+     "en": "frying pan"
+    },
+    {
+     "w": "Öl",
+     "tr": "",
+     "en": "oil"
+    },
+    {
+     "w": "Zwiebel",
+     "tr": "",
+     "en": "onion"
+    },
+    {
+     "w": "Knoblauch",
+     "tr": "",
+     "en": "garlic"
+    },
+    {
+     "w": "Geschmack",
+     "tr": "",
+     "en": "taste"
+    }
+   ]
+  },
+  "6": {
+   "sentences": [
+    {
+     "t": "Ich glaube, {dass} das Essen hier gut ist.",
+     "en": "I think the food here is good."
+    },
+    {
+     "t": "{Wenn} du Hunger hast, gehen wir essen.",
+     "en": "If you're hungry, we'll go and eat."
+    },
+    {
+     "t": "Die {Speisekarte}, bitte.",
+     "en": "The menu, please."
+    },
+    {
+     "t": "Ich habe einen Tisch {reserviert}.",
+     "en": "I've booked a table."
+    },
+    {
+     "t": "Die {Rechnung}, bitte.",
+     "en": "The bill, please."
+    },
+    {
+     "t": "Das ist sehr {lecker}!",
+     "en": "That's delicious!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "Speisekarte",
+     "tr": "",
+     "en": "menu"
+    },
+    {
+     "w": "bestellen",
+     "tr": "",
+     "en": "to order"
+    },
+    {
+     "w": "Gericht",
+     "tr": "",
+     "en": "dish"
+    },
+    {
+     "w": "Nachtisch",
+     "tr": "",
+     "en": "dessert"
+    },
+    {
+     "w": "Rechnung",
+     "tr": "",
+     "en": "bill"
+    },
+    {
+     "w": "Trinkgeld",
+     "tr": "",
+     "en": "tip"
+    },
+    {
+     "w": "reservieren",
+     "tr": "",
+     "en": "to book"
+    },
+    {
+     "w": "lecker",
+     "tr": "",
+     "en": "delicious"
+    },
+    {
+     "w": "Vorspeise",
+     "tr": "",
+     "en": "starter"
+    }
+   ]
+  },
+  "7": {
+   "sentences": [
+    {
+     "t": "{Als} ich jung war, hatte ich wenig Geld.",
+     "en": "When I was young, I had little money."
+    },
+    {
+     "t": "Das ist ein gutes {Angebot}.",
+     "en": "That's a good offer."
+    },
+    {
+     "t": "Kann ich {bar} bezahlen?",
+     "en": "Can I pay cash?"
+    },
+    {
+     "t": "Ich möchte diese Schuhe {umtauschen}.",
+     "en": "I'd like to exchange these shoes."
+    },
+    {
+     "t": "Ich habe zu viel Geld {ausgegeben}.",
+     "en": "I've spent too much money."
+    },
+    {
+     "t": "An der {Kasse} ist eine lange Schlange.",
+     "en": "There's a long queue at the till."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Angebot",
+     "tr": "",
+     "en": "offer"
+    },
+    {
+     "w": "Rabatt",
+     "tr": "",
+     "en": "discount"
+    },
+    {
+     "w": "Quittung",
+     "tr": "",
+     "en": "receipt"
+    },
+    {
+     "w": "umtauschen",
+     "tr": "",
+     "en": "to exchange"
+    },
+    {
+     "w": "Umkleidekabine",
+     "tr": "",
+     "en": "fitting room"
+    },
+    {
+     "w": "ausgeben",
+     "tr": "",
+     "en": "to spend"
+    },
+    {
+     "w": "sparen",
+     "tr": "",
+     "en": "to save"
+    },
+    {
+     "w": "Einkaufszentrum",
+     "tr": "",
+     "en": "shopping centre"
+    },
+    {
+     "w": "Schlange",
+     "tr": "",
+     "en": "queue"
+    },
+    {
+     "w": "Kasse",
+     "tr": "",
+     "en": "till"
+    }
+   ]
+  },
+  "8": {
+   "sentences": [
+    {
+     "t": "Der Mantel {steht} dir gut.",
+     "en": "The coat suits you."
+    },
+    {
+     "t": "Kann ich das Kleid {anprobieren}?",
+     "en": "Can I try on the dress?"
+    },
+    {
+     "t": "Haben Sie das in {Größe} 40?",
+     "en": "Do you have this in size 40?"
+    },
+    {
+     "t": "Die Hose ist zu {eng}.",
+     "en": "The trousers are too tight."
+    },
+    {
+     "t": "Die Schuhe {passen} mir nicht.",
+     "en": "The shoes don't fit me."
+    },
+    {
+     "t": "Sie {trägt} immer Stiefel.",
+     "en": "She always wears boots."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Mode",
+     "tr": "",
+     "en": "fashion"
+    },
+    {
+     "w": "Stil",
+     "tr": "",
+     "en": "style"
+    },
+    {
+     "w": "Größe",
+     "tr": "",
+     "en": "size"
+    },
+    {
+     "w": "anprobieren",
+     "tr": "",
+     "en": "to try on"
+    },
+    {
+     "w": "elegant",
+     "tr": "",
+     "en": "smart"
+    },
+    {
+     "w": "eng",
+     "tr": "",
+     "en": "tight"
+    },
+    {
+     "w": "Stiefel",
+     "tr": "",
+     "en": "boots"
+    }
+   ]
+  },
+  "9": {
+   "sentences": [
+    {
+     "t": "Der Arzt {gibt} mir ein Rezept.",
+     "en": "The doctor gives me a prescription."
+    },
+    {
+     "t": "Ich habe morgen einen {Termin} beim Arzt.",
+     "en": "I have a doctor's appointment tomorrow."
+    },
+    {
+     "t": "Ich habe {Fieber}.",
+     "en": "I have a temperature."
+    },
+    {
+     "t": "Nimm zwei {Tabletten} am Tag.",
+     "en": "Take two tablets a day."
+    },
+    {
+     "t": "Du brauchst {Ruhe}.",
+     "en": "You need rest."
+    },
+    {
+     "t": "Ich habe seit gestern {Husten}.",
+     "en": "I've had a cough since yesterday."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Termin",
+     "tr": "",
+     "en": "appointment"
+    },
+    {
+     "w": "Medikament",
+     "tr": "",
+     "en": "medicine"
+    },
+    {
+     "w": "Fieber",
+     "tr": "",
+     "en": "fever"
+    },
+    {
+     "w": "Husten",
+     "tr": "",
+     "en": "cough"
+    },
+    {
+     "w": "Grippe",
+     "tr": "",
+     "en": "flu"
+    },
+    {
+     "w": "Praxis",
+     "tr": "",
+     "en": "surgery"
+    },
+    {
+     "w": "gesund",
+     "tr": "",
+     "en": "healthy"
+    },
+    {
+     "w": "Tablette",
+     "tr": "",
+     "en": "tablet"
+    },
+    {
+     "w": "Apotheker",
+     "tr": "",
+     "en": "pharmacist"
+    }
+   ]
+  },
+  "10": {
+   "sentences": [
+    {
+     "t": "Ich gehe dreimal pro Woche ins {Fitnessstudio}.",
+     "en": "I go to the gym three times a week."
+    },
+    {
+     "t": "Wir joggen {im} Park.",
+     "en": "We jog in the park."
+    },
+    {
+     "t": "Ich stelle die Flasche {auf} den Tisch.",
+     "en": "I put the bottle on the table."
+    },
+    {
+     "t": "Ich möchte {fit} bleiben.",
+     "en": "I want to stay fit."
+    },
+    {
+     "t": "Sie macht morgens {Yoga}.",
+     "en": "She does yoga in the mornings."
+    },
+    {
+     "t": "Ich {trainiere} jeden Tag.",
+     "en": "I train every day."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Übung",
+     "tr": "",
+     "en": "exercise"
+    },
+    {
+     "w": "Fitnessstudio",
+     "tr": "",
+     "en": "gym"
+    },
+    {
+     "w": "trainieren",
+     "tr": "",
+     "en": "to train"
+    },
+    {
+     "w": "joggen",
+     "tr": "",
+     "en": "to jog"
+    },
+    {
+     "w": "Gewicht",
+     "tr": "",
+     "en": "weight"
+    },
+    {
+     "w": "Diät",
+     "tr": "",
+     "en": "diet"
+    },
+    {
+     "w": "Muskel",
+     "tr": "",
+     "en": "muscle"
+    },
+    {
+     "w": "fit",
+     "tr": "",
+     "en": "fit"
+    },
+    {
+     "w": "Yoga",
+     "tr": "",
+     "en": "yoga"
+    },
+    {
+     "w": "in den",
+     "tr": "",
+     "en": "into the"
+    },
+    {
+     "w": "im",
+     "tr": "",
+     "en": "in the"
+    },
+    {
+     "w": "an der",
+     "tr": "",
+     "en": "at the"
+    }
+   ]
+  },
+  "11": {
+   "sentences": [
+    {
+     "t": "Der Zug ist {billiger} als das Flugzeug.",
+     "en": "The train is cheaper than the plane."
+    },
+    {
+     "t": "Das Meer ist {schöner} als die Berge.",
+     "en": "The sea is more beautiful than the mountains."
+    },
+    {
+     "t": "Ich finde meinen {Reisepass} nicht.",
+     "en": "I can't find my passport."
+    },
+    {
+     "t": "Hast du schon deinen {Koffer} gepackt?",
+     "en": "Have you packed your suitcase yet?"
+    },
+    {
+     "t": "Wir fahren ins {Ausland}.",
+     "en": "We're going abroad."
+    },
+    {
+     "t": "Wir verbringen eine Woche auf einer {Insel}.",
+     "en": "We're spending a week on an island."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Reisepass",
+     "tr": "",
+     "en": "passport"
+    },
+    {
+     "w": "Tourist",
+     "tr": "",
+     "en": "tourist"
+    },
+    {
+     "w": "Postkarte",
+     "tr": "",
+     "en": "postcard"
+    },
+    {
+     "w": "Insel",
+     "tr": "",
+     "en": "island"
+    },
+    {
+     "w": "Ausland",
+     "tr": "",
+     "en": "abroad"
+    },
+    {
+     "w": "Küste",
+     "tr": "",
+     "en": "coast"
+    },
+    {
+     "w": "packen",
+     "tr": "",
+     "en": "to pack"
+    },
+    {
+     "w": "billiger",
+     "tr": "",
+     "en": "cheaper"
+    },
+    {
+     "w": "schöner",
+     "tr": "",
+     "en": "more beautiful"
+    }
+   ]
+  },
+  "12": {
+   "sentences": [
+    {
+     "t": "Dieses Zimmer hat die {beste} Aussicht.",
+     "en": "This room has the best view."
+    },
+    {
+     "t": "Ich habe eine {Buchung} auf den Namen Müller.",
+     "en": "I have a booking under the name Müller."
+    },
+    {
+     "t": "Hier ist Ihr {Schlüssel}.",
+     "en": "Here's your key."
+    },
+    {
+     "t": "Der {Aufzug} ist kaputt.",
+     "en": "The lift is broken."
+    },
+    {
+     "t": "Könnte ich noch ein {Handtuch} haben?",
+     "en": "Could I have another towel?"
+    },
+    {
+     "t": "Ich möchte ein {Doppelzimmer} für zwei Nächte.",
+     "en": "I'd like a double room for two nights."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Doppelzimmer",
+     "tr": "",
+     "en": "double room"
+    },
+    {
+     "w": "Rezeption",
+     "tr": "",
+     "en": "reception"
+    },
+    {
+     "w": "Buchung",
+     "tr": "",
+     "en": "booking"
+    },
+    {
+     "w": "Aufzug",
+     "tr": "",
+     "en": "lift"
+    },
+    {
+     "w": "Handtuch",
+     "tr": "",
+     "en": "towel"
+    },
+    {
+     "w": "sich beschweren",
+     "tr": "",
+     "en": "to complain"
+    },
+    {
+     "w": "Klimaanlage",
+     "tr": "",
+     "en": "air conditioning"
+    },
+    {
+     "w": "am besten",
+     "tr": "",
+     "en": "best"
+    },
+    {
+     "w": "Aussicht",
+     "tr": "",
+     "en": "view"
+    }
+   ]
+  },
+  "13": {
+   "sentences": [
+    {
+     "t": "Der {nächste} Zug fährt um acht.",
+     "en": "The next train leaves at eight."
+    },
+    {
+     "t": "Der Zug fährt von {Gleis} drei.",
+     "en": "The train leaves from platform three."
+    },
+    {
+     "t": "Der Flug hat eine Stunde {Verspätung}.",
+     "en": "The flight is an hour late."
+    },
+    {
+     "t": "Einmal Berlin, {hin und zurück}, bitte.",
+     "en": "One return to Berlin, please."
+    },
+    {
+     "t": "Ich habe den Bus {verpasst}.",
+     "en": "I missed the bus."
+    },
+    {
+     "t": "In Köln müssen wir {umsteigen}.",
+     "en": "We have to change in Cologne."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Gleis",
+     "tr": "",
+     "en": "platform"
+    },
+    {
+     "w": "Verspätung",
+     "tr": "",
+     "en": "delay"
+    },
+    {
+     "w": "Fahrplan",
+     "tr": "",
+     "en": "timetable"
+    },
+    {
+     "w": "Hin und zurück",
+     "tr": "",
+     "en": "return"
+    },
+    {
+     "w": "Sitzplatz",
+     "tr": "",
+     "en": "seat"
+    },
+    {
+     "w": "Gepäck",
+     "tr": "",
+     "en": "luggage"
+    },
+    {
+     "w": "verpassen",
+     "tr": "",
+     "en": "to miss"
+    },
+    {
+     "w": "umsteigen",
+     "tr": "",
+     "en": "to change"
+    },
+    {
+     "w": "Abfahrt",
+     "tr": "",
+     "en": "departure"
+    },
+    {
+     "w": "nächste",
+     "tr": "",
+     "en": "next"
+    },
+    {
+     "w": "schnelle",
+     "tr": "",
+     "en": "fast"
+    }
+   ]
+  },
+  "14": {
+   "sentences": [
+    {
+     "t": "Ich habe mich {verlaufen}.",
+     "en": "I've got lost."
+    },
+    {
+     "t": "Wir müssen uns {beeilen}.",
+     "en": "We need to hurry."
+    },
+    {
+     "t": "An der {Ampel} gehen Sie links.",
+     "en": "Turn left at the lights."
+    },
+    {
+     "t": "Können Sie mir den Weg {zeigen}?",
+     "en": "Can you show me the way?"
+    },
+    {
+     "t": "Die Post ist an der {Kreuzung}.",
+     "en": "The post office is at the crossroads."
+    },
+    {
+     "t": "Kennen Sie sich in der {Gegend} aus?",
+     "en": "Do you know this area?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "sich verlaufen",
+     "tr": "",
+     "en": "to get lost"
+    },
+    {
+     "w": "überqueren",
+     "tr": "",
+     "en": "to cross"
+    },
+    {
+     "w": "Ampel",
+     "tr": "",
+     "en": "traffic light"
+    },
+    {
+     "w": "Kreuzung",
+     "tr": "",
+     "en": "crossroads"
+    },
+    {
+     "w": "Stadtplan",
+     "tr": "",
+     "en": "street map"
+    },
+    {
+     "w": "sich beeilen",
+     "tr": "",
+     "en": "to hurry"
+    },
+    {
+     "w": "sich freuen",
+     "tr": "",
+     "en": "to be glad"
+    },
+    {
+     "w": "sich setzen",
+     "tr": "",
+     "en": "to sit down"
+    },
+    {
+     "w": "sich ausruhen",
+     "tr": "",
+     "en": "to rest"
+    },
+    {
+     "w": "Fußgänger",
+     "tr": "",
+     "en": "pedestrian"
+    },
+    {
+     "w": "Gegend",
+     "tr": "",
+     "en": "area"
+    }
+   ]
+  },
+  "15": {
+   "sentences": [
+    {
+     "t": "Du {solltest} eine Jacke mitnehmen.",
+     "en": "You should take a jacket."
+    },
+    {
+     "t": "Wir sollten die {Natur} schützen.",
+     "en": "We should protect nature."
+    },
+    {
+     "t": "Wir sind durch den {Wald} gelaufen.",
+     "en": "We walked through the forest."
+    },
+    {
+     "t": "Gestern gab es einen starken {Sturm}.",
+     "en": "There was a strong storm yesterday."
+    },
+    {
+     "t": "Nachts sieht man die {Sterne}.",
+     "en": "At night you can see the stars."
+    },
+    {
+     "t": "Heute Morgen ist viel {Nebel}.",
+     "en": "It's very foggy this morning."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Natur",
+     "tr": "",
+     "en": "nature"
+    },
+    {
+     "w": "Wald",
+     "tr": "",
+     "en": "forest"
+    },
+    {
+     "w": "See",
+     "tr": "",
+     "en": "lake"
+    },
+    {
+     "w": "Blume",
+     "tr": "",
+     "en": "flower"
+    },
+    {
+     "w": "Baum",
+     "tr": "",
+     "en": "tree"
+    },
+    {
+     "w": "Sturm",
+     "tr": "",
+     "en": "storm"
+    },
+    {
+     "w": "Stern",
+     "tr": "",
+     "en": "star"
+    },
+    {
+     "w": "Nebel",
+     "tr": "",
+     "en": "fog"
+    },
+    {
+     "w": "sollte",
+     "tr": "",
+     "en": "should"
+    },
+    {
+     "w": "schützen",
+     "tr": "",
+     "en": "to protect"
+    }
+   ]
+  },
+  "16": {
+   "sentences": [
+    {
+     "t": "Ich {würde} gern im Ausland arbeiten.",
+     "en": "I'd like to work abroad."
+    },
+    {
+     "t": "Wenn ich mehr Zeit {hätte}, würde ich mehr lesen.",
+     "en": "If I had more time, I'd read more."
+    },
+    {
+     "t": "Das {wäre} toll!",
+     "en": "That would be great!"
+    },
+    {
+     "t": "Ich habe morgen ein {Vorstellungsgespräch}.",
+     "en": "I have a job interview tomorrow."
+    },
+    {
+     "t": "Die {Besprechung} beginnt um neun.",
+     "en": "The meeting starts at nine."
+    },
+    {
+     "t": "Mein {Kollege} ist sehr hilfsbereit.",
+     "en": "My colleague is very helpful."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Besprechung",
+     "tr": "",
+     "en": "meeting"
+    },
+    {
+     "w": "Vertrag",
+     "tr": "",
+     "en": "contract"
+    },
+    {
+     "w": "Gehalt",
+     "tr": "",
+     "en": "salary"
+    },
+    {
+     "w": "Vorstellungsgespräch",
+     "tr": "",
+     "en": "job interview"
+    },
+    {
+     "w": "Kollege",
+     "tr": "",
+     "en": "colleague"
+    },
+    {
+     "w": "Projekt",
+     "tr": "",
+     "en": "project"
+    },
+    {
+     "w": "Kunde",
+     "tr": "",
+     "en": "customer"
+    },
+    {
+     "w": "würde",
+     "tr": "",
+     "en": "would"
+    },
+    {
+     "w": "hätte",
+     "tr": "",
+     "en": "would have"
+    },
+    {
+     "w": "wäre",
+     "tr": "",
+     "en": "would be"
+    },
+    {
+     "w": "Erfahrung",
+     "tr": "",
+     "en": "experience"
+    }
+   ]
+  },
+  "17": {
+   "sentences": [
+    {
+     "t": "Nächstes Jahr {werde} ich in Berlin studieren.",
+     "en": "Next year I'll study in Berlin."
+    },
+    {
+     "t": "Ich habe die Prüfung {bestanden}!",
+     "en": "I passed the exam!"
+    },
+    {
+     "t": "Ich lerne in der {Bibliothek}.",
+     "en": "I study in the library."
+    },
+    {
+     "t": "Mein {Lieblingsfach} ist Geschichte.",
+     "en": "My favourite subject is history."
+    },
+    {
+     "t": "Er hat eine gute {Note} bekommen.",
+     "en": "He got a good mark."
+    },
+    {
+     "t": "Der {Kurs} beginnt im Oktober.",
+     "en": "The course starts in October."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Fach",
+     "tr": "",
+     "en": "subject"
+    },
+    {
+     "w": "bestehen",
+     "tr": "",
+     "en": "to pass"
+    },
+    {
+     "w": "durchfallen",
+     "tr": "",
+     "en": "to fail"
+    },
+    {
+     "w": "Note",
+     "tr": "",
+     "en": "mark"
+    },
+    {
+     "w": "Bibliothek",
+     "tr": "",
+     "en": "library"
+    },
+    {
+     "w": "Notizen",
+     "tr": "",
+     "en": "notes"
+    },
+    {
+     "w": "Stipendium",
+     "tr": "",
+     "en": "grant"
+    },
+    {
+     "w": "Abschluss",
+     "tr": "",
+     "en": "degree"
+    },
+    {
+     "w": "Kurs",
+     "tr": "",
+     "en": "course"
+    },
+    {
+     "w": "Semester",
+     "tr": "",
+     "en": "semester"
+    }
+   ]
+  },
+  "18": {
+   "sentences": [
+    {
+     "t": "Hast du die App {schon} heruntergeladen?",
+     "en": "Have you downloaded the app yet?"
+    },
+    {
+     "t": "Ich bin {noch} im Büro.",
+     "en": "I'm still at the office."
+    },
+    {
+     "t": "Ich habe die Datei {noch nicht} gespeichert.",
+     "en": "I haven't saved the file yet."
+    },
+    {
+     "t": "Mein {Akku} ist leer.",
+     "en": "My battery is flat."
+    },
+    {
+     "t": "Hast du ein {Ladegerät}?",
+     "en": "Do you have a charger?"
+    },
+    {
+     "t": "Bitte {lösche} das Foto nicht.",
+     "en": "Please don't delete the photo."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Bildschirm",
+     "tr": "",
+     "en": "screen"
+    },
+    {
+     "w": "App",
+     "tr": "",
+     "en": "app"
+    },
+    {
+     "w": "herunterladen",
+     "tr": "",
+     "en": "to download"
+    },
+    {
+     "w": "Ladegerät",
+     "tr": "",
+     "en": "charger"
+    },
+    {
+     "w": "Akku",
+     "tr": "",
+     "en": "battery"
+    },
+    {
+     "w": "soziale Netzwerke",
+     "tr": "",
+     "en": "social media"
+    },
+    {
+     "w": "Datei",
+     "tr": "",
+     "en": "file"
+    },
+    {
+     "w": "speichern",
+     "tr": "",
+     "en": "to save"
+    },
+    {
+     "w": "löschen",
+     "tr": "",
+     "en": "to delete"
+    },
+    {
+     "w": "noch nicht",
+     "tr": "",
+     "en": "not yet"
+    }
+   ]
+  },
+  "19": {
+   "sentences": [
+    {
+     "t": "{Niemand} hat den Film gesehen.",
+     "en": "Nobody has seen the film."
+    },
+    {
+     "t": "Ich habe {nichts} verstanden.",
+     "en": "I didn't understand anything."
+    },
+    {
+     "t": "Ich liebe dieses {Lied}.",
+     "en": "I love this song."
+    },
+    {
+     "t": "Meine {Lieblingsband} spielt heute Abend.",
+     "en": "My favourite band is playing tonight."
+    },
+    {
+     "t": "Der {Schauspieler} ist sehr bekannt.",
+     "en": "The actor is very famous."
+    },
+    {
+     "t": "Ich schaue jeden Abend eine {Folge}.",
+     "en": "I watch an episode every evening."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Roman",
+     "tr": "",
+     "en": "novel"
+    },
+    {
+     "w": "Autor",
+     "tr": "",
+     "en": "author"
+    },
+    {
+     "w": "Lied",
+     "tr": "",
+     "en": "song"
+    },
+    {
+     "w": "Band",
+     "tr": "",
+     "en": "band"
+    },
+    {
+     "w": "Schauspieler",
+     "tr": "",
+     "en": "actor"
+    },
+    {
+     "w": "Serie",
+     "tr": "",
+     "en": "series"
+    },
+    {
+     "w": "Folge",
+     "tr": "",
+     "en": "episode"
+    },
+    {
+     "w": "Bühne",
+     "tr": "",
+     "en": "stage"
+    }
+   ]
+  },
+  "20": {
+   "sentences": [
+    {
+     "t": "Ich wohne {seit} drei Jahren in München.",
+     "en": "I've lived in Munich for three years."
+    },
+    {
+     "t": "Ich war {vor} zwei Wochen auf dem Weihnachtsmarkt.",
+     "en": "I was at the Christmas market two weeks ago."
+    },
+    {
+     "t": "An {Silvester} gibt es ein Feuerwerk.",
+     "en": "There are fireworks on New Year's Eve."
+    },
+    {
+     "t": "Der {Umzug} beginnt um elf.",
+     "en": "The parade starts at eleven."
+    },
+    {
+     "t": "Das ist eine alte {Tradition}.",
+     "en": "It's an old tradition."
+    },
+    {
+     "t": "Zu {Weihnachten} besuchen wir meine Eltern.",
+     "en": "At Christmas we visit my parents."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Umzug",
+     "tr": "",
+     "en": "parade"
+    },
+    {
+     "w": "Kostüm",
+     "tr": "",
+     "en": "costume"
+    },
+    {
+     "w": "Feuerwerk",
+     "tr": "",
+     "en": "fireworks"
+    },
+    {
+     "w": "Tradition",
+     "tr": "",
+     "en": "tradition"
+    },
+    {
+     "w": "Weihnachten",
+     "tr": "",
+     "en": "Christmas"
+    },
+    {
+     "w": "Silvester",
+     "tr": "",
+     "en": "New Year's Eve"
+    },
+    {
+     "w": "Ostern",
+     "tr": "",
+     "en": "Easter"
+    },
+    {
+     "w": "Karneval",
+     "tr": "",
+     "en": "carnival"
+    },
+    {
+     "w": "Weihnachtsmarkt",
+     "tr": "",
+     "en": "Christmas market"
+    }
+   ]
+  },
+  "21": {
+   "sentences": [
+    {
+     "t": "Das ist der Freund, {der} in Wien wohnt.",
+     "en": "That's the friend who lives in Vienna."
+    },
+    {
+     "t": "Hast du {Lust}, ins Kino zu gehen?",
+     "en": "Do you feel like going to the cinema?"
+    },
+    {
+     "t": "Wann {treffen} wir uns?",
+     "en": "When shall we meet?"
+    },
+    {
+     "t": "Ich muss leider {absagen}.",
+     "en": "Unfortunately I have to cancel."
+    },
+    {
+     "t": "Sag mir {Bescheid}, wenn du da bist.",
+     "en": "Let me know when you're there."
+    },
+    {
+     "t": "Bist du am Freitag {frei}?",
+     "en": "Are you free on Friday?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "Termin",
+     "tr": "",
+     "en": "date, appointment"
+    },
+    {
+     "w": "vorschlagen",
+     "tr": "",
+     "en": "to suggest"
+    },
+    {
+     "w": "absagen",
+     "tr": "",
+     "en": "to cancel"
+    },
+    {
+     "w": "sich treffen",
+     "tr": "",
+     "en": "to meet"
+    },
+    {
+     "w": "Bescheid sagen",
+     "tr": "",
+     "en": "to let know"
+    },
+    {
+     "w": "Lust haben",
+     "tr": "",
+     "en": "to feel like"
+    },
+    {
+     "w": "die",
+     "tr": "",
+     "en": "who, that (f)"
+    }
+   ]
+  },
+  "22": {
+   "sentences": [
+    {
+     "t": "Mein Rücken {tut} weh.",
+     "en": "My back hurts."
+    },
+    {
+     "t": "Ich habe {Kopfschmerzen}.",
+     "en": "I have a headache."
+    },
+    {
+     "t": "Mir tut der {Zahn} weh.",
+     "en": "My tooth hurts."
+    },
+    {
+     "t": "Ich habe {Halsschmerzen}.",
+     "en": "I have a sore throat."
+    },
+    {
+     "t": "Mach dir keine {Sorgen}.",
+     "en": "Don't worry."
+    },
+    {
+     "t": "Ich habe viel {Stress} bei der Arbeit.",
+     "en": "I'm very stressed at work."
+    }
+   ],
+   "extra": [
+    {
+     "w": "wehtun",
+     "tr": "",
+     "en": "to hurt"
+    },
+    {
+     "w": "Rücken",
+     "tr": "",
+     "en": "back"
+    },
+    {
+     "w": "Zahn",
+     "tr": "",
+     "en": "tooth"
+    },
+    {
+     "w": "Hals",
+     "tr": "",
+     "en": "throat"
+    },
+    {
+     "w": "Kopfschmerzen",
+     "tr": "",
+     "en": "headache"
+    },
+    {
+     "w": "Knie",
+     "tr": "",
+     "en": "knee"
+    },
+    {
+     "w": "Schulter",
+     "tr": "",
+     "en": "shoulder"
+    },
+    {
+     "w": "Ohr",
+     "tr": "",
+     "en": "ear"
+    },
+    {
+     "w": "Stress",
+     "tr": "",
+     "en": "stress"
+    },
+    {
+     "w": "Sorgen",
+     "tr": "",
+     "en": "worries"
+    },
+    {
+     "w": "Schmerzen",
+     "tr": "",
+     "en": "pain"
+    },
+    {
+     "w": "Bauchschmerzen",
+     "tr": "",
+     "en": "stomach ache"
+    }
+   ]
+  },
+  "23": {
+   "sentences": [
+    {
+     "t": "Ich {finde} das Buch spannend.",
+     "en": "I think the book is exciting."
+    },
+    {
+     "t": "{Meiner} Meinung nach ist das eine gute Idee.",
+     "en": "In my opinion it's a good idea."
+    },
+    {
+     "t": "Du hast {Recht}.",
+     "en": "You're right."
+    },
+    {
+     "t": "Ich bin nicht {einverstanden}.",
+     "en": "I don't agree."
+    },
+    {
+     "t": "Ich bin sehr {stolz} auf dich.",
+     "en": "I'm very proud of you."
+    },
+    {
+     "t": "Ich war sehr {überrascht}.",
+     "en": "I was very surprised."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Recht haben",
+     "tr": "",
+     "en": "to be right"
+    },
+    {
+     "w": "meiner Meinung nach",
+     "tr": "",
+     "en": "in my opinion"
+    },
+    {
+     "w": "einverstanden",
+     "tr": "",
+     "en": "agreed"
+    },
+    {
+     "w": "überrascht",
+     "tr": "",
+     "en": "surprised"
+    },
+    {
+     "w": "eifersüchtig",
+     "tr": "",
+     "en": "jealous"
+    }
+   ]
+  },
+  "24": {
+   "sentences": [
+    {
+     "t": "Ich {nehme} die blaue Tasche.",
+     "en": "I'll take the blue bag."
+    },
+    {
+     "t": "Was {kostet} der Pullover?",
+     "en": "How much is the jumper?"
+    },
+    {
+     "t": "Können Sie das als Geschenk {einpacken}?",
+     "en": "Could you gift-wrap it?"
+    },
+    {
+     "t": "Brauchen Sie eine {Tüte}?",
+     "en": "Do you need a bag?"
+    },
+    {
+     "t": "Ich habe die Jacke im {Schaufenster} gesehen.",
+     "en": "I saw the jacket in the shop window."
+    },
+    {
+     "t": "Das ist ein {Sonderangebot}.",
+     "en": "That's a special offer."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Verkäufer",
+     "tr": "",
+     "en": "shop assistant"
+    },
+    {
+     "w": "Schaufenster",
+     "tr": "",
+     "en": "shop window"
+    },
+    {
+     "w": "Marke",
+     "tr": "",
+     "en": "brand"
+    },
+    {
+     "w": "einpacken",
+     "tr": "",
+     "en": "to wrap"
+    },
+    {
+     "w": "Tüte",
+     "tr": "",
+     "en": "bag"
+    },
+    {
+     "w": "günstig",
+     "tr": "",
+     "en": "good value"
+    },
+    {
+     "w": "Sonderangebot",
+     "tr": "",
+     "en": "special offer"
+    },
+    {
+     "w": "was kostet",
+     "tr": "",
+     "en": "how much is"
+    },
+    {
+     "w": "Wechselgeld",
+     "tr": "",
+     "en": "change"
+    },
+    {
+     "w": "Kassenbon",
+     "tr": "",
+     "en": "receipt"
+    }
+   ]
+  },
+  "25": {
+   "sentences": [
+    {
+     "t": "Ich habe seit gestern {Fieber}.",
+     "en": "I've had a temperature since yesterday."
+    },
+    {
+     "t": "Mir ist {schwindelig}.",
+     "en": "I feel dizzy."
+    },
+    {
+     "t": "Ich habe eine {Erkältung}.",
+     "en": "I have a cold."
+    },
+    {
+     "t": "Ich habe eine {Allergie} gegen Nüsse.",
+     "en": "I'm allergic to nuts."
+    },
+    {
+     "t": "Der Arzt {untersucht} mich.",
+     "en": "The doctor examines me."
+    },
+    {
+     "t": "Fahren Sie sofort in die {Notaufnahme}.",
+     "en": "Go to A&E straight away."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Symptom",
+     "tr": "",
+     "en": "symptom"
+    },
+    {
+     "w": "schwindelig",
+     "tr": "",
+     "en": "dizzy"
+    },
+    {
+     "w": "Erkältung",
+     "tr": "",
+     "en": "cold"
+    },
+    {
+     "w": "Allergie",
+     "tr": "",
+     "en": "allergy"
+    },
+    {
+     "w": "Hustensaft",
+     "tr": "",
+     "en": "cough syrup"
+    },
+    {
+     "w": "Notaufnahme",
+     "tr": "",
+     "en": "A&E"
+    },
+    {
+     "w": "Temperatur",
+     "tr": "",
+     "en": "temperature"
+    },
+    {
+     "w": "sich übergeben",
+     "tr": "",
+     "en": "to be sick"
+    },
+    {
+     "w": "untersuchen",
+     "tr": "",
+     "en": "to examine"
+    },
+    {
+     "w": "Blutdruck",
+     "tr": "",
+     "en": "blood pressure"
+    },
+    {
+     "w": "Spritze",
+     "tr": "",
+     "en": "injection"
+    },
+    {
+     "w": "Krankenschein",
+     "tr": "",
+     "en": "sick note"
+    }
+   ]
+  },
+  "26": {
+   "sentences": [
+    {
+     "t": "Biegen Sie die {zweite} Straße rechts ab.",
+     "en": "Take the second street on the right."
+    },
+    {
+     "t": "Die Post ist {gegenüber} der Bank.",
+     "en": "The post office is opposite the bank."
+    },
+    {
+     "t": "Gehen Sie die Straße {entlang}.",
+     "en": "Go along the street."
+    },
+    {
+     "t": "Wie ist die {Adresse} vom Hotel?",
+     "en": "What's the hotel's address?"
+    },
+    {
+     "t": "Folgen Sie dem {Schild}.",
+     "en": "Follow the sign."
+    },
+    {
+     "t": "Das Café ist {zwischen} der Bank und der Post.",
+     "en": "The café is between the bank and the post office."
+    }
+   ],
+   "extra": [
+    {
+     "w": "abbiegen",
+     "tr": "",
+     "en": "to turn"
+    },
+    {
+     "w": "Adresse",
+     "tr": "",
+     "en": "address"
+    },
+    {
+     "w": "ganz in der Nähe",
+     "tr": "",
+     "en": "very near"
+    },
+    {
+     "w": "gegenüber",
+     "tr": "",
+     "en": "opposite"
+    },
+    {
+     "w": "am Ende",
+     "tr": "",
+     "en": "at the end"
+    },
+    {
+     "w": "Schild",
+     "tr": "",
+     "en": "sign"
+    },
+    {
+     "w": "Passant",
+     "tr": "",
+     "en": "passer-by"
+    },
+    {
+     "w": "entlang",
+     "tr": "",
+     "en": "along"
+    },
+    {
+     "w": "zweite",
+     "tr": "",
+     "en": "second"
+    }
+   ]
+  },
+  "27": {
+   "sentences": [
+    {
+     "t": "Ich ziehe aufs Land, {um} ruhiger zu leben.",
+     "en": "I'm moving to the countryside to live more quietly."
+    },
+    {
+     "t": "In der Stadt gibt es viel {Verkehr}.",
+     "en": "There's a lot of traffic in the city."
+    },
+    {
+     "t": "Ich wohne in einem {Vorort}.",
+     "en": "I live in a suburb."
+    },
+    {
+     "t": "Auf dem Land ist die {Luft} frisch.",
+     "en": "The air is fresh in the countryside."
+    },
+    {
+     "t": "Mein Onkel ist {Bauer}.",
+     "en": "My uncle is a farmer."
+    },
+    {
+     "t": "Das {Leben} in Berlin ist lebendig.",
+     "en": "Life in Berlin is lively."
+    }
+   ],
+   "extra": [
+    {
+     "w": "Großstadt",
+     "tr": "",
+     "en": "big city"
+    },
+    {
+     "w": "Vorort",
+     "tr": "",
+     "en": "suburb"
+    },
+    {
+     "w": "Verkehr",
+     "tr": "",
+     "en": "traffic"
+    },
+    {
+     "w": "Umweltverschmutzung",
+     "tr": "",
+     "en": "pollution"
+    },
+    {
+     "w": "frische Luft",
+     "tr": "",
+     "en": "fresh air"
+    },
+    {
+     "w": "Bauer",
+     "tr": "",
+     "en": "farmer"
+    },
+    {
+     "w": "Feld",
+     "tr": "",
+     "en": "field"
+    },
+    {
+     "w": "lebendig",
+     "tr": "",
+     "en": "lively"
+    },
+    {
+     "w": "um zu",
+     "tr": "",
+     "en": "in order to"
+    }
+   ]
+  },
+  "28": {
+   "sentences": [
+    {
+     "t": "Ich weiß nicht, {ob} ich das schaffe.",
+     "en": "I don't know whether I can do it."
+    },
+    {
+     "t": "Mein {Traum} ist es, in Japan zu leben.",
+     "en": "My dream is to live in Japan."
+    },
+    {
+     "t": "{Eines Tages} gründe ich eine Firma.",
+     "en": "One day I'll found a company."
+    },
+    {
+     "t": "Ich {hoffe}, dass alles gut geht.",
+     "en": "I hope everything goes well."
+    },
+    {
+     "t": "Ich will mein {Ziel} erreichen.",
+     "en": "I want to reach my goal."
+    },
+    {
+     "t": "Was willst du in der {Zukunft} machen?",
+     "en": "What do you want to do in the future?"
+    }
+   ],
+   "extra": [
+    {
+     "w": "eines Tages",
+     "tr": "",
+     "en": "one day"
+    },
+    {
+     "w": "erreichen",
+     "tr": "",
+     "en": "to achieve"
+    },
+    {
+     "w": "gründen",
+     "tr": "",
+     "en": "to found"
+    },
+    {
+     "w": "Firma",
+     "tr": "",
+     "en": "company"
+    },
+    {
+     "w": "Beruf",
+     "tr": "",
+     "en": "job"
+    }
+   ]
+  },
+  "29": {
+   "sentences": [
+    {
+     "t": "Ich {freue} mich auf die Ferien.",
+     "en": "I'm looking forward to the holidays."
+    },
+    {
+     "t": "Ich freue mich {über} dein Geschenk.",
+     "en": "I'm happy about your present."
+    },
+    {
+     "t": "{Plötzlich} ging das Licht aus.",
+     "en": "Suddenly the light went out."
+    },
+    {
+     "t": "{Zuerst} hatten wir Angst.",
+     "en": "At first we were scared."
+    },
+    {
+     "t": "{Danach} haben wir viel gelacht.",
+     "en": "After that we laughed a lot."
+    },
+    {
+     "t": "Erzähl mir das {Ende} der Geschichte!",
+     "en": "Tell me the end of the story!"
+    }
+   ],
+   "extra": [
+    {
+     "w": "schließlich",
+     "tr": "",
+     "en": "finally"
+    },
+    {
+     "w": "Held",
+     "tr": "",
+     "en": "hero"
+    },
+    {
+     "w": "sich freuen auf",
+     "tr": "",
+     "en": "to look forward to"
+    },
+    {
+     "w": "sich freuen über",
+     "tr": "",
+     "en": "to be happy about"
+    }
+   ]
+  }
+ },
+ "groups": [
+  [
+   "de497",
+   "de414",
+   "de505",
+   "de133"
+  ],
+  [
+   "de486"
+  ],
+  [
+   "de425",
+   "de749",
+   "de740"
+  ],
+  [
+   "de110"
+  ],
+  [],
+  [
+   "de802",
+   "de73",
+   "de341",
+   "de308"
+  ],
+  [
+   "de770",
+   "de469",
+   "de309"
+  ],
+  [
+   "de734",
+   "de475"
+  ],
+  [
+   "de612",
+   "de509",
+   "de752",
+   "de618",
+   "de154"
+  ],
+  [
+   "de223",
+   "de394"
+  ],
+  [],
+  [
+   "de782",
+   "de777",
+   "de783"
+  ],
+  [
+   "de781",
+   "de279",
+   "de132"
+  ],
+  [
+   "de260"
+  ],
+  [
+   "de561"
+  ],
+  [
+   "de275",
+   "de272"
+  ],
+  [
+   "de775"
+  ],
+  [
+   "de238",
+   "de498"
+  ],
+  [
+   "de814",
+   "de813"
+  ],
+  [
+   "de321",
+   "de542",
+   "de319",
+   "de543"
+  ],
+  [
+   "de803",
+   "de358",
+   "de460"
+  ],
+  [
+   "de354",
+   "de516",
+   "de464",
+   "de462",
+   "de441"
+  ],
+  [],
+  [
+   "de575",
+   "de395",
+   "de396",
+   "de390",
+   "de295",
+   "de426",
+   "de430"
+  ],
+  [
+   "de393",
+   "de286"
+  ],
+  [],
+  [
+   "de732",
+   "de372",
+   "de68"
+  ],
+  [
+   "de160",
+   "de185",
+   "de418"
+  ],
+  [
+   "de433",
+   "de488",
+   "de383",
+   "de597",
+   "de555",
+   "de435",
+   "de826"
+  ],
+  [
+   "de436",
+   "de482",
+   "de485",
+   "de719",
+   "de504",
+   "de557",
+   "de723",
+   "de494"
+  ]
+ ]
+}
