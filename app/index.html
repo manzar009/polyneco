@@ -3713,7 +3713,13 @@ function word(w,cls=''){const ar=L()==='ar',ja=L()==='ja';return `<span class="t
 /* From A2 on, lessons drop the helpers (romaji/transliteration and the translation line), so you read the language itself. A1 keeps them. */
 let HELP_OFF=false;
 const helpOffFor=key=>{try{const lv=key&&/^[A-C][12]-/.test(key)?key.split('-')[0]:curLevel();return lv!=='A1'}catch(e){return false}};
-function rom(w){return w.rom&&!HELP_OFF?`<span class="small muted b" style="display:block">${esc(w.rom)}</span>`:''}
+/* Japanese readings by stage: hiragana lessons none (the sound is the answer), the first 2 word units romaji, the rest of A1 hiragana only, A2 and up the kanji (never romaji) */
+let ROM_MODE='romaji';
+function romTxt(w){if(!w||!w.rom)return '';if(L()!=='ja')return HELP_OFF?'':w.rom;
+ const [r,k]=String(w.rom).split(' · '),kj=w.kanji||k||'';
+ return ROM_MODE==='romaji'?r:ROM_MODE==='kanji'?(kj&&kj!==w.word?kj:''):''}
+function sRomTxt(row,lg){lg=lg||L();if(lg==='ja')return ROM_MODE==='romaji'?sRom(row,lg):'';return HELP_OFF?'':sRom(row,lg)}
+function rom(w){const t=romTxt(w);return t?`<span class="small muted b" style="display:block">${esc(t)}</span>`:''}
 function picHTML(w,size=52){const p=w.pic;
  if(typeof p==='string')return `<span class="pic" style="font-size:${size}px;line-height:1">${p}</span>`;
  if(p.c)return `<span class="pic" style="display:block;width:${size}px;height:${size}px;border-radius:46% 54% 50% 50%;background:${p.c};box-shadow:inset -6px -8px 0 rgba(0,0,0,.08),0 0 0 ${p.c==='#FFFFFF'?2:0}px #F1E6DB"></span>`;
@@ -4930,7 +4936,7 @@ function renderQ(){const q=LS.qs[LS.i];$('.lesson')&&$('.lesson').setAttribute('
  const pics=q.type==='wordToPic'||q.type==='listen';
  const opt=(id,n)=>{const o=W(id,L());if(pics)return `<button class="opt" data-id="${id}"><span class="n">${n+1}</span>${picHTML(o)}</button>`;
   if(q.type==='meaning')return `<button class="opt wordy" data-id="${id}"><span class="n">${n+1}</span>${esc(o.en)}</button>`;
-  return `<button class="opt wordy" data-id="${id}"><span class="n">${n+1}</span>${word(o)}${o.rom&&!HELP_OFF?`<span class="tiny muted">${esc(o.rom)}</span>`:''}</button>`};
+  return `<button class="opt wordy" data-id="${id}"><span class="n">${n+1}</span>${word(o)}${romTxt(o)?`<span class="tiny muted">${esc(romTxt(o))}</span>`:''}</button>`};
  const qw=$('#qw');qw.innerHTML=`<div class="qtag">${P.tag}</div><div class="qtitle">${P.title}</div>${P.p}<div class="opts">${q.opts.map(opt).join('')}</div>`;
  qw.classList.remove('rise');void qw.offsetWidth;qw.classList.add('rise');
  const sp=$('#spk',qw);if(sp)sp.onclick=()=>{speak(w.word);sp.classList.remove('jelly');void sp.offsetWidth;sp.classList.add('jelly');LS.cat.look(0,-1)};
@@ -4939,12 +4945,12 @@ function renderQ(){const q=LS.qs[LS.i];$('.lesson')&&$('.lesson').setAttribute('
  $('#lnext').style.display='none';
 }
 function renderS(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=lg==='ar',ja=lg==='ja';
- const tl=`tl ${ar?'ar':''} ${ja?'ja':''}`,dir=ar?'dir="rtl"':'',full=sPlain(row,lg),rm=sRom(row,lg);
+ const tl=`tl ${ar?'ar':''} ${ja?'ja':''}`,dir=ar?'dir="rtl"':'',full=sPlain(row,lg),rm=sRomTxt(row,lg);
  const spk=`<button class="spk" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`;
  const gap=esc(sRaw(row,lg)).replace(/\{[^}]*\}/,'<span class="gap" aria-label="blank"></span>');
  const P={
   sFill:{tag:'Everyday sentence',title:'Fill the gap',p:`<div class="prompt sent"><div class="grow"><span class="${tl} sline" ${dir}>${gap}</span>${!HELP_OFF&&sMeanUI(row,lg)?`<span class="small muted b sen noi18n">${esc(sMeanUI(row,lg))}</span>`:''}</div></div>`},
-  sMean:{tag:'Everyday sentence',title:'What does it mean?',p:`<div class="prompt sent">${spk}<div class="grow"><span class="${tl} sline" ${dir}>${esc(full)}</span>${rm&&!HELP_OFF?`<span class="small muted b sen">${esc(rm)}</span>`:''}</div></div>`},
+  sMean:{tag:'Everyday sentence',title:'What does it mean?',p:`<div class="prompt sent">${spk}<div class="grow"><span class="${tl} sline" ${dir}>${esc(full)}</span>${rm?`<span class="small muted b sen">${esc(rm)}</span>`:''}</div></div>`},
   sHear:{tag:'Listening',title:'Which sentence did you hear?',p:`<button class="spk big" id="spk" aria-label="Play the sentence">${ic('speaker')}</button>`}
  }[q.type];
  const opt=(id,n)=>{const r=sRow(id),isT=q.type!=='sMean';const txt=q.type==='sFill'?sWord(r,lg):isT?sPlain(r,lg):sMeanUI(r,lg);
@@ -4957,7 +4963,7 @@ function renderS(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id),ar=
  $('#lnext').style.display='none';
 }
 function check(b){if(LS.answered)return;LS.answered=true;const q=LS.qs[LS.i],isS=q.type[0]==='s',ok=b.dataset.id===q.id;
- const w=isS?(r=>({word:sPlain(r,L()),rom:HELP_OFF?'':sRom(r,L()),en:sMeanUI(r,L())}))(sRow(q.id)):(x=>HELP_OFF?Object.assign({},x,{rom:''}):x)(W(q.id,L()));if(isS){const g=$('.gap');if(g){g.textContent=sWord(sRow(q.id),L());g.classList.add('fill')}setTimeout(()=>speak(w.word),250)}
+ const w=isS?(r=>({word:sPlain(r,L()),rom:sRomTxt(r,L()),en:sMeanUI(r,L())}))(sRow(q.id)):(x=>Object.assign({},x,{rom:romTxt(x)}))(W(q.id,L()));if(isS){const g=$('.gap');if(g){g.textContent=sWord(sRow(q.id),L());g.classList.add('fill')}setTimeout(()=>speak(w.word),250)}
  const say=$('#lsay');$$('.opt').forEach(x=>{if(x.dataset.id===q.id)x.classList.add('ok');else if(x!==b)x.classList.add('dim')});
  S.seen[L()]=S.seen[L()]||[];if(!isS&&!S.seen[L()].includes(q.id))S.seen[L()].push(q.id);const sk=stat(LS.skill||'quiz');sk.q++;if(ok)sk.ok++;
  if(ok){LS.right++;LS.combo++;LS.best=Math.max(LS.best,LS.combo);const f=(sunOn()?20:10)*(LS.fever?2:1);LS.fish+=f;Sound.good();
@@ -5808,7 +5814,7 @@ function renderTF(q){LS.answered=false;setTrack();const w=W(q.show,L()),p=W(q.id
  qw.classList.remove('rise');void qw.offsetWidth;qw.classList.add('rise');setTimeout(()=>speak(w.word),300);
  $('#spk',qw).onclick=()=>speak(w.word);
  $$('.tfb',qw).forEach(b=>b.onclick=()=>{if(LS.answered)return;const ok=(b.dataset.v==='1')===(q.show===q.id);b.classList.add(ok?'ok':'bad');$$('.tfb',qw).forEach(x=>x.disabled=true);
-  funScore(ok,{word:p.word,rom:HELP_OFF?'':p.rom,en:p.en})});
+  funScore(ok,{word:p.word,rom:romTxt(p),en:p.en})});
  $('#lnext').style.display='none'}
 /* Match the pairs: tap a word, then its picture; matched pairs pop away */
 function renderPairs(q){LS.answered=false;setTrack();const lg=L(),ids=q.ids,mist={n:0};let sel=null,left=ids.length;
@@ -5839,7 +5845,7 @@ function renderBuild(q){LS.answered=false;setTrack();const lg=L(),row=sRow(q.id)
  $$('.btiles .bt',qw).forEach(b=>b.onclick=()=>{if(LS.answered||pick.includes(+b.dataset.k))return;pick.push(+b.dataset.k);Sound.tap();speak(tiles[+b.dataset.k].t);draw()});
  chk.onclick=()=>{const said=pick.map(k=>tiles[k].t).join(' '),ok=said===toks.join(' ');bl.classList.add(ok?'ok':'bad');chk.style.display='none';
   if(!ok)bl.insertAdjacentHTML('afterend',`<div class="bfix tl ${ar?'ar':''} ${ja?'ja':''}" ${ar?'dir="rtl"':''}>${esc(full)}</div>`);setTimeout(()=>speak(full),200);
-  funScore(ok,{word:ok?'':full,rom:HELP_OFF?'':sRom(row,lg),en:''})};
+  funScore(ok,{word:ok?'':full,rom:sRomTxt(row,lg),en:''})};
  draw();$('#lnext').style.display='none'}
 /* Mystery chest after an A1/A2 lesson */
 function funChest(host){const prizes=[['coins',15,'🪙'],['coins',25,'🪙'],['coins',40,'💰'],['hint',1,'🧶'],['fish',20,'🐟']];
@@ -6808,7 +6814,7 @@ function grammarScreen(gi,key){const lv=jpcLv(key)||'A1',g=JPC.grammar[lv][gi],[
  const d=screen(`<div class="subhead"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><h2 class="h2">Grammar</h2>${flag(L())}</div>
   <div class="scroll pad" style="padding-bottom:30px">
    <div class="gcard"><div class="qtag noi18n">${esc(trUI(title))}</div><div class="gpat ${L()==='ja'?'ja':''} noi18n">${esc(pat)}</div><p class="small b mt8 noi18n">${esc(trUI(note))}</p></div>
-   <div class="col mt12" style="gap:10px">${ex.map((e,i)=>`<div class="gex"><button class="spk" data-say="${i}" aria-label="Play">${ic('speaker')}</button><div class="grow"><div class="${L()==='ja'?'ja':L()==='ar'?'ar':''} gj noi18n">${esc(e[1])}</div>${L()==='ja'?`<div class="tiny muted b noi18n">${esc(e[2])} · ${esc(e[0])}</div>`:''}<div class="small b noi18n">${esc(trUI(L()==='en'?e[0]:e[3]))}</div></div></div>`).join('')}</div>
+   <div class="col mt12" style="gap:10px">${ex.map((e,i)=>`<div class="gex"><button class="spk" data-say="${i}" aria-label="Play">${ic('speaker')}</button><div class="grow"><div class="${L()==='ja'?'ja':L()==='ar'?'ar':''} gj noi18n">${esc(e[1])}</div>${L()==='ja'&&gRead(e,key)?`<div class="tiny muted b noi18n">${esc(gRead(e,key))}</div>`:''}<div class="small b noi18n">${esc(trUI(L()==='en'?e[0]:e[3]))}</div></div></div>`).join('')}</div>
    <div class="catrow mt16"><div class="catbox" id="gc" style="width:96px;height:96px"></div><div class="bubble left grow">Read the three examples out loud, then try 3 quick quests.</div></div>
    <div id="gq"></div><button class="btn block mt16" id="startq">Start the quest</button></div>`,'lesson');
  const c=catIn($('#gc',d),{state:'idle'});$('#bk',d).onclick=()=>go(TAB);
@@ -6929,8 +6935,51 @@ applyUiClass();if(S.ui&&S.ui!=='en')i18nRefresh();emoStart();{const ol=S.crsOn||
 function trMerge(){const u=uiL();if(u==='en'||!TRX[u])return;try{const d=i18nDict()[u];if(!d)return;Object.entries(TRX[u]).forEach(([en,x])=>{if(en!=='_p'&&!d[en])d[en]=x});
  Object.values(COURSES).forEach(c=>Object.values(c.units).forEach(us=>us.forEach(n=>{const m=String(n.name).match(/^(.*) (\d+)$/);if(m&&TRX[u][m[1]]&&!d[n.name])d[n.name]=TRX[u][m[1]]+' '+m[2]})))}catch(e){}}
 trLoad().then(()=>{trMerge();try{i18nRefresh()}catch(e){}});
+/* ===== Japanese: hiragana lessons open the A1 course =====
+   6 units before "Hello and goodbye": match each hiragana to its sound, pick the one you hear.
+   Their words are kana1… and live outside the dictionary. Saved progress moves along by 6 once. */
+const KANA_SETS=[
+ ['Hiragana 1','あ','あa いi うu えe おo かka きki くku けke こko'],
+ ['Hiragana 2','さ','さsa しshi すsu せse そso たta ちchi つtsu てte とto'],
+ ['Hiragana 3','な','なna にni ぬnu ねne のno はha ひhi ふfu へhe ほho'],
+ ['Hiragana 4','ま','まma みmi むmu めme もmo やya ゆyu よyo らra りri るru れre ろro'],
+ ['Hiragana 5','が','わwa をwo んn がga ぎgi ぐgu げge ごgo ざza じji ずzu ぜze ぞzo'],
+ ['Hiragana 6','ぱ','だda でde どdo ばba びbi ぶbu べbe ぼbo ぱpa ぴpi ぷpu ぺpe ぽpo']];
+const KANA_N=KANA_SETS.length,KANA_W={};
+const KANA_UNITS=KANA_SETS.map(([name,em,t],u)=>({name,em,bc:'idle',color:['#F9994B','#34C77B','#3BA8F5','#9B7BF7','#FF6FA8','#19B5A5'][u],kana:1,
+ words:t.split(' ').map(x=>{const id='kana'+(Object.keys(KANA_W).length+1);KANA_W[id]=[x[0],x.slice(1)];return id})}));
+try{const ja=COURSES.ja;if(ja&&!ja.units.A1[0].kana){
+ ja.units.A1.unshift(...KANA_UNITS);
+ const ns={};Object.entries(ja.sent).forEach(([k,v])=>{const [lv,i]=k.split('-');ns[lv==='A1'?'A1-'+(+i+KANA_N):k]=v});
+ for(let i=0;i<KANA_N;i++)ns['A1-'+i]=[];ja.sent=ns;
+ ja.units.A1.forEach((u,i)=>{const k='A1-'+i;if(!Object.getOwnPropertyDescriptor(SENT,k))Object.defineProperty(SENT,k,{get:()=>jpcOn()&&JPC.sent[k]?JPC.sent[k]:[],enumerable:true,configurable:true})});
+ /* move a learner's saved Japanese A1 progress past the new units, once */
+ if(!S.kanaV1){S.kanaV1=1;const mv=k=>{const [lv,i]=String(k).split('-');return lv==='A1'&&/^\d+$/.test(i)?'A1-'+(+i+KANA_N):k};
+  if(S.prog.ja){const o={};Object.entries(S.prog.ja).forEach(([k,v])=>o[mv(k)]=v);S.prog.ja=o}
+  if(S.recent.ja)S.recent.ja=S.recent.ja.map(mv);save()}}}catch(e){console.warn('kana units',e)}
+const kanaKey=key=>{if(!key||L()!=='ja')return false;const [lv,i]=String(key).split('-');return lv==='A1'&&+i<KANA_N};
+let KANA_CUR=false;
+function romModeFor(key){if(L()!=='ja')return 'romaji';if(kanaKey(key))return 'none';
+ let lv=key&&/^[A-C][12]-/.test(key)?key.split('-')[0]:null;try{if(!lv)lv=curLevel()}catch(e){lv='A1'}
+ const i=key?+String(key).split('-')[1]:99;return lv!=='A1'?'kanji':(key&&i<KANA_N+2)?'romaji':'none'}
+/* grammar examples: [kanji, kana, romaji, English] → the reading line for this stage */
+const gRead=(e,key)=>{const m=romModeFor(key);return m==='romaji'?e[2]:m==='kanji'?(e[0]!==e[1]?e[0]:''):''};
+{const _Wk=W;W=function(id,lang){const k=KANA_W[id];if(k)return{id,pic:'',en:k[1],word:k[0],rom:k[1],kanji:''};return _Wk(id,lang)}}
+{const _qTk=qTypes;qTypes=function(skill){if(!KANA_CUR)return _qTk(skill);
+ return {words:['meaning','reverse','listenWord'],listen:['listenWord','listenWord','meaning'],read:['meaning','reverse'],quiz:['meaning','reverse','listenWord']}[skill]||['meaning']}}
+/* the 5th mat of a hiragana unit is a mixed review, not a grammar card */
+{const _ssk=startSkill;startSkill=function(key,j){if(kanaKey(key)&&j===4)return startLesson({key,skill:'quiz',j:4,title:unitOf(key).name+' · Review'});return _ssk(key,j)}}
+{const _rqk=renderQ;renderQ=function(){const r=_rqk();if(!KANA_CUR)return r;const q=LS.qs[LS.i],qw=$('#qw');if(!qw)return r;
+ const tag=$('.qtag',qw),ti=$('.qtitle',qw),sub=$('.small.muted.b',qw),w=q&&q.id&&KANA_W[q.id]?W(q.id,'ja'):null;
+ if(tag&&q.type!=='pairs')tag.textContent='Hiragana';
+ const T={meaning:'Which sound is this?',reverse:w?`Which hiragana is “${w.en}”?`:'',listenWord:'Which hiragana did you hear?',listen:'Which hiragana did you hear?',tf:'Does the hiragana match the sound?',pairs:'Match the pairs'}[q.type];
+ if(ti&&T)ti.textContent=T;if(q.type==='pairs'&&sub)sub.textContent='Tap a hiragana, then its sound';return r}}
 /* helpers off from A2: set per lesson; the build game plays the sentence once since there is no translation to read */
-{const _slH=startLesson;startLesson=function(o){HELP_OFF=helpOffFor(o&&o.key);return _slH(o)};
+{const _slH=startLesson;startLesson=function(o){const key=o&&o.key;HELP_OFF=helpOffFor(key);KANA_CUR=kanaKey(key);
+  if(KANA_CUR)JPC_CUR=false;
+  ROM_MODE=romModeFor(key);
+  if(KANA_CUR&&o&&!o.title){const sk=SKILLS[o.j]||{};o=Object.assign({},o,{title:unitOf(key).name+' · '+(o.j===4?'Review':sk.name||'')})}
+  const r=_slH(o);if(KANA_CUR){JPC_CUR=false}return r};
  const _rbH=renderBuild;renderBuild=function(q){const r=_rbH(q);if(HELP_OFF)setTimeout(()=>{try{if(LS&&LS.qs[LS.i]===q)speak(sPlain(sRow(q.id),L()))}catch(e){}},350);return r}}
 if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
