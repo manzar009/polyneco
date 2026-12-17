@@ -84,6 +84,7 @@ h1,h2,h3,h4,p{margin:0}
 .dropdown{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:20px;box-shadow:var(--sh2);padding:10px;z-index:30;transform-origin:top center;animation:drop .35s cubic-bezier(.3,1.5,.5,1)}
 @keyframes drop{from{opacity:0;transform:scale(.9,.6) translateY(-10px)}to{opacity:1;transform:none}}
 .lvitem{display:flex;align-items:center;gap:10px;padding:8px 6px}
+.lvpick .lvb{min-width:38px;height:28px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:13px;padding:0 6px}
 .lvitem .lvb{width:38px;height:28px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:13px}
 .langgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .langcard{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px;border-radius:16px;background:var(--sand);text-align:left;transition:transform .2s}
@@ -3729,7 +3730,23 @@ function unitPct(key){const p=progOf(key);return p.reduce((a,b)=>a+b,0)/5}
 function playable(u){return !!u.words}
 function levelOpen(lv){const i=lvlIdx(lv);if(!UNITS[lv].some(playable))return false;if(i<=lvlIdx(S.level))return true;const prev=LEVELS[i-1].id;return UNITS[prev].filter(playable).filter((u,j)=>unitPct(unitKey(prev,j))>=1).length>=3}
 function levelPct(lv){const us=UNITS[lv].filter(playable);if(!us.length)return 0;return us.reduce((a,u,j)=>a+unitPct(unitKey(lv,j)),0)/us.length}
-function curLevel(){for(const l of LEVELS){if(UNITS[l.id].some(playable)&&levelPct(l.id)<1&&levelOpen(l.id))return l.id}return 'A2'}
+function curLevel(){const me=LEVELS[lvlIdx(S.level||'A1')]?S.level||'A1':'A1';
+ /* the level you picked; once it is finished, the next open level */
+ for(const l of LEVELS.slice(lvlIdx(me))){if(UNITS[l.id].some(playable)&&levelPct(l.id)<1&&levelOpen(l.id))return l.id}
+ return UNITS[me]&&UNITS[me].some(playable)?me:'A1'}
+/* change the level of this course: lessons, the house and helpers follow it */
+function setLevel(id){S.level=id;S.course=S.course||{};S.course[L()]=Object.assign(S.course[L()]||{},{level:id,goal:S.goal});
+ const us=UNITS[id]||[];let i=us.findIndex((u,j)=>playable(u)&&unitPct(unitKey(id,j))<1);if(i<0)i=Math.max(0,us.findIndex(playable));
+ const k=unitKey(id,i);S.recent[L()]=[k,...(S.recent[L()]||[]).filter(x=>x!==k)].slice(0,3);S.hpCh=null;save()}
+function levelPicker(){const cur=curLevel();
+ const v=sheet(`<h2 class="h2">Your level</h2><p class="muted b small mt8">Tap a level to study it. Your lessons and Neko's house follow it.</p>
+  <div class="col mt16 lvpick">${LEVELS.map(l=>{const ok=UNITS[l.id].some(playable),p=Math.round(levelPct(l.id)*100),on=l.id===cur;
+   return `<button class="listrow ${on?'on':''}" data-pick="${l.id}" ${on?'aria-current="true"':''} style="${on?`box-shadow:0 0 0 3px ${l.color}`:''};${ok?'':'opacity:.55'}"><span class="lvb" style="background:${ok?l.color:'#C9B8A8'}">${l.id}</span><div class="grow"><b>${l.name}</b>${on?` <span class="tag" style="background:${l.color};color:#fff;margin-left:4px">Now</span>`:''}<div class="bar mt8" style="height:6px"><i style="width:${p}%;background:${l.color}"></i></div></div><b class="small">${ok?p+'%':'Soon'}</b></button>`}).join('')}</div>
+  <button class="btn ghost block mt16" id="lpplan">See the ${cur} course plan</button>`);
+ $$('[data-pick]',v).forEach(b=>b.onclick=()=>{const id=b.dataset.pick;
+  if(!UNITS[id].some(playable)){b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');return toast(`${ic('lock')} ${id} lessons are coming soon`)}
+  Sound.tap();v.close();if(id===cur)return;setLevel(id);go('home');toast(`${ic('paw')} You're on ${id} ${LEVELS[lvlIdx(id)].name} now`)});
+ $('#lpplan',v).onclick=()=>{Sound.tap();coursePlan(cur)}}
 function recentKeys(){const r=(S.recent[L()]||[]).filter(k=>UNITS[k.split('-')[0]]);if(!r.length){const lv=levelOpen(S.level)?S.level:'A1';return[unitKey(lv,0)]}return r.slice(0,3)}
 function rivals(){const day=((new Date().getDay()+6)%7)+1;return PEOPLE.filter(p=>p.xp>0).map(p=>({...p,week:Math.round(p.xp*day/4)}))}
 function board(){const me={id:'me',name:S.name||PROFILE.name,coat:S.coat,flag:S.lang,week:S.weekFish,me:true};return rivals().concat([me]).sort((a,b)=>b.week-a.week)}
@@ -4635,7 +4652,7 @@ function homePathView(){
   <div class="hp-stage" id="hpstage"><div class="hp-load"><div id="hplc" style="width:110px;height:110px"></div><span>Opening Neko's house…</span></div></div>
   <div class="hp-top" id="hptop">
    <button class="langbtn" id="langbtn" aria-label="Change language">${flag(L())}<span class="car">${IC.caret()}</span></button>
-   <button class="hp-pill hp-lv" id="hplv" aria-label="Course plan"><b>${cl}</b><span class="hp-mbar"><i style="width:${lp}%"></i></span><span class="small">${lp}%</span></button>
+   <button class="hp-pill hp-lv" id="hplv" aria-label="Your level, tap to change"><b>${cl}</b><span class="hp-mbar"><i style="width:${lp}%"></i></span><span class="small">${lp}%</span></button>
    <button class="hp-pill" id="coins" aria-label="Fish, open shop">${ic('fish')}<span id="coinv">${S.coins}</span></button>
    <button class="hp-pill" id="trailbtn" aria-label="Paw Trail">${ic('paw')}<span>${trailCount()}</span></button>
    <button class="hp-goal" id="goalbtn" aria-label="Daily goal ${goal}%" style="background:${ring}"><span>${ic('target')}</span></button>
@@ -4663,7 +4680,7 @@ function bindHomePath(d){
  $('#coins',d).onclick=()=>shopSheet();
  $('#trailbtn',d).onclick=()=>trailSheet();
  $('#goalbtn',d).onclick=()=>goalSheet();
- $('#hplv',d).onclick=()=>{Sound.tap();coursePlan(curLevel())};
+ $('#hplv',d).onclick=()=>{Sound.tap();levelPicker()};
  $('#hplist',d).onclick=()=>{Sound.tap();S.homeStyle='list';save();go('home');toast(`${ic('paw')} List view. The house button takes you back.`)};
  $('#hpgo',d).onclick=e=>{e.stopPropagation();const k=e.currentTarget.dataset.cont,p=progOf(k);let j=p.findIndex(x=>!x);if(j<0)j=3;
   if(HP&&HP.room){HP.room.goToStation(st.ci-st.ch*HP_PER,j,()=>startSkill(k,j));setTimeout(()=>{if(TAB==='home'&&$('#hp'))startSkill(k,j)},2600)}else startSkill(k,j)};
@@ -4746,7 +4763,7 @@ function go(tab=TAB){if(tab==='pet'&&!petMode())tab='community';GOFRESH=!APP.que
  const d=screen(`<div class="scroll" id="main">${views[tab]()}</div>
   <nav class="tabs" aria-label="Main">${tabsNow().map(([k,n])=>`<button class="tab ${k==='home'?'home':''} ${TAB===k?'on':''}" data-tab="${k}" id="tab-${k}" aria-label="${n}"><span class="ico">${TB[k]}</span>${k==='home'?`<span class="hl">${n}</span>`:n}</button>`).join('')}</nav>`,'main '+tab);
  const pop=el=>{const i=el&&$('.ico',el);if(!i)return;i.classList.remove('popsq');void i.offsetWidth;i.classList.add('popsq')};
- $$('[data-tab]',d).forEach(b=>b.onclick=()=>{Sound.tap();if(b.dataset.tab!==TAB){const t=b.dataset.tab;go(t);pop($('#tab-'+t))}else{pop(b);const m=$('#main');m&&m.scrollTo({top:0,behavior:'smooth'})}});
+ $$('[data-tab]',d).forEach(b=>b.onclick=()=>{Sound.tap();if(b.dataset.tab==='home'&&S.homeStyle==='list'){S.homeStyle='house';save();go('home');pop($('#tab-home'));return}if(b.dataset.tab!==TAB){const t=b.dataset.tab;go(t);pop($('#tab-'+t))}else{pop(b);const m=$('#main');m&&m.scrollTo({top:0,behavior:'smooth'})}});
  ({home:bindHome,learn:bindLearn,library:bindLibrary,community:bindCommunity,profile:bindProfile,pet:bindPet})[tab](d);
 }
 
@@ -4792,7 +4809,7 @@ function bindHome(d){
  $('#coins',d).onclick=()=>shopSheet();
  if($('#rankpill',d))$('#rankpill',d).onclick=()=>leaderboard();
  $('#bell',d).onclick=()=>notifications();
- $('#lvrow',d).onclick=e=>{e.stopPropagation();lvDrop(d)};
+ $('#lvrow',d).onclick=e=>{e.stopPropagation();Sound.tap();levelPicker()};
  $('#goalbtn',d).onclick=()=>goalSheet();
  $('#trailbtn',d).onclick=()=>trailSheet();
  $$('[data-cont]',d).forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.cont,p=progOf(k);let j=p.findIndex(x=>!x);if(j<0)j=3;startSkill(k,j)});
