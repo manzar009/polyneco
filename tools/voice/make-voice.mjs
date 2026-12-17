@@ -44,10 +44,8 @@ function toDataUri(pcm) {
 
 async function say(text, lg, voice) {
   lastLimit = "";
-  const word = !/[\s、。！？!?,.]/.test(text.trim()) && text.trim().length <= 8;
-  const prompt = word
-    ? `Say this one ${LANG_NAME[lg]} word the way a native speaker says it in everyday life, with natural standard pronunciation${lg === "ja" ? " and Tokyo pitch accent" : ""}. Say only the word:\n${text}`
-    : `Say this the way a friendly native ${LANG_NAME[lg]} speaker${lg === "ja" ? " from Tokyo" : ""} says it in everyday conversation: natural rhythm and intonation, normal relaxed pace, not slow and not like reading a textbook. Say only the text:\n${text}`;
+  // Only the text itself: a style note in the prompt was sometimes read out loud as part of the clip.
+  const prompt = text;
   for (const model of MODELS) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: "POST",
@@ -73,6 +71,31 @@ async function say(text, lg, voice) {
 let made = 0, limitHits = 0, lastLimit = "";
 const keyOf = (t) => vkey(t.split("||")[0]);
 const spokenOf = (t) => (t.includes("||") ? t.split("||")[1] : t);
+
+// A clip far longer than its text means the voice read something else too (such as the instructions).
+// Japanese runs about 0.2 s a character and the others about 0.1 s; good clips stay well inside this.
+const tooLong = (secs, text, lg) => secs > 3 + (lg === "ja" ? 0.3 : 0.2) * vkey(text).length;
+function clipSecs(uri) {
+  const b = Buffer.from(uri.split(",")[1] || "", "base64").length;
+  return uri.startsWith("data:audio/wav") ? (b - 44) / 48000 : b / 6000; // 24 kHz 16-bit WAV, or 48 kbit/s MP3
+}
+// Before making new clips, take out the ones that are too long so they are made again, first.
+const redo = {};
+for (const lg of LANGS) {
+  const f = path.join(DIR, `${lg}.json`);
+  if (!fs.existsSync(f)) continue;
+  const clips = JSON.parse(fs.readFileSync(f, "utf8"));
+  const textOf = {};
+  for (const t of TEXTS[lg] || []) textOf[keyOf(t)] = t.split("||")[0];
+  const bad = Object.keys(clips).filter((k) => tooLong(clipSecs(clips[k]), textOf[k] || k, lg));
+  if (!bad.length) continue;
+  for (const k of bad) delete clips[k];
+  redo[lg] = new Set(bad);
+  done[lg] = (done[lg] || []).filter((k) => !redo[lg].has(k));
+  fs.writeFileSync(f, JSON.stringify(clips));
+  fs.writeFileSync(DONE_F, JSON.stringify(done));
+  console.log(`${lg}: took out ${bad.length} clips that were too long, to make them again`);
+}
 
 // SAMPLE=1: make a few lines in several voices into tools/voice/samples/ to compare, without touching the app's clips
 // log which speech models this key can use (listing costs no quota)
@@ -101,7 +124,9 @@ outer: for (const lg of LANGS) {
   const f = path.join(DIR, `${lg}.json`);
   const clips = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
   done[lg] = done[lg] || [];
-  const todo = (TEXTS[lg] || []).filter((t) => !done[lg].includes(keyOf(t)));
+  const left = (TEXTS[lg] || []).filter((t) => !done[lg].includes(keyOf(t)));
+  const again = redo[lg] || new Set();
+  const todo = [...left.filter((t) => again.has(keyOf(t))), ...left.filter((t) => !again.has(keyOf(t)))];
   console.log(`${lg}: ${todo.length} to make`);
   for (const t of todo) {
     if (made >= MAX) break outer;
@@ -113,6 +138,10 @@ outer: for (const lg of LANGS) {
       console.log("  busy, waiting a minute… (" + lastLimit + ")"); await sleep(65000); continue;
     }
     limitHits = 0;
+    if (tooLong(out.pcm.length / 48000, t.split("||")[0], lg)) {
+      console.log(`  too long (${(out.pcm.length / 48000).toFixed(1)} s), not saved; it is tried again next run: ${spokenOf(t)}`);
+      await sleep(GAP_MS); continue;
+    }
     clips[keyOf(t)] = toDataUri(out.pcm);
     done[lg].push(keyOf(t)); made++;
     fs.writeFileSync(f, JSON.stringify(clips));
