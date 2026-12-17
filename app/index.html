@@ -1172,7 +1172,45 @@ button.notif:active{transform:scale(.98);background:#FFF8F1}
 .gfill{font-size:22px;font-weight:900;background:#fff;border-radius:18px;box-shadow:var(--sh1);padding:14px;margin-top:8px}.gfill .gap{display:inline-block;min-width:3em;border-bottom:3px dashed var(--o600);margin:0 .2em}
 .kvg{background:#FFF8F0;border-radius:22px;box-shadow:var(--sh1)}.kvgg line{stroke:#F0DCC8;stroke-width:.6;stroke-dasharray:2 2}.kvgs{fill:none;stroke:#EADBCB;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.kvgp{fill:none;stroke:#E0782A;stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round}
 @media (prefers-reduced-motion:reduce){.kvgp{transition:none!important;stroke-dashoffset:0!important}}
-</style></head><body><div id="app"></div><script>{
+</style></head><body><style id="concentric">
+/* Concentric corners: a corner inside a padded box is the box's radius minus the padding,
+   so the curves run parallel. Controls are 12 (small ones 10); the boxes around them are sized from that.
+   Spacing here sits on the 4px grid. */
+:root{--r:28px;--rc:12px;--rs:10px}
+.btn{border-radius:var(--rc)}
+.btn.sm{border-radius:var(--rs)}
+/* house card on Home: 16 padding + 12 button = 28 */
+.hp-card{border-radius:28px;padding:16px}
+.hp-ib{border-radius:var(--rc)}
+.hp-pill{padding:0 12px}
+.pill{padding:0 12px 0 8px}
+/* recent lesson card and generic cards: 16 + 12 = 28 */
+.recent{border-radius:28px}
+.ringc{border-radius:var(--rc)}
+/* rows: 12 + 10 = 22 */
+.listrow{padding:12px;border-radius:22px}
+.listrow .ico,.listrow .uico,.listrow .lvb,.lvpick .lvb{border-radius:var(--rs)}
+/* video cards: 12 + 16 = 28, the tag 6 in from the thumbnail: 16 - 6 = 10 */
+.vcard{border-radius:28px}
+.vthumb .vtag{border-radius:var(--rs)}
+/* posts: 16 + 12 = 28 */
+.post{padding:16px;border-radius:28px}
+.post .acts button{border-radius:var(--rc)}
+/* shop rows: 12 + 10 = 22 */
+.shopitem{border-radius:22px}
+/* lesson prompt: 16 + 12 = 28 */
+.prompt{padding:16px;border-radius:28px}
+.prompt .spk{border-radius:var(--rc)}
+/* dialogs: 20 + 12 = 32 */
+.pop{border-radius:32px}
+/* dropdowns: 10 + 16 = 26, level rows inside 10 + 10 = 20 */
+.dropdown{border-radius:26px}
+.langcard{border-radius:16px}
+/* answer cards: 12 + 10 = 22 */
+.opt{border-radius:22px}
+@media(max-height:700px){.hp-card{padding:12px;border-radius:24px}}
+</style>
+<div id="app"></div><script>{
 /* ===== Jelly blob cats with big expressive eyes ===== */
 const INK='#2D221B';
 const COATS={
