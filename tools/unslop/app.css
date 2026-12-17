@@ -1,0 +1,48 @@
+/* @step 1 Spacing */
+:root{--hud:40px;--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E")}
+.hp-top{align-items:center}
+.langbtn{height:var(--hud);border-radius:20px;padding:0 8px}
+.hp-chev{width:var(--hud);height:var(--hud)}
+.hp-room{height:var(--hud);padding:0 16px;border-radius:20px}
+.hp-ru{font-size:11px}
+.tag{padding:4px 10px;gap:4px}
+.chip{padding:8px 16px}
+.sechead{padding:24px 20px 12px}
+.fcard{padding:16px;gap:8px}
+.ptile{padding:16px}
+.post{gap:12px}
+.post .acts{gap:8px;margin-top:12px}
+.post .acts button{padding:6px 12px}
+.pstats{margin-top:16px;row-gap:4px}
+
+/* @step 2 Color */
+:root{--game-ink:#3A2A20;--game-teal:#12A595;--game-blue:#2E97E0}
+.slide[data-sl="video"]{background:#F2545B!important}
+.slide[data-sl="match"]{background:var(--game-teal)!important}
+.slide[data-sl="tutor"]{background:var(--game-blue)!important}
+.fcard[style*="9B7BF7"],.ptile[data-pr="match"]{background:var(--game-ink)!important}
+.ptile[data-pr="listen"],.fcard[style*="3BA8F5"]{background:var(--game-blue)!important}
+.wrc[data-wr="j"]{--c:#3A2A20!important}
+.wrc[data-wr="k"]{--c:#2E97E0!important}
+.wrc{box-shadow:0 4px 0 rgba(58,42,32,.12)}
+.bar>i{background:var(--o500)}
+.phead{background:var(--o500)}
+.fcard .fdeco,.slide .wave,.vthumb .vdeco,.cover .cdeco,.cover .cdeco2,.phead .shine,.wrc::after{opacity:0}
+.post .acts button{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line)}
+.tabs{box-shadow:0 1px 2px rgba(58,42,32,.06),0 8px 24px rgba(58,42,32,.08)}
+
+/* @step 3 Type and copy */
+.tag,.vthumb .vtag,.qtag{letter-spacing:0;font-weight:800;text-transform:none}
+.tag{font-size:12px}
+.vthumb .vtag{font-size:11px}
+.h1{letter-spacing:0}
+.pstats div{font-size:12px;font-weight:700}
+.pstats b{font-variant-numeric:tabular-nums}
+.hp-pill,.pill{font-variant-numeric:tabular-nums}
+
+/* @step 4 Details */
+.tab.on:not(.home)::after{content:"";position:absolute;left:50%;bottom:-10px;width:10px;height:10px;margin-left:-5px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E") center/contain no-repeat}
+.tab:not(.home){position:relative}
+.post .acts button.on{box-shadow:inset 0 0 0 1.5px var(--o200)}
+.vthumb .vtag{border-radius:6px}
+button:focus-visible,.tab:focus-visible{outline:2px solid var(--o500);outline-offset:2px}
