@@ -1210,6 +1210,56 @@ button.notif:active{transform:scale(.98);background:#FFF8F1}
 .opt{border-radius:22px}
 @media(max-height:700px){.hp-card{padding:12px;border-radius:24px}}
 </style>
+<style id="unslop">
+/* unslop pass: cozy, cheeky, snack-sized. Neko's warm kitchen, orange and cream, full color only where it means something
+   (levels, courses, Neko), the paw stamp marks where you are. Built from tools/unslop/app.css.
+   Method: unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. */
+/* Spacing */
+:root{--hud:40px;--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E")}
+.hp-top{align-items:center}
+.langbtn{height:var(--hud);border-radius:20px;padding:0 8px}
+.hp-chev{width:var(--hud);height:var(--hud)}
+.hp-room{height:var(--hud);padding:0 16px;border-radius:20px}
+.hp-ru{font-size:11px}
+.tag{padding:4px 10px;gap:4px}
+.chip{padding:8px 16px}
+.sechead{padding:24px 20px 12px}
+.fcard{padding:16px;gap:8px}
+.ptile{padding:16px}
+.post{gap:12px}
+.post .acts{gap:8px;margin-top:12px}
+.post .acts button{padding:6px 12px}
+.pstats{margin-top:16px;row-gap:4px}
+/* Color */
+:root{--game-ink:#3A2A20;--game-teal:#12A595;--game-blue:#2E97E0}
+.slide[data-sl="video"]{background:#F2545B!important}
+.slide[data-sl="match"]{background:var(--game-teal)!important}
+.slide[data-sl="tutor"]{background:var(--game-blue)!important}
+.fcard[style*="9B7BF7"],.ptile[data-pr="match"]{background:var(--game-ink)!important}
+.ptile[data-pr="listen"],.fcard[style*="3BA8F5"]{background:var(--game-blue)!important}
+.wrc[data-wr="j"]{--c:#3A2A20!important}
+.wrc[data-wr="k"]{--c:#2E97E0!important}
+.wrc{box-shadow:0 4px 0 rgba(58,42,32,.12)}
+.bar>i{background:var(--o500)}
+.phead{background:var(--o500)}
+.fcard .fdeco,.slide .wave,.vthumb .vdeco,.cover .cdeco,.cover .cdeco2,.phead .shine,.wrc::after{opacity:0}
+.post .acts button{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line)}
+.tabs{box-shadow:0 1px 2px rgba(58,42,32,.06),0 8px 24px rgba(58,42,32,.08)}
+/* Type and copy */
+.tag,.vthumb .vtag,.qtag{letter-spacing:0;font-weight:800;text-transform:none}
+.tag{font-size:12px}
+.vthumb .vtag{font-size:11px}
+.h1{letter-spacing:0}
+.pstats div{font-size:12px;font-weight:700}
+.pstats b{font-variant-numeric:tabular-nums}
+.hp-pill,.pill{font-variant-numeric:tabular-nums}
+/* Details */
+.tab.on:not(.home)::after{content:"";position:absolute;left:50%;bottom:-10px;width:10px;height:10px;margin-left:-5px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E") center/contain no-repeat}
+.tab:not(.home){position:relative}
+.post .acts button.on{box-shadow:inset 0 0 0 1.5px var(--o200)}
+.vthumb .vtag{border-radius:6px}
+button:focus-visible,.tab:focus-visible{outline:2px solid var(--o500);outline-offset:2px}
+</style>
 <div id="app"></div><script>{
 /* ===== Jelly blob cats with big expressive eyes ===== */
 const INK='#2D221B';
@@ -3602,7 +3652,7 @@ const MEDIA={};
 function mediaPut(id,obj){MEDIA[id]=obj;try{localStorage.setItem('polyneco-media-'+id,JSON.stringify(obj));return true}catch(e){return false}}
 function mediaGet(id){if(!id)return null;if(MEDIA[id])return MEDIA[id];try{return MEDIA[id]=JSON.parse(localStorage.getItem('polyneco-media-'+id)||'null')}catch(e){return null}}
 const fmtDur=s=>`${Math.floor(s/60)}:${String(Math.round(s)%60).padStart(2,'0')}`;
-function askBarHTML(){return `<div class="askbar"><button class="askin" id="askopen" aria-label="Ask your doubt">${meav(34)}<span class="askph">Ask your doubt…</span></button>
+function askBarHTML(){return `<div class="askbar"><button class="askin" id="askopen" aria-label="Ask a question">${meav(34)}<span class="askph">Ask a question</span></button>
  <button class="askic" data-ask="photo" aria-label="Add a photo">${ic('photo')}</button><button class="askic" data-ask="camera" aria-label="Open camera">${ic('camera')}</button><button class="askic" data-ask="audio" aria-label="Record audio">${ic('mic')}</button></div>`}
 function bindAskBar(d){const o=$('#askopen',d);if(o)o.onclick=()=>askSheet();$$('[data-ask]',d).forEach(b=>b.onclick=()=>askSheet(b.dataset.ask))}
 /* shrink a photo so it stays light: longest side 900px, JPEG */
@@ -3613,7 +3663,7 @@ function askSheet(start=''){
  const A={photos:[],audio:null,dur:0},MAXP=4;let rec=null,cam=null,tmr=null;
  const v=sheet(`<div class="askhead"><h2 class="h2 grow">Ask your doubt</h2><span class="tag" style="background:var(--o50);color:var(--o600)">${flag(L())} ${esc(LG().name)}</span></div>
   <p class="small muted b mt8">Ask in ${esc(LG().name)} or English. Natives and other learners can answer.</p>
-  <textarea class="ta mt12 ${langCls(L())}" id="aq" placeholder="Ask your doubt…" aria-label="Your doubt" maxlength="500" ${L()==='ar'?'dir="rtl"':''}></textarea>
+  <textarea class="ta mt12 ${langCls(L())}" id="aq" placeholder="Ask a question" aria-label="Your question" maxlength="500" ${L()==='ar'?'dir="rtl"':''}></textarea>
   <div class="askcam" id="acam" hidden><video playsinline autoplay muted></video><div class="row" style="gap:8px"><button class="btn sm ghost" id="acx">Cancel</button><button class="btn sm" id="acs">${ic('camera')} Take photo</button></div></div>
   <div class="askrec" id="arec" hidden><span class="dot"></span><b id="art">0:00</b><span class="bars">${'<i></i>'.repeat(14)}</span><button class="btn sm" id="ars">Stop</button></div>
   <div class="askmedia" id="amed"></div>
@@ -5234,13 +5284,13 @@ function learnView(){const seen=(S.seen[L()]||[]).length,vs=VIDEOS[L()],bk=S.boo
  return `${tabHead('Learn',langPill())}
   ${seen>=4?`<div class="card" style="margin:6px 20px 0;padding:12px 14px;display:flex;align-items:center;gap:12px"><div style="width:64px;height:52px;flex:none">${bcat('confused')}</div><div class="grow"><b>${seen} words to review</b><div class="small muted b">A quick 6-quest warm-up</div></div><button class="btn sm" id="review">Review now</button></div>`:''}
   <div class="carousel mt16" id="car"><div class="slides">
-   <button class="slide" data-sl="video" style="background:linear-gradient(140deg,#FF8A8F,#F2545B)"><span class="tag" style="background:rgba(255,255,255,.25)">VIDEO OF THE DAY</span><b class="h3">${esc(vs[0].title)}</b><span class="small b" style="opacity:.9">Watch + 3 quests · +40 fish</span><span class="art">${ART.video}</span>${wave()}</button>
-   <button class="slide" data-sl="match" style="background:linear-gradient(140deg,#B79CFF,#9B7BF7)"><span class="tag" style="background:rgba(255,255,255,.25)">TODAY'S GAME</span><b class="h3">Word match</b><span class="small b" style="opacity:.9">Flip cards, find the pairs</span><span class="art" style="width:120px;height:104px;right:4px">${bcat('happy',{prop:'🃏'})}</span>${wave()}</button>
-   <button class="slide" data-sl="tutor" style="background:linear-gradient(140deg,#6CC2FA,#2596E6)"><span class="tag" style="background:rgba(255,255,255,.25)">1:1 TUTORS</span><b class="h3">Talk with a real tutor</b><span class="small b" style="opacity:.9">Paid class · earn up to 250 fish</span><span class="art">${ART.chat}</span>${wave()}</button>
+   <button class="slide" data-sl="video" style="background:linear-gradient(140deg,#FF8A8F,#F2545B)"><span class="tag" style="background:rgba(255,255,255,.25)">Video of the day</span><b class="h3">${esc(vs[0].title)}</b><span class="small b" style="opacity:.9">Watch + 3 quests · +40 fish</span><span class="art">${ART.video}</span>${wave()}</button>
+   <button class="slide" data-sl="match" style="background:linear-gradient(140deg,#B79CFF,#9B7BF7)"><span class="tag" style="background:rgba(255,255,255,.25)">Today's game</span><b class="h3">Word match</b><span class="small b" style="opacity:.9">Flip cards, find the pairs</span><span class="art" style="width:120px;height:104px;right:4px">${bcat('happy',{prop:'🃏'})}</span>${wave()}</button>
+   <button class="slide" data-sl="tutor" style="background:linear-gradient(140deg,#6CC2FA,#2596E6)"><span class="tag" style="background:rgba(255,255,255,.25)">1:1 tutors</span><b class="h3">Talk with a real tutor</b><span class="small b" style="opacity:.9">Paid class · earn up to 250 fish</span><span class="art">${ART.chat}</span>${wave()}</button>
   </div></div><div class="cdots" id="cdots"><i class="on"></i><i></i><i></i></div>
   <div class="hs mt12" style="padding-bottom:4px">${[['all','All'],['videos','Videos'],['practice','Practice'],['tutors','Tutors']].map(([k,n])=>`<button class="chip ${LFILTER===k?'on':''}" data-f="${k}">${n}</button>`).join('')}</div>
   ${bk?`<div class="card" style="margin:12px 20px 0;padding:12px 14px;display:flex;gap:12px;align-items:center">${pav(bk,44)}<div class="grow"><b>Class with ${esc(bk.name)}</b><div class="small muted b">${esc(bk.when)} · request sent</div></div>${ic('cal')}</div>`:''}
-  ${sec('videos')?`<div class="sechead"><h2 class="h2">Video lessons</h2></div><div class="col pad">${vs.map((v,i)=>`<button class="vcard" data-v="${i}"><span class="vthumb" style="background:linear-gradient(140deg,${['#FFB57A','#9FD5FA'][i%2]},${['#F07A1F','#3BA8F5'][i%2]})"><span class="vdeco"></span><span class="vbg">${i%2?ART.chat:ART.book}</span><span class="vtag">${esc(v.topic.toUpperCase())}</span><span class="play">${IC.play()}</span></span><div class="grow"><b>${esc(v.title)}</b><div class="small muted b mt8">${esc(v.topic)} · +40 fish</div></div>${S.videos[v.id]?`<span class="tag" style="background:#E7F9EF;color:#1E8F54">Done</span>`:''}</button>`).join('')}</div>
+  ${sec('videos')?`<div class="sechead"><h2 class="h2">Video lessons</h2></div><div class="col pad">${vs.map((v,i)=>`<button class="vcard" data-v="${i}"><span class="vthumb" style="background:linear-gradient(140deg,${['#FFB57A','#9FD5FA'][i%2]},${['#F07A1F','#3BA8F5'][i%2]})"><span class="vdeco"></span><span class="vbg">${i%2?ART.chat:ART.book}</span><span class="vtag">${esc(v.topic.charAt(0).toUpperCase()+v.topic.slice(1))}</span><span class="play">${IC.play()}</span></span><div class="grow"><b>${esc(v.title)}</b><div class="small muted b mt8">${esc(v.topic)} · +40 fish</div></div>${S.videos[v.id]?`<span class="tag" style="background:#E7F9EF;color:#1E8F54">Done</span>`:''}</button>`).join('')}</div>
    <div class="sechead"><h2 class="h2">Free courses</h2><span class="row small muted b" style="gap:4px"><span style="width:18px;height:18px;display:inline-block">${IC.fish()}</span>${S.fish} fish</span></div>
    <div class="hs">${FREE_COURSES.filter(c=>c.lang==='*'||c.lang===L()).map((c,i)=>{const on=S.fish>=c.need,col=['#F9994B','#19B5A5','#9B7BF7','#3BA8F5'][i%4];return `<button class="fcard" data-fc="${i}" style="background:${col}"><span class="fdeco"></span>${c.art?`<span class="fart"><span class="fprop">${PROPS[c.art[1]]}</span></span>`:`<span class="fem">${c.em}</span>`}<b>${esc(c.name)}</b>${on?`<span class="tag" style="background:#fff;color:#1E8F54">Unlocked</span>`:`<span class="tag" style="background:rgba(255,255,255,.25);color:#fff">🔒 ${c.need} fish</span><div class="bar" style="height:6px;background:rgba(255,255,255,.35)"><i style="width:${Math.min(100,S.fish/c.need*100)}%;background:#fff"></i></div>`}</button>`}).join('')}</div>`:''}
   ${sec('practice')?`<div class="sechead"><h2 class="h2">Practice</h2></div><div class="grid2 pad">

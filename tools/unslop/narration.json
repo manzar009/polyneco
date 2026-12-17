@@ -1,0 +1,13 @@
+{
+ "voice": "Kore",
+ "lines": {
+  "app-home": "Home. Neko's house stays the star, and everything around it calms down. The top controls share one height, the room switcher lines up, and the active tab gets a little paw stamp.",
+  "app-learn": "Learn. The purple game card turns kitchen teal, the shouting capitals become calm labels, and the floating bubbles pop. Color stays loud, but now every color has a job.",
+  "app-library": "Library. Books keep their level colors, because here, color tells you the level. Kanji trades purple for Neko's own dark fur, and the stray circles step aside.",
+  "app-community": "Community. The grey buttons under each post become light outlines, the spacing evens out, and the prompt simply says: ask a question. The people and their cats do the talking.",
+  "app-profile": "Profile. The header drops its gradient and shine for one warm orange. The stats line up with steady numbers, and the skill rings keep their colors, so your progress reads at a glance.",
+  "web-hero": "The website. The pulsing badge, floating blobs and sparkles are gone. The capital letters calm down, a paw stamp marks what's new, and Neko and the app take the stage.",
+  "web-loop": "The game loop. Pastel blue, lilac and pink become the app's own game colors: water blue, kitchen teal and fish orange. Same cards, same game, one family with the app.",
+  "web-levels": "The levels. The emoji bullets are gone, so every unit name reads clean, and each step keeps the exact level color it has in the app. One look, from the website to your phone."
+ }
+}
