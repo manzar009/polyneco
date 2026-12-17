@@ -7,7 +7,7 @@ const here = path.dirname(new URL(import.meta.url).pathname);
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) { console.error("GEMINI_API_KEY is not set"); process.exit(1); }
 const { voice, lines } = JSON.parse(fs.readFileSync(path.join(here, "narration.json"), "utf8"));
-const MODELS = (process.env.TTS_MODEL || "gemini-2.5-pro-preview-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",");
+const MODELS = (process.env.TTS_MODEL || "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts").split(",");
 const out = path.join(here, "narration");
 fs.mkdirSync(out, { recursive: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -21,20 +21,28 @@ async function say(text) {
         body: JSON.stringify({ contents: [{ parts: [{ text }] }], generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } } }),
       });
       if (r.status === 404 || r.status === 400) break;
-      if (r.status === 429 || r.status >= 500) { console.log(`${model}: ${r.status}, waiting`); await sleep(20000); continue; }
+      if (r.status === 429 || r.status >= 500) {
+        const body = (await r.text()).replace(/\s+/g, " ");
+        console.log(`${model}: ${r.status} ${body.slice(0, 300)}`);
+        if (/per ?day|PerDay/i.test(body)) break; // daily limit for this model: try the next one
+        await sleep(65000); continue; // per-minute limit: wait a minute
+      }
       if (!r.ok) throw new Error(`Gemini ${r.status}: ${(await r.text()).slice(0, 200)}`);
       const part = (await r.json()).candidates?.[0]?.content?.parts?.find((p) => p.inlineData);
       if (part) return { pcm: Buffer.from(part.inlineData.data, "base64"), model };
     }
   }
-  throw new Error("no TTS model gave audio");
+  return null;
 }
 for (const [name, text] of Object.entries(lines)) {
   const file = path.join(out, `${name}.wav`);
   if (fs.existsSync(file) && !process.env.REDO) { console.log(`${name}: kept`); continue; }
+  await sleep(Number(process.env.GAP_MS || 22000)); // stay under the per-minute limit
   let best = null;
   for (let tryNo = 0; tryNo < 3 && !best; tryNo++) {
-    const { pcm, model } = await say(text);
+    const got = await say(text);
+    if (!got) { console.log(`${name}: no model gave audio this time`); break; }
+    const { pcm, model } = got;
     const secs = pcm.length / 48000; // 24 kHz, 16-bit mono
     const words = text.split(/\s+/).length;
     console.log(`${name}: ${model} ${secs.toFixed(1)}s for ${words} words`);
