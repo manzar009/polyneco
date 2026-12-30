@@ -1,0 +1,26 @@
+Make your profile|プロフィールを作ろう|创建你的个人资料|Crea tu perfil|Crée ton profil|Erstelle dein Profil|أنشئ ملفك الشخصي
+Make this profile yours|自分のプロフィールにしよう|打造你自己的资料|Haz tuyo este perfil|Personnalise ce profil|Mach dieses Profil zu deinem|اجعل هذا الملف لك
+Add a profile|プロフィールを追加|添加个人资料|Añadir un perfil|Ajouter un profil|Profil hinzufügen|أضف ملفًا شخصيًا
+Your lessons, fish and streak are saved in your profile on this phone. They stay when the app updates.|レッスン、おさかな、連続記録は、このスマホのプロフィールに保存されます。アプリが更新されても消えません。|你的课程、小鱼和连续记录会保存在这部手机的个人资料里，应用更新后也不会丢失。|Tus lecciones, peces y racha se guardan en tu perfil en este teléfono. Siguen ahí cuando la app se actualiza.|Tes leçons, tes poissons et ta série sont enregistrés dans ton profil sur ce téléphone. Ils restent après une mise à jour.|Deine Lektionen, Fische und Serie werden in deinem Profil auf diesem Handy gespeichert. Sie bleiben nach einem Update erhalten.|تُحفظ دروسك وأسماكك وسلسلة أيامك في ملفك على هذا الهاتف، وتبقى بعد تحديث التطبيق.
+Save my profile|プロフィールを保存|保存我的资料|Guardar mi perfil|Enregistrer mon profil|Mein Profil speichern|احفظ ملفي
+I already have a profile|プロフィールを持っています|我已有个人资料|Ya tengo un perfil|J’ai déjà un profil|Ich habe schon ein Profil|لديّ ملف بالفعل
+Type your name first|先に名前を入力してね|请先输入名字|Escribe tu nombre primero|Écris d’abord ton nom|Gib zuerst deinen Namen ein|اكتب اسمك أولًا
+Your progress is saved in your profile|進み具合をプロフィールに保存しました|进度已保存到你的资料|Tu progreso está guardado en tu perfil|Ta progression est enregistrée dans ton profil|Dein Fortschritt ist in deinem Profil gespeichert|تم حفظ تقدّمك في ملفك
+Who is learning today?|今日はだれが学ぶ？|今天谁来学习？|¿Quién aprende hoy?|Qui apprend aujourd’hui ?|Wer lernt heute?|من سيتعلّم اليوم؟
+There is no profile on this phone yet.|このスマホにはまだプロフィールがありません。|这部手机上还没有个人资料。|Aún no hay perfiles en este teléfono.|Il n’y a pas encore de profil sur ce téléphone.|Auf diesem Handy gibt es noch kein Profil.|لا يوجد ملف على هذا الهاتف بعد.
+Restore from a backup file|バックアップから復元|从备份文件恢复|Restaurar desde una copia|Restaurer une sauvegarde|Aus Sicherung wiederherstellen|استعادة من ملف احتياطي
+Delete this profile|このプロフィールを削除|删除此资料|Eliminar este perfil|Supprimer ce profil|Dieses Profil löschen|احذف هذا الملف
+Delete this profile?|このプロフィールを削除する？|删除此资料？|¿Eliminar este perfil?|Supprimer ce profil ?|Dieses Profil löschen?|حذف هذا الملف؟
+Its progress is erased from this phone. You can't undo this.|進み具合がこのスマホから消えます。元に戻せません。|进度将从这部手机中删除，无法恢复。|Su progreso se borra de este teléfono. No se puede deshacer.|Sa progression sera effacée de ce téléphone. C’est définitif.|Der Fortschritt wird von diesem Handy gelöscht. Das lässt sich nicht rückgängig machen.|سيُمحى تقدّمه من هذا الهاتف. لا يمكن التراجع.
+Keep it|残す|保留|Conservar|Garder|Behalten|احتفظ به
+Delete|削除|删除|Eliminar|Supprimer|Löschen|حذف
+Switch profile|プロフィールを切り替え|切换个人资料|Cambiar de perfil|Changer de profil|Profil wechseln|تبديل الملف
+Back up my progress|進み具合をバックアップ|备份我的进度|Copia de mi progreso|Sauvegarder ma progression|Fortschritt sichern|نسخ تقدّمي احتياطيًا
+Save a file to move to another phone|別のスマホに移すためのファイルを保存|保存文件，以便转到另一部手机|Guarda un archivo para pasarlo a otro teléfono|Enregistre un fichier pour changer de téléphone|Datei speichern und auf ein anderes Handy mitnehmen|احفظ ملفًا لنقله إلى هاتف آخر
+Backup file saved|バックアップを保存しました|备份文件已保存|Copia guardada|Sauvegarde enregistrée|Sicherung gespeichert|تم حفظ النسخة الاحتياطية
+This file is not a Polyneco backup|これはPolynecoのバックアップではありません|这不是Polyneco的备份文件|Este archivo no es una copia de Polyneco|Ce fichier n’est pas une sauvegarde Polyneco|Diese Datei ist keine Polyneco-Sicherung|هذا الملف ليس نسخة احتياطية من Polyneco
+This phone is out of space, so new progress is not being saved|空き容量がないため、新しい進み具合を保存できません|手机空间不足，新的进度无法保存|No queda espacio, así que el nuevo progreso no se guarda|Plus d’espace : la nouvelle progression n’est pas enregistrée|Kein Speicherplatz mehr, neuer Fortschritt wird nicht gespeichert|لا توجد مساحة كافية، لذا لا يُحفظ التقدّم الجديد
+Your progress is saved in this profile|進み具合はこのプロフィールに保存されています|进度保存在此资料中|Tu progreso se guarda en este perfil|Ta progression est enregistrée dans ce profil|Dein Fortschritt wird in diesem Profil gespeichert|يُحفظ تقدّمك في هذا الملف
+Make a profile to save your progress and name.|プロフィールを作ると進み具合と名前を保存できます。|创建个人资料即可保存进度和名字。|Crea un perfil para guardar tu progreso y tu nombre.|Crée un profil pour garder ta progression et ton nom.|Erstelle ein Profil, um Fortschritt und Namen zu speichern.|أنشئ ملفًا لحفظ تقدّمك واسمك.
+Make a profile to keep your fish, streak and stamps.|プロフィールを作って、おさかな、連続記録、スタンプを残そう。|创建个人资料，保留小鱼、连续记录和印章。|Crea un perfil para conservar tus peces, racha y sellos.|Crée un profil pour garder tes poissons, ta série et tes tampons.|Erstelle ein Profil, um Fische, Serie und Stempel zu behalten.|أنشئ ملفًا للاحتفاظ بأسماكك وسلسلتك وأختامك.
+The progress in this profile will be erased.|このプロフィールの進み具合が消えます。|此资料中的进度将被删除。|Se borrará el progreso de este perfil.|La progression de ce profil sera effacée.|Der Fortschritt in diesem Profil wird gelöscht.|سيُمحى التقدّم في هذا الملف.
