@@ -3616,12 +3616,64 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const today=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const addDays=(k,n)=>{const d=new Date(k+'T12:00');d.setDate(d.getDate()+n);return today(d)};
 const APP=$('#app');
-const KEY='polyneco-v12';
 const DEFAULT=()=>({onboarded:false,toured:false,guest:false,account:null,name:'',coat:'black',lang:'ja',langs:['ja'],level:'A1',goal:10,purpose:'',
  fish:0,coins:150,boosts:{hint:2,sunbeam:0,blanket:1},sunUntil:0,prog:{},recent:{},tasks:0,grade:0,trail:[],dayKey:'',dayFish:0,dayDone:{},claimed:{},trailClaimed:{},
  weekKey:'',weekFish:0,st:{},stamps:{},videos:{},books:{},seen:{},chats:{},liked:{},myPosts:[],corrections:{},comments:{},feedTop:0,bookings:[],coats:['black','noir','calblack','spotted','calico','charcoal','orange','white'],sound:true,notif:true,notifRead:false});
+/*pf:store*/
+/* ===== Profiles: every learner has their own save (source: tools/profiles) =====
+   polyneco-profiles        the list of profiles and which one is open
+   polyneco-save-<id>       that profile's progress
+   polyneco-save-<id>-bak   how it was when the app last opened, used if the save is damaged
+   These names never change between versions. That is what keeps progress after an update. */
+const PF_IDX='polyneco-profiles',PF_PRE='polyneco-save-';
+const PF={idx:null,id:'',off:false,ready:false,warned:false,first:null,last:null,
+ read(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},
+ write(k,v){localStorage.setItem(k,typeof v==='string'?v:JSON.stringify(v))},
+ newId(){return 'p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)},
+ entry(){return this.idx.list.find(p=>p.id===this.id)},
+ /* the list is lost but the saves are there: build it again from them */
+ rebuild(){const list=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k.startsWith(PF_PRE))continue;
+   const id=k.slice(PF_PRE.length).replace(/-(bak|bad)$/,'');if(list.some(p=>p.id===id))continue;const s=this.read(PF_PRE+id)||this.read(PF_PRE+id+'-bak');if(s)list.push(Object.assign({id},this.summary(s)))}
+  return list},
+ summary(s){return {name:s.guest?'':s.name||'',coat:s.coat||'black',lang:s.lang||'ja',fish:s.coins||0,on:!!s.onboarded,named:!!s.named,at:s.dayKey||''}},
+ load(){try{
+   let ix=this.read(PF_IDX);if(!ix||!Array.isArray(ix.list)||!ix.list.length)ix={v:1,active:'',list:this.rebuild()};
+   if(!ix.list.length){/* first time with profiles: the progress already on this phone becomes the first profile */
+    let old=null;for(let v=12;v>=2&&!old;v--)old=this.read('polyneco-v'+v);
+    const id=this.newId();if(old)this.write(PF_PRE+id,old);
+    if(old&&!old.onboarded&&Object.keys(old.prog||{}).length){old.onboarded=true;this.write(PF_PRE+id,old);ix.out=true}
+    ix.list=[Object.assign({id},this.summary(old||{}))]}
+   if(!ix.list.some(p=>p.id===ix.active))ix.active=ix.list[0].id;
+   this.idx=ix;this.id=ix.active;this.write(PF_IDX,ix);
+   const k=PF_PRE+this.id,raw=localStorage.getItem(k);let s=this.read(k);
+   if(s&&typeof s==='object')try{this.write(k+'-bak',raw)}catch(e){}
+   else{if(raw)try{this.write(k+'-bad',raw)}catch(e){}s=this.read(k+'-bak')}
+   this.first=s&&{prog:JSON.parse(JSON.stringify(s.prog||{})),kana:!!s.kanaV1,lv:s.jpcLv||[]};
+   return s||{}
+  }catch(e){this.idx=this.idx||{v:1,active:'tmp',list:[{id:'tmp',name:'',coat:'black',lang:'ja'}]};this.id=this.idx.active;return {}}},
+ save(){if(this.off)return;
+  const k=PF_PRE+this.id;if(this.ready){pfNames();this.merge(k)}
+  const raw=JSON.stringify(S);
+  try{localStorage.setItem(k,raw)}catch(e){try{localStorage.removeItem(k+'-bak');localStorage.setItem(k,raw)}catch(e2){if(this.ready&&!this.warned){this.warned=true;toast('This phone is out of space, so new progress is not being saved',5000)}return}}
+  this.last=raw;
+  const me=this.entry(),n=this.summary(S);
+  if(me&&Object.keys(n).some(x=>me[x]!==n[x]))try{const ix=this.read(PF_IDX)||this.idx,e=ix.list.find(p=>p.id===this.id);if(e){Object.assign(e,n);this.idx=ix;this.write(PF_IDX,ix)}}catch(e){}},
+ /* another tab saved this profile since we last looked: keep what changed here, take the rest from there */
+ merge(k){let now=null;try{now=localStorage.getItem(k)}catch(e){}if(!now||!this.last||now===this.last)return;
+  try{const base=JSON.parse(this.last),there=JSON.parse(now),same=x=>JSON.stringify(S[x])===JSON.stringify(base[x]),
+    units=['prog','pn','kept','recent','pos'],unitsSame=units.every(same);
+   for(const x in there)if(units.includes(x)?unitsSame:same(x))S[x]=there[x];
+   this.last=now;this.off=true;pfCourses()}catch(e){}finally{this.off=false}},
+ setIdx(f){const ix=this.read(PF_IDX)||this.idx;f(ix);this.idx=ix;try{this.write(PF_IDX,ix)}catch(e){}},
+ restart(){this.off=true;location.reload()},
+ drop(id){const s=this.read(PF_PRE+id);((s&&s.myPosts)||[]).forEach(p=>{if(p.mid)localStorage.removeItem('polyneco-media-'+p.mid)});
+  ['','-bak','-bad'].forEach(x=>localStorage.removeItem(PF_PRE+id+x));this.setIdx(ix=>{ix.list=ix.list.filter(p=>p.id!==id)})},
+ open(id){save();this.off=true;const me=this.entry();if(id!==this.id&&me&&!me.on&&!me.named)this.drop(this.id);
+  this.setIdx(ix=>{ix.active=id;ix.out=false});this.restart()},
+ add(s){const id=this.newId();this.write(PF_PRE+id,s);this.setIdx(ix=>{ix.list.push(Object.assign({id},this.summary(s)))});return id}};
+/*pf:store:end*/
 let S;
-try{S=Object.assign(DEFAULT(),JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('polyneco-v11')||localStorage.getItem('polyneco-v10')||localStorage.getItem('polyneco-v9')||localStorage.getItem('polyneco-v8')||localStorage.getItem('polyneco-v7')||localStorage.getItem('polyneco-v6')||localStorage.getItem('polyneco-v5')||localStorage.getItem('polyneco-v4')||localStorage.getItem('polyneco-v3')||localStorage.getItem('polyneco-v2')||'{}'))}catch(e){S=DEFAULT()}
+try{S=Object.assign(DEFAULT(),PF.load())}catch(e){S=DEFAULT()}
 if(!S.v3){S.v3=1;if(!S.coats.includes('charcoal'))S.coats.unshift('charcoal');if(S.coat==='orange')S.coat='charcoal'}
 /* v5: Neko is the person's own ginger cat by default */
 /* a language set-up left half-way is not a course yet */
@@ -3650,7 +3702,7 @@ if(!S.v8){S.v8=1;if(!S.coats.includes('calblack'))S.coats.unshift('calblack');S.
 if(!S.v9){S.v9=1;if(!S.coats.includes('noir'))S.coats.unshift('noir');S.coat='noir'}
 /* v12: the website's black cat (Midnight) is the main cat from now on */
 if(!S.v12){S.v12=1;if(!S.coats.includes('black'))S.coats.unshift('black');S.coat='black'}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>PF.save();
 function weekStart(){const d=new Date();d.setDate(d.getDate()-((d.getDay()+6)%7));return today(d)}
 function tick(){const t=today();if(S.dayKey!==t){S.dayKey=t;S.dayFish=0;S.dayDone={};S.claimed={}}const w=weekStart();if(S.weekKey!==w){S.weekKey=w;S.weekFish=0}save()}
 tick();
@@ -3721,12 +3773,6 @@ function sheet(html,{center=false,onClose}={}){{const op=[...APP.querySelectorAl
 function catIn(host,opt){if(!host)return null;const c=new LiveCat(host,opt);try{CATS.add(c);return guardLooks(softify(c))}catch(e){return c}}
 
 /* ===== Splash → welcome (guest first) → sign up / log in ===== */
-const SOC={
- google:`<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>`,
- apple:`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.61 2.79-.41 6.91 1.15 9.17.77 1.1 1.68 2.34 2.87 2.3 1.16-.05 1.59-.74 2.99-.74 1.39 0 1.79.74 3 .72 1.24-.02 2.03-1.12 2.78-2.23.88-1.28 1.24-2.52 1.26-2.59-.03-.01-2.42-.93-2.45-3.69zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg>`,
- facebook:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M15.12 15.47l.53-3.47h-3.33V9.75c0-.95.47-1.87 1.96-1.87h1.51V4.92s-1.37-.23-2.69-.23c-2.74 0-4.53 1.66-4.53 4.66V12H5.53v3.47h3.04V24c.61.1 1.24.14 1.87.14s1.26-.05 1.87-.14v-8.53h2.81z"/></svg>`
-};
-const SOCNAME={google:'Google',apple:'Apple',facebook:'Facebook',phone:'phone number',email:'email'};
 function splash(){
  const d=screen(`<div class="pop-in" style="width:180px;height:170px" id="spc"></div>
   <div class="logo rise" style="animation-delay:.25s">P<span class="o"><i></i><i></i></span>lyneco</div>
@@ -3743,97 +3789,11 @@ function welcome(){if(!S.ui)return uiLangScreen(welcome);
    <p class="muted b rise mt8" style="animation-delay:.2s">Try it first. Save your progress anytime.</p>
    <div class="row mt16 rise" style="animation-delay:.3s;gap:6px;justify-content:center">${Object.keys(LANGS).map(k=>flag(k,'r')).join('')}</div>
   </div>
-  <div class="pad col wbtns"><button class="btn block" id="guest">Try as guest</button><button class="btn line block" id="su">Sign up</button><button class="btn ghost block" id="ph">${ic('phone')} Continue with phone</button></div>`,'ob welcome');
+  <div class="pad col wbtns"><button class="btn block" id="guest">Try as guest</button><button class="btn line block" id="su">Sign up</button></div>`,'ob welcome');
  const c=catIn($('#wc',d),{state:'happy'});if(c&&!NK_RM())c.fxw.classList.add('enter');setTimeout(()=>c.set('idle'),1500);
  $('#guest',d).onclick=()=>{Sound.tap();S.guest=true;S.account=null;S.name='';save();c.set('happy');setTimeout(setupFresh,350)};
  $('#su',d).onclick=()=>signupSheet('signup');
  $('#li',d).onclick=()=>loginSheet('login');
- $('#ph',d).onclick=()=>phoneFlow('signup');
-}
-function signupSheet(mode='signup'){
- const up=mode==='upgrade';
- const v=sheet(`<div class="row" style="gap:12px"><div style="width:76px;height:70px;flex:none" id="suc"></div><div class="grow"><h2 class="h2">${up?'Save your progress':'Create your account'}</h2><p class="small muted b mt4">${up?'Keep your fish, streak and name on any phone.':'Pick the way you like. It takes a few seconds.'}</p></div></div>
-  <div class="col mt16" style="gap:10px">
-   <button class="authbtn" data-a="phone"><span class="ai">${ic('phone')}</span>Continue with phone number</button>
-   <button class="authbtn" data-a="google"><span class="ai">${SOC.google}</span>Sign up with Google</button>
-   <button class="authbtn" data-a="facebook"><span class="ai">${SOC.facebook}</span>Sign up with Facebook</button>
-   <button class="authbtn" data-a="apple"><span class="ai">${SOC.apple}</span>Sign up with Apple</button>
-  </div>
-  <p class="tiny muted b c mt12">Prototype: sign-in is simulated and nothing is sent anywhere.</p>
-  <p class="small b c mt8">Already have an account? <button class="link" id="toli">Log in</button></p>`);
- catIn($('#suc',v),{state:'happy',wander:false});
- $$('[data-a]',v).forEach(b=>b.onclick=()=>{v.close();const a=b.dataset.a;a==='phone'?phoneFlow(mode):socialAuth(a,mode)});
- $('#toli',v).onclick=()=>{v.close();loginSheet(up?'upgrade':'login')};
-}
-function loginSheet(mode='login'){
- const v=sheet(`<h2 class="h2">Welcome back</h2><p class="small muted b mt4">Log in to pick up where you left off.</p>
-  <div class="socrow mt16">${['google','apple','facebook'].map(k=>`<button class="soc" data-soc="${k}" aria-label="Log in with ${SOCNAME[k]}"><span class="si">${SOC[k]}</span><span>${SOCNAME[k]}</span></button>`).join('')}</div>
-  <div class="orline"><span>or</span></div>
-  <button class="btn white block" id="lph">${ic('phone')} Log in with phone number</button>
-  <button class="btn ghost block mt8" id="lem">${ic('mail')} Use email instead</button>`);
- $$('[data-soc]',v).forEach(b=>b.onclick=()=>{v.close();socialAuth(b.dataset.soc,mode)});
- $('#lph',v).onclick=()=>{v.close();phoneFlow(mode)};
- $('#lem',v).onclick=()=>{v.close();login(mode==='upgrade'?'upgrade':'login')};
-}
-/* finish any sign up / log in (simulated) */
-function signedIn(provider,mode){
- S.guest=false;S.account=provider;if(!S.name)S.name=PROFILE.name;save();
- if(mode==='upgrade'){Sound.good();toast(`${ic('check')} Signed in with ${SOCNAME[provider]}. Your progress is saved.`);go(TAB||'home');return}
- if(mode==='login'&&S.onboarded){go('home');return}
- if(mode==='login'){S.onboarded=true;S.toured=true;save();Sound.win();loading(()=>{go('home');toast(`${ic('paw')} Welcome back, ${esc(S.name.split(' ')[0])}!`)},1600,{say:'Fetching your lessons…'});return}
- setupFresh();
-}
-function socialAuth(provider,mode){loading(()=>signedIn(provider,mode),1300,{say:`Connecting to ${SOCNAME[provider]}…`,tip:false})}
-function phoneFlow(mode){
- const back=()=>S.onboarded?go(TAB||'home'):welcome();
- const d=screen(`<div class="obtop"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><div class="grow"></div></div>
-  <div class="obbody"><div class="catrow"><div class="catbox" id="pc"></div><div class="bubble left grow" id="say">What's your phone number? I'll send a 4-digit code.</div></div>
-   <h1 class="h1">Your phone</h1>
-   <div class="row mt16" style="gap:8px"><label class="field" style="flex:0 0 104px"><select id="cc" aria-label="Country code">${[['+81','JP'],['+91','IN'],['+1','US'],['+44','UK'],['+33','FR'],['+34','ES'],['+49','DE'],['+971','AE']].map(([c,n])=>`<option value="${c}">${n} ${c}</option>`).join('')}</select></label>
-    <label class="field grow">${ic('phone')}<input id="pn" type="tel" inputmode="numeric" placeholder="90 1234 5678" autocomplete="tel-national" aria-label="Phone number"></label></div>
-   <div id="codebox" style="display:none" class="mt16"><h3 class="h3">Enter the code</h3><div class="otp mt12">${[0,1,2,3].map(i=>`<input inputmode="numeric" maxlength="1" aria-label="Digit ${i+1}" data-o="${i}">`).join('')}</div><p class="small muted b mt8">Prototype: any 4 digits work.</p></div>
-  </div>
-  <div class="obfoot"><button class="btn block" id="go">Send code</button></div>`,'ob');
- const c=catIn($('#pc',d),{state:'idle',wander:false}),say=$('#say',d),pn=$('#pn',d),go1=$('#go',d);let sent=false;
- pn.oninput=()=>{pn.value=pn.value.replace(/[^\d ]/g,'');c.look(Math.min(1,-.8+pn.value.length/8),.6)};
- $('#bk',d).onclick=back;
- const os=$$('[data-o]',d);os.forEach((o,i)=>{o.oninput=()=>{o.value=o.value.replace(/\D/g,'').slice(0,1);if(o.value&&os[i+1])os[i+1].focus();if(os.every(x=>x.value))finish()};o.onkeydown=e=>{if(e.key==='Backspace'&&!o.value&&os[i-1])os[i-1].focus()}});
- const finish=()=>{Sound.good();c.set('happy');say.textContent='Purr! You are in.';setTimeout(()=>signedIn('phone',mode),700)};
- go1.onclick=()=>{
-  if(!sent){if(pn.value.replace(/\D/g,'').length<7){c.set('confused',1600);Sound.bad();say.textContent='Hmm, that number looks short. Try again?';pn.focus();return}
-   sent=true;$('#codebox',d).style.display='';go1.textContent='Verify';say.textContent=`Code sent to ${$('#cc',d).value} ${pn.value}. Check your messages!`;c.set('playful',1200);os[0].focus();return}
-  if(os.every(x=>x.value))finish();else{c.set('confused',1400);say.textContent='Type all 4 digits of the code.';(os.find(x=>!x.value)||os[0]).focus()}};
-}
-/* email form (from "Use email instead") */
-function login(mode){
- const d=screen(`<div class="obtop"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><div class="grow"></div></div>
-  <div class="obbody">
-   <div class="catrow"><div class="catbox" id="lc"></div><div class="bubble left grow" id="say">Welcome back! Log in and I’ll fetch your lessons.</div></div>
-   <h1 class="h1">Log in with email</h1>
-   <div class="col mt16">
-    <label class="field">${ic('mail')}<input id="em" type="email" placeholder="Email" autocomplete="email" aria-label="Email"></label>
-    <label class="field">${ic('key')}<input id="pw" type="password" placeholder="Password" autocomplete="current-password" aria-label="Password"><button class="link" id="show" type="button">Show</button></label>
-   </div>
-   <p class="small muted b mt12">Prototype: nothing is sent anywhere. Any email works.</p>
-  </div>
-  <div class="obfoot col"><button class="btn block" id="go">Log in</button></div>`,'ob');
- const c=catIn($('#lc',d),{state:'idle',wander:false});const say=$('#say',d);
- const em=$('#em',d),pw=$('#pw',d);let shown=false;
- em.onfocus=()=>{c.set('idle');c.look(-.6,.6)};em.oninput=()=>c.look(Math.min(1,-.8+em.value.length/14),.7);em.onblur=()=>c.look(0,0);
- pw.onfocus=()=>{c.set(shown?'peek':'cover');say.textContent=shown?'I can see it! Hide it?':'I’m not looking, promise!'};pw.onblur=()=>c.set('idle');
- $('#show',d).onclick=e=>{e.preventDefault();shown=!shown;pw.type=shown?'text':'password';$('#show',d).textContent=shown?'Hide':'Show';c.set(shown?'peek':'cover');pw.focus()};
- $('#bk',d).onclick=()=>S.onboarded?go(TAB||'home'):welcome();
- $('#go',d).onclick=()=>{const ok=/^\S+@\S+\.\S+$/.test(em.value.trim());if(!ok){c.set('confused',1800);Sound.bad();say.textContent='Hmm, that email looks odd. It needs an @ and a dot.';em.focus();return}
-  if(pw.value.length<4){c.set('nervous',1500);Sound.bad();say.textContent='Your password needs at least 4 characters.';pw.focus();return}
-  Sound.good();c.set('happy');say.textContent='Purr! Welcome back.';setTimeout(()=>signedIn('email',mode),800)};
-}
-/* gentle nudge for guests: shown when they try to save, rename, or after the first lesson */
-function askAccount(reason='save'){
- const t={name:['Want to change your name?','Create a free account first, so your name and progress stay safe.'],save:['Nice work! Save your progress?','Create a free account to keep your fish, streak and stamps.'],profile:['Make this profile yours','Sign up to add your name, photo and friends.'],post:['Join the community','Create a free account to post and comment.']}[reason]||['Save your progress?',''];
- const v=sheet(`<div class="row" style="gap:12px"><div style="width:84px;height:80px;flex:none" id="ac"></div><div class="grow"><h2 class="h2">${t[0]}</h2><p class="small muted b mt4">${t[1]}</p></div></div>
-  <div class="col mt16" style="gap:10px"><button class="btn block" id="su">Sign up</button><button class="btn white block" id="li">Log in</button><button class="btn ghost block" id="no">Not now</button></div>`);
- catIn($('#ac',v),{state:reason==='save'?'happy':'playful',wander:false});
- $('#su',v).onclick=()=>{v.close();signupSheet('upgrade')};$('#li',v).onclick=()=>{v.close();loginSheet('upgrade')};$('#no',v).onclick=()=>v.close();
 }
 const isGuest=()=>S.guest&&!S.account;
 const myName=()=>isGuest()?'Guest':(S.name||PROFILE.name);
@@ -3844,7 +3804,7 @@ let OB={step:0,pick:{}};
 function setupFresh(){OB.pick={};setup(0)}
 OB.need=k=>['lang','purpose','level','time'].includes(k)&&!OB.pick[k];
 function setup(step){OB.step=step;const add=OBADD;
- const keys=add?['level','time']:isGuest()?['lang','purpose','level','time']:['lang','name','purpose','level','time'];
+ const keys=add?['level','time']:isGuest()||S.named?['lang','purpose','level','time']:['lang','name','purpose','level','time'];
  const N=keys.length,key=keys[step],lgName=LANGS[S.lang].name;
  const steps={
   lang:{say:'Which language do you want to learn?',mood:'idle',body:`<div class="opt-list">${Object.entries(LANGS).map(([k,l])=>`<button class="optrow ${OB.pick.lang===k?'on':''}" data-lang="${k}">${flag(k)}<div class="grow"><div>${l.name}</div><div class="small muted noi18n ${k==='ar'?'ar':k==='ja'?'ja':''}">${l.native}</div></div></button>`).join('')}</div>`},
@@ -4152,7 +4112,7 @@ function resultScreen({title,fish,coins,acc,secs,mood,newDay,gradeUp}){
  const rc=catIn($('#rc',d),{state:mood,scene:fish>0?'bowl':''});Sound.win();confetti();
  /* Neko gets its fish: a few happy bites from the bowl */
  if(fish>0)setTimeout(()=>rc&&rc.alive()&&rc.eat(2600),1100);
- $('#cont',d).onclick=()=>{if(gradeUp)return boxSurprise();go(TAB==='learn'||TAB==='library'?TAB:'home');if(isGuest()&&!S.askedSave){S.askedSave=true;save();setTimeout(()=>askAccount('save'),500)}};
+ $('#cont',d).onclick=()=>{if(gradeUp)return boxSurprise();go(TAB==='learn'||TAB==='library'?TAB:'home');if(isGuest()&&S.askedSave!==today()){S.askedSave=today();save();setTimeout(()=>askAccount('save'),500)}};
 }
 /* Cardboard surprise: cats love boxes */
 function boxSurprise(){const pz=rnd(BOX_PRIZES);
@@ -4742,7 +4702,7 @@ function profileView(){
    ${g?'':`<div class="small b mt8" style="color:var(--ink2)">Native language: ${esc(PROFILE.native)}</div>`}
    <div class="row mt8 langrow">${S.langs.map(k=>`<button class="flagbtn ${k===L()?'on':''}" data-lg="${k}" aria-label="Switch to ${LANGS[k].name}">${flag(k)}</button>`).join('')}<button class="addlang" id="addlang" aria-label="Add a language">${ic('plus')}</button></div>
    <div class="pstats"><div><b>${g?0:PROFILE.following}</b>Following</div><div><b>${g?0:PROFILE.followers}</b>Followers</div><div><b>${(g?0:PROFILE.posts)+S.myPosts.length}</b>Posts</div><div><b>${(g?0:PROFILE.corrections)+Object.keys(S.corrections).length}</b>Corrections</div></div></div>
-  ${g?`<div class="guestbar"><div class="gc" id="gcat"></div><div class="grow"><b>Save your progress</b><div class="small muted b">Keep your fish, streak and stamps on any phone.</div></div><button class="btn sm" id="gsu">Sign up</button></div>`:''}
+  ${g?`<div class="guestbar"><div class="gc" id="gcat"></div><div class="grow"><b>Save your progress</b><div class="small muted b">Make a profile to keep your fish, streak and stamps.</div></div><button class="btn sm" id="gsu">Sign up</button></div>`:''}
   <div class="sechead"><h2 class="h2">Learning statistics</h2></div>
   <div class="card" style="margin:0 20px;padding:16px"><div class="statpanel" id="sp"><div id="spin">${statTop()}</div></div>
    <div class="rings">${SKILLS.map((s,j)=>`<button class="ringc ${STATSEL===j?'on':''}" data-sk="${j}" aria-label="${s.name} details">${ring(skillPct[j],cols[j],7)}${s.name}</button>`).join('')}</div></div>
@@ -4805,9 +4765,9 @@ function settings(){
  const g=isGuest();
  const d=screen(`<div class="subhead"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><h2 class="h2">Settings</h2></div>
   <div class="scroll" style="padding:0 20px 30px">
-   ${g?`<div class="card guestcard"><div class="row" style="gap:12px"><div style="width:64px;height:60px;flex:none" id="sgc"></div><div class="grow"><b>You're a guest</b><div class="small muted b">Sign up to save your progress and name.</div></div></div>
+   ${g?`<div class="card guestcard"><div class="row" style="gap:12px"><div style="width:64px;height:60px;flex:none" id="sgc"></div><div class="grow"><b>You're a guest</b><div class="small muted b">Make a profile to save your progress and name.</div></div></div>
      <div class="row mt12" style="gap:10px"><button class="btn sm grow" id="gsu">Sign up</button><button class="btn sm white grow" id="gli">Log in</button></div></div>`
-    :`<div class="card"><div class="setrow static">${S.account&&SOC[S.account]?`<span class="ico">${SOC[S.account]}</span>`:ic('check')}<span class="grow">Signed in${S.account?` with ${SOCNAME[S.account]||S.account}`:''}<div class="tiny muted b">${esc(myName())}</div></span></div></div>`}
+    :`<div class="card"><div class="setrow static">${meav(32)}<span class="grow"><span class="noi18n">${esc(myName())}</span><div class="tiny muted b">Your progress is saved in this profile</div></span></div></div>`}
    <div class="card mt16"><button class="setrow" id="nm">${ic('paw')}<span class="grow">Name</span><span class="muted">${esc(myName())}</span><span class="chev">${IC.chev()}</span></button>
     <button class="setrow" id="ct">${ic('heart')}<span class="grow">Avatar color</span><span class="sav">${meav(32)}</span><span class="chev">${IC.chev()}</span></button>
     <button class="setrow" id="uil">${ic('globe')}<span class="grow">App language</span><span class="muted noi18n">${esc((UI_LANGS.find(x=>x[0]===uiL())||UI_LANGS[0])[1])}</span><span class="chev">${IC.chev()}</span></button>
@@ -4817,6 +4777,8 @@ function settings(){
     <button class="setrow" id="nt" role="switch" aria-checked="${!!S.notif}">${ic('bell')}<span class="grow">Reminders</span><span class="tgl ${S.notif?'on':''}"></span></button>
     <button class="setrow" id="vt">${ic('sound')}<span class="grow">Test Neko's voice</span><span class="chev">${IC.chev()}</span></button>
     <div class="setrow static">${ic('shield')}<span class="grow">Privacy<div class="tiny muted b">Others see your name and profile photo</div></span></div></div>
+   <div class="card mt16"><button class="setrow" id="pfsw">${ic('paw')}<span class="grow">Switch profile</span><span class="chev">${IC.chev()}</span></button>
+    <button class="setrow" id="pfbk">${ic('shield')}<span class="grow">Back up my progress<div class="tiny muted b">Save a file to move to another phone</div></span><span class="chev">${IC.chev()}</span></button></div>
    <div class="card mt16"><button class="setrow" id="tr">${ic('replay')}<span class="grow">Replay the tutorial</span><span class="chev">${IC.chev()}</span></button>
     <button class="setrow" id="rs">${ic('replay')}<span class="grow">Reset demo progress</span><span class="chev">${IC.chev()}</span></button>
     <button class="setrow" id="lo">${ic('logout')}<span class="grow" style="color:var(--red)">${g?'Exit guest mode':'Log out'}</span></button></div>
@@ -4827,12 +4789,13 @@ function settings(){
  $('#ct',d).onclick=()=>shopSheet(true);
  $('#lg',d).onclick=()=>langSheet();$('#uil',d).onclick=()=>uiLangScreen(settings);
  $('#gl',d).onclick=goalSheet;
+ $('#pfsw',d).onclick=()=>{Sound.tap();profilesScreen()};$('#pfbk',d).onclick=pfBackup;
  $('#snd',d).onclick=()=>{S.sound=!S.sound;save();settings()};$('#nt',d).onclick=()=>{S.notif=!S.notif;save();settings()};
  $('#vt',d).onclick=()=>{const l=LANGS[L()];speak(l.hello,l.code);toast(`${ic('sound')} ${esc(l.hello)}`)};
  $('#tr',d).onclick=()=>{go('home');setTimeout(()=>tour(0),300)};
- $('#rs',d).onclick=()=>{const v=sheet(`<div class="row"><div style="width:90px;height:90px" id="rc"></div><div class="grow"><h2 class="h2">Reset everything?</h2><p class="small muted b mt8">Your progress on this phone will be erased.</p></div></div><div class="col mt16"><button class="btn block" id="no">Keep my progress</button><button class="btn ghost block" id="yes" style="color:var(--red)">Reset</button></div>`);catIn($('#rc',v),{state:'crying',wander:false});
-  $('#no',v).onclick=()=>v.close();$('#yes',v).onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}S=DEFAULT();save();splash()}};
- $('#lo',d).onclick=()=>{S.onboarded=false;S.account=null;S.guest=false;save();splash()};
+ $('#rs',d).onclick=()=>{const v=sheet(`<div class="row"><div style="width:90px;height:90px" id="rc"></div><div class="grow"><h2 class="h2">Reset everything?</h2><p class="small muted b mt8">The progress in this profile will be erased.</p></div></div><div class="col mt16"><button class="btn block" id="no">Keep my progress</button><button class="btn ghost block" id="yes" style="color:var(--red)">Reset</button></div>`);catIn($('#rc',v),{state:'crying',wander:false});
+  $('#no',v).onclick=()=>v.close();$('#yes',v).onclick=pfReset};
+ $('#lo',d).onclick=pfLogout;
 }
 
 /* ===== Leaderboard (no outlines on colorful elements) ===== */
@@ -5246,6 +5209,32 @@ Replay the tutorial|チュートリアルをもう一度|重新观看教程|Repe
 Reset demo progress|デモの進み具合をリセット|重置演示进度|Reiniciar el progreso|Réinitialiser la démo|Demo-Fortschritt zurücksetzen|إعادة ضبط التقدّم
 Exit guest mode|ゲストモードを終了|退出游客模式|Salir del modo invitado|Quitter le mode invité|Gastmodus beenden|الخروج من وضع الضيف
 Log out|ログアウト|退出登录|Cerrar sesión|Se déconnecter|Abmelden|تسجيل الخروج
+Make your profile|プロフィールを作ろう|创建你的个人资料|Crea tu perfil|Crée ton profil|Erstelle dein Profil|أنشئ ملفك الشخصي
+Make this profile yours|自分のプロフィールにしよう|打造你自己的资料|Haz tuyo este perfil|Personnalise ce profil|Mach dieses Profil zu deinem|اجعل هذا الملف لك
+Add a profile|プロフィールを追加|添加个人资料|Añadir un perfil|Ajouter un profil|Profil hinzufügen|أضف ملفًا شخصيًا
+Your lessons, fish and streak are saved in your profile on this phone. They stay when the app updates.|レッスン、おさかな、連続記録は、このスマホのプロフィールに保存されます。アプリが更新されても消えません。|你的课程、小鱼和连续记录会保存在这部手机的个人资料里，应用更新后也不会丢失。|Tus lecciones, peces y racha se guardan en tu perfil en este teléfono. Siguen ahí cuando la app se actualiza.|Tes leçons, tes poissons et ta série sont enregistrés dans ton profil sur ce téléphone. Ils restent après une mise à jour.|Deine Lektionen, Fische und Serie werden in deinem Profil auf diesem Handy gespeichert. Sie bleiben nach einem Update erhalten.|تُحفظ دروسك وأسماكك وسلسلة أيامك في ملفك على هذا الهاتف، وتبقى بعد تحديث التطبيق.
+Save my profile|プロフィールを保存|保存我的资料|Guardar mi perfil|Enregistrer mon profil|Mein Profil speichern|احفظ ملفي
+I already have a profile|プロフィールを持っています|我已有个人资料|Ya tengo un perfil|J’ai déjà un profil|Ich habe schon ein Profil|لديّ ملف بالفعل
+Type your name first|先に名前を入力してね|请先输入名字|Escribe tu nombre primero|Écris d’abord ton nom|Gib zuerst deinen Namen ein|اكتب اسمك أولًا
+Your progress is saved in your profile|進み具合をプロフィールに保存しました|进度已保存到你的资料|Tu progreso está guardado en tu perfil|Ta progression est enregistrée dans ton profil|Dein Fortschritt ist in deinem Profil gespeichert|تم حفظ تقدّمك في ملفك
+Who is learning today?|今日はだれが学ぶ？|今天谁来学习？|¿Quién aprende hoy?|Qui apprend aujourd’hui ?|Wer lernt heute?|من سيتعلّم اليوم؟
+There is no profile on this phone yet.|このスマホにはまだプロフィールがありません。|这部手机上还没有个人资料。|Aún no hay perfiles en este teléfono.|Il n’y a pas encore de profil sur ce téléphone.|Auf diesem Handy gibt es noch kein Profil.|لا يوجد ملف على هذا الهاتف بعد.
+Restore from a backup file|バックアップから復元|从备份文件恢复|Restaurar desde una copia|Restaurer une sauvegarde|Aus Sicherung wiederherstellen|استعادة من ملف احتياطي
+Delete this profile|このプロフィールを削除|删除此资料|Eliminar este perfil|Supprimer ce profil|Dieses Profil löschen|احذف هذا الملف
+Delete this profile?|このプロフィールを削除する？|删除此资料？|¿Eliminar este perfil?|Supprimer ce profil ?|Dieses Profil löschen?|حذف هذا الملف؟
+Its progress is erased from this phone. You can't undo this.|進み具合がこのスマホから消えます。元に戻せません。|进度将从这部手机中删除，无法恢复。|Su progreso se borra de este teléfono. No se puede deshacer.|Sa progression sera effacée de ce téléphone. C’est définitif.|Der Fortschritt wird von diesem Handy gelöscht. Das lässt sich nicht rückgängig machen.|سيُمحى تقدّمه من هذا الهاتف. لا يمكن التراجع.
+Keep it|残す|保留|Conservar|Garder|Behalten|احتفظ به
+Delete|削除|删除|Eliminar|Supprimer|Löschen|حذف
+Switch profile|プロフィールを切り替え|切换个人资料|Cambiar de perfil|Changer de profil|Profil wechseln|تبديل الملف
+Back up my progress|進み具合をバックアップ|备份我的进度|Copia de mi progreso|Sauvegarder ma progression|Fortschritt sichern|نسخ تقدّمي احتياطيًا
+Save a file to move to another phone|別のスマホに移すためのファイルを保存|保存文件，以便转到另一部手机|Guarda un archivo para pasarlo a otro teléfono|Enregistre un fichier pour changer de téléphone|Datei speichern und auf ein anderes Handy mitnehmen|احفظ ملفًا لنقله إلى هاتف آخر
+Backup file saved|バックアップを保存しました|备份文件已保存|Copia guardada|Sauvegarde enregistrée|Sicherung gespeichert|تم حفظ النسخة الاحتياطية
+This file is not a Polyneco backup|これはPolynecoのバックアップではありません|这不是Polyneco的备份文件|Este archivo no es una copia de Polyneco|Ce fichier n’est pas une sauvegarde Polyneco|Diese Datei ist keine Polyneco-Sicherung|هذا الملف ليس نسخة احتياطية من Polyneco
+This phone is out of space, so new progress is not being saved|空き容量がないため、新しい進み具合を保存できません|手机空间不足，新的进度无法保存|No queda espacio, así que el nuevo progreso no se guarda|Plus d’espace : la nouvelle progression n’est pas enregistrée|Kein Speicherplatz mehr, neuer Fortschritt wird nicht gespeichert|لا توجد مساحة كافية، لذا لا يُحفظ التقدّم الجديد
+Your progress is saved in this profile|進み具合はこのプロフィールに保存されています|进度保存在此资料中|Tu progreso se guarda en este perfil|Ta progression est enregistrée dans ce profil|Dein Fortschritt wird in diesem Profil gespeichert|يُحفظ تقدّمك في هذا الملف
+Make a profile to save your progress and name.|プロフィールを作ると進み具合と名前を保存できます。|创建个人资料即可保存进度和名字。|Crea un perfil para guardar tu progreso y tu nombre.|Crée un profil pour garder ta progression et ton nom.|Erstelle ein Profil, um Fortschritt und Namen zu speichern.|أنشئ ملفًا لحفظ تقدّمك واسمك.
+Make a profile to keep your fish, streak and stamps.|プロフィールを作って、おさかな、連続記録、スタンプを残そう。|创建个人资料，保留小鱼、连续记录和印章。|Crea un perfil para conservar tus peces, racha y sellos.|Crée un profil pour garder tes poissons, ta série et tes tampons.|Erstelle ein Profil, um Fische, Serie und Stempel zu behalten.|أنشئ ملفًا للاحتفاظ بأسماكك وسلسلتك وأختامك.
+The progress in this profile will be erased.|このプロフィールの進み具合が消えます。|此资料中的进度将被删除。|Se borrará el progreso de este perfil.|La progression de ce profil sera effacée.|Der Fortschritt in diesem Profil wird gelöscht.|سيُمحى التقدّم في هذا الملف.
 Cat shop|ねこショップ|猫咪商店|Tienda gatuna|Boutique du chat|Katzenladen|متجر القطط
 Yarn hint|毛糸ヒント|毛线提示|Pista de lana|Indice pelote|Woll-Tipp|تلميح الخيط
 Hides 2 wrong answers in one question|1問で不正解を2つ消します|在一道题中隐藏两个错误答案|Oculta 2 respuestas incorrectas|Cache 2 mauvaises réponses|Blendet 2 falsche Antworten aus|يخفي إجابتين خاطئتين
@@ -6019,6 +6008,94 @@ try{Object.assign(window,{wordSheet,kanjiTap,toggleDeck,decksHTML,bindDecks})}ca
 
 /* ===== Boot ===== */
 window.polyneco={state:()=>S,lesson:()=>LS,tour,go,dbg:{speak,speakSeq,loadClips,vkey,LANGS,STORY4,GL4,VOCAB,W,SENT,sPlain,chatReply,chatReply10,c10state,c10P,CH_CTX,ai11prompt,ai11parse,ai11reply,AI11,setupFresh,OB,resultScreen,loading}};
-applyUiClass();if(S.ui&&S.ui!=='en')i18nRefresh();emoStart();{const ol=S.crsOn||[];Object.keys(COURSES).filter(l=>l!=='ja'&&!ol.includes(l)).forEach(l=>{if(S.prog&&S.prog[l])Object.keys(S.prog[l]).forEach(k=>{if(CRS_LV.includes(k.split('-')[0]))delete S.prog[l][k]});ol.push(l)});S.crsOn=ol;save()}{const jl=Object.keys(COURSES.ja.units),had=S.jpcLv||(S.v13?['A1']:[]),nw=jl.filter(l=>!had.includes(l));if(nw.length){if(S.prog&&S.prog.ja)Object.keys(S.prog.ja).forEach(k=>{if(nw.includes(k.split('-')[0]))delete S.prog.ja[k]});S.v13=1;S.jpcLv=jl;save()}}
-if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
+applyUiClass();if(S.ui&&S.ui!=='en')i18nRefresh();emoStart();{const ol=S.crsOn||[];Object.keys(COURSES).filter(l=>l!=='ja'&&!ol.includes(l)).forEach(l=>{if(!S.pn&&S.prog&&S.prog[l])Object.keys(S.prog[l]).forEach(k=>{if(CRS_LV.includes(k.split('-')[0]))delete S.prog[l][k]});ol.push(l)});S.crsOn=ol;save()}{const jl=Object.keys(COURSES.ja.units),had=S.jpcLv||(S.v13?['A1']:[]),nw=jl.filter(l=>!had.includes(l));if(nw.length){if(!S.pn&&S.prog&&S.prog.ja)Object.keys(S.prog.ja).forEach(k=>{if(nw.includes(k.split('-')[0]))delete S.prog.ja[k]});S.v13=1;S.jpcLv=jl;save()}}
+/*pf:ui*/
+/* ===== Profiles: progress follows the unit's name, not its place in the list =====
+   A course update can add, move or replace units. Progress of a unit that is not in this version is kept in S.kept
+   and comes back if the unit does. The main app and Alpha have different courses but share the profile. */
+const PF_APP='app',PF_OTHER=PF_APP==='app'?'alpha':'app',PF_KANA=6;
+function pfIds(){const o={};Object.keys(UNITS).forEach(lv=>{const n={};(UNITS[lv]||[]).forEach((u,i)=>{const b=lv+'|'+(u&&u.name||i);n[b]=(n[b]||0)+1;o[unitKey(lv,i)]=n[b]>1?b+'#'+n[b]:b})});return o}
+function pfNames(){const lg=L(),p=S.prog[lg];if(!p||!S.pn)return;const n=S.pn[lg]=S.pn[lg]||{};let ids=null;for(const k in p)if(!n[k]){ids=ids||pfIds();n[k]=ids[k]||k}}
+const pfShift=(o,by)=>{const r=JSON.parse(JSON.stringify(o)),ja=r.ja;if(ja){r.ja={};Object.keys(ja).forEach(k=>{const [lv,i]=k.split('-');if(lv!=='A1'||!/^\d+$/.test(i))r.ja[k]=ja[k];else if(+i+by>=0)r.ja['A1-'+(+i+by)]=ja[k]})}return r};
+const pfOr=(a,b)=>a&&b?a.map((x,i)=>x||b[i]?1:0):a||b;
+function pfCourses(){const lang=S.lang;
+ if(!S.pn){/* saves from before profiles only know a unit's place, so each app keeps the reading it had */
+  S.pn={};const f=PF.first;if(f){
+   if(PF_APP==='app'){const a=f.kana?f.prog:pfShift(f.prog,PF_KANA);if(a.ja)Object.keys(a.ja).forEach(k=>{if(/^B/.test(k)&&!f.lv.includes(k.split('-')[0]))delete a.ja[k]});S.pos={alpha:a};if(f.kana){S.prog=pfShift(S.prog,-PF_KANA);if(S.recent.ja)S.recent.ja=[]}}
+   else S.pos={app:f.kana?pfShift(f.prog,-PF_KANA):f.prog}}}
+ const mine=S.pos&&S.pos[PF_APP];S.kept=S.kept||{};
+ try{new Set([...Object.keys(S.prog),...Object.keys(S.kept),...Object.keys(mine||{})]).forEach(lg=>{if(!LANGS[lg])return;S.lang=lg;
+  const ids=pfIds(),old=S.prog[lg]||{},nm=S.pn[lg]||{},all=Object.assign({},S.kept[lg]),where={};
+  Object.keys(old).forEach(k=>{const id=nm[k]||ids[k]||k;all[id]=pfOr(all[id],old[k])});
+  const own=mine&&mine[lg]||{};Object.keys(own).forEach(k=>{const id=ids[k];if(id)all[id]=pfOr(all[id],own[k])});
+  const prog={},pn={};Object.keys(ids).forEach(k=>{const id=ids[k];where[id]=k;if(all[id]){prog[k]=all[id];pn[k]=id;delete all[id]}});
+  if(S.recent[lg])S.recent[lg]=S.recent[lg].map(k=>where[nm[k]||ids[k]]).filter(Boolean);
+  S.prog[lg]=prog;S.pn[lg]=pn;S.kept[lg]=all})}finally{S.lang=lang}
+ if(mine)delete S.pos[PF_APP];
+ PF.ready=true;save()}
+/* the same profile open in two tabs: take the newer progress instead of writing over it */
+addEventListener('storage',e=>{if(!PF.off&&e.key===PF_PRE+PF.id&&e.newValue)PF.merge(e.key)});
+function pfKeep(){try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(e){}}
+
+/* the sign-up pop-up: a name and a cat make a profile */
+function profileSheet(mode='upgrade',t){
+ const add=mode==='add',coats=(add?DEFAULT().coats:S.coats).slice(0,8);let coat=add?'black':S.coat;if(!coats.includes(coat))coats[coats.length-1]=coat;
+ const v=sheet(`<div class="c"><div class="pfcat" id="pfc"></div><h2 class="h2 mt8">${t||(add?'Add a profile':'Make your profile')}</h2><p class="small muted b mt8">Your lessons, fish and streak are saved in your profile on this phone. They stay when the app updates.</p></div>
+  <label class="field mt16">${ic('paw')}<input id="pfn" maxlength="24" placeholder="Your name" autocomplete="nickname" aria-label="Your name" value="${add||S.guest?'':esc(S.name)}"></label>
+  <div class="pfcoats mt12">${coats.map(k=>`<button class="${k===coat?'on':''}" data-coat="${k}" aria-label="${esc(COATNAME[k]||k)}" aria-pressed="${k===coat}">${av(k,'happy',44)}</button>`).join('')}</div>
+  <div class="col mt16" style="gap:10px"><button class="btn block" id="pfok">Save my profile</button>${mode==='upgrade'?'<button class="btn ghost block" id="pfno">Not now</button>':''}${mode==='signup'?'<button class="btn ghost block" id="pfhave">I already have a profile</button>':''}</div>`,{center:true});
+ catIn($('#pfc',v),{state:'happy',wander:false});const n=$('#pfn',v);
+ $$('[data-coat]',v).forEach(b=>b.onclick=()=>{coat=b.dataset.coat;Sound.tap();$$('[data-coat]',v).forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)})});
+ if($('#pfno',v))$('#pfno',v).onclick=()=>v.close();if($('#pfhave',v))$('#pfhave',v).onclick=()=>{v.close();profilesScreen()};
+ n.onkeydown=e=>{if(e.key==='Enter')$('#pfok',v).click()};
+ $('#pfok',v).onclick=()=>{const name=n.value.trim();if(!name){Sound.bad();n.focus();toast('Type your name first');return}
+  pfKeep();
+  if(add){try{PF.open(PF.add({ui:S.ui,country:S.country,name,coat,named:1,guest:false,kanaV1:1,pn:{},v3:1,v5:1,v6:1,v7:1,v8:1,v9:1,v12:1}))}catch(e){toast('This phone is out of space, so new progress is not being saved',5000)}return}
+  S.name=name;S.coat=coat;S.named=1;S.guest=false;S.account=null;save();v.close();Sound.good();
+  if(mode==='signup')return setupFresh();
+  go(TAB||'home');toast(`${ic('check')} Your progress is saved in your profile`)}}
+/* these replace the simulated Google, Facebook, Apple, phone and email sign-in, which saved nothing */
+function signupSheet(mode='signup'){profileSheet(mode==='signup'?'signup':'upgrade')}
+function loginSheet(){profilesScreen()}
+function askAccount(reason='save'){profileSheet('upgrade',{save:'Nice work! Save your progress?',name:'Make your profile',profile:'Make this profile yours',post:'Join the community'}[reason])}
+
+const PF_BIN='<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l.8 12.5h9.4L17.5 7M10 11v5M14 11v5"/></svg></span>';
+/* who is learning? switch, add, delete, restore */
+function profilesScreen(){save();const ix=PF.read(PF_IDX)||PF.idx,out=!!ix.out,list=ix.list.filter(p=>p.on||p.named);
+ const d=screen(`<div class="obtop">${out?'<span></span>':`<button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button>`}<div class="grow"></div></div>
+  <div class="obbody"><div class="catrow"><div class="catbox" id="pfs"></div><div class="bubble left grow">Who is learning today?</div></div>
+   <div class="opt-list">${list.map(p=>`<div class="optrow pfrow ${p.id===PF.id&&!out?'on':''}"><button class="pfopen" data-pf="${esc(p.id)}">${av(p.coat,'happy',44)}<span class="grow"><span class="pfname ${p.name?'noi18n':''}">${esc(p.name||'Guest')}</span><span class="small muted b pfsub">${LANGS[p.lang]?flag(p.lang):''}<span>${+p.fish||0} fish</span></span></span></button>
+     <button class="iconbtn" data-del="${esc(p.id)}" aria-label="Delete this profile">${PF_BIN}</button></div>`).join('')||'<p class="muted b">There is no profile on this phone yet.</p>'}</div></div>
+  <div class="obfoot col" style="gap:10px"><button class="btn block" id="pfadd">Add a profile</button><button class="btn ghost block" id="pfimp">Restore from a backup file</button><input type="file" id="pffile" accept=".json,application/json" hidden></div>`,'ob');
+ catIn($('#pfs',d),{state:'happy',wander:false});
+ if($('#bk',d))$('#bk',d).onclick=()=>S.onboarded?go(TAB||'home'):welcome();
+ $$('[data-pf]',d).forEach(b=>b.onclick=()=>{Sound.tap();PF.open(b.dataset.pf)});
+ $$('[data-del]',d).forEach(b=>b.onclick=()=>{const p=list.find(x=>x.id===b.dataset.del);
+  const v=sheet(`<h2 class="h2">Delete this profile?</h2><p class="b mt8 noi18n">${esc(p.name||'Guest')}</p><p class="small muted b mt8">Its progress is erased from this phone. You can't undo this.</p><div class="col mt16" style="gap:10px"><button class="btn block" id="no">Keep it</button><button class="btn ghost block" id="yes" style="color:var(--red)">Delete</button></div>`);
+  $('#no',v).onclick=()=>v.close();$('#yes',v).onclick=()=>{const me=p.id===PF.id;if(me)PF.off=true;PF.drop(p.id);
+   if(!me)return profilesScreen();
+   PF.setIdx(i=>{i.out=i.list.some(x=>x.on||x.named);if(!i.list.length)i.list.push({id:PF.newId(),name:'',coat:'black',lang:'ja',fish:0,on:false});i.active=i.list[0].id;PF.write(PF_PRE+i.active,PF.read(PF_PRE+i.active)||{ui:S.ui,country:S.country})});PF.restart()}});
+ $('#pfadd',d).onclick=()=>profileSheet('add');
+ $('#pfimp',d).onclick=()=>$('#pffile',d).click();
+ $('#pffile',d).onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let s=null;try{s=pfCheck(JSON.parse(await f.text()))}catch(x){}
+  if(!s){Sound.bad();return toast('This file is not a Polyneco backup',3000)}
+  try{PF.open(PF.add(s))}catch(x){toast('This phone is out of space, so new progress is not being saved',5000)}}}
+function pfLogout(){save();PF.setIdx(ix=>{ix.out=true});profilesScreen()}
+/* a backup file comes from outside, so only plain data of the expected kind gets in */
+function pfCheck(o){if(!o||o.app!=='polyneco'||!o.save||typeof o.save!=='object')return null;
+ const clean=x=>typeof x==='string'?x.replace(/</g,'‹').replace(/"/g,'”').replace(/'/g,'’'):Array.isArray(x)?x.map(clean):x&&typeof x==='object'?Object.fromEntries(Object.entries(x).filter(([k])=>k!=='__proto__').map(([k,v])=>[clean(k),clean(v)])):x;
+ const s=clean(o.save),D=DEFAULT(),kind=x=>Array.isArray(x)?'array':x===null?'null':typeof x;
+ for(const k in D)if(k!=='account'&&k in s&&kind(s[k])!==kind(D[k]))return null;
+ if(!LANGS[s.lang]||!Array.isArray(s.langs)||!s.langs.every(l=>LANGS[l])||(s.ui&&!UI_LANGS.some(x=>x[0]===s.ui)))return null;
+ if(!COATNAME[s.coat])s.coat='black';return s}
+async function pfBackup(){save();const name='polyneco-'+(myName().replace(/[^\p{L}\p{N}]+/gu,'-')||'profile')+'-'+today()+'.json',body=JSON.stringify({app:'polyneco',v:1,save:S});
+ const file=new File([body],name,{type:'application/json'});
+ try{if(navigator.canShare&&navigator.canShare({files:[file]})&&matchMedia('(pointer:coarse)').matches){await navigator.share({files:[file]});return}}catch(e){if(e&&e.name==='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast(`${ic('check')} Backup file saved`)}
+function pfReset(){const keep=S.guest?{ui:S.ui,country:S.country}:{ui:S.ui,country:S.country,name:S.name,coat:S.coat,coats:S.coats,named:1};
+ PF.off=true;try{localStorage.removeItem(PF_PRE+PF.id+'-bak');PF.write(PF_PRE+PF.id,Object.assign(keep,{pn:{},kanaV1:1,v3:1,v5:1,v6:1,v7:1,v8:1,v9:1,v12:1}))}catch(e){}PF.restart()}
+(function(){const st=document.createElement('style');st.textContent=`.pfcat{width:110px;height:100px;margin:0 auto}.pfcoats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.pfcoats button{display:grid;place-items:center;min-height:56px;border-radius:16px;background:var(--o50);border:3px solid transparent}.pfcoats button.on{border-color:var(--o600)}.pfrow{padding:6px 8px 6px 12px}.pfopen{display:flex;align-items:center;gap:12px;flex:1;min-width:0;min-height:56px;text-align:start;font-weight:800}.pfopen .grow{min-width:0}.pfname{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pfsub{display:flex;align-items:center;gap:6px;margin-top:2px}.pfsub .flag{width:20px;height:14px}`;document.head.appendChild(st)})();
+/*pf:ui:end*/
+pfCourses();if(S.onboarded)pfKeep();
+if(PF.idx.out)profilesScreen();else if(!S.onboarded&&S.named)setupFresh();else if(!S.onboarded)splash();else if(!S.ui)uiLangScreen(()=>loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1400));else loading(()=>{go('home');if(!S.toured)setTimeout(tour,400)},1600);
 }</script></body></html>
