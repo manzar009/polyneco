@@ -1,0 +1,37 @@
+/* @step 1 Spacing */
+.kick{padding:8px 16px 8px 12px;gap:8px}
+.lc{padding:32px}
+.lc .n{font-size:14px}
+.lc h3{margin-top:12px}
+.lc p{margin-top:12px}
+.step{padding:24px}
+.step .units{margin-top:16px;gap:8px}
+
+/* @step 2 Color */
+:root{--game-ink:#3A2A20;--game-teal:#12A595;--game-blue:#2E97E0}
+.blob.b2,.blob.b3,.spark,.bgdots{opacity:0}
+.blob.b1{background:var(--o100)}
+.lc.fish{background:var(--game-blue);color:#fff}
+.lc.league{background:var(--game-teal);color:#fff}
+.lc.stamp{background:var(--o500);color:#fff}
+.lc .glare{opacity:0}
+.lc.league .tiers span{background:rgba(255,255,255,.2)}
+.kick{background:var(--o50);box-shadow:inset 0 0 0 1.5px var(--o100)}
+.loop .kick{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.1)}
+
+/* @step 3 Type and copy */
+.kick,.orline,.mb-kick,.ward h4,.sbox small{text-transform:none;letter-spacing:0}
+.kick,.show .kick{font-size:14px;font-weight:800}
+.step .soon{letter-spacing:0}
+.lc .n{letter-spacing:0;font-weight:800;opacity:.8}
+.lc p{opacity:.9}
+.step .units{font-size:15px;font-weight:700}
+
+/* @step 4 Details */
+.kick .live{width:14px;height:14px;border-radius:0;background:var(--paw) center/contain no-repeat;animation:none}
+.loop .kick .live{filter:brightness(1.4)}
+:root{--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E")}
+.blob.b1{animation:none}
+.lc{border-radius:32px}
+.step .play{border-radius:21px}
+.kick:not(:has(.live,.ico))::before{content:"";width:14px;height:14px;flex:none;background:var(--paw) center/contain no-repeat}
