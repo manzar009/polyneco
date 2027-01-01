@@ -35,6 +35,17 @@ function wav(pcm, rate = 24000) {
   h.writeUInt32LE(rate * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write("data", 36); h.writeUInt32LE(pcm.length, 40);
   return Buffer.concat([h, pcm]);
 }
+// Gemini 3.8 answers with a whole WAV file, older models with bare samples. Keep only the samples:
+// the metadata block after them plays as a burst of static at the end of the clip.
+function pcmOf(buf) {
+  if (buf.toString("latin1", 0, 4) !== "RIFF" || buf.toString("latin1", 8, 12) !== "WAVE") return buf;
+  for (let p = 12; p + 8 <= buf.length; ) {
+    const size = buf.readUInt32LE(p + 4);
+    if (buf.toString("latin1", p, p + 4) === "data") return buf.subarray(p + 8, Math.min(buf.length, p + 8 + size));
+    p += 8 + size + (size % 2);
+  }
+  throw new Error("WAV answer without sound data");
+}
 function toDataUri(pcm) {
   const w = wav(pcm);
   if (!hasFfmpeg) return "data:audio/wav;base64," + w.toString("base64");
@@ -62,7 +73,7 @@ async function say(text, lg, voice) {
     const j = await r.json();
     const part = j.candidates?.[0]?.content?.parts?.find((p) => p.inlineData);
     if (!part) throw new Error("no audio in the answer");
-    return { pcm: Buffer.from(part.inlineData.data, "base64") };
+    return { pcm: pcmOf(Buffer.from(part.inlineData.data, "base64")) };
   }
   if (lastLimit) return { limit: true };
   throw new Error("no TTS model available for this key");
