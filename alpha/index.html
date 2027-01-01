@@ -95,20 +95,11 @@ h1,h2,h3,h4,p{margin:0}
 .sechead{display:flex;align-items:center;gap:10px;padding:22px 20px 10px}
 .sechead .h2{flex:1}
 .link{color:var(--o600);font-weight:900;font-size:13px}
-.sq{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;box-shadow:var(--sh1);position:relative;flex:none}
-.sq .ico{width:30px;height:30px}
-.sq b{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);background:#fff;border-radius:99px;padding:0 7px;font-size:11px;box-shadow:var(--sh1);white-space:nowrap}
 
 /* recent lesson card */
 .recent{width:calc(100vw - 40px);max-width:353px;padding:16px;border-radius:24px;background:#fff;box-shadow:var(--sh1);position:relative;overflow:hidden}
 .recent .blob{position:absolute;right:-30px;top:-40px;width:150px;height:150px;border-radius:50%;opacity:.14}
 .recent .lvtag{color:#fff}
-.skills{display:flex;justify-content:space-between;margin-top:14px}
-.skill{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:800;color:var(--ink2);width:56px}
-.skill .sk{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;position:relative}
-.skill .sk .ico{width:26px;height:26px}
-.skill .ok{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 0 0 2px #fff}
-.skill .ok svg{width:12px;height:12px}
 
 /* unit cards */
 .unit{width:118px;height:140px;border-radius:20px;padding:12px;display:flex;flex-direction:column;position:relative;overflow:hidden;text-align:left;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
@@ -121,8 +112,8 @@ h1,h2,h3,h4,p{margin:0}
 .unit .foot{margin-top:auto;position:relative;z-index:1}
 .unit .foot .tiny{color:#fff;font-weight:800}
 .unit .bar{height:6px;background:rgba(255,255,255,.4);margin-top:4px}.unit .bar>i{background:#fff}
-.unit.locked{background:var(--sand)!important}.unit.locked .u,.unit.locked .nm,.unit.locked .foot .tiny{color:var(--mute)}
-.unit.locked .art{filter:grayscale(1);opacity:.4}.unit.locked .deco{display:none}
+.unit.locked{background:var(--sand)!important;height:72px}.unit.locked .u,.unit.locked .nm,.unit.locked .foot .tiny{color:var(--mute)}
+.unit.locked .art,.unit.locked .foot{display:none}.unit.locked .deco{display:none}
 .unit .lk{position:absolute;right:10px;top:10px;width:22px;height:22px}
 .lvlhead{display:flex;align-items:center;gap:10px;padding:18px 20px 8px}
 .lvlhead .lvb{min-width:36px;height:26px;border-radius:9px;color:#fff;font-weight:900;font-size:13px;display:grid;place-items:center;padding:0 6px}
@@ -132,9 +123,6 @@ h1,h2,h3,h4,p{margin:0}
 .tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:800;color:var(--mute);width:62px;transition:color .2s}
 .tab .ico{width:26px;height:26px}
 .tab.on{color:var(--o500)}
-.tab.home{width:62px;height:62px;border-radius:22px;margin-top:-30px;background:var(--o500);color:#fff;justify-content:center;box-shadow:0 0 0 5px var(--cream)}
-.tab.home .ico{width:32px;height:32px}
-.tab.home{position:relative}.tab.home .hl{position:absolute;top:66px;left:50%;transform:translateX(-50%);color:var(--o600,#C85A10);font-size:11px;white-space:nowrap}
 
 /* sheets & modals */
 .veil{position:absolute;inset:0;background:rgba(58,42,32,.42);z-index:60;display:flex;align-items:flex-end;animation:fade .25s}
@@ -145,7 +133,7 @@ h1,h2,h3,h4,p{margin:0}
 @keyframes sheetin{from{transform:translateY(100%)}}
 .pop{width:100%;max-width:360px;background:#fff;border-radius:28px;padding:20px;box-shadow:var(--sh2);animation:popin .5s cubic-bezier(.3,1.5,.5,1)}
 @keyframes popin{from{transform:scale(.6);opacity:0}}
-.toast{position:absolute;left:50%;top:18px;transform:translate(-50%,-140%);background:#fff;color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:800;font-size:14px;box-shadow:var(--sh2);z-index:200;pointer-events:none;transition:transform .45s cubic-bezier(.3,1.5,.5,1);display:flex;align-items:center;gap:8px;white-space:nowrap;max-width:92%}
+.toast{position:absolute;left:50%;top:18px;transform:translate(-50%,calc(-100% - 40px));background:#fff;color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:800;font-size:14px;box-shadow:var(--sh2);z-index:200;pointer-events:none;transition:transform .45s cubic-bezier(.3,1.5,.5,1);display:flex;align-items:center;gap:8px;white-space:nowrap;max-width:92%}
 .toast.show{transform:translate(-50%,0)}
 .toast .ico{width:22px;height:22px}
 
@@ -290,6 +278,7 @@ h1,h2,h3,h4,p{margin:0}
 .result .catbox{width:200px;height:200px}
 .stats4{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;width:100%;margin-top:10px}
 .stile{border-radius:20px;padding:12px;background:#fff;box-shadow:var(--sh1);display:flex;align-items:center;gap:10px;text-align:left}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats3 .stile{flex-direction:column;text-align:center;gap:4px}.stats3 .v{font-size:17px}
 .stile .ico{width:34px;height:34px}
 .stile .v{font-size:20px;font-weight:900}
 .trail{display:flex;align-items:flex-end;justify-content:space-between;position:relative;padding:8px 4px 4px}
@@ -546,7 +535,6 @@ textarea.ta:focus{border-color:var(--o300)}
 .stampc{background:none;border-radius:14px;padding:4px 0;transition:transform .2s}.stampc:active{transform:scale(.94)}
 .stampbig{width:96px;height:96px;border-radius:50%;margin:4px auto 0;display:grid;place-items:center;font-size:48px;background:var(--o50)}
 .stampbig.off{background:var(--sand);filter:grayscale(1);opacity:.6}
-.favbook{width:120px;text-align:left;flex:none}
 .hilite .cover{animation:hil .6s ease 1}
 @keyframes hil{0%,100%{transform:scale(1)}40%{transform:scale(1.08) rotate(-2deg);box-shadow:0 0 0 4px var(--o400)}}
 .cover .cdeco{position:absolute;right:-30px;top:-30px;width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.16)}
@@ -958,9 +946,7 @@ input::placeholder,textarea::placeholder{color:var(--mute);-webkit-text-fill-col
 .askin{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:42px;padding:0 6px;border-radius:14px;text-align:left}
 .askin .askph{flex:1;min-width:0;height:36px;display:flex;align-items:center;padding:0 14px;border-radius:12px;background:var(--cream);color:var(--mute);font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .askin .av{flex:none}
-.askic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;transition:background .2s}
-.askic:active,.askin:active .askph{background:var(--o50)}
-.askic .ico{width:24px;height:24px}
+.askin:active .askph{background:var(--o50)}
 .askhead{display:flex;align-items:center;gap:8px}.askhead .flag{width:20px;height:14px;border-radius:4px;vertical-align:-2px}
 .askacts{display:flex;gap:8px;margin-top:12px}
 .askacts button{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border-radius:16px;background:var(--cream);font-size:12px;font-weight:800;color:var(--ink2);transition:background .2s,transform .2s}
@@ -1212,10 +1198,10 @@ button.notif:active{transform:scale(.98);background:#FFF8F1}
 </style>
 <style id="unslop">
 /* unslop pass: cozy, cheeky, snack-sized. Neko's warm kitchen, orange and cream, full color only where it means something
-   (levels, courses, Neko), the paw stamp marks where you are. Built from tools/unslop/app.css.
+   (levels, courses, Neko). Built from tools/unslop/app.css.
    Method: unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. */
 /* Spacing */
-:root{--hud:40px;--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E")}
+:root{--hud:40px}
 .hp-top{align-items:center}
 .langbtn{height:var(--hud);border-radius:20px;padding:0 8px}
 .hp-chev{width:var(--hud);height:var(--hud)}
@@ -1254,8 +1240,6 @@ button.notif:active{transform:scale(.98);background:#FFF8F1}
 .pstats b{font-variant-numeric:tabular-nums}
 .hp-pill,.pill{font-variant-numeric:tabular-nums}
 /* Details */
-.tab.on:not(.home)::after{content:"";position:absolute;left:50%;bottom:-10px;width:10px;height:10px;margin-left:-5px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F07A1F'%3E%3Cellipse cx='12' cy='16.5' rx='5.5' ry='4.5'/%3E%3Ccircle cx='5' cy='10' r='2.4'/%3E%3Ccircle cx='9.3' cy='5.6' r='2.4'/%3E%3Ccircle cx='14.7' cy='5.6' r='2.4'/%3E%3Ccircle cx='19' cy='10' r='2.4'/%3E%3C/svg%3E") center/contain no-repeat}
-.tab:not(.home){position:relative}
 .post .acts button.on{box-shadow:inset 0 0 0 1.5px var(--o200)}
 .vthumb .vtag{border-radius:6px}
 button:focus-visible,.tab:focus-visible{outline:2px solid var(--o500);outline-offset:2px}
@@ -1540,7 +1524,7 @@ const IC={
 const TB={
  community:svg('0 0 40 40',`<path d="M5 10a5 5 0 0 1 5-5h14a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5H14l-6 5v-5.4A5 5 0 0 1 5 19Z" fill="currentColor"/><path d="M31 14h1a4 4 0 0 1 4 4v8a4 4 0 0 1-2 3.5V35l-5-4H20a4 4 0 0 1-3.6-2.2" fill="currentColor" opacity=".45"/>`),
  learn:svg('0 0 40 40',`<path d="M20 6L3 14l17 8 17-8Z" fill="currentColor"/><path d="M10 19v8c0 3 5 6 10 6s10-3 10-6v-8l-10 5Z" fill="currentColor" opacity=".55"/><path d="M35 15v10" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>`),
- home:svg('0 0 40 40',`<g fill="currentColor"><ellipse cx="20" cy="26" rx="9" ry="7.6"/><ellipse cx="9.6" cy="16" rx="3.8" ry="4.6"/><ellipse cx="16" cy="9.6" rx="3.8" ry="4.6"/><ellipse cx="24" cy="9.6" rx="3.8" ry="4.6"/><ellipse cx="30.4" cy="16" rx="3.8" ry="4.6"/></g>`),
+ home:svg('0 0 40 40',`<path d="M9 18v14a3 3 0 0 0 3 3h5v-9h6v9h5a3 3 0 0 0 3-3V18L20 8Z" fill="currentColor" opacity=".55"/><path d="M5 19L20 6l15 13" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`),
  library:svg('0 0 40 40',`<rect x="5" y="7" width="8" height="27" rx="3" fill="currentColor"/><rect x="15" y="10" width="8" height="24" rx="3" fill="currentColor" opacity=".6"/><rect x="25" y="9" width="8" height="25" rx="3" fill="currentColor" transform="rotate(10 29 21)"/>`),
  profile:svg('0 0 40 40',`<path d="M8 35c0-8 5-13 12-13s12 5 12 13Z" fill="currentColor" opacity=".55"/><path d="M11 18c0-6 3-10 9-10s9 4 9 10-4 6-9 6-9 0-9-6Z" fill="currentColor"/><path d="M11 13l0-7 6 4M29 13l0-7-6 4" fill="currentColor"/>`)
 };
@@ -3652,16 +3636,15 @@ const MEDIA={};
 function mediaPut(id,obj){MEDIA[id]=obj;try{localStorage.setItem('polyneco-media-'+id,JSON.stringify(obj));return true}catch(e){return false}}
 function mediaGet(id){if(!id)return null;if(MEDIA[id])return MEDIA[id];try{return MEDIA[id]=JSON.parse(localStorage.getItem('polyneco-media-'+id)||'null')}catch(e){return null}}
 const fmtDur=s=>`${Math.floor(s/60)}:${String(Math.round(s)%60).padStart(2,'0')}`;
-function askBarHTML(){return `<div class="askbar"><button class="askin" id="askopen" aria-label="Ask a question">${meav(34)}<span class="askph">Ask a question</span></button>
- <button class="askic" data-ask="photo" aria-label="Add a photo">${ic('photo')}</button><button class="askic" data-ask="camera" aria-label="Open camera">${ic('camera')}</button><button class="askic" data-ask="audio" aria-label="Record audio">${ic('mic')}</button></div>`}
-function bindAskBar(d){const o=$('#askopen',d);if(o)o.onclick=()=>askSheet();$$('[data-ask]',d).forEach(b=>b.onclick=()=>askSheet(b.dataset.ask))}
+function askBarHTML(){return `<div class="askbar"><button class="askin" id="askopen" aria-label="Ask a question">${meav(34)}<span class="askph">Ask a question</span></button></div>`}
+function bindAskBar(d){const o=$('#askopen',d);if(o)o.onclick=()=>askSheet()}
 /* shrink a photo so it stays light: longest side 900px, JPEG */
 function shrinkPhoto(src,max=900){return new Promise((ok,no)=>{const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);
  c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.78))};im.onerror=no;im.src=src})}
 const readURL=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f)});
 function askSheet(start=''){
  const A={photos:[],audio:null,dur:0},MAXP=4;let rec=null,cam=null,tmr=null;
- const v=sheet(`<div class="askhead"><h2 class="h2 grow">Ask your doubt</h2><span class="tag" style="background:var(--o50);color:var(--o600)">${flag(L())} ${esc(LG().name)}</span></div>
+ const v=sheet(`<div class="askhead"><h2 class="h2 grow">Ask a question</h2><span class="tag" style="background:var(--o50);color:var(--o600)">${flag(L())} ${esc(LG().name)}</span></div>
   <p class="small muted b mt8">Ask in ${esc(LG().name)} or English. Natives and other learners can answer.</p>
   <textarea class="ta mt12 ${langCls(L())}" id="aq" placeholder="Ask a question" aria-label="Your question" maxlength="500" ${L()==='ar'?'dir="rtl"':''}></textarea>
   <div class="askcam" id="acam" hidden><video playsinline autoplay muted></video><div class="row" style="gap:8px"><button class="btn sm ghost" id="acx">Cancel</button><button class="btn sm" id="acs">${ic('camera')} Take photo</button></div></div>
@@ -4675,7 +4658,7 @@ function modeSheet(){const v=sheet(`<h2 class="h2">Change mode</h2><p class="sma
 /* ===== Alpha 1.3: the learning path is a walk through Neko's 3D house =====
    Home shows the house (kitchen, bedroom, garden, lobby, kitchen, laundry room, common room): one room per unit,
    one glowing paw mat per lesson, a chest after lesson 3 and a story book at the end of each room.
-   The HUD keeps what Home had: language, level, fish, Paw Trail, daily goal and the recent-lesson card.
+   The HUD has language, level, fish, daily goal and the recent-lesson card.
    Settings-free switch: the list button on the card goes back to the classic list (S.homeStyle='list'). */
 Object.assign(IC,{
  menu:()=>svg('0 0 40 40',`<g fill="currentColor"><rect x="7" y="9" width="26" height="5" rx="2.5"/><rect x="7" y="18" width="26" height="5" rx="2.5"/><rect x="7" y="27" width="26" height="5" rx="2.5"/></g>`),
@@ -4706,9 +4689,8 @@ function homePathView(){
   <div class="hp-stage" id="hpstage"><div class="hp-load"><div id="hplc" style="width:110px;height:110px"></div><span>Opening Neko's house…</span></div></div>
   <div class="hp-top" id="hptop">
    <button class="langbtn" id="langbtn" aria-label="Change language">${flag(L())}<span class="car">${IC.caret()}</span></button>
-   <button class="hp-pill hp-lv" id="hplv" aria-label="Your level, tap to change"><b>${cl}</b><span class="hp-mbar"><i style="width:${lp}%"></i></span><span class="small">${lp}%</span></button>
+   <button class="hp-pill hp-lv" id="hplv" aria-label="Your level, tap to change"><b>${cl}</b><span class="hp-mbar"><i style="width:${lp}%"></i></span></button>
    <button class="hp-pill" id="coins" aria-label="Fish, open shop">${ic('fish')}<span id="coinv">${S.coins}</span></button>
-   <button class="hp-pill" id="trailbtn" aria-label="Paw Trail">${ic('paw')}<span>${trailCount()}</span></button>
    <button class="hp-goal" id="goalbtn" aria-label="Daily goal ${goal}%" style="background:${ring}"><span>${ic('target')}</span></button>
   </div>
   <div class="hp-roomrow">
@@ -4717,10 +4699,10 @@ function homePathView(){
    <button class="hp-chev nx" id="hpnext" aria-label="Next room">${IC.caret()}</button>
   </div>
   <div class="hp-card" id="hpcard">
-   <div class="row"><span class="tag lvtag" style="background:${lvo.color}">${cu.lv} ${lvo.name}</span><span class="tiny muted b grow">Rooms ${st.ch*HP_PER+1}–${Math.min(st.us.length,st.ch*HP_PER+HP_PER)} of ${st.us.length}</span>
+   <div class="row"><span class="tag lvtag" style="background:${lvo.color}">${cu.lv} ${lvo.name}</span><span class="grow"></span>
     <button class="hp-ib" id="hplist" aria-label="Show lessons as a list">${IC.menu?IC.menu():'≡'}</button></div>
    <div class="h3 mt8">Unit ${cu.i+1} · ${esc(cu.name)}</div>
-   <div class="row mt8"><span class="hp-sk" style="background:${HP_SKC[st.cj]}">${ic(sk.icon,'#fff')}</span><span class="small b grow">Lesson ${st.cj+1} · ${sk.name}</span><b class="small" style="color:var(--o600)">${pct}%</b></div>
+   <div class="row mt8"><span class="hp-sk" style="background:${HP_SKC[st.cj]}">${ic(sk.icon,'#fff')}</span><span class="small b grow">Lesson ${st.cj+1} · ${sk.name}</span></div>
    <div class="bar mt8"><i style="width:${pct}%"></i></div>
    <button class="btn block mt12" id="hpgo" data-cont="${ck}">${pct>=100?'Practice again':'Continue'}</button>
   </div>
@@ -4732,7 +4714,6 @@ function bindHomePath(d){
  try{catIn($('#hplc',d),{state:'playful',wander:false})}catch(e){}
  $('#langbtn',d).onclick=e=>{e.stopPropagation();langDrop(d)};
  $('#coins',d).onclick=()=>shopSheet();
- $('#trailbtn',d).onclick=()=>trailSheet();
  $('#goalbtn',d).onclick=()=>goalSheet();
  $('#hplv',d).onclick=()=>{Sound.tap();levelPicker()};
  $('#hplist',d).onclick=()=>{Sound.tap();S.homeStyle='list';save();go('home');toast(`${ic('paw')} List view. The house button takes you back.`)};
@@ -4793,8 +4774,6 @@ function bindHomePath(d){
 .hp-card .btn{height:50px}
 .hp-sk{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;flex:none}.hp-sk .ico{width:18px;height:18px}
 .hp-ib{width:34px;height:34px;border-radius:12px;background:var(--o50);display:grid;place-items:center;color:var(--o600);font-weight:900}.hp-ib svg{width:18px;height:18px}
-.hpback{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;background:var(--o500);color:#fff;font-weight:900;box-shadow:var(--sh1)}
-.hpback .ico{width:20px;height:20px}
 @media(max-height:700px){.hp-card .h3{font-size:15px}.hp-card{padding:10px 14px 12px}.hp-card .btn{height:44px}}
 `;document.head.appendChild(st)})();
 
@@ -4802,7 +4781,7 @@ function bindHomePath(d){
 const HP_TOUR=[
  {sel:null,mood:'happy',text:"Hi, I'm Neko! Welcome to my house. Every room is one unit, and every paw mat is one lesson."},
  {sel:'#hpcard',mood:'idle',pad:6,text:'Your next lesson is here. Tap Continue, or tap a glowing paw mat in the room.'},
- {sel:'#hptop',mood:'playful',pad:6,text:"Your fish, your Paw Trail and today's goal sit up here. Drag the house to look around."},
+ {sel:'#hptop',mood:'playful',pad:6,text:"Your level, fish and today's goal are up here. Drag the house to look around."},
  {get sel(){return typeof petMode==='function'&&petMode()?'#tab-pet':'#tab-community'},mood:'happy',pad:6,get text(){return typeof petMode==='function'&&petMode()?'Play and talk with me here. Your profile and stats are in the last tab. Have fun!':'Chat with friends here. Your profile and stats are in the last tab. Have fun!'}}
 ];
 
@@ -4815,7 +4794,7 @@ let GOFRESH=true;
 function go(tab=TAB){if(tab==='pet'&&!petMode())tab='community';GOFRESH=!APP.querySelector('.scr.main.'+tab);TAB=tab;tick();
  const views={home:homeView,learn:learnView,library:libraryView,community:communityView,profile:profileView,pet:petView};
  const d=screen(`<div class="scroll" id="main">${views[tab]()}</div>
-  <nav class="tabs" aria-label="Main">${tabsNow().map(([k,n])=>`<button class="tab ${k==='home'?'home':''} ${TAB===k?'on':''}" data-tab="${k}" id="tab-${k}" aria-label="${n}"><span class="ico">${TB[k]}</span>${k==='home'?`<span class="hl">${n}</span>`:n}</button>`).join('')}</nav>`,'main '+tab);
+  <nav class="tabs" aria-label="Main">${tabsNow().map(([k,n])=>`<button class="tab ${TAB===k?'on':''}" data-tab="${k}" id="tab-${k}" aria-label="${n}"><span class="ico">${TB[k]}</span>${n}</button>`).join('')}</nav>`,'main '+tab);
  const pop=el=>{const i=el&&$('.ico',el);if(!i)return;i.classList.remove('popsq');void i.offsetWidth;i.classList.add('popsq')};
  $$('[data-tab]',d).forEach(b=>b.onclick=()=>{Sound.tap();if(b.dataset.tab==='home'&&S.homeStyle==='list'){S.homeStyle='house';save();go('home');pop($('#tab-home'));return}if(b.dataset.tab!==TAB){const t=b.dataset.tab;go(t);pop($('#tab-'+t))}else{pop(b);const m=$('#main');m&&m.scrollTo({top:0,behavior:'smooth'})}});
  ({home:bindHome,learn:bindLearn,library:bindLibrary,community:bindCommunity,profile:bindProfile,pet:bindPet})[tab](d);
@@ -4824,19 +4803,17 @@ function go(tab=TAB){if(tab==='pet'&&!petMode())tab='community';GOFRESH=!APP.que
 /* ===== Home (Figma layout: flag · coins · rank · bell / Lv bar / Recent lesson / level sections) ===== */
 function homeView(){
  if(typeof hpMode==='function'&&hpMode())return homePathView();
- const rk=myRank(),lg=LEAGUES[3],cl=curLevel(),lp=Math.round(levelPct(cl)*100);
+ const rk=myRank(),lg=LEAGUES[3],cl=curLevel(),lp=Math.round(levelPct(cl)*100),goal=Math.min(100,Math.round(S.dayFish/(S.goal*10)*100));
  return `<div class="top">
    <button class="langbtn" id="langbtn" aria-label="Change language">${flag(L())}<span class="car">${IC.caret()}</span></button>
    <div class="hudpills" id="hudpills">
    <button class="pill" id="coins" aria-label="Fish, open shop">${ic('coin')}<span id="coinv">${S.coins}</span></button>
    ${trailCount()>=3?`<button class="pill rankpill" id="rankpill" aria-label="Leaderboard">${ic('trophy',lg.color)}${lg.short} · ${rk}${rk===1?'st':rk===2?'nd':rk===3?'rd':'th'}<span class="up">▲</span></button>`:''}</div>
-   <button class="iconbtn" id="hpback" aria-label="Neko's house" style="color:var(--o500)">${IC.house?IC.house():''}</button>
+   <button class="hp-goal" id="goalbtn" aria-label="Daily goal ${goal}%" style="background:conic-gradient(var(--o500) ${goal*3.6}deg,var(--o100) 0)"><span>${ic('target')}</span></button>
    <button class="iconbtn" id="bell" aria-label="Notifications">${ic('bell')}${S.notifRead?'':'<i class="dot-badge"></i>'}</button>
   </div>
   <button class="lvrow" id="lvrow" style="width:calc(100% - 40px)"><span class="lv">Lv · ${cl}</span><div class="bar"><i style="width:${lp}%"></i></div><span class="pct">${lp}%</span><span class="ico" style="width:18px;height:18px">${IC.caret()}</span></button>
   <div class="sechead"><h2 class="h2">Recent lesson</h2>
-   <button class="sq" id="goalbtn" style="background:#FFF7DC" aria-label="Daily goal">${ic('target')}<b>${Math.min(100,Math.round(S.dayFish/(S.goal*10)*100))}%</b></button>
-   <button class="sq" id="trailbtn" style="background:var(--o50)" aria-label="Paw Trail">${ic('paw')}<b>${trailCount()} day${trailCount()===1?'':'s'}</b></button>
   </div>
   <div class="hs" id="recent">${recentKeys().map((k,i)=>recentCard(k,i)).join('')}</div>
   <div id="levels">${LEVELS.map(l=>levelSection(l)).join('')}</div>`;
@@ -4846,7 +4823,6 @@ function recentCard(key,i){const u=unitOf(key),lv=LEVELS[lvlIdx(u.lv)],p=progOf(
   <div style="padding-right:84px"><div class="row"><span class="tag lvtag" style="background:${lv.color}">${u.lv} ${lv.name}</span></div>
   <div class="h3 mt8">Unit ${u.i+1} · ${esc(u.name)}</div>
   <div class="row mt8"><div class="bar grow"><i style="width:${pct}%"></i></div><b class="small" style="color:var(--o600)">${pct}%</b></div></div>
-  <div class="skills">${SKILLS.map((s,j)=>`<div class="skill"><span class="sk" style="background:${s.bg}">${ic(s.icon)}${p[j]?`<span class="ok">${IC.check()}</span>`:''}</span>${s.name}</div>`).join('')}</div>
   <button class="btn block mt16" data-cont="${key}">${nx<0?'Practice again':'Continue'}</button></div>`}
 function levelSection(l){const open=levelOpen(l.id),us=UNITS[l.id];
  return `<div class="lvlhead"><span class="lvb" style="background:${l.color}">${l.id}</span><h3 class="h3 grow">${l.name}</h3>${us.some(playable)?`<button class="link" data-plan="${l.id}">Course plan</button>`:'<span class="tag locktag">Coming soon</span>'}</div>
@@ -4857,7 +4833,6 @@ function shade(hex){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n
 function trailCount(){let n=0,k=today();const set=new Set(S.trail);if(!set.has(k))k=addDays(k,-1);while(set.has(k)){n++;k=addDays(k,-1)}return n}
 function bindHome(d){
  if(typeof hpMode==='function'&&$('#hp',d))return bindHomePath(d);
- const hb=$('#hpback',d);if(hb)hb.onclick=()=>{Sound.tap();S.homeStyle='house';window.__hpNoGL=0;save();go('home')};
  const hc=$('#homecat',d),hr=new Date().getHours();if(hc){const c=catIn(hc,{state:hr>=22||hr<6?'sleepy':'idle',onPet:()=>toast(`${ic('paw')} Purr… Neko likes you!`)});d._cat=c}
  $('#langbtn',d).onclick=e=>{e.stopPropagation();langDrop(d)};
  $('#coins',d).onclick=()=>shopSheet();
@@ -4865,7 +4840,6 @@ function bindHome(d){
  $('#bell',d).onclick=()=>notifications();
  $('#lvrow',d).onclick=e=>{e.stopPropagation();Sound.tap();levelPicker()};
  $('#goalbtn',d).onclick=()=>goalSheet();
- $('#trailbtn',d).onclick=()=>trailSheet();
  $$('[data-cont]',d).forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.cont,p=progOf(k);let j=p.findIndex(x=>!x);if(j<0)j=3;startSkill(k,j)});
  $$('[data-unit]',d).forEach(b=>b.onclick=()=>{const k=b.dataset.unit,u=unitOf(k);if(b.classList.contains('locked')){b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly');toast(playable(u)?`${ic('lock')} Finish 3 units of the level before to open this one`:`${ic('lock')} ${u.lv} lessons are coming soon`);return}Sound.pop();unitCard(b,k)});
  $$('[data-plan]',d).forEach(b=>b.onclick=()=>coursePlan(b.dataset.plan));
@@ -5674,14 +5648,12 @@ function profileView(){
   <div class="sechead"><h2 class="h2">Learning statistics</h2></div>
   <div class="card" style="margin:0 20px;padding:16px"><div class="statpanel" id="sp"><div id="spin">${statTop()}</div></div>
    <div class="rings">${SKILLS.map((s,j)=>`<button class="ringc ${STATSEL===j?'on':''}" data-sk="${j}" aria-label="${s.name} details">${ring(skillPct[j],cols[j],7)}${s.name}</button>`).join('')}</div></div>
-  <div class="grid2 pad mt16">
+  <div class="stats3 pad mt16">
    <button class="stile" id="st-trail">${ic('paw')}<div><div class="v">${trailCount()}</div><div class="tiny muted b">Paw Trail days</div></div></button>
    <button class="stile" id="st-coin">${ic('coin')}<div><div class="v">${S.coins}</div><div class="tiny muted b">Fish</div></div></button>
    <button class="stile" id="st-rank">${ic('trophy')}<div><div class="v">${LEAGUES[3].short} · ${myRank()}</div><div class="tiny muted b">League rank</div></div></button></div>
   <div class="sechead"><h2 class="h2">Paw stamps</h2><span class="small muted b">${Object.keys(S.stamps).length}/${STAMPS.length}</span></div>
   <div class="stamps pad">${STAMPS.map((s,i)=>`<button class="stampc ${S.stamps[s[0]]?'':'off'}" data-stamp="${i}" aria-label="${esc(s[2])}: how to earn"><span class="s" style="background:var(--o50)">${s[1]}</span>${esc(s[2])}</button>`).join('')}</div>
-  <div class="sechead"><h2 class="h2">Favorite books</h2><button class="link" id="allbooks">See library</button></div>
-  <div class="hs">${(syncBooks(),BOOKS).map((b,i)=>[b,i]).filter(([b])=>b.story).map(([b,i])=>`<button class="favbook" data-fav="${i}" aria-label="Open ${esc(b.title)}">${bookCover(b,i)}<div class="small b mt8">${esc(b.title)}</div></button>`).join('')}</div>
   <div class="sechead"><h2 class="h2">Hobbies and interests</h2><button class="link" id="editint">Edit</button></div>
   <div class="row pad" style="flex-wrap:wrap;gap:8px">${myInterests().map(h=>`<button class="chip" data-hob="${esc(h)}" aria-label="Find people who like ${esc(h)}">${esc(h)}</button>`).join('')}<button class="chip addint" id="addint" aria-label="Add interests">${ic('plus')}Add interest</button></div>`;
 }
@@ -5698,8 +5670,6 @@ function bindProfile(d){$('#set',d).onclick=settings;$('#addint',d).onclick=()=>
  $('#addlang',d).onclick=()=>langSheet(true);
  $('#st-trail',d).onclick=trailSheet;$('#st-rank',d).onclick=leaderboard;$('#st-coin',d).onclick=()=>shopSheet();
  $$('[data-stamp]',d).forEach(b=>b.onclick=()=>stampSheet(+b.dataset.stamp,b));
- $$('[data-fav]',d).forEach(b=>b.onclick=()=>openBookInLibrary(+b.dataset.fav));
- $('#allbooks',d).onclick=()=>go('library');
  $$('[data-hob]',d).forEach(b=>b.onclick=()=>{FINDQ=b.dataset.hob;CSEG='find';go('community');const fq=$('#fq');if(fq){fq.value=FINDQ;fq.dispatchEvent(new Event('input'))}});
 }
 /* how to earn each paw stamp */
@@ -5715,8 +5685,6 @@ function stampSheet(i,el){const s=STAMPS[i],got=S.stamps[s[0]];
   <button class="btn block mt16" id="ok">${got?'Nice!':'Got it'}</button>`,{center:true});
  $('#ok',v).onclick=()=>v.close();if(el){el.classList.remove('popsq');void el.offsetWidth;el.classList.add('popsq')}Sound.tap();
 }
-/* favorite book → Library, scroll to the book, then open it */
-function openBookInLibrary(i){go('library');Sound.tap();setTimeout(()=>{const b=$(`[data-bk="${i}"]`);if(!b)return;b.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});b.classList.add('hilite');setTimeout(()=>{b.classList.remove('hilite');if(b.isConnected)b.click()},650)},250)}
 /* language picker used by Home, Learn, Library and Profile */
 function langSheet(addOnly=false){
  const mine=S.langs.filter(k=>LANGS[k]),others=Object.keys(LANGS).filter(k=>!S.langs.includes(k));
@@ -6123,7 +6091,7 @@ Colors|色|颜色|Colores|Couleurs|Farben|الألوان
 Feed|フィード|动态|Muro|Fil|Feed|المنشورات
 Find|さがす|发现|Buscar|Trouver|Finden|اكتشف
 Ask your doubt…|質問してみよう…|提个问题…|Pregunta tu duda…|Pose ta question…|Stell deine Frage…|اطرح سؤالك…
-Ask your doubt|質問する|提问|Pregunta tu duda|Pose ta question|Frage stellen|اطرح سؤالك
+Ask a question|質問する|提问|Pregunta tu duda|Pose ta question|Frage stellen|اطرح سؤالك
 Pull down for new posts|下に引いて新しい投稿|下拉查看新动态|Desliza hacia abajo para ver más|Tire vers le bas pour actualiser|Nach unten ziehen für Neues|اسحب للأسفل لمنشورات جديدة
 ✓ Suggested by a native:|✓ ネイティブの提案：|✓ 母语者建议：|✓ Sugerido por un nativo:|✓ Proposé par un natif :|✓ Vorschlag eines Muttersprachlers:|✓ اقتراح من متحدث أصلي:
 Suggest correction|添削する|建议修改|Sugerir corrección|Proposer une correction|Korrektur vorschlagen|اقترح تصحيحا
@@ -6256,6 +6224,7 @@ Earn fish in lessons and spend them in the shop. The league opens after your thi
 Here you can watch videos, play word games and book a tutor.|ここでは動画を見たり、単語ゲームをしたり、先生を予約したりできます。|在这里可以看视频、玩单词游戏、预约老师。|Aquí puedes ver vídeos, jugar con palabras y reservar un tutor.|Ici, tu peux regarder des vidéos, jouer avec les mots et réserver un prof.|Hier kannst du Videos schauen, Wortspiele spielen und Tutoren buchen.|هنا يمكنك مشاهدة الفيديوهات ولعب ألعاب الكلمات وحجز مدرّس.
 The library has books, flashcards and a dictionary.|ライブラリには本、単語カード、辞書があります。|图书馆里有书、单词卡和词典。|La biblioteca tiene libros, tarjetas y un diccionario.|La bibliothèque a des livres, des cartes et un dictionnaire.|In der Bibliothek gibt es Bücher, Karteikarten und ein Wörterbuch.|في المكتبة كتب وبطاقات وقاموس.
 Chat with other learners here. Your profile and stats are in the last tab. Have fun!|ここでほかの学習者とチャットできます。プロフィールと記録は最後のタブに。楽しんでね！|在这里和其他学习者聊天。个人资料和统计在最后一个标签。玩得开心！|Chatea con otros aquí. Tu perfil y estadísticas están en la última pestaña. ¡Diviértete!|Discute avec d’autres ici. Ton profil et tes stats sont dans le dernier onglet. Amuse-toi !|Hier chattest du mit anderen. Profil und Statistik sind im letzten Tab. Viel Spaß!|تحدّث مع متعلّمين آخرين هنا. ملفك وإحصاءاتك في التبويب الأخير. استمتع!
+Your level, fish and today's goal are up here. Drag the house to look around.|レベル、魚、今日の目標はここ。家はドラッグして見回せるよ。|等级、小鱼和今日目标都在这里。拖动房子可以四处看看。|Aquí arriba están tu nivel, tus peces y la meta de hoy. Arrastra la casa para mirar alrededor.|Ton niveau, tes poissons et l’objectif du jour sont ici. Fais glisser la maison pour regarder autour.|Hier oben sind dein Level, deine Fische und dein Tagesziel. Zieh das Haus, um dich umzusehen.|مستواك وأسماكك وهدف اليوم هنا في الأعلى. اسحب البيت لتنظر حولك.
 Play and talk with Neko here. Your profile and stats are in the last tab. Have fun!|ここでネコと遊んで話そう。プロフィールと記録は最後のタブに。楽しんでね！|在这里和 Neko 玩耍聊天。个人资料和统计在最后一个标签。玩得开心！|Juega y habla con Neko aquí. Tu perfil y estadísticas están en la última pestaña. ¡Diviértete!|Joue et parle avec Neko ici. Ton profil et tes stats sont dans le dernier onglet. Amuse-toi bien !|Spiel und sprich hier mit Neko. Profil und Statistik findest du im letzten Tab. Viel Spaß!|العب وتحدث مع نيكو هنا. ملفك وإحصاءاتك في التبويب الأخير. استمتع!
 Understood!|わかった！|明白了！|¡Entendido!|Compris !|Verstanden!|فهمت!
 Picture|絵|图片|Imagen|Image|Bild|صورة
