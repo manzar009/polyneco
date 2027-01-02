@@ -1,0 +1,341 @@
+# 0
+w 你好=hello; 您好=hello (polite)@hello; 再见=goodbye; 早上好=good morning; 晚上好=good evening; 晚安=good night; 谢谢=thank you; 不客气=you’re welcome; 对不起=sorry; 没关系=it’s okay{大丈夫です;no pasa nada;ce n’est pas grave;kein Problem;لا بأس}; 请=please; 明天见=see you tomorrow{また明日;hasta mañana;à demain;bis morgen;أراك غدا}
+* Hello, nice to meet you.|{你好}， 很 高兴 认识 你。
+* Good morning, teacher!|老师， {早上好}！
+* Hi, how are you?|{你好} 吗？
+Thank you very much. — You're welcome.|非常 感谢。 — {不客气}。
+Goodbye, see you tomorrow!|{再见}， 明天 见！
+Good night, sleep well!|{晚安}， 睡 个 好 觉！
+Sorry, I don't understand.|{对不起}， 我 听 不 懂。
+I'm fine, thank you.|我 很 好， {谢谢}。
+Hello, everyone.|{大家} 好。
+# 1
+w 我=I; 你=you; 他=he; 她=she; 是=to be; 叫=to be called{～という名前だ;llamarse;s’appeler;heißen;يُدعى}; 名字=name; 学生=student; 也=also; 朋友=friend; 认识=to know (a person)@know; 呢=and …?{～は？;¿y …?;et … ?;und …?;و…؟}
+* I'm a student.|我 {是} 学生。
+* She's my friend.|她 {是} 我 的 朋友。
+* I'm a student too.|我 也 {是} 学生。
+What's your name?|你 叫 什么 {名字}？
+Nice to meet you.|很 高兴 {认识} 你。
+This is my friend Ken.|这 是 我 的 {朋友} 小健。
+He's a university student.|{他} 是 大学生。
+I'm not a teacher.|我 不 是 {老师}。
+My name is Sam.|我 {叫} 小山。
+# 2
+w 国家=country; 中国=China{中国;China;la Chine;China;الصين}; 美国=America; 日本=Japan; 英国=United Kingdom{イギリス;el Reino Unido;le Royaume-Uni;Großbritannien;بريطانيا}; 人=person; 说=to speak@speak; 汉语=Chinese (language){中国語;el chino;le chinois;Chinesisch;اللغة الصينية}; 英语=English; 日语=Japanese; 城市=city; 一点=a little; 哪里=where; 吗=(makes a question){～か（質問）;(hace una pregunta);(forme une question);(macht eine Frage);(للسؤال)}
+* Are you a student?|你 是 学生 {吗}？
+* Do you speak English?|你 会 说 英语 {吗}？
+* Are you from Canada?|你 是 加拿大人 {吗}？
+Where are you from?|你 是 {哪里} 人？
+What country are you from?|你 是 哪个 {国家} 的 人？
+I speak a little Japanese.|我 会 说 {一点} 日语。
+She speaks English and Japanese.|她 会 说 英语 和 {日语}。
+I speak a little Chinese.|我 会 说 一点 {汉语}。
+I come from China.|我 来自 {中国}。
+# 3
+w 家=home, family@family; 爸爸=dad; 妈妈=mum; 哥哥=older brother{兄、お兄さん;el hermano mayor;le grand frère;der ältere Bruder;الأخ الأكبر}; 姐姐=older sister{姉、お姉さん;la hermana mayor;la grande sœur;die ältere Schwester;الأخت الكبرى}; 弟弟=younger brother{弟;el hermano menor;le petit frère;der jüngere Bruder;الأخ الأصغر}; 妹妹=younger sister{妹;la hermana menor;la petite sœur;die jüngere Schwester;الأخت الصغرى}; 爷爷=grandpa; 奶奶=grandma; 儿子=son; 女儿=daughter; 孩子=child; 有=to have@have; 结婚=to get married@marry
+* I have one sister.|我 {有} 一 个 姐姐。
+* They have three children.|他们 {有} 三 个 孩子。
+* I don't have a car.|我 没{有} 车。
+This is my family.|这 是 我 的 {家人}。
+My mother is a teacher.|我 {妈妈} 是 老师。
+My grandmother is eighty.|我 {奶奶} 八十 岁 了。
+My older brother is a student.|我 {哥哥} 是 学生。
+My younger sister is a student too.|我 {妹妹} 也 是 学生。
+My sister is married.|我 姐姐 {结婚} 了。
+# 4
+w 一=one; 二=two; 两=two (of something)@two; 三=three; 四=four; 五=five; 六=six; 七=seven; 八=eight; 九=nine; 十=ten; 岁=years old{～歳;años (edad);ans (âge);Jahre alt;سنة (العمر)}; 几=how many; 个=(counts people and things){～個、～人;(clasificador general);(classificateur général);(allgemeines Zählwort);(كلمة للعدّ)}; 号码=number
+* I have two brothers.|我 有 两 {个} 兄弟。
+* One apple, please.|请 给 我 一 {个} 苹果。
+* I have three children.|我 有 三 {个} 孩子。
+How old are you?|你 {多大} 了？
+My daughter is ten.|我 女儿 {十} 岁 了。
+I'm twenty.|我 {二十} 岁。
+How many sisters do you have?|你 有 {几} 个 姐妹？
+What's your phone number?|你 的 电话 {号码} 是 多少？
+My younger sister is seven.|我 妹妹 {七} 岁。
+# 5
+w 工作=job, to work@job; 医生=doctor; 老师=teacher; 护士=nurse; 服务员=waiter; 司机=driver; 警察=police officer; 公司=company; 医院=hospital; 办公室=office; 做=to do@do; 不=not
+* I'm not working today.|我 今天 {不} 上班。
+* Yuki isn't my friend.|小雪 {不} 是 我 的 朋友。
+* He doesn't work on Sundays.|他 星期天 {不} 工作。
+My father is a doctor.|我 爸爸 是 {医生}。
+He works in a hospital.|他 在 {医院} 工作。
+I work at a big company.|我 在 一 家 大 {公司} 工作。
+What do you do for work?|你 {做} 什么 工作？
+She's a nurse.|她 是 {护士}。
+My office is very busy.|我 的 {办公室} 很 忙。
+# 6
+w 今天=today; 明天=tomorrow; 昨天=yesterday; 现在=now; 星期一=Monday; 星期二=Tuesday; 星期三=Wednesday; 星期四=Thursday; 星期五=Friday; 星期六=Saturday; 星期天=Sunday; 时间=time; 上午=morning; 下午=afternoon
+* I'm free tomorrow.|我 {明天} 有 空。
+* We study German on Tuesday.|我们 {星期二} 学 德语。
+* I don't have time now.|我 {现在} 没有 时间。
+Today is Monday.|今天 是 {星期一}。
+What time is it now?|{现在} 几 点？
+There are seven days in a week.|一 个 {星期} 有 七 天。
+I have a lesson today.|我 {今天} 有 课。
+We don't have time today.|我们 今天 没有 {时间}。
+When is the test?|考试 是 {什么时候}？
+# 7
+w 起床=to get up; 睡觉=to sleep@sleep; 吃饭=to eat, have a meal@eat; 洗澡=to take a shower@shower; 刷牙=to brush one’s teeth{歯を磨く;cepillarse los dientes;se brosser les dents;Zähne putzen;ينظف أسنانه}; 上班=to go to work{出勤する;ir al trabajo;aller au travail;zur Arbeit gehen;يذهب إلى العمل}; 下班=to finish work{退勤する;salir del trabajo;finir le travail;Feierabend haben;ينتهي من العمل}; 点=o'clock; 半=half; 早上=morning; 晚上=evening; 每天=every day; 早饭=breakfast
+* I get up at seven.|我 七 {点} 起床。
+* It's half past three.|现在 三 点 {半}。
+* It's eight o'clock.|现在 八 {点}。
+I get up at seven every morning.|我 每天 早上 七 点 {起床}。
+What time do you get up?|你 {几} 点 起床？
+I eat breakfast.|我 吃 {早饭}。
+I brush my teeth.|我 {刷牙}。
+I go to bed at ten every night.|我 每天 晚上 十 点 {睡觉}。
+I take a shower in the evening.|我 晚上 {洗澡}。
+# 8
+w 吃=to eat@eat; 米饭=rice; 面条=noodles; 面包=bread; 鱼=fish; 肉=meat; 鸡蛋=egg; 菜=dish, vegetables@vegetables; 水果=fruit; 苹果=apple; 午饭=lunch; 晚饭=dinner; 饿=hungry; 什么=what
+* What do you eat for lunch?|你 午饭 吃 {什么}？
+* What is this?|这 是 {什么}？
+* What do you like to eat?|你 喜欢 吃 {什么}？
+I don't eat meat.|我 不 吃 {肉}。
+I like fish.|我 喜欢 吃 {鱼}。
+I eat fruit every day.|我 每天 吃 {水果}。
+There's bread on the table.|桌子 上 有 {面包}。
+Are you hungry?|你 {饿} 了 吗？
+Would you like an apple?|你 要 一 个 {苹果} 吗？
+# 9
+w 喝=to drink@drink; 水=water; 茶=tea; 咖啡=coffee; 牛奶=milk; 果汁=juice; 啤酒=beer; 杯=cup, glass of@cup; 瓶=bottle of{～本（びん）;botella de;bouteille de;Flasche;زجاجة}; 杯子=cup; 咖啡馆=café; 热=hot; 冰=ice
+* A glass of water, please.|请 来 一 {杯} 水。
+* Would you like a cup of tea?|你 要 一 {杯} 茶 吗？
+* I'd like a coffee, please.|请 给 我 一 {杯} 咖啡。
+I drink coffee every morning.|我 每天 早上 {喝} 咖啡。
+I don't like drinking beer.|我 不 喜欢 喝 {啤酒}。
+The tea is hot.|茶 很 {热}。
+Would you like milk?|你 要 {牛奶} 吗？
+He drinks orange juice every day.|他 每天 喝 {橙汁}。
+What do you want to drink?|你 想 {喝} 什么？
+# 10
+w 房子=house; 房间=room; 厨房=kitchen; 客厅=living room; 卧室=bedroom; 洗手间=bathroom; 桌子=table; 椅子=chair; 床=bed; 门=door; 窗户=window; 在=to be at, in{～に（いる、ある）;estar en;être à, dans;in, an (sein);في}; 住=to live (in a place)@live
+* Where's the cat?|猫 {在} 哪里？
+* My book is on the bed.|我 的 书 {在} 床 上。
+* She's sleeping in the bedroom.|她 {在} 卧室 睡觉。
+We live in a small flat.|我们 {住} 在 一 套 小 公寓 里。
+Where do you live?|你 {住} 在 哪里？
+The living room is big.|{客厅} 很 大。
+Please close the window.|请 关上 {窗户}。
+My room is very small.|我 的 {房间} 很 小。
+Where's the toilet?|{洗手间} 在 哪里？
+# 11
+w 银行=bank; 超市=supermarket; 商店=shop; 饭馆=restaurant; 公园=park; 车站=station; 药店=pharmacy; 电影院=cinema; 邮局=post office; 博物馆=museum; 附近=near; 这里=here; 那里=there
+* Is there a bank near here?|附近 {有} 银行 吗？
+* There's no supermarket here.|这里 没{有} 超市。
+* There's a good café here.|这里 {有} 一 家 很 好 的 咖啡馆。
+I can't find the station.|我 找 不 到 {车站}。
+You can buy medicine at the pharmacy.|你 可以 在 {药店} 买 药。
+We're going to the cinema today.|我们 今天 去 {电影院}。
+The pharmacy is next to the bank.|{药店} 在 银行 旁边。
+The hotel is near the station.|酒店 在 车站 {附近}。
+I'm going to the park.|我 去 {公园}。
+# 12
+w 走=to walk, go@walk; 左=left; 右=right; 前面=in front{前;delante;devant;vorne;أمام}; 后面=behind; 旁边=next to; 路=road; 路口=crossroads; 远=far; 近=near; 地图=map; 怎么=how; 往=towards{～へ（方向）;hacia;vers;in Richtung;نحو}
+* Turn right.|{往} 右 拐。
+* Turn left at the corner.|在 路口 {往} 左 拐。
+* Go straight on.|一直 {往} 前 走。
+Where is the station?|{车站} 在 哪里？
+I want a map.|我 要 一 张 {地图}。
+My office is close to home.|我 的 办公室 离 家 很 {近}。
+Then turn left.|然后 往 {左} 拐。
+The bank is next to the café.|银行 在 咖啡馆 {旁边}。
+How do I get to the station?|去 车站 {怎么} 走？
+# 13
+w 买=to buy@buy; 卖=to sell@sell; 钱=money; 多少=how much; 贵=expensive; 便宜=cheap; 块=yuan (spoken){元（話し言葉）;yuan (coloquial);yuan (familier);Yuan (gesprochen);يوان (عامية)}; 东西=thing; 市场=market; 刷卡=to pay by card{カードで払う;pagar con tarjeta;payer par carte;mit Karte zahlen;يدفع بالبطاقة}; 百=hundred; 给=to give@give
+* How much is it?|{多少} 钱？
+* How much is this bread?|这 个 面包 {多少} 钱？
+* How much is the cake?|蛋糕 {多少} 钱？
+It's too expensive.|太 {贵} 了。
+Can I pay by card?|可以 {刷卡} 吗？
+I buy vegetables at the market.|我 在 {市场} 买 菜。
+Where can I buy a ticket?|在 哪里 可以 {买} 票？
+That costs twenty euros.|那 个 {二十} 欧元。
+We need to buy bread.|我们 要 {买} 面包。
+# 14
+w 衣服=clothes; 裤子=trousers; 裙子=skirt; 衬衫=shirt; 鞋=shoes; 外套=jacket; 穿=to wear@wear; 红色=red; 蓝色=blue; 绿色=green; 黄色=yellow; 白色=white; 黑色=black; 的=(links a word to a noun){～の;(une con el nombre);(relie au nom);(verbindet mit dem Nomen);(يربط بالاسم)}
+* My shoes are new.|我 {的} 鞋 是 新 {的}。
+* Is this your bag?|这 是 你 {的} 包 吗？
+* This is my father's car.|这 是 我 爸爸 {的} 车。
+This shirt is blue.|这 件 {衬衫} 是 蓝色 的。
+My shoes are black.|我 的 鞋 是 {黑色} 的。
+I like wearing blue.|我 喜欢 {穿} 蓝色 的 衣服。
+These trousers are too long.|这 条 {裤子} 太 长 了。
+Her dress is red.|她 的 裙子 是 {红色} 的。
+I need a new coat.|我 需要 一 件 新 {外套}。
+# 15
+w 天气=weather; 太阳=sun; 下雨=to rain; 下雪=to snow; 风=wind; 云=cloud; 雨伞=umbrella; 冷=cold; 热=hot; 度=degrees; 怎么样=how is it?{どうですか;¿qué tal?;comment c’est ?;wie ist es?;كيف الحال؟}; 很=very
+* It's very cold today.|今天 {很} 冷。
+* It's very windy.|风 {很} 大。
+* The tea is hot.|茶 {很} 热。
+What's the weather like today?|今天 {天气} 怎么样？
+It's twenty degrees.|二十 {度}。
+It's raining again.|又 {下雨} 了。
+Take your umbrella.|带上 你 的 {雨伞}。
+It's cold in winter.|冬天 很 {冷}。
+It's very hot today.|今天 很 {热}。
+# 16
+w 喜欢=to like@like; 爱=to love@love; 看书=to read@read; 看电影=to watch a film{映画を見る;ver una película;regarder un film;einen Film sehen;يشاهد فيلما}; 听音乐=to listen to music{音楽を聴く;escuchar música;écouter de la musique;Musik hören;يستمع إلى الموسيقى}; 唱歌=to sing@sing; 跳舞=to dance@dance; 画画=to draw{絵を描く;dibujar;dessiner;malen, zeichnen;يرسم}; 旅游=to travel@travel; 音乐=music; 电影=film; 书=book; 照片=photo
+* I like reading.|我 {喜欢} 看书。
+* I love dancing.|我 很 {喜欢} 跳舞。
+* I like going for walks.|我 {喜欢} 散步。
+In my free time I listen to music.|我 有 空 的时候 听 {音乐}。
+I'm reading a book.|我 在 看 {书}。
+This book is great.|这 本 {书} 太 好 了。
+We want to go to the cinema.|我们 想 去 看 {电影}。
+I like this song a lot.|我 很 {喜欢} 这 首 歌。
+She dances very well.|她 {跳舞} 跳 得 很 好。
+# 17
+w 运动=sport; 足球=football; 篮球=basketball{バスケットボール;el baloncesto;le basket;der Basketball;كرة السلة}; 游泳=to swim@swim; 跑步=to run@run; 骑=to ride@ride; 自行车=bicycle{自転車;la bicicleta;le vélo;das Fahrrad;الدراجة}; 踢=to kick, play (football){蹴る;dar patadas, jugar (fútbol);taper, jouer (au foot);treten, (Fußball) spielen;يركل}; 打=to hit, play (ball games)@hit; 比赛=match; 会=can (have learned){～できる（習って）;saber (hacer);savoir (faire);können (gelernt);يعرف كيف}; 能=can, be able to@able; 可以=can, may@may
+* I can swim.|我 {会} 游泳。
+* Can you help me?|你 {能} 帮 我 吗？
+* May I open the window?|我 {可以} 开 窗户 吗？
+We play football on Saturdays.|我们 星期六 {踢} 足球。
+I like football.|我 喜欢 {足球}。
+She loves swimming.|她 很 喜欢 {游泳}。
+I ride my bike to school.|我 {骑} 自行车 去 学校。
+The match is at eight.|{比赛} 八 点 开始。
+She can't drive.|她 不 {会} 开车。
+# 18
+w 身体=body; 头=head; 手=hand; 脚=foot; 眼睛=eye; 嘴=mouth; 肚子=stomach{おなか;el estómago;le ventre;der Bauch;بطن}; 腿=leg; 疼=to hurt@hurt; 生病=ill; 药=medicine; 休息=to rest@rest; 洗=to wash{洗う;lavar;laver;waschen;يغسل}
+* My head hurts.|我 {头} 疼。
+* My leg hurts.|我 {腿} 疼。
+* My feet hurt.|我 {脚} 疼。
+I'm ill today.|我 今天 {生病} 了。
+Wash your hands, please.|请 洗{手}。
+She has blue eyes.|她 的 {眼睛} 是 蓝色 的。
+The medicine is in the bag.|{药} 在 包 里。
+You need to rest.|你 需要 {休息}。
+I'm calling the doctor.|我 在 给 {医生} 打 电话。
+# 19
+w 高兴=happy; 难过=sad; 累=tired; 生气=angry; 害怕=afraid; 紧张=nervous; 担心=worried; 开心=glad; 哭=to cry@cry; 笑=to laugh, smile@laugh; 为什么=why; 因为=because; 所以=so
+* Why are you sad?|你 {为什么} 难过？
+* I stay at home because I'm tired.|{因为} 我 累 了， 所以 在 家。
+* We're not going out because it's raining.|{因为} 下雨， 所以 我们 不 出去。
+I'm very tired today.|我 今天 很 {累}。
+I'm very happy.|我 很 {高兴}。
+I'm afraid of dogs.|我 {怕} 狗。
+She's nervous before the exam.|考试 以前 她 很 {紧张}。
+I feel happy today.|我 今天 很 {开心}。
+You look tired.|你 看起来 很 {累}。
+# 20
+w 动物=animal; 猫=cat; 狗=dog; 鸟=bird; 马=horse; 牛=cow; 兔子=rabbit; 熊猫=panda{パンダ;el panda;le panda;der Panda;الباندا}; 动物园=zoo; 只=(counts animals){～匹;(clasificador de animales);(classificateur d’animaux);(Zählwort für Tiere);(لعدّ الحيوانات)}; 条=(counts long things){～本、～匹（細長いもの）;(clasificador de cosas largas);(classificateur de choses longues);(Zählwort für Langes);(لعدّ الأشياء الطويلة)}; 可爱=cute{かわいい;mono, adorable;mignon;süß;لطيف}; 养=to keep (a pet){飼う;tener (una mascota);avoir (un animal);halten (ein Tier);يربي}
+* I have two cats.|我 有 两 {只} 猫。
+* I have a little dog.|我 有 一 {只} 小 狗。
+* I have two cats and a dog.|我 有 两 {只} 猫 和 一 {条} 狗。
+I'm going to visit the zoo.|我 要 去 {动物园}。
+Do you have a pet?|你 {养} 宠物 吗？
+The cat is sleeping.|{猫} 在 睡觉。
+The dog sleeps under the table.|{狗} 在 桌子 下面 睡觉。
+My cat is very lazy.|我 的 {猫} 很 懒。
+The birds sing in the morning.|{鸟} 早上 唱歌。
+# 21
+w 学校=school; 学习=to study@study; 课=class; 教室=classroom{教室;el aula;la salle de classe;das Klassenzimmer;غرفة الصف}; 同学=classmate{クラスメート;el compañero de clase;le camarade de classe;der Mitschüler;زميل الصف}; 问题=question; 作业=homework; 考试=exam; 写=to write@write; 汉字=Chinese character{漢字;el carácter chino;le caractère chinois;das Schriftzeichen;الحرف الصيني}; 笔=pen; 本子=notebook; 要=need to, want@need; 得=must, have to@have to
+* I have to do my homework.|我 {得} 做 作业。
+* I have to go now.|我 现在 {得} 走 了。
+* You must be quiet in class.|上课 的时候 {要} 安静。
+I have a question.|我 有 一 个 {问题}。
+I have an exam tomorrow.|我 明天 有 {考试}。
+Do you have a pen?|你 有 {笔} 吗？
+I go to school.|我 去 {学校}。
+I do my homework in the afternoon.|我 下午 做 {作业}。
+This is a new school.|这 是 一 所 新 {学校}。
+# 22
+w 去=to go@go; 来=to come@come; 坐=to sit, go by@sit; 开车=to drive@drive; 公共汽车=bus; 地铁=underground, metro{地下鉄;el metro;le métro;die U-Bahn;المترو}; 火车=train; 出租车=taxi; 飞机=plane; 机场=airport; 票=ticket; 走路=on foot; 到=to arrive@arrive
+* I'm going by train.|我 {坐} 火车 去。
+* I go by bike.|我 {骑} 自行车 去。
+* We're taking a taxi to the airport.|我们 {坐} 出租车 去 机场。
+I walk to school.|我 {走路} 去 学校。
+I need a ticket.|我 需要 一 张 {票}。
+The train is very fast.|{火车} 非常 快。
+The train arrives at ten.|火车 十 点 {到}。
+I'm going by bus.|我 坐 {公共汽车} 去。
+I can see the bus.|我 看见 {公共汽车} 了。
+# 23
+w 周末=weekend; 一起=together; 和=and, with@and; 山=mountain; 海边=beach; 爬山=to go hiking{山に登る;hacer senderismo;faire de la randonnée;wandern;يتسلق الجبل}; 散步=to take a walk{散歩する;pasear;se promener;spazieren gehen;يتمشى}; 玩=to play, have fun@play; 出去=to go out{出かける;salir;sortir;ausgehen;يخرج}; 在家=at home; 常常=often; 有空=free
+* We cook together.|我们 {一起} 做饭。
+* On Saturday I'm going out with friends.|星期六 我 {和} 朋友 一起 出去 玩。
+* I play guitar with my friends.|我 {和} 朋友 一起 弹 吉他。
+On Sunday I rest.|星期天 我 {休息}。
+At the weekend I visit my grandma.|{周末} 我 去 看 奶奶。
+We go for a walk in the park.|我们 在 公园 {散步}。
+Are you free on Friday?|你 星期五 {有空} 吗？
+Let's go for a walk in the park.|我们 去 公园 {散步} 吧。
+I rest on Sundays.|我 {星期天} 休息。
+# 24
+w 高=tall; 矮=short (person){背が低い;bajo;petit (de taille);klein (Person);قصير القامة}; 年轻=young; 老=old; 漂亮=pretty; 帅=good-looking; 头发=hair; 眼镜=glasses; 戴=to wear (glasses, hat)@wear; 男人=man; 女人=woman; 谁=who; 有点=a bit{ちょっと;un poco;un peu;ein bisschen;قليلا}; 太=too
+* I'm a bit tired today.|我 今天 {有点} 累。
+* This soup is too hot.|这 个 汤 {太} 热 了。
+* The film was a bit boring.|这 部 电影 {有点} 无聊。
+My brother is very tall.|我 哥哥 很 {高}。
+She has long hair.|她 的 {头发} 很 长。
+My grandfather wears glasses.|我 爷爷 {戴} 眼镜。
+Who is that person?|那 个 人 是 {谁}？
+The teacher is young.|老师 很 {年轻}。
+Your friend is very nice.|你 的 {朋友} 人 很 好。
+# 25
+w 大=big; 小=small; 新=new; 旧=old (things){古い（物）;viejo (cosas);vieux (objets);alt (Dinge);قديم (للأشياء)}; 长=long; 短=short; 快=fast; 慢=slow; 重=heavy; 轻=light (not heavy){軽い;ligero;léger;leicht;خفيف}; 容易=easy; 难=difficult; 但是=but; 还是=or (in questions)@or; 舒服=comfortable
+* The car is old but fast.|这 辆 车 很 旧， {但是} 很 快。
+* Would you like tea or coffee?|你 要 茶 {还是} 咖啡？
+* It's small, but cosy.|地方 很 小， {但是} 很 舒服。
+My bag is very heavy.|我 的 包 很 {重}。
+The bus is slow.|公共汽车 很 {慢}。
+The exam is difficult.|考试 很 {难}。
+My car is new.|我 的 车 是 {新} 的。
+This house is very big.|这 个 房子 很 {大}。
+The exercise is easy.|这 个 练习 很 {容易}。
+# 26
+w 年=year; 月=month; 号=day of the month{～日;día del mes;jour du mois;Tag im Monat;يوم من الشهر}; 春天=spring; 夏天=summer; 秋天=autumn; 冬天=winter; 季节=season; 去年=last year{去年;el año pasado;l’année dernière;letztes Jahr;العام الماضي}; 明年=next year{来年;el año que viene;l’année prochaine;nächstes Jahr;العام القادم}; 放假=to have a holiday{休みになる;tener vacaciones;être en vacances;frei haben;في عطلة}; 最=most
+* My favourite season is spring.|我 {最} 喜欢 的 季节 是 春天。
+* What's your favourite season?|你 {最} 喜欢 什么 季节？
+* Saturday is my favourite day.|我 {最} 喜欢 星期六。
+My birthday is in May.|我 的 生日 在 五 {月}。
+It's very hot in summer.|{夏天} 非常 热。
+It snows a lot in winter.|{冬天} 常常 下雪。
+We go on holiday in August.|我们 八 月 {放假}。
+My favourite season is autumn.|我 最 喜欢 的 季节 是 {秋天}。
+Spring is very beautiful.|{春天} 很 美。
+# 27
+w 生日=birthday; 快乐=happy; 蛋糕=cake; 礼物=present; 蜡烛=candle; 客人=guest; 派对=party; 请客=to treat someone{おごる;invitar (pagar);inviter (payer);einladen (bezahlen);يدعو على حسابه}; 送=to give (as a present)@give; 想=would like to, to think@would like; 祝=to wish@wish; 照相=to take a photo{写真を撮る;hacer una foto;prendre une photo;ein Foto machen;يلتقط صورة}
+* I'd like to invite you to my party.|我 {想} 请 你 来 我 的 派对。
+* Do you want to come?|你 {想} 来 吗？
+* I'd like to go to the museum.|我 {想} 去 博物馆。
+Happy birthday!|祝 你 {生日} 快乐！
+This present is for you.|这 个 {礼物} 是 给 你 的。
+The cake tastes great.|这 个 {蛋糕} 很 好吃。
+How many guests are coming?|有 多少 {客人} 要 来？
+He's buying a cake.|他 在 {买} 蛋糕。
+It's her birthday today.|今天 是 她 的 {生日}。
+# 28
+w 手机=phone; 电话=telephone{電話;el teléfono;le téléphone;das Telefon;الهاتف}; 打电话=to call@call; 电脑=computer; 短信=text message@message; 上网=to go online{ネットを使う;conectarse a internet;aller sur internet;ins Internet gehen;يتصل بالإنترنت}; 发=to send@send; 照片=photo; 密码=password; 坏=broken; 喂=hello (on the phone){もしもし;¿diga?;allô;hallo (am Telefon);ألو}; 等=to wait@wait
+* I'll call you tonight.|我 今晚 {给} 你 打 电话。
+* I sent you a message.|我 {给} 你 发 了 短信。
+* Call us tomorrow.|明天 {给} 我们 打 电话。
+My phone is broken.|我 的 {手机} 坏 了。
+What's the password?|{密码} 是 什么？
+My computer is slow.|我 的 {电脑} 很 慢。
+Where's my phone?|我 的 {手机} 在 哪里？
+That isn't my phone.|那 不 是 我 的 {手机}。
+Wait here for me.|在 这里 {等} 我。
+# 29
+w 地方=place; 街=street; 河=river; 桥=bridge; 邻居=neighbour; 楼=building; 村子=village; 中心=centre; 安静=quiet; 热闹=lively; 树=tree; 花=flower; 吧=(let’s, suggestion){～ましょう;(vamos, sugerencia);(proposition);(lass uns, Vorschlag);(لنفعل، اقتراح)}
+* Let's go to the cinema.|我们 去 看 电影 {吧}。
+* Let's keep in touch.|我们 保持 联系 {吧}。
+* We should leave now.|我们 现在 走 {吧}。
+My neighbour is very kind.|我 的 {邻居} 人 很 好。
+There's an old bridge over the river.|{河} 上 有 一 座 老 桥。
+My town is small and quiet.|我 住 的 {地方} 很 小， 很 安静。
+I'm in the centre now.|我 现在 在 市 {中心}。
+Please be quiet!|请 {安静}！
+Cairo is a big city.|开罗 是 一 个 大 {城市}。
+# 30
+w 开始=to start@start; 帮助=to help@help; 有意思=interesting; 好玩=fun; 好吃=delicious; 门票=entrance ticket@ticket; 看=to look, watch@look; 找=to look for{探す;buscar;chercher;suchen;يبحث عن}; 回家=to go home{家に帰る;volver a casa;rentrer à la maison;nach Hause gehen;يعود إلى البيت}; 了=(done, changed){～た（完了）;(ya hecho, cambio);(fait, changement);(erledigt, Änderung);(تمّ، تغيّر)}; 拍=to take (a photo){撮る;sacar (una foto);prendre (une photo);aufnehmen (Foto);يلتقط}; 一共=altogether{全部で;en total;en tout;insgesamt;المجموع}
+* I bought a new book.|我 买 {了} 一 本 新 书。
+* We visited an old castle.|我们 参观 {了} 一 座 老 城堡。
+* We watched a film.|我们 看 {了} 一 部 电影。
+The concert starts at nine.|音乐会 九 点 {开始}。
+I have to take a photo here.|我 要 在 这里 {拍} 照片。
+I'm looking for the station.|我 在 {找} 车站。
+It was a really fun day!|今天 真 {好玩}！
+This soup is delicious.|这 个 汤 很 {好喝}。
+Where do we buy the tickets?|我们 在 哪里 买 {门票}？

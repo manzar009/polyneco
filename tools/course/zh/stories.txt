@@ -1,0 +1,120 @@
+@ A1 jiaozi orange #F9994B|Dumplings with Grandma|和 奶奶 包 饺子|basket,cup,bread,bubbles,heart,hi|happy,playful,confused,nervous,love,delighted
+今天 是 星期六。|Today is Saturday.
+小雨 去 奶奶 家。|Xiaoyu goes to Grandma's house.
+奶奶 今天 想 包 饺子。|Grandma wants to make dumplings today.
+小雨 很 高兴。|Xiaoyu is very happy.
+-
+桌子 上 有 肉、 鸡蛋 和 菜。|On the table there's meat, eggs and vegetables.
+奶奶 包 得 很 快。|Grandma makes them very fast.
+小雨 包 得 很 慢。|Xiaoyu makes them very slowly.
+“没关系， 慢慢 来。”|"It's OK, take your time."
+-
+小雨 看看 她 的 饺子。|Xiaoyu looks at her dumpling.
+它 很 大， 也 很 奇怪。|It's very big, and very strange too.
+“奶奶， 这 是 饺子 吗？”|"Grandma, is this a dumpling?"
+奶奶 说：“ 这 是 一 只 小 猫！”|Grandma says, "This is a little cat!"
+-
+小雨 也 笑 了。|Xiaoyu laughs too.
+她 又 包 了 一 条 鱼 和 一 只 鸟。|Then she makes a fish and a bird.
+厨房 里 都 是 面粉。|There's flour all over the kitchen.
+奶奶 的 猫 也 变 白 了！|Grandma's cat has turned white too!
+-
+晚上， 爸爸 和 妈妈 来 了。|In the evening, Dad and Mum come.
+“这些 饺子 是 谁 包 的？”|"Who made these dumplings?"
+“是 我！ 这 是 猫， 这 是 鱼。”|"I did! This is a cat, and this is a fish."
+爸爸 吃 了 三 只 猫。|Dad eats three cats.
+-
+饺子 非常 好吃。|The dumplings are really delicious.
+大家 都 吃 得 很 饱。|Everyone is very full.
+奶奶 说：“ 下 个 星期六 再 来 吧！”|Grandma says, "Come again next Saturday!"
+小雨 说：“ 好， 我 想 包 一 条 狗！”|Xiaoyu says, "OK, I want to make a dog!"
+@ A1 cha white #34C77B|The cat in the tea shop|茶馆 里 的 猫|rain,hi,cup,paper,heart,sun|sleepy,confused,playful,nervous,love,happy
+今天 下 雨。|It's raining today.
+李明 没有 雨伞。|Li Ming doesn't have an umbrella.
+前面 有 一 家 小 茶馆。|There's a small tea shop ahead.
+他 走 进去， 坐下。|He goes in and sits down.
+-
+椅子 上 有 一 只 白 猫。|There's a white cat on the chair.
+猫 看看 李明。|The cat looks at Li Ming.
+“你 好！ 你 叫 什么 名字？”|"Hello! What's your name?"
+猫 说：“ 喵。”|The cat says, "Miaow."
+-
+李明 想 喝 一 杯 热 茶。|Li Ming would like a cup of hot tea.
+可是 店 里 没有 人。|But there's nobody in the shop.
+猫 走 到 厨房 门口。|The cat walks to the kitchen door.
+它 又 说：“ 喵！”|"Miaow!" it says again.
+-
+一 个 老 爷爷 出来 了。|An old man comes out.
+“对不起， 我 在 看 书。”|"Sorry, I was reading."
+“我 的 猫 说， 有 客人 来 了。”|"My cat says we have a guest."
+李明 笑 了：“ 它 会 说 中文 吗？”|Li Ming laughs. "Can it speak Chinese?"
+-
+爷爷 给 他 一 杯 绿茶。|The old man gives him a cup of green tea.
+茶 很 热， 也 很 好喝。|The tea is hot and very good.
+猫 坐 在 李明 的 腿 上。|The cat sits on Li Ming's lap.
+它 睡着 了。|It falls asleep.
+-
+下午， 雨 停 了。|In the afternoon the rain stops.
+太阳 出来 了。|The sun comes out.
+可是 李明 不 想 走。|But Li Ming doesn't want to leave.
+“再 来 一 杯 茶， 好 吗？”|"One more cup of tea, please?"
+@ A2 hongbao grey #FF6FA8|The red envelope|红包 在 哪儿|heart,paper,tree,dog,lantern,heart|happy,nervous,confused,playful,delighted,love
+春节 的 早上， 奶奶 给 了 乐乐 一 个 红包。|On New Year's morning, Grandma gave Lele a red envelope.
+“打开 以前， 先 去 给 爷爷 倒 茶。”|"Before you open it, go and pour Grandpa some tea."
+乐乐 把 红包 放 在 窗户 旁边。|Lele put the red envelope by the window.
+他 回来 的时候， 红包 不见 了！|When he came back, it was gone!
+-
+乐乐 找 了 桌子 下面 和 沙发 后面。|Lele looked under the table and behind the sofa.
+什么 都 没有。|Nothing at all.
+“是不是 被 风 吹 走 了？” 姐姐 问。|"Did the wind blow it away?" asked his sister.
+窗户 真 的 开 着。|The window really was open.
+-
+他们 穿 上 外套， 跑 到 外面。|They put on their coats and ran outside.
+院子 里 有 一 棵 大 树。|There was a big tree in the yard.
+树 上 有 很 多 红色 的 灯笼。|There were lots of red lanterns in the tree.
+“哪个 是 灯笼， 哪个 是 红包 呢？”|"Which is a lantern, and which is the envelope?"
+-
+邻居 的 狗 突然 开始 叫。|Suddenly the neighbours' dog started barking.
+它 的 嘴 里 有 一 个 红色 的 东西。|It had something red in its mouth.
+乐乐 跑 得 很 快， 可是 狗 跑 得 更 快。|Lele ran fast, but the dog ran faster.
+姐姐 拿 来 一 个 饺子， 狗 马上 停 了。|His sister brought a dumpling, and the dog stopped at once.
+-
+狗 吃 了 饺子， 把 红包 还给 了 他们。|The dog ate the dumpling and gave them the envelope back.
+红包 有点 湿， 但是 没 坏。|It was a bit wet, but not ruined.
+里面 有 一百 块 钱 和 一 张 小 纸。|Inside were a hundred yuan and a small piece of paper.
+纸 上 写 着：“ 和 你 喜欢 的 人 一起 用。”|It said, "Use it with someone you like."
+-
+下午， 乐乐 买 了 很 多 好吃 的。|In the afternoon, Lele bought lots of good things to eat.
+他 请 了 姐姐、 奶奶 和 爷爷。|He invited his sister, Grandma and Grandpa.
+当然， 他 也 请 了 邻居 的 狗。|Of course, he invited the neighbours' dog too.
+奶奶 说：“ 这 是 最 好 的 新年！”|Grandma said, "This is the best New Year!"
+@ A2 zhao black #9B7BF7|The photo from Beijing|北京 的 老 照片|book,paper,suitcase,hi,cup,heart|idle,confused,happy,nervous,delighted,love
+安娜 在 一 本 旧 书 里 发现 了 一 张 照片。|Anna found a photo in an old book.
+照片 上 有 两 个 年轻 的 女孩。|There were two young girls in the photo.
+她们 站 在 一 家 面馆 前面 笑。|They were standing in front of a noodle shop, laughing.
+后面 写 着：“ 北京， 1985 年。”|On the back it said, "Beijing, 1985."
+-
+安娜 认识 左边 的 女孩， 那 是 她 的 妈妈。|Anna knew the girl on the left: it was her mum.
+可是 右边 的 是 谁 呢？|But who was the one on the right?
+妈妈 看 了 很 久， 说：“ 她 叫 小梅。”|Her mum looked for a long time and said, "Her name is Xiaomei."
+“我们 以前 是 最 好 的 朋友。”|"We used to be best friends."
+-
+那 年 夏天， 安娜 和 妈妈 坐 飞机 去 了 北京。|That summer, Anna and her mum flew to Beijing.
+城市 跟 以前 不 一样 了。|The city wasn't the same as before.
+楼 越来越 高， 车 也 越来越 多。|The buildings were taller and taller, and there were more and more cars.
+她们 找 了 三 天， 还 没 找到 那 家 面馆。|They looked for three days and still hadn't found the noodle shop.
+-
+最后 一 天， 她们 又 累 又 饿。|On the last day, they were tired and hungry.
+街 角 有 一 家 很 小 的 店， 她们 就 进去 了。|There was a tiny shop on the corner, so they went in.
+墙 上 有 一 张 老 照片。|On the wall was an old photo.
+安娜 说：“ 妈妈， 你 看！ 是 一样 的！”|Anna said, "Mum, look! It's the same one!"
+-
+一 个 女人 从 厨房 里 走 出来。|A woman came out of the kitchen.
+她 看 着 妈妈， 手 里 的 碗 差点儿 掉 了。|She looked at Anna's mum and nearly dropped her bowl.
+“是 你 吗？” “ 是 我， 小梅。”|"Is it you?" "It's me, Xiaomei."
+两 个 人 都 哭 了， 然后 又 笑 了。|They both cried, and then they laughed.
+-
+她们 一边 吃 面条， 一边 聊 了 一 个 晚上。|They ate noodles and talked all evening.
+安娜 给 她们 拍 了 一 张 新 照片。|Anna took a new photo of them.
+她们 站 在 一样 的 地方， 笑 得 也 一样。|They stood in the same place, with the same smile.
+现在 墙 上 有 两 张 照片 了。|Now there are two photos on the wall.

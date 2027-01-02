@@ -3678,6 +3678,8 @@ if(!S.v3){S.v3=1;if(!S.coats.includes('charcoal'))S.coats.unshift('charcoal');if
 /* v5: Neko is the person's own ginger cat by default */
 /* a language set-up left half-way is not a course yet */
 if(S.langs&&S.langs.length&&!S.langs.includes(S.lang)){const c=S.course&&S.course[S.langs[0]];S.lang=S.langs[0];if(c){S.level=c.level||S.level;S.goal=c.goal||S.goal}}
+/* Alpha can have a course this version does not (Chinese): open one it knows. The other stays saved for Alpha */
+if(!LANGS[S.lang])S.lang=(S.langs||[]).find(k=>LANGS[k])||'en';
 if(!S.course)S.course={};if(!S.course[S.lang])S.course[S.lang]={level:S.level,goal:S.goal};
 /* each course keeps its own level and daily goal */
 function switchLang(k){S.course=S.course||{};S.course[S.lang]={level:S.level,goal:S.goal};S.lang=k;const c=S.course[k];if(c){S.level=c.level||'A1';S.goal=c.goal||S.goal}}
@@ -4700,7 +4702,7 @@ function profileView(){
   <div class="card pcard"><div class="avrow"><button class="avbtn" id="avb" aria-label="Change your avatar">${meav(96)}<span class="avedit">${ic('plus')}</span></button></div>
    <h2 class="h2 mt8">${esc(name)}</h2><div class="small muted b">${g?'Trying Polyneco as a guest':`${esc(handle)} · ${esc(PROFILE.place)}`}</div>
    ${g?'':`<div class="small b mt8" style="color:var(--ink2)">Native language: ${esc(PROFILE.native)}</div>`}
-   <div class="row mt8 langrow">${S.langs.map(k=>`<button class="flagbtn ${k===L()?'on':''}" data-lg="${k}" aria-label="Switch to ${LANGS[k].name}">${flag(k)}</button>`).join('')}<button class="addlang" id="addlang" aria-label="Add a language">${ic('plus')}</button></div>
+   <div class="row mt8 langrow">${S.langs.filter(k=>LANGS[k]).map(k=>`<button class="flagbtn ${k===L()?'on':''}" data-lg="${k}" aria-label="Switch to ${LANGS[k].name}">${flag(k)}</button>`).join('')}<button class="addlang" id="addlang" aria-label="Add a language">${ic('plus')}</button></div>
    <div class="pstats"><div><b>${g?0:PROFILE.following}</b>Following</div><div><b>${g?0:PROFILE.followers}</b>Followers</div><div><b>${(g?0:PROFILE.posts)+S.myPosts.length}</b>Posts</div><div><b>${(g?0:PROFILE.corrections)+Object.keys(S.corrections).length}</b>Corrections</div></div></div>
   ${g?`<div class="guestbar"><div class="gc" id="gcat"></div><div class="grow"><b>Save your progress</b><div class="small muted b">Make a profile to keep your fish, streak and stamps.</div></div><button class="btn sm" id="gsu">Sign up</button></div>`:''}
   <div class="sechead"><h2 class="h2">Learning statistics</h2></div>
