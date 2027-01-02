@@ -1,0 +1,322 @@
+/ 汉字|ja|es|fr|de|ar — used instead of the meanings the other courses give
+你好|こんにちは|hola|bonjour|hallo|مرحبا
+您好|こんにちは（丁寧）|hola (formal)|bonjour (poli)|guten Tag (höflich)|مرحبا (بأدب)
+认识|知っている（人）|conocer (a alguien)|connaître (quelqu’un)|kennen|يعرف (شخصا)
+点|～時|en punto, hora|heure|Uhr|الساعة
+咖啡馆|カフェ|cafetería|café|Café|مقهى
+度|～度|grados|degrés|Grad|درجة
+打|打つ、（球技を）する|golpear, jugar (con pelota)|taper, jouer (au ballon)|schlagen, (Ball) spielen|يضرب، يلعب (بالكرة)
+能|～できる|poder|pouvoir|können|يستطيع
+可以|～してもいい|poder, tener permiso|pouvoir, avoir le droit|dürfen, können|يمكن، يجوز
+疼|痛い|doler|avoir mal|wehtun|يؤلم
+生病|病気になる|estar enfermo|être malade|krank sein|مريض
+坐|座る、乗る|sentarse, ir en|s’asseoir, prendre (un transport)|sitzen, fahren mit|يجلس، يركب
+开车|運転する|conducir|conduire|Auto fahren|يقود السيارة
+帅|かっこいい|guapo|beau|gut aussehend|وسيم
+戴|（眼鏡や帽子を）つける|llevar (gafas, sombrero)|porter (lunettes, chapeau)|tragen (Brille, Hut)|يلبس (نظارة، قبعة)
+送|（プレゼントを）贈る|regalar|offrir|schenken|يهدي
+觉得|思う、感じる|creer, parecer|penser, trouver|finden, meinen|يظن، يشعر
+出生|生まれる|nacer|naître|geboren werden|يولد
+长大|育つ、大きくなる|crecer|grandir|aufwachsen|يكبر
+记得|覚えている|recordar|se souvenir|sich erinnern|يتذكر
+见面|会う|quedar, verse|se retrouver|sich treffen|يلتقي
+联系|連絡する|estar en contacto|garder le contact|in Kontakt bleiben|يتواصل
+洗碗|皿を洗う|lavar los platos|faire la vaisselle|abwaschen|يغسل الأطباق
+洗衣服|洗濯する|lavar la ropa|faire la lessive|Wäsche waschen|يغسل الملابس
+丢|なくす|perder|perdre|verlieren|يفقد
+扔|捨てる|tirar|jeter|wegwerfen|يرمي
+整理|片付ける|ordenar|ranger|aufräumen|يرتب
+锅|鍋|la olla, la sartén|la casserole, la poêle|der Topf, die Pfanne|القدر، المقلاة
+试|試す|probar|essayer|versuchen, anprobieren|يجرّب
+检查|調べる|revisar, examinar|vérifier, examiner|prüfen, untersuchen|يفحص
+出汗|汗をかく|sudar|transpirer|schwitzen|يتعرق
+每|毎～|cada|chaque|jeder|كل
+迷路|道に迷う|perderse|se perdre|sich verlaufen|يضل الطريق
+晴天|晴れの日|día soleado|beau temps|sonniges Wetter|يوم مشمس
+退休|退職する|jubilarse|prendre sa retraite|in Rente gehen|يتقاعد
+通过|合格する|aprobar|réussir (un examen)|bestehen|ينجح (في الامتحان)
+复习|復習する|repasar|réviser|wiederholen|يراجع
+练习|練習（する）|practicar|s’exercer|üben|يتدرب
+下载|ダウンロードする|descargar|télécharger|herunterladen|ينزّل
+删除|削除する|borrar|supprimer|löschen|يحذف
+庆祝|祝う|celebrar|fêter|feiern|يحتفل
+过节|祝日を祝う|celebrar una fiesta|célébrer une fête|ein Fest feiern|يحتفل بالعيد
+邀请|招待する|invitar|inviter|einladen|يدعو
+决定|決める|decidir|décider|entscheiden|يقرر
+别|～しないで|no (lo hagas)|ne (fais) pas|nicht (tun)|لا (تفعل)
+不能|～できない、～してはいけない|no poder|ne pas pouvoir|nicht können, nicht dürfen|لا يستطيع، لا يجوز
+注意|気をつける|tener cuidado|faire attention|aufpassen|ينتبه
+修|直す|arreglar|réparer|reparieren|يصلح
+找到|見つける|encontrar|trouver|finden|يجد
+激动|興奮している、わくわくする|emocionado|excité, ému|aufgeregt|متحمس
+回收|リサイクルする|reciclar|recycler|recyceln|يعيد التدوير
+虽然|～だけれど|aunque|bien que|obwohl|رغم أن
+搬|運ぶ、引っ越す|mover, mudarse|déplacer, déménager|tragen, umziehen|ينقل
+实现|実現する|lograr, hacer realidad|réaliser|verwirklichen|يحقق
+提高|上達させる、高める|mejorar|améliorer|verbessern|يحسّن
+存钱|貯金する|ahorrar|économiser|Geld sparen|يوفر المال
+告诉|伝える、教える|decir, contar|dire, raconter|sagen, erzählen|يخبر
+早上好|おはようございます|buenos días|bonjour (le matin)|guten Morgen|صباح الخير
+晚上好|こんばんは|buenas noches|bonsoir|guten Abend|مساء الخير
+晚安|おやすみなさい|buenas noches (al dormir)|bonne nuit|gute Nacht|تصبح على خير
+谢谢|ありがとう|gracias|merci|danke|شكرا
+学生|学生|el estudiante|l’étudiant|der Schüler, der Student|الطالب
+日语|日本語|el japonés|le japonais|Japanisch|اللغة اليابانية
+家|家、家族|casa, familia|maison, famille|Zuhause, Familie|البيت، العائلة
+几|いくつ（10くらいまで）|cuántos (pocos)|combien (peu)|wie viele (wenige)|كم (عدد قليل)
+号码|番号|el número|le numéro|die Nummer|الرقم
+护士|看護師|el enfermero, la enfermera|l’infirmier, l’infirmière|der Pfleger, die Krankenschwester|الممرض
+工作|仕事、働く|trabajo, trabajar|travail, travailler|Arbeit, arbeiten|العمل، يعمل
+洗澡|お風呂に入る、シャワーを浴びる|ducharse|se doucher|duschen|يستحم
+菜|料理、野菜|plato, verdura|plat, légumes|Gericht, Gemüse|طبق، خضار
+杯|～杯|vaso de, taza de|verre de, tasse de|Glas, Tasse (Zählwort)|كوب من
+杯子|コップ、カップ|el vaso, la taza|le verre, la tasse|das Glas, die Tasse|الكوب
+客厅|居間、リビング|el salón|le salon|das Wohnzimmer|غرفة الجلوس
+面条|麺|los fideos|les nouilles|die Nudeln|النودلز
+电影院|映画館|el cine|le cinéma|das Kino|السينما
+博物馆|博物館|el museo|le musée|das Museum|المتحف
+右|右|derecha|droite|rechts|يمين
+路口|交差点|el cruce|le carrefour|die Kreuzung|التقاطع
+地图|地図|el mapa|la carte, le plan|die Karte|الخريطة
+多少|いくら、どのくらい|cuánto|combien|wie viel|كم
+百|百|cien|cent|hundert|مئة
+鞋|靴|los zapatos|les chaussures|die Schuhe|الحذاء
+天气|天気|el tiempo|le temps, la météo|das Wetter|الطقس
+雨伞|傘|el paraguas|le parapluie|der Regenschirm|المظلة
+下雨|雨が降る|llover|pleuvoir|regnen|تمطر
+下雪|雪が降る|nevar|neiger|schneien|تثلج
+冷|寒い|frío|froid|kalt|بارد
+热|暑い、熱い|caliente, hace calor|chaud|heiß|حار
+爱|愛する|amar|aimer (d’amour)|lieben|يحب (حبا كبيرا)
+运动|スポーツ、運動する|el deporte|le sport|der Sport|الرياضة
+足球|サッカー|el fútbol|le football|der Fußball|كرة القدم
+比赛|試合|el partido|le match|das Spiel|المباراة
+骑|（またがって）乗る|montar en|monter à|fahren, reiten|يركب
+紧张|緊張している|nervioso|nerveux|nervös|متوتر
+所以|だから|así que|donc|deshalb|لذلك
+因为|なぜなら|porque|parce que|weil|لأن
+动物|動物|el animal|l’animal|das Tier|الحيوان
+兔子|うさぎ|el conejo|le lapin|der Hase, das Kaninchen|الأرنب
+动物园|動物園|el zoo|le zoo|der Zoo|حديقة الحيوان
+作业|宿題|los deberes|les devoirs|die Hausaufgaben|الواجب المنزلي
+考试|試験|el examen|l’examen|die Prüfung|الامتحان
+笔|ペン|el bolígrafo|le stylo|der Stift|القلم
+本子|ノート|el cuaderno|le cahier|das Heft|الدفتر
+要|いる、～したい、～しなければならない|querer, necesitar|vouloir, avoir besoin de|wollen, brauchen|يريد، يحتاج
+得|～しなければならない（děi）|tener que (děi)|devoir (děi)|müssen (děi)|يجب (děi)
+出租车|タクシー|el taxi|le taxi|das Taxi|سيارة الأجرة
+飞机|飛行機|el avión|l’avion|das Flugzeug|الطائرة
+走路|歩く、歩いて|caminar, a pie|marcher, à pied|zu Fuß gehen|يمشي
+周末|週末|el fin de semana|le week-end|das Wochenende|عطلة نهاية الأسبوع
+和|～と|y, con|et, avec|und, mit|و، مع
+海边|海辺|la playa|le bord de la mer|der Strand|شاطئ البحر
+有空|暇がある|tener tiempo libre|être libre|Zeit haben|لديه وقت
+高|（背が）高い|alto|grand, haut|groß, hoch|طويل، عال
+老|年を取った、古い|viejo|vieux|alt|كبير السن، قديم
+漂亮|きれい|bonito|joli|hübsch|جميل
+眼镜|めがね|las gafas|les lunettes|die Brille|النظارة
+太|～すぎる|demasiado|trop|zu (sehr)|أكثر من اللازم
+慢|遅い|lento|lent|langsam|بطيء
+重|重い|pesado|lourd|schwer|ثقيل
+还是|それとも|o (en preguntas)|ou (question)|oder (in Fragen)|أم
+舒服|心地よい|cómodo|confortable|bequem|مريح
+季节|季節|la estación|la saison|die Jahreszeit|الفصل
+最|いちばん|el más|le plus|am meisten|الأكثر
+生日|誕生日|el cumpleaños|l’anniversaire|der Geburtstag|عيد الميلاد
+桥|橋|el puente|le pont|die Brücke|الجسر
+中心|中心|el centro|le centre|das Zentrum|المركز
+安静|静か|tranquilo|calme|ruhig|هادئ
+热闹|にぎやか|animado|animé|lebhaft|مزدحم ونشيط
+好玩|楽しい、おもしろい|divertido|amusant|lustig, macht Spaß|ممتع
+好吃|おいしい|rico, delicioso|délicieux|lecker|لذيذ
+门票|入場券|la entrada|le billet d’entrée|die Eintrittskarte|تذكرة الدخول
+音乐会|コンサート|el concierto|le concert|das Konzert|الحفلة الموسيقية
+无聊|退屈|aburrido|ennuyeux|langweilig|ممل
+打扫|掃除する|limpiar|nettoyer|putzen|ينظف
+玩具|おもちゃ|el juguete|le jouet|das Spielzeug|اللعبة
+以前|以前、～の前|antes|avant|früher, vor|قبل
+小学|小学校|la escuela primaria|l’école primaire|die Grundschule|المدرسة الابتدائية
+农村|田舎|el campo|la campagne|das Land|الريف
+好朋友|親友|el mejor amigo|le meilleur ami|der beste Freund|الصديق المقرب
+相信|信じる|creer, confiar|croire, faire confiance|glauben, vertrauen|يصدق، يثق
+灯|明かり、ランプ|la lámpara|la lampe|die Lampe|المصباح
+书架|本棚|la estantería|l’étagère|das Regal|الرف
+冰箱|冷蔵庫|la nevera|le frigo|der Kühlschrank|الثلاجة
+镜子|鏡|el espejo|le miroir|der Spiegel|المرآة
+家具|家具|los muebles|les meubles|die Möbel|الأثاث
+房租|家賃|el alquiler|le loyer|die Miete|الإيجار
+上面|上|encima|dessus|oben, auf|فوق
+下面|下|debajo|dessous|unten, unter|تحت
+里面|中|dentro|dedans|drinnen, in|في الداخل
+家务|家事|las tareas de casa|le ménage|die Hausarbeit|الأعمال المنزلية
+垃圾|ごみ|la basura|les déchets|der Müll|القمامة
+油|油|el aceite|l’huile|das Öl|الزيت
+洋葱|玉ねぎ|la cebolla|l’oignon|die Zwiebel|البصل
+切|切る|cortar|couper|schneiden|يقطع
+菜单|メニュー|la carta, el menú|le menu, la carte|die Speisekarte|قائمة الطعام
+点菜|注文する|pedir comida|commander (un plat)|Essen bestellen|يطلب الطعام
+买单|お会計をする|pagar la cuenta|payer l’addition|bezahlen|يدفع الحساب
+辣|辛い|picante|épicé|scharf|حار (بالفلفل)
+甜|甘い|dulce|sucré|süß|حلو
+已经|もう|ya|déjà|schon|قد، بالفعل
+比|～より|que (al comparar)|que (comparaison)|als (Vergleich)|من (للمقارنة)
+打折|割引する|hacer descuento|faire une remise|Rabatt geben|تخفيض
+现金|現金|el efectivo|l’argent liquide|das Bargeld|النقد
+退|返品する|devolver|rendre|zurückgeben|يُرجع
+换|交換する、変える|cambiar|échanger, changer|tauschen, wechseln|يبدّل
+收据|レシート|el recibo|le reçu|die Quittung|الإيصال
+排队|列に並ぶ|hacer cola|faire la queue|Schlange stehen|يقف في الطابور
+购物中心|ショッピングセンター|el centro comercial|le centre commercial|das Einkaufszentrum|المركز التجاري
+试衣间|試着室|el probador|la cabine d’essayage|die Umkleide|غرفة القياس
+合适|ぴったり合う|quedar bien, adecuado|aller bien, convenir|passen, passend|مناسب
+流行|流行している|estar de moda|être à la mode|in Mode sein|رائج
+紧|きつい|ajustado|serré|eng|ضيق
+发烧|熱がある|tener fiebre|avoir de la fièvre|Fieber haben|لديه حمى
+咳嗽|せきをする|toser|tousser|husten|يسعل
+打针|注射する|poner una inyección|faire une piqûre|eine Spritze geben|يعطي حقنة
+片|～錠、～枚|(para pastillas y cosas planas)|(pour comprimés, choses plates)|(Zählwort für Tabletten, Flaches)|(لعدّ الأقراص والأشياء المسطحة)
+锻炼|運動する|hacer ejercicio|faire de l’exercice|trainieren|يتمرن
+健身房|ジム|el gimnasio|la salle de sport|das Fitnessstudio|صالة الرياضة
+一定|必ず、きっと|sin falta, seguro|sûrement, absolument|bestimmt|بالتأكيد
+身材|体つき、スタイル|la figura, el tipo|la silhouette|die Figur|القوام
+国外|外国|el extranjero|l’étranger|das Ausland|الخارج
+游客|観光客|el turista|le touriste|der Tourist|السائح
+应该|～すべき|deber (consejo)|devoir (conseil)|sollen|ينبغي
+前台|フロント|la recepción|la réception|die Rezeption|الاستقبال
+层|～階|piso, planta|étage|Stockwerk|طابق
+房卡|カードキー|la tarjeta de la habitación|la carte de la chambre|die Zimmerkarte|بطاقة الغرفة
+风景|景色|el paisaje, las vistas|le paysage, la vue|die Landschaft, die Aussicht|المنظر
+晚|遅い、夜|tarde, noche|tard, nuit|spät, Nacht|متأخر، ليلة
+站台|ホーム|el andén|le quai|der Bahnsteig|الرصيف
+出发|出発する|salir, partir|partir|abfahren|يغادر
+晚点|（電車などが）遅れる|llegar con retraso|être en retard (train)|Verspätung haben|يتأخر (القطار)
+座位|席|el asiento|la place, le siège|der Sitzplatz|المقعد
+错过|逃す|perder (el tren)|rater, manquer|verpassen|يفوته
+就|すぐに、それで|entonces, enseguida|alors, aussitôt|dann, gleich|عندئذ، حالا
+马上|すぐに|enseguida|tout de suite|sofort|حالا
+拐|曲がる|girar|tourner|abbiegen|ينعطف
+过|渡る、過ぎる|cruzar, pasar|traverser, passer|überqueren, vorbeigehen|يعبر، يمر
+马路|道路|la calle, la calzada|la rue, la chaussée|die Straße|الشارع
+一直|まっすぐ、ずっと|todo recto, siempre|tout droit, sans arrêt|geradeaus, die ganze Zeit|على طول، باستمرار
+先|先に、まず|primero|d’abord|zuerst|أولا
+再|それから、また|luego, otra vez|ensuite, encore|dann, noch einmal|ثم، مرة أخرى
+带|持って行く|llevar (consigo)|emporter|mitnehmen|يأخذ معه
+湖|湖|el lago|le lac|der See|البحيرة
+暴风雨|嵐|la tormenta|la tempête|der Sturm|العاصفة
+雾|霧|la niebla|le brouillard|der Nebel|الضباب
+开会|会議をする|tener una reunión|être en réunion|eine Besprechung haben|يعقد اجتماعا
+面试|面接|la entrevista|l’entretien|das Vorstellungsgespräch|مقابلة العمل
+如果|もし|si|si|wenn, falls|إذا
+图书馆|図書館|la biblioteca|la bibliothèque|die Bibliothek|المكتبة
+专业|専攻|la carrera, la especialidad|la spécialité (études)|das Studienfach|التخصص
+毕业|卒業する|graduarse|obtenir son diplôme|den Abschluss machen|يتخرج
+努力|努力する、一生懸命|esforzarse, trabajador|travailleur, faire des efforts|fleißig, sich anstrengen|مجتهد، يجتهد
+屏幕|画面|la pantalla|l’écran|der Bildschirm|الشاشة
+充电器|充電器|el cargador|le chargeur|das Ladegerät|الشاحن
+电池|電池|la batería, la pila|la batterie, la pile|der Akku, die Batterie|البطارية
+保存|保存する|guardar|enregistrer|speichern|يحفظ
+小说|小説|la novela|le roman|der Roman|الرواية
+集|～話（ドラマ）|episodio|épisode|Folge|حلقة
+精彩|すばらしい|estupendo|formidable|großartig|رائع
+吉他|ギター|la guitarra|la guitare|die Gitarre|الغيتار
+约会|デート、約束|la cita|le rendez-vous|die Verabredung|الموعد
+迟到|遅刻する|llegar tarde|arriver en retard|zu spät kommen|يتأخر
+以后|～の後、今後|después|après, plus tard|nach, später|بعد
+时候|とき|el momento|le moment|der Zeitpunkt|الوقت، الحين
+最好|いちばんいい|el mejor|le meilleur|am besten|الأفضل
+大小|大きさ、サイズ|el tamaño|la taille|die Größe|الحجم
+特别|特別な、特に|especial, muy|spécial, très|besonders|خاص، جدا
+差不多|だいたい同じ|casi igual|à peu près pareil|fast gleich|متقارب
+必须|必ず～しなければならない|deber, tener que|devoir absolument|müssen|يجب
+小心|気をつける|tener cuidado|faire attention|vorsichtig sein|يحذر
+建议|提案、アドバイス|el consejo|le conseil|der Rat|النصيحة
+麻烦|面倒、困ったこと|la molestia, el lío|l’ennui, le souci|der Ärger|المتاعب
+办法|方法|la manera, la solución|le moyen, la solution|die Lösung, der Weg|الطريقة، الحل
+错|間違った|equivocado|faux|falsch|خطأ
+急|急いでいる、急ぎの|urgente, con prisa|urgent, pressé|eilig|مستعجل
+喜欢|好き|gustar|aimer bien|mögen|يحب
+来|来る|venir|venir|kommen|يأتي
+去|行く|ir|aller|gehen, fahren|يذهب
+走|歩く、行く|caminar, irse|marcher, partir|gehen, zu Fuß gehen|يمشي، يذهب
+睡觉|寝る|dormir|dormir|schlafen|ينام
+起床|起きる|levantarse|se lever|aufstehen|يستيقظ
+喝|飲む|beber|boire|trinken|يشرب
+休息|休む|descansar|se reposer|sich ausruhen|يرتاح
+礼物|プレゼント|el regalo|le cadeau|das Geschenk|الهدية
+学期|学期|el trimestre, el semestre|le semestre|das Semester|الفصل الدراسي
+跳舞|踊る|bailar|danser|tanzen|يرقص
+跑步|走る|correr|courir|laufen|يجري
+笑|笑う|reír, sonreír|rire, sourire|lachen, lächeln|يضحك، يبتسم
+学习|勉強する|estudiar|étudier|lernen|يدرس
+问题|質問、問題|la pregunta, el problema|la question, le problème|die Frage, das Problem|السؤال، المشكلة
+祝|祈る、願う|desear (felicidad)|souhaiter|wünschen|يتمنى
+打电话|電話する|llamar por teléfono|téléphoner|anrufen|يتصل بالهاتف
+手机|携帯電話|el móvil|le portable|das Handy|الهاتف المحمول
+短信|ショートメッセージ|el mensaje, el SMS|le SMS|die SMS|الرسالة النصية
+等|待つ|esperar|attendre|warten|ينتظر
+帮助|助ける、助け|ayudar, la ayuda|aider, l’aide|helfen, die Hilfe|يساعد، المساعدة
+帮忙|手伝う|echar una mano|donner un coup de main|mithelfen|يساعد
+看|見る、読む|mirar, leer|regarder, lire|schauen, lesen|ينظر، يقرأ
+参观|見学する|visitar (un lugar)|visiter (un lieu)|besichtigen|يزور (مكانا)
+做饭|料理する|cocinar|cuisiner|kochen|يطبخ
+想|～したい、考える|querer, pensar|avoir envie de, penser|möchten, denken|يود، يفكر
+是|～です|ser|être|sein|يكون
+有|ある、いる、持っている|tener, haber|avoir, il y a|haben, es gibt|يملك، يوجد
+结婚|結婚する|casarse|se marier|heiraten|يتزوج
+两|二つの|dos (cosas)|deux (choses)|zwei (Dinge)|اثنان (للأشياء)
+上午|午前|la mañana (hasta el mediodía)|la matinée|der Vormittag|قبل الظهر
+晚上|夜、晩|la tarde, la noche|le soir|der Abend|المساء
+中国|中国|China|la Chine|China|الصين
+爷爷|おじいさん（父方）|el abuelo (paterno)|le grand-père (paternel)|der Opa (väterlich)|الجد (والد الأب)
+奶奶|おばあさん（父方）|la abuela (paterna)|la grand-mère (paternelle)|die Oma (väterlich)|الجدة (والدة الأب)
+姑姑|おば（父の姉妹）|la tía (hermana del padre)|la tante (sœur du père)|die Tante (Schwester des Vaters)|العمة
+医生|医者|el médico|le médecin|der Arzt|الطبيب
+司机|運転手|el conductor|le chauffeur|der Fahrer|السائق
+给|あげる、～に|dar, a|donner, à|geben, für|يعطي، لـ
+裤子|ズボン|los pantalones|le pantalon|die Hose|البنطال
+穿|着る、はく|ponerse, llevar puesto|mettre, porter|anziehen, tragen|يلبس
+后面|後ろ|detrás|derrière|hinten, hinter|خلف
+旁边|隣、横|al lado|à côté|neben|بجانب
+附近|近く|cerca|à proximité|in der Nähe|بالقرب
+近|近い|cerca|proche|nah|قريب
+难过|悲しい|triste|triste|traurig|حزين
+害怕|怖がる|tener miedo|avoir peur|Angst haben|خائف
+担心|心配する|preocuparse|s’inquiéter|sich Sorgen machen|يقلق
+高兴|うれしい|contento|content|froh|سعيد
+生气|怒る|enfadarse|se fâcher|sich ärgern|يغضب
+课|授業|la clase|le cours|der Unterricht|الدرس
+票|切符、チケット|el billete, la entrada|le billet|die Karte, das Ticket|التذكرة
+到|着く|llegar|arriver|ankommen|يصل
+玩|遊ぶ|jugar, divertirse|jouer, s’amuser|spielen, Spaß haben|يلعب، يستمتع
+难|難しい|difícil|difficile|schwierig|صعب
+洗手间|トイレ|el baño|les toilettes|die Toilette|الحمام
+坏|壊れた、悪い|roto, malo|cassé, mauvais|kaputt, schlecht|معطل، سيئ
+干净|きれい、清潔|limpio|propre|sauber|نظيف
+住|住む、泊まる|vivir, alojarse|habiter, loger|wohnen|يسكن
+完|～し終わる|terminar (resultado)|finir (résultat)|fertig (Ergebnis)|ينتهي (نتيجة)
+历史|歴史|la historia|l’histoire|die Geschichte|التاريخ
+对|正しい、合っている|correcto, tener razón|juste, avoir raison|richtig|صحيح
+羡慕|うらやましい|tener envidia (sana)|envier|beneiden|يغبط
+骄傲|誇らしい|orgulloso|fier|stolz|فخور
+希望|希望する、願う|esperar (desear)|espérer|hoffen|يأمل
+地球|地球|la Tierra|la Terre|die Erde|الأرض
+节约|節約する|ahorrar, no malgastar|économiser|sparen|يوفر، يقتصد
+浪费|無駄にする|malgastar|gaspiller|verschwenden|يبدّد
+生活|生活、暮らす|la vida|la vie|das Leben|الحياة
+高楼|高いビル|el rascacielos|la tour, le gratte-ciel|das Hochhaus|المبنى العالي
+将来|将来|el futuro|l’avenir|die Zukunft|المستقبل
+机会|機会、チャンス|la oportunidad|l’occasion|die Gelegenheit|الفرصة
+打算|～するつもり|tener pensado, planear|avoir l’intention de|vorhaben|ينوي
+改变|変える|cambiar|changer|verändern|يغيّر
+发生|起こる|ocurrir, pasar|se passer|passieren|يحدث
+最后|最後に|al final|à la fin|am Ende|في النهاية
+结束|終わる|terminar|se terminer|enden|ينتهي
+有一天|ある日|un día|un jour|eines Tages|ذات يوم
+从前|昔々|érase una vez|il était une fois|es war einmal|كان يا ما كان
+第一|一番目、最初の|primero|premier|erster|الأول
+惊讶|驚いている|sorprendido|surpris, étonné|überrascht|متفاجئ
+奇怪|変な、不思議な|raro, extraño|bizarre, étrange|seltsam|غريب
+然后|それから|luego, después|ensuite, puis|dann, danach|ثم
+没有|～ない、～ほど～ない|no tener, no tan … como|ne pas avoir, pas aussi … que|nicht haben, nicht so … wie|ليس لديه، ليس مثل
+取消|キャンセルする|cancelar|annuler|absagen|يلغي
+一样|同じ|igual|pareil|gleich|نفس الشيء

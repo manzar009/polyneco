@@ -1,0 +1,59 @@
+I am: 是|是：～です|Ser: 是|Être : 是|Sein: 是|是: أكون
+Questions with 吗|吗の質問|Preguntas con 吗|Questions avec 吗|Fragen mit 吗|الأسئلة مع 吗
+I have: 有|有：持っている|Tener: 有|Avoir : 有|Haben: 有|有: عندي
+Counting with 个|个で数える|Contar con 个|Compter avec 个|Zählen mit 个|العدّ مع 个
+Not: 不|不：～ない|No: 不|Ne … pas : 不|Nicht: 不|不: النفي
+Time comes early|時間は先に|El tiempo va antes|Le temps d’abord|Die Zeit kommt zuerst|الوقت أولا
+What: 什么|什么：何|Qué: 什么|Quoi : 什么|Was: 什么|什么: ماذا
+A cup of: 杯, 瓶|杯・瓶で数える|Una taza de: 杯, 瓶|Une tasse de : 杯, 瓶|Eine Tasse: 杯, 瓶|كوب من: 杯، 瓶
+Where something is: 在|在：～にある|Dónde está: 在|Où c’est : 在|Wo etwas ist: 在|在: مكان الشيء
+There is: 有|有：～がある|Hay: 有|Il y a : 有|Es gibt: 有|有: يوجد
+Directions: 往|往：方向|Direcciones: 往|Directions : 往|Richtungen: 往|往: الاتجاهات
+How much: 多少钱|多少钱：いくら|Cuánto cuesta: 多少钱|Combien : 多少钱|Wie viel: 多少钱|多少钱: بكم
+Whose and which: 的|的：～の|De quién y cuál: 的|À qui et lequel : 的|Wessen und welche: 的|的: لمن وأيّ
+It is cold: 很|很＋形容詞|Hace frío: 很|Il fait froid : 很|Es ist kalt: 很|很: الوصف
+Likes: 喜欢|喜欢：好き|Gustos: 喜欢|Aimer : 喜欢|Mögen: 喜欢|喜欢: أحب
+Can: 会, 能, 可以|会・能・可以：できる|Poder: 会, 能, 可以|Pouvoir : 会, 能, 可以|Können: 会, 能, 可以|会، 能، 可以: يستطيع
+It hurts: 疼|疼：痛い|Me duele: 疼|J’ai mal : 疼|Es tut weh: 疼|疼: يؤلمني
+Why and because|なぜ・なので|Por qué y porque|Pourquoi et parce que|Warum und weil|لماذا ولأن
+Counting animals: 只, 条|動物の数え方：只・条|Contar animales: 只, 条|Compter les animaux : 只, 条|Tiere zählen: 只, 条|عدّ الحيوانات: 只، 条
+Have to: 得, 要|得・要：～しなければ|Tener que: 得, 要|Devoir : 得, 要|Müssen: 得, 要|得، 要: يجب
+Getting there: 坐, 骑|坐・骑：乗る|Cómo ir: 坐, 骑|Y aller : 坐, 骑|Hinkommen: 坐, 骑|坐، 骑: وسائل النقل
+Together with: 和|和：～と一緒に|Junto con: 和|Avec : 和|Zusammen mit: 和|和: مع
+A bit, too: 有点, 太|有点・太：少し、すぎる|Un poco, demasiado: 有点, 太|Un peu, trop : 有点, 太|Ein bisschen, zu: 有点, 太|有点، 太: قليلا، جدا
+But, or: 但是, 还是|但是・还是：でも、それとも|Pero, o: 但是, 还是|Mais, ou : 但是, 还是|Aber, oder: 但是, 还是|但是، 还是: لكن، أم
+The most: 最|最：いちばん|Lo más: 最|Le plus : 最|Am meisten: 最|最: الأكثر
+Would like: 想|想：～したい|Me gustaría: 想|J’aimerais : 想|Ich möchte: 想|想: أود
+To and for someone: 给|给：～に、～のために|A y para alguien: 给|À et pour quelqu’un : 给|An und für jemanden: 给|给: إلى شخص ولأجله
+Let’s: 吧|吧：～しよう|Vamos: 吧|Proposer : 吧|Lass uns: 吧|吧: هيا
+Done: 了|了：～した|Hecho: 了|C’est fait : 了|Erledigt: 了|了: تمّ
+What you did: 了|了：したこと|Lo que hiciste: 了|Ce que tu as fait : 了|Was du gemacht hast: 了|了: ما فعلته
+Where and when it was: 是 … 的|是…的：いつ、どこで|Dónde y cuándo fue: 是 … 的|Où et quand c’était : 是 … 的|Wo und wann es war: 是 … 的|是 … 的: أين ومتى كان
+Did not: 没|没：～しなかった|No (pasado): 没|Pas (passé) : 没|Hat nicht: 没|没: لم
+On, under, in|上・下・中|Sobre, debajo, dentro|Sur, sous, dans|Auf, unter, in|على، تحت، في
+Result words: 完, 好, 到|結果の言葉：完・好・到|Palabras de resultado: 完, 好, 到|Mots de résultat : 完, 好, 到|Ergebniswörter: 完, 好, 到|كلمات النتيجة: 完، 好، 到
+Doing something to it: 把|把：～を～する|Hacer algo con ello: 把|En faire quelque chose : 把|Etwas damit tun: 把|把: فعل شيء به
+Already: 已经 … 了|已经…了：もう～した|Ya: 已经 … 了|Déjà : 已经 … 了|Schon: 已经 … 了|已经 … 了: قد
+Comparing: 比|比：～より|Comparar: 比|Comparer : 比|Vergleichen: 比|比: المقارنة
+A little: 一点, 有点|一点・有点：少し|Un poco: 一点, 有点|Un peu : 一点, 有点|Ein wenig: 一点, 有点|一点، 有点: قليلا
+For how long|どのくらいの間|Durante cuánto tiempo|Pendant combien de temps|Wie lange|كم من الوقت
+How often: 每, 次|每・次：どのくらいの頻度|Con qué frecuencia: 每, 次|À quelle fréquence : 每, 次|Wie oft: 每, 次|每، 次: كم مرة
+Should: 应该|应该：～すべき|Debería: 应该|Devrait : 应该|Sollte: 应该|应该: ينبغي
+Asking politely|丁寧に頼む|Pedir con cortesía|Demander poliment|Höflich fragen|السؤال بتهذيب
+About to: 要 … 了, 就|要…了・就：もうすぐ|A punto de: 要 … 了, 就|Sur le point de : 要 … 了, 就|Gleich: 要 … 了, 就|要 … 了، 就: على وشك
+First, then: 先, 再|先・再：まず、それから|Primero, luego: 先, 再|D’abord, ensuite : 先, 再|Zuerst, dann: 先, 再|先، 再: أولا ثم
+It will: 会, 可能|会・可能：～だろう|Va a: 会, 可能|Ça va : 会, 可能|Es wird: 会, 可能|会، 可能: سوف، ربما
+If: 如果 … 就|如果…就：もし|Si: 如果 … 就|Si : 如果 … 就|Wenn: 如果 … 就|如果 … 就: إذا
+How well: 得|得：どのように|Qué tal lo haces: 得|La manière : 得|Wie gut: 得|得: كيف تؤديه
+Still, not yet: 还, 还没|还・还没：まだ|Todavía, aún no: 还, 还没|Encore, pas encore : 还, 还没|Noch, noch nicht: 还, 还没|还، 还没: ما زال، ليس بعد
+Have you ever: 过|过：～したことがある|Alguna vez: 过|Déjà fait : 过|Schon einmal: 过|过: هل سبق أن
+As soon as: 一 … 就|一…就：するとすぐ|En cuanto: 一 … 就|Dès que : 一 … 就|Sobald: 一 … 就|一 … 就: ما إن … حتى
+When: … 的时候|…的时候：～とき|Cuando: … 的时候|Quand : … 的时候|Wenn, als: … 的时候|… 的时候: عندما
+As … as: 一样, 没有|一样・没有：同じ、ほど～ない|Tan … como: 一样, 没有|Aussi … que : 一样, 没有|So … wie: 一样, 没有|一样، 没有: مثل
+Don’t: 别, 不能|别・不能：～しないで|No lo hagas: 别, 不能|Ne fais pas : 别, 不能|Nicht tun: 别, 不能|别، 不能: لا تفعل
+It was done by: 被|被：～された|Fue hecho por: 被|Fait par : 被|Wurde gemacht von: 被|被: المبني للمجهول
+I think: 觉得|觉得：～と思う|Creo que: 觉得|Je trouve : 觉得|Ich finde: 觉得|觉得: أظن
+More and more: 越来越|越来越：ますます|Cada vez más: 越来越|De plus en plus : 越来越|Immer mehr: 越来越|越来越: أكثر فأكثر
+Although: 虽然 … 但是|虽然…但是：～だけど|Aunque: 虽然 … 但是|Bien que : 虽然 … 但是|Obwohl: 虽然 … 但是|虽然 … 但是: رغم أن
+In order to: 为了|为了：～ために|Para: 为了|Pour : 为了|Um zu: 为了|为了: من أجل
+Telling it in order|順番に話す|Contar en orden|Raconter dans l’ordre|Der Reihe nach erzählen|السرد بالترتيب
