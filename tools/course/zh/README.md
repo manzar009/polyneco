@@ -12,4 +12,4 @@ Plain text files, one folder. Change the text, run `build.py`, and the course in
 If you change a sentence, make its clip again with `voice.py`. Until then the phone's own Chinese voice reads it.
 
 Stroke order: [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data), from Make Me a Hanzi (Arphic Public License, see `ARPHICPL.TXT`).
-Voice: Kokoro 82M v1.1 zh (Apache 2.0).
+Voice: words are recordings from [Audio-CMN](https://github.com/hugolpz/audio-cmn) by Yue Tan, Chen Wang, Nicolas Vion and Hugo Lopez (CC BY-SA 4.0). Sentences are Kokoro 82M v1.1 zh (Apache 2.0).

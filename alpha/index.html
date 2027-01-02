@@ -2661,7 +2661,7 @@ function sweepRings(root,dur=1.1){if(!root)return;
 /* ===== v5 voice =====
    Order: a natural phone voice for Japanese if the phone has one (best pitch accent), the neural clips, then the best phone voice.
    Japanese, English, Spanish and French use natural neural voice clips made ahead of time (audio/<lang>.json).
-   Chinese has clips made with an open-source voice (audio/open/zh.json).
+   Chinese has recordings of real speakers for words and an open-source voice for sentences (audio/open/zh.json).
    German and Arabic, and any text without a clip, use the phone's own voice, but only a voice of that language,
    so an English voice never reads Japanese (that was the "exclamation mark" bug). */
 const SILENT_MP3='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//OEwAAAAAAAAAAAAEluZm8AAAAPAAAABQAAAqAAbW1tbW1tbW1tbW1tbW1tbW1tbZKSkpKSkpKSkpKSkpKSkpKSkpKStra2tra2tra2tra2tra2tra2trbb29vb29vb29vb29vb29vb29vb2///////////////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQEUAAAAAAAAAKgvT9A1gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//NExAAAAANIAAAAAExBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExFMAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKYAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
@@ -7091,7 +7091,7 @@ function zhWriting(kind){const chars=kind==='zc'?zhChars():[],title={zc:'Charact
    +`<div class="card" style="padding:12px 14px"><p class="small b" style="margin:0">The same sound means something else in each tone: high, rising, dipping or falling.</p></div>`;
  const d=screen(`<div class="subhead"><button class="iconbtn" id="bk" aria-label="Back">${ic('back')}</button><h2 class="h2">${title}</h2>${flag('zh')}</div>
   <div class="scroll" style="padding:0 20px 30px"><p class="small muted b" style="margin:0 0 12px">Tap a card to hear it</p>
-  <button class="btn block" id="wq" style="margin-bottom:14px">${{zc:'Character quiz',zp:'Pinyin quiz',zt:'Tone quiz'}[kind]}</button>${body}</div>`,'');
+  <button class="btn block" id="wq" style="margin-bottom:14px">${{zc:'Character quiz',zp:'Pinyin quiz',zt:'Tone quiz'}[kind]}</button>${body}<p class="tiny muted b noi18n" style="margin:16px 0 0">Voice: Audio-CMN by Yue Tan and Chen Wang (CC BY-SA 4.0), Kokoro. Strokes: Make Me a Hanzi.</p></div>`,'');
  const jig=b=>{b.classList.remove('jelly');void b.offsetWidth;b.classList.add('jelly')};
  $('#bk',d).onclick=()=>go('library');
  $$('[data-c]',d).forEach(b=>b.onclick=()=>strokeSheet(chars[+b.dataset.c].c));
